@@ -46,15 +46,15 @@ TRIAL_DAYS = 7
 # name keeps serving the old file), then update url/file/version/size/sha256 here and rebuild.
 # Also upload it as GlotChat-Setup.exe for links shared earlier, and purge that URL in Cloudflare.
 DOWNLOAD = {
-    # Microsoft reviewed this installer (submission 9214fca1, 2026-11-20, completed) — cleared for Smart App Control.
-    "url": "https://download.glotchat.com/GlotChat-Setup-1.5.3.exe",
-    "file": "GlotChat-Setup-1.5.3.exe",
-    "version": "1.5.3",
-    "date": "2026-11-19",
-    "size_mb": 382,          # as Windows shows it (400,205,394 bytes)
-    "sha256": "c87f39cbf8a69f4c0dc227443228e105c02acb36803fe0491c7652fb2138d85a",
-    # the previous trusted installer, if Windows ever blocks this one: GlotChat-Setup-1.5.1.exe
-    # (978c98844a06a321fb4e67a9273f57baffa87fcee6182281a61c73b396089ea6, 2026-11-12)
+    # Microsoft reviewed this installer (submission 642adfe9, 2026-11-20, completed) — cleared for Smart App Control.
+    "url": "https://download.glotchat.com/GlotChat-Setup-1.5.4.exe",
+    "file": "GlotChat-Setup-1.5.4.exe",
+    "version": "1.5.4",
+    "date": "2026-11-20",
+    "size_mb": 382,          # as Windows shows it (400,558,149 bytes)
+    "sha256": "29f19fbe7a1d4c2b4e2e82ac6ede02d7bc7249f0ab7db2f3e981b274676e41b5",
+    # the previous trusted installer, if Windows ever blocks this one: GlotChat-Setup-1.5.3.exe
+    # (c87f39cbf8a69f4c0dc227443228e105c02acb36803fe0491c7652fb2138d85a, 2026-11-19)
 }
 PAY_NETWORKS = "TRC20 · BEP20 · ERC20"
 
