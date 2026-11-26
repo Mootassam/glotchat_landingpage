@@ -281,8 +281,8 @@ pages:
         link: ["telegram-translator", "More about the Telegram translator"]
       - media: video:apps
         tag: New in 1.3
-        h: Messenger, Instagram and Discord — in the same window
-        p: Facebook and Marketplace buyers, Instagram followers, Discord members — every chat translated both ways, next to your WhatsApp and Telegram accounts.
+        h: Messenger, Instagram, Discord, BAND and Threads — in the same window
+        p: Facebook and Marketplace buyers, Instagram and Threads followers, Discord members, BAND groups — every chat translated both ways, next to your WhatsApp and Telegram accounts.
         ticks:
         - Several accounts per app, each isolated
         - Unread count for every app and account
@@ -475,10 +475,10 @@ pages:
         items:
           - ["How does the free trial work?", "Download and install GlotChat, then click “Start my free 7-day trial” in the app. Your 7-day trial starts at once with every feature unlocked. No payment details are needed, and there is one free trial per computer."]
           - ["How do I pay?", "In USDT on TRC20, BEP20 or ERC20, monthly or yearly. We send you the payment address on Telegram, and your key as soon as the payment arrives."]
-          - ["Do Telegram accounts count separately?", "Yes. Every app has its own limit: Pro gives you up to 15 WhatsApp numbers and 15 Telegram accounts — plus 15 Messenger, 15 Instagram and 15 Discord accounts."]
+          - ["Do Telegram accounts count separately?", "Yes. Every app has its own limit: Pro gives you up to 15 WhatsApp numbers and 15 Telegram accounts — plus 15 Messenger, 15 Instagram, 15 Discord, 15 BAND and 15 Threads accounts."]
           - ["What happens when my month or year ends?", "You renew at the same price — the new time is added to your plan, so you lose no days. Your accounts, chats and settings stay on your PC the whole time."]
-          - ["Can I upgrade or add computers?", "Yes, at any time. You only pay the difference for the rest of your year. For more computers or a lifetime license, ask for a custom offer."]
-          - ["Do I get updates?", "Yes. All updates released during your year are included and install automatically."]
+          - ["Can I upgrade or add computers?", "Yes, at any time. You only pay the difference for the rest of your plan. For more computers or a lifetime license, ask for a custom offer."]
+          - ["Do I get updates?", "Yes. All updates released during your plan are included and install automatically."]
       - type: related
         k: "Before you buy"
         h: "See exactly what you get"
@@ -673,7 +673,7 @@ pages:
           - ["Restarts frozen accounts", "✕", "✕", "✕", "✓"]
           - ["Telegram in the same window", "✕", "✕", "✕", "✓"]
           - ["Built-in translation", "✕", "✕", "✕", "✓ 49 languages"]
-          - ["Cost", "Free", "Free", "Free / paid", "From 69 USDT / year"]
+          - ["Cost", "Free", "Free", "Free / paid", "From $9 / month"]
         note: "Free methods work fine for two or three numbers. GlotChat is for when you run many — and talk to customers in other languages."
       - type: faq
         soft: true
@@ -730,7 +730,7 @@ pages:
           - ["Proxy per account", "✕ one for all", "~ with extensions", "✓"]
           - ["WhatsApp in the same window", "✕", "✕", "✓"]
           - ["Your replies translated", "✕", "✕", "✓ 49 languages"]
-          - ["Cost", "Free", "Free", "From 69 USDT / year"]
+          - ["Cost", "Free", "Free", "From $9 / month"]
         note: "Telegram's account limits can change; this reflects Telegram Desktop as of 2026."
       - type: faq
         k: "FAQ"
@@ -768,26 +768,26 @@ pages:
         id: apps
         k: "Supported apps"
         h: "What GlotChat does in each app"
-        cols: ["", "WhatsApp", "Telegram", "Messenger", "Instagram", "Discord"]
+        cols: ["", "WhatsApp", "Telegram", "Messenger", "Instagram", "Discord", "BAND", "Threads"]
         rows:
-          - ["Several accounts side by side", "✓", "✓", "✓", "✓", "✓"]
-          - ["Messages translated under the original", "✓", "✓", "✓", "✓", "✓"]
-          - ["Your reply translated before sending", "✓", "✓", "✓", "✓", "✓"]
-          - ["“They will read” check + other wordings", "✓", "✓", "✓", "✓", "✓"]
-          - ["Notifications name the account", "✓", "✓", "✓", "✓", "✓"]
-          - ["Proxy per account", "✓", "✓", "✓", "✓", "✓"]
-          - ["Voice notes → text", "✓", "✓", "✕", "✕", "✕"]
-          - ["Text in photos translated", "✓", "✓", "✕", "✕", "✕"]
-          - ["Quick-reply templates", "✓", "✓", "✕", "✕", "✕"]
+          - ["Several accounts side by side", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
+          - ["Messages translated under the original", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
+          - ["Your reply translated before sending", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
+          - ["“They will read” check + other wordings", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
+          - ["Notifications name the account", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
+          - ["Proxy per account", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
+          - ["Voice notes → text", "✓", "✓", "✕", "✕", "✕", "✕", "✕"]
+          - ["Text in photos translated", "✓", "✓", "✕", "✕", "✕", "✕", "✕"]
+          - ["Quick-reply templates", "✓", "✓", "✓", "✓", "✓", "✓", "✓"]
         note: "In every app you can also select any text and translate it with one click."
       - type: cards
         soft: true
-        k: "One window instead of six"
+        k: "One window instead of seven"
         h: "Stop switching between apps, tabs and phones"
         items:
           - {icon: "🔒", h: "Every account sealed", p: "Each account — in every app — has its own session and storage. Logins never mix, like separate computers in one app."}
           - {icon: "🔔", h: "Know who wrote, where", p: "Unread counts per app and per account, and every notification names the account. Click it and the right chat opens."}
-          - {icon: "🌐", h: "Every chat translated", p: "Incoming messages are translated under the original; your replies are translated before you send them — in all six apps."}
+          - {icon: "🌐", h: "Every chat translated", p: "Incoming messages are translated under the original; your replies are translated before you send them — in all seven apps."}
           - {icon: "↩", h: "Checked before it's sent", p: "See what the customer will read, translated back into your language. Not happy? Pick another wording."}
           - {icon: "🌍", h: "Proxy per account", p: "Give any account its own HTTP or SOCKS5 proxy — useful when you sell in several countries."}
           - {icon: "🛡", h: "Offline & private", p: "Translation runs on your PC. No chat is sent to an online translator or AI service."}
@@ -1030,7 +1030,7 @@ pages:
           - {icon: "🗂", h: "Many BAND accounts", p: "Each account isolated, with its own login and notifications — as many as your plan includes."}
           - {icon: "⚡", h: "Templates", p: "Save the answers you write every day and insert them with one click."}
           - {icon: "🖱", h: "Posts and comments too", p: "Select any text on BAND — a post, a comment, a notice — and translate it with one click."}
-          - {icon: "💬", h: "All your apps together", p: "WhatsApp, Telegram, Messenger, Instagram and Discord in the same window.", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "All your apps together", p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in the same window.", link: "all-in-one-messenger"}
       - type: faq
         k: "FAQ"
         h: "BAND translator — questions"
@@ -1180,7 +1180,7 @@ pages:
           - ["Voice notes → text", "✕", "✕", "✕ usually", "~ rare", "✓ ~100 languages"]
           - ["Text in photos translated", "✕", "✕", "✕", "✕ usually", "✓"]
           - ["Messages stay on your PC", "✓", "✓", "✕ usually cloud", "~ depends", "✓ offline"]
-          - ["Typical cost", "Free", "Free", "Free / monthly", "Monthly per account", "From 69 USDT / year"]
+          - ["Typical cost", "Free", "Free", "Free / monthly", "Monthly per account", "From $9 / month"]
         note: "A general comparison of typical tools in each category, not of one specific product. Features change — always check the details of any tool you consider."
       - type: cards
         soft: true
@@ -1232,7 +1232,7 @@ pages:
           - ["Voice notes and photo text translated", "✕", "✕", "✕", "✕", "✓ WhatsApp & Telegram"]
           - ["Hundreds of other apps (Slack, Gmail…)", "✓", "✓", "✓", "✓", "✕ chat apps only"]
           - ["Windows / Mac / Linux", "✓ all three", "✓ all three", "✓ all three", "✓ all three", "Windows only"]
-          - ["Price", "Free plan; Pro about $7 / month", "Free, open source", "Free for 3 services; Pro $60 / year", "Free plan; Pro about $8 / month", "7 days free; from 69 USDT / year"]
+          - ["Price", "Free plan; Pro about $7 / month", "Free, open source", "Free for 3 services; Pro $60 / year", "Free plan; Pro about $8 / month", "7 days free; from $9 / month"]
         note: "Checked in October 2026 on each product's public website. “✕” for translation means no built-in two-way chat translation (some apps let you add a third-party extension). Features and prices change — check before you buy. Rambox, Ferdium, Franz and Wavebox are trademarks of their owners; GlotChat is not affiliated with them."
       - type: cards
         soft: true
@@ -1259,7 +1259,7 @@ pages:
         h: "Switching from Rambox, Ferdium or Franz"
         items:
           - ["Does Rambox translate messages?", "Not out of the box. As of October 2026, Rambox has no built-in two-way chat translation; you'd need a third-party extension and you can't check what the customer will read. GlotChat translates every chat both ways by itself."]
-          - ["Is there a free Rambox alternative with translation?", "Ferdium is free but doesn't translate. GlotChat is free for 7 days with every feature, then from 69 USDT a year — less than Rambox Pro billed monthly."]
+          - ["Is there a free Rambox alternative with translation?", "Ferdium is free but doesn't translate. GlotChat is free for 7 days with every feature, then from $69 a year — less than Rambox Pro billed monthly."]
           - ["How do I move from Rambox or Ferdium to GlotChat?", "There's nothing to import. Install GlotChat, click Add account, pick the app and scan the QR code or log in. About a minute per account."]
           - ["Does GlotChat work on Mac or Linux?", "Not yet — GlotChat runs on Windows 10 and 11."]
           - ["Which apps does GlotChat support?", "WhatsApp and WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND and Threads — several accounts of each."]
@@ -1561,7 +1561,7 @@ pages:
           | Notification shows the account | Partly | Partly | Yes |
           | Proxy per account | No | With extensions | Yes (GlotChat) |
           | Translation | No | No | Yes (GlotChat) |
-          | Cost | Free | Free | Paid (GlotChat from 69 USDT / year) |
+          | Cost | Free | Free | Paid (GlotChat from $9 / month) |
 
           ## Is it allowed? Will my accounts get banned?
 
@@ -1803,7 +1803,7 @@ pages:
 
           - **Accounts:** as many as you need, each in its own isolated session.
           - **Good:** one window, per-account notifications, optional proxy per account, and **two-way translation** in 49 languages that runs on your PC — with a check of what the other person will read before you send. Telegram, Messenger, Instagram, Discord, BAND and Threads run in the same window.
-          - **Limits:** Windows only, and it's paid after the trial (7 days free, then from 69 USDT a year).
+          - **Limits:** Windows only, and it's paid after the trial (7 days free, then from $9 a month).
 
           ## Side-by-side
 
@@ -1814,7 +1814,7 @@ pages:
           | Notification shows account | Partly | Partly | Partly | Yes |
           | Translation | No | No | No | Yes (offline) |
           | Other apps too | No | No | Yes | Yes |
-          | Cost | Free | Free | Free / ~$7 mo | 7 days free, from 69 USDT/yr |
+          | Cost | Free | Free | Free / ~$7 mo | 7 days free, from $9/mo |
 
           ## How to choose
 
@@ -1986,7 +1986,7 @@ pages:
           | Proxy per account | No | With extensions | Yes |
           | WhatsApp in the same place | No | No | Yes |
           | Your replies translated | No | No | Yes, with a check |
-          | Cost | Free | Free | From 69 USDT / year |
+          | Cost | Free | Free | From $9 / month |
 
           ## Staying safe with several accounts
 
@@ -2041,7 +2041,7 @@ pages:
 
           - **Best for:** sellers, exporters, agencies and support teams with international customers.
           - **Not for:** Mac users, or people who need Slack, email and other work apps.
-          - **Price:** free for 7 days, then 69, 129 or 249 USDT a year (5, 15 or unlimited accounts per app).
+          - **Price:** free for 7 days, then $9, $15 or $29 a month — or $69, $129, $249 a year (5, 15 or unlimited accounts per app).
 
           ## 2. Rambox — best for many work apps
 
@@ -2081,7 +2081,7 @@ pages:
           | Voice notes & photos translated | **Yes** (WhatsApp, Telegram) | No | No | No | No |
           | Other work apps (Slack, Gmail…) | No | Yes | Yes | Yes | Yes |
           | Windows / Mac / Linux | Windows | All | All | All | All |
-          | Price | from 69 USDT / year | free / ~$7 a month | free | free / $60 a year | free / ~$8 a month |
+          | Price | from $9 / month | free / ~$7 a month | free | free / $60 a year | free / ~$8 a month |
 
           ## How to choose
 
@@ -2134,11 +2134,11 @@ pages:
 
           Accounts are counted **per app**: Starter gives you 5 WhatsApp + 5 Telegram + 5 Instagram and so on.
 
-          | Plan | Accounts per app | Computers | Price per year |
+          | Plan | Accounts per app | Computers | Price |
           |---|---|---|---|
-          | Starter | up to 5 | 1 | 69 USDT |
-          | Pro | up to 15 | 1 | 129 USDT |
-          | Business | unlimited | up to 3 | 249 USDT |
+          | Starter | up to 5 | 1 | $9 / month · $69 / year |
+          | Pro | up to 15 | 1 | $15 / month · $129 / year |
+          | Business | unlimited | up to 3 | $29 / month · $249 / year |
 
           ## 3. Copy your Machine ID
 
@@ -2167,7 +2167,7 @@ pages:
 
           ## 7. Paste your key
 
-          Your yearly key usually arrives within minutes. In GlotChat, go to **Settings → Enter a new key** and paste it. Your accounts, logins and settings stay exactly as they were in the trial.
+          Your key usually arrives within minutes. In GlotChat, go to **Settings → Enter a new key** and paste it. Your accounts, logins and settings stay exactly as they were in the trial.
 
           ## Safety tips
 
@@ -2289,7 +2289,7 @@ pages:
         cols: ["", "WhatsApp Business API tools", "GlotChat"]
         rows:
           - ["Setup", "Meta business verification, a provider, templates approved", "Scan a QR code — 1 minute"]
-          - ["Cost", "Monthly fee + price per conversation", "From 69 USDT a year, no per-message fees"]
+          - ["Cost", "Monthly fee + price per conversation", "From $9 a month, no per-message fees"]
           - ["Your existing number and chats", "Usually moved to the API", "Stays on your phone as it is"]
           - ["Translation", "Rarely built in", "✓ Every chat, both ways"]
           - ["Best for", "Big automated campaigns", "People talking to customers"]
@@ -3018,7 +3018,7 @@ pages:
       open_first: true
       items:
       - - Is GlotChat free to download?
-        - Yes. The download is free and the 7-day trial unlocks every feature with no payment. After the trial, plans start at 69 USDT a year.
+        - Yes. The download is free and the 7-day trial unlocks every feature with no payment. After the trial, plans start at $9 a month.
       - - Why does Windows say “Windows protected your PC”?
         - Windows SmartScreen shows this warning for new apps it hasn't seen many times yet. Click <b>More info</b>, then <b>Run anyway</b>. Always download GlotChat from this page — you can compare the SHA-256 checksum to be sure the file is the original.
       - - Why is the installer version older than the newest GlotChat?

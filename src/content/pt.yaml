@@ -107,7 +107,7 @@ ui:
     translate: Tradução de texto, áudio e fotos
     templates: Respostas rápidas · interface EN / 中文
     updates: Todas as atualizações incluídas
-    apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND
+    apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads
   buy: Assinar o {plan} pelo Telegram
   try: ou teste grátis por 7 dias
   start_free: "Comece grátis — 7 dias"
@@ -170,7 +170,7 @@ ui:
   msg:
     general: Olá! Tenho interesse no GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads + tradução). Pode me contar mais?
     demo: Olá! Vocês podem me mostrar o GlotChat numa demonstração ao vivo?
-    trial: Olá! Quero testar o GlotChat. Uso umas __ contas (WhatsApp / Telegram / Messenger / Instagram / Discord / BAND).
+    trial: Olá! Quero testar o GlotChat. Uso umas __ contas (WhatsApp / Telegram / Messenger / Instagram / Discord / BAND / Threads).
     usecase: 'Olá! Quero testar o GlotChat. Meu negócio: __ · Meus clientes falam: __'
     finder: Olá! Uso {n} contas em um app. O GlotChat {plan} é para mim?
     planTrial: Olá! Quero testar primeiro o plano {plan} do GlotChat.
@@ -342,8 +342,8 @@ pages:
         - Mais sobre o tradutor de Telegram
       - media: video:apps
         tag: Novo na 1.3
-        h: Messenger, Instagram e Discord — na mesma janela
-        p: Compradores do Facebook e do Marketplace, seguidores do Instagram, membros do Discord — cada conversa traduzida nos dois sentidos, ao lado das suas contas de WhatsApp e Telegram.
+        h: Messenger, Instagram, Discord, BAND e Threads — na mesma janela
+        p: Compradores do Facebook e do Marketplace, seguidores do Instagram e do Threads, membros do Discord e grupos do BAND — cada conversa traduzida nos dois sentidos, ao lado das suas contas de WhatsApp e Telegram.
         ticks:
         - Várias contas por app, cada uma isolada
         - Não lidas por app e por conta
@@ -599,13 +599,13 @@ pages:
       - - Como pago?
         - Em USDT na rede TRC20, BEP20 ou ERC20, por mês ou por ano. Enviamos o endereço de pagamento pelo Telegram e sua chave assim que o pagamento chega.
       - - As contas de Telegram contam separado?
-        - 'Sim. Cada app tem o seu próprio limite: com o Pro você tem até 15 números de WhatsApp e 15 contas de Telegram — além de 15 de Messenger, 15 de Instagram e 15 de Discord.'
+        - 'Sim. Cada app tem o seu próprio limite: com o Pro você tem até 15 números de WhatsApp e 15 contas de Telegram — além de 15 de Messenger, 15 de Instagram, 15 de Discord, 15 de BAND e 15 de Threads.'
       - - O que acontece quando meu mês ou ano termina?
         - Você renova pelo mesmo preço — o tempo novo é somado ao seu plano, então você não perde nenhum dia. Suas contas, conversas e configurações ficam no seu PC o tempo todo.
       - - Posso fazer upgrade ou adicionar computadores?
-        - Sim, quando quiser. Você paga só a diferença pelo restante do ano. Para mais computadores ou licença vitalícia, peça uma oferta personalizada.
+        - Sim, quando quiser. Você paga só a diferença pelo restante do plano. Para mais computadores ou licença vitalícia, peça uma oferta personalizada.
       - - Recebo atualizações?
-        - Sim. Todas as atualizações lançadas durante o seu ano estão incluídas e são instaladas automaticamente.
+        - Sim. Todas as atualizações lançadas durante o seu plano estão incluídas e são instaladas automaticamente.
     - type: related
       k: Antes de comprar
       h: Veja exatamente o que você recebe
@@ -811,7 +811,7 @@ pages:
         - Grátis
         - Grátis
         - Grátis / pago
-        - A partir de 69 USDT / ano
+        - A partir de $9 por mês
       note: Os métodos grátis servem para dois ou três números. O GlotChat é para quando você tem muitos — e conversa com clientes em outros idiomas.
     - type: faq
       soft: true
@@ -875,7 +875,7 @@ pages:
           - {icon: "🗂", h: "Muitas contas do BAND", p: "Cada conta isolada, com seu próprio login e notificações — quantas o seu plano incluir."}
           - {icon: "⚡", h: "Modelos", p: "Salve as respostas que você escreve todo dia e insira com um clique."}
           - {icon: "🖱", h: "Posts e comentários também", p: "Selecione qualquer texto no BAND — um post, um comentário, um aviso — e traduza com um clique."}
-          - {icon: "💬", h: "Todos os seus apps juntos", p: "WhatsApp, Telegram, Messenger, Instagram e Discord na mesma janela.", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "Todos os seus apps juntos", p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads na mesma janela.", link: "all-in-one-messenger"}
       - type: faq
         k: "Perguntas"
         h: "Tradutor do BAND — perguntas"
@@ -1078,7 +1078,7 @@ pages:
         - Grátis
         - Grátis / mensal
         - Mensal por conta
-        - A partir de 69 USDT / ano
+        - A partir de $9 por mês
       note: Comparação geral de ferramentas típicas de cada categoria, não de um produto específico. Recursos mudam — confira sempre os detalhes de qualquer ferramenta.
     - type: cards
       soft: true
@@ -1143,7 +1143,7 @@ pages:
           - ["Áudios e texto em fotos traduzidos", "✕", "✕", "✕", "✕", "✓ WhatsApp e Telegram"]
           - ["Centenas de outros apps (Slack, Gmail…)", "✓", "✓", "✓", "✓", "✕ só apps de chat"]
           - ["Windows / Mac / Linux", "✓ os três", "✓ os três", "✓ os três", "✓ os três", "Só Windows"]
-          - ["Preço", "Plano grátis; Pro cerca de US$ 7/mês", "Grátis, código aberto", "Grátis para 3 serviços; Pro US$ 60/ano", "Plano grátis; Pro cerca de US$ 8/mês", "7 dias grátis; a partir de 69 USDT/ano"]
+          - ["Preço", "Plano grátis; Pro cerca de US$ 7/mês", "Grátis, código aberto", "Grátis para 3 serviços; Pro US$ 60/ano", "Plano grátis; Pro cerca de US$ 8/mês", "7 dias grátis; a partir de $9 por mês"]
         note: "Conferido em outubro de 2026 no site público de cada produto. «✕» em tradução significa que não há tradução de chats integrada nos dois sentidos (alguns apps permitem adicionar uma extensão de terceiros). Recursos e preços mudam: confira antes de comprar. Rambox, Ferdium, Franz e Wavebox são marcas dos seus donos; o GlotChat não tem ligação com eles."
       - type: cards
         soft: true
@@ -1170,7 +1170,7 @@ pages:
         h: "Mudando do Rambox, Ferdium ou Franz"
         items:
           - ["O Rambox traduz mensagens?", "Não sozinho. Em outubro de 2026, o Rambox não tem tradução de chats integrada nos dois sentidos; você precisaria de uma extensão de terceiros e não consegue ver o que o cliente vai ler. O GlotChat traduz cada chat nos dois sentidos por conta própria."]
-          - ["Existe alternativa grátis ao Rambox com tradução?", "O Ferdium é grátis, mas não traduz. O GlotChat é grátis por 7 dias com todos os recursos e depois a partir de 69 USDT por ano — menos que o Rambox Pro pago mês a mês."]
+          - ["Existe alternativa grátis ao Rambox com tradução?", "O Ferdium é grátis, mas não traduz. O GlotChat é grátis por 7 dias com todos os recursos e depois a partir de $69 por ano — menos que o Rambox Pro pago mês a mês."]
           - ["Como passo do Rambox ou Ferdium para o GlotChat?", "Não há nada para importar. Instale o GlotChat, clique em Adicionar conta, escolha o app e escaneie o QR code ou entre. Cerca de um minuto por conta."]
           - ["O GlotChat funciona no Mac ou Linux?", "Ainda não: o GlotChat roda no Windows 10 e 11."]
           - ["Quais apps o GlotChat suporta?", "WhatsApp e WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND e Threads — várias contas de cada um."]
@@ -1714,7 +1714,7 @@ pages:
         | Uma janela | Não | Não | Sim |
         | Notificação mostra a conta | Em parte | Em parte | Sim |
         | Tradução | Não | Não | Sim (GlotChat) |
-        | Custo | Grátis | Grátis | Pago (GlotChat a partir de 69 USDT / ano) |
+        | Custo | Grátis | Grátis | Pago (GlotChat a partir de $9 por mês) |
 
         ## É permitido? Minhas contas podem ser banidas?
 
@@ -1904,7 +1904,7 @@ pages:
       open_first: true
       items:
       - - O GlotChat é grátis para baixar?
-        - Sim. O download é grátis e o teste de 7 dias libera todos os recursos sem pagamento. Depois do teste, os planos começam em 69 USDT por ano.
+        - Sim. O download é grátis e o teste de 7 dias libera todos os recursos sem pagamento. Depois do teste, os planos começam em $9 por mês.
       - - Por que o Windows diz “O Windows protegeu o computador”?
         - O Windows SmartScreen mostra esse aviso para apps novos que ainda não viu muitas vezes. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Baixe o GlotChat sempre desta página — você pode comparar o SHA-256 para ter certeza de que é o arquivo original.
       - - Por que a versão do instalador é mais antiga que a do GlotChat mais novo?
@@ -2097,7 +2097,7 @@ pages:
       - - Custo
         - Grátis
         - Grátis
-        - A partir de 69 USDT / ano
+        - A partir de $9 por mês
       note: Os limites de contas do Telegram podem mudar; isto reflete o Telegram Desktop em 2026.
     - type: faq
       k: Perguntas frequentes
@@ -2155,8 +2155,12 @@ pages:
       - Messenger
       - Instagram
       - Discord
+      - BAND
+      - Threads
       rows:
       - - Várias contas lado a lado
+        - ✓
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2168,7 +2172,11 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
+        - ✓
       - - Sua resposta traduzida antes do envio
+        - ✓
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2180,7 +2188,11 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
+        - ✓
       - - Notificações com o nome da conta
+        - ✓
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2192,9 +2204,13 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
+        - ✓
       - - Áudios → texto
         - ✓
         - ✓
+        - ✕
+        - ✕
         - ✕
         - ✕
         - ✕
@@ -2204,16 +2220,20 @@ pages:
         - ✕
         - ✕
         - ✕
+        - ✕
+        - ✕
       - - Modelos de resposta rápida
         - ✓
         - ✓
-        - ✕
-        - ✕
-        - ✕
+        - ✓
+        - ✓
+        - ✓
+        - ✓
+        - ✓
       note: Em todos os apps você também pode selecionar qualquer texto e traduzi-lo com um clique.
     - type: cards
       soft: true
-      k: Uma janela no lugar de seis
+      k: Uma janela no lugar de sete
       h: Pare de pular entre apps, abas e celulares
       items:
       - icon: 🔒
@@ -2559,7 +2579,7 @@ pages:
 
           - **Ideal para:** vendedores, exportadores, agências e equipes de suporte com clientes internacionais.
           - **Não é para:** quem usa Mac, nem quem precisa de Slack, e-mail e outros apps de trabalho.
-          - **Preço:** grátis por 7 dias, depois 69, 129 ou 249 USDT por ano (5, 15 ou ilimitadas contas por app).
+          - **Preço:** grátis por 7 dias, depois $9, $15 ou $29 por mês — ou $69, $129, $249 por ano (5, 15 ou ilimitadas contas por app).
 
           ## 2. Rambox — o melhor para muitos apps de trabalho
 
@@ -2599,7 +2619,7 @@ pages:
           | Áudios e fotos traduzidos | **Sim** (WhatsApp, Telegram) | Não | Não | Não | Não |
           | Outros apps de trabalho (Slack, Gmail…) | Não | Sim | Sim | Sim | Sim |
           | Windows / Mac / Linux | Windows | Todos | Todos | Todos | Todos |
-          | Preço | a partir de 69 USDT/ano | grátis / ~US$ 7 por mês | grátis | grátis / US$ 60 por ano | grátis / ~US$ 8 por mês |
+          | Preço | a partir de $9 por mês | grátis / ~US$ 7 por mês | grátis | grátis / US$ 60 por ano | grátis / ~US$ 8 por mês |
 
           ## Como escolher
 
@@ -2651,11 +2671,11 @@ pages:
 
           As contas são contadas **por app**: o Starter dá 5 WhatsApp + 5 Telegram + 5 Instagram e assim por diante.
 
-          | Plano | Contas por app | Computadores | Preço por ano |
+          | Plano | Contas por app | Computadores | Preço |
           |---|---|---|---|
-          | Starter | até 5 | 1 | 69 USDT |
-          | Pro | até 15 | 1 | 129 USDT |
-          | Business | ilimitadas | até 3 | 249 USDT |
+          | Starter | até 5 | 1 | $9 por mês · $69 por ano |
+          | Pro | até 15 | 1 | $15 por mês · $129 por ano |
+          | Business | ilimitadas | até 3 | $29 por mês · $249 por ano |
 
           ## 3. Copie seu Machine ID
 
@@ -2684,7 +2704,7 @@ pages:
 
           ## 7. Cole sua chave
 
-          Sua chave anual costuma chegar em minutos. No GlotChat, vá em **Configurações → Inserir nova chave** e cole. Suas contas, logins e configurações ficam exatamente como estavam no teste.
+          Sua chave costuma chegar em minutos. No GlotChat, vá em **Configurações → Inserir nova chave** e cole. Suas contas, logins e configurações ficam exatamente como estavam no teste.
 
           ## Dicas de segurança
 
@@ -2804,7 +2824,7 @@ pages:
         cols: ["", "Ferramentas com a API do WhatsApp Business", "GlotChat"]
         rows:
           - ["Configuração", "Verificação da Meta, um provedor, modelos aprovados", "Escanear um QR code: 1 minuto"]
-          - ["Custo", "Mensalidade + preço por conversa", "A partir de 69 USDT por ano, sem cobrança por mensagem"]
+          - ["Custo", "Mensalidade + preço por conversa", "A partir de $9 por mês, sem cobrança por mensagem"]
           - ["Seu número e conversas atuais", "Normalmente vão para a API", "Ficam no seu celular como estão"]
           - ["Tradução", "Raramente incluída", "✓ Cada conversa, nos dois sentidos"]
           - ["Ideal para", "Grandes campanhas automáticas", "Pessoas que conversam com clientes"]

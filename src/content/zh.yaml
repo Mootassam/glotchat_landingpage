@@ -170,7 +170,7 @@ ui:
   msg:
     general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多开 + 翻译），可以介绍一下吗？
     demo: 你好！可以给我在线演示一下 GlotChat 吗？
-    trial: 你好！我想试用 GlotChat，我大约有 __ 个账号（WhatsApp / Telegram / Messenger / Instagram / Discord / BAND）。
+    trial: 你好！我想试用 GlotChat，我大约有 __ 个账号（WhatsApp / Telegram / Messenger / Instagram / Discord / BAND / Threads）。
     usecase: 你好！我想试用 GlotChat。我的行业：__ · 客户说的语言：__
     finder: 你好！我一个应用里有 {n} 个账号，GlotChat {plan} 适合我吗？
     planTrial: 你好！我想先试用 GlotChat {plan} 套餐。
@@ -342,8 +342,8 @@ pages:
         - 了解 Telegram 翻译器
       - media: video:apps
         tag: 1.3 新功能
-        h: Messenger、Instagram 和 Discord —— 同一个窗口
-        p: Facebook 和 Marketplace 的买家、Instagram 粉丝、Discord 成员 —— 每个聊天双向翻译，就在你的 WhatsApp 和 Telegram 账号旁边。
+        h: Messenger、Instagram、Discord、BAND 和 Threads —— 同一个窗口
+        p: Facebook 和 Marketplace 的买家、Instagram 和 Threads 粉丝、Discord 成员、BAND 群组 —— 每个聊天双向翻译，就在你的 WhatsApp 和 Telegram 账号旁边。
         ticks:
         - 每个应用可添加多个账号，彼此隔离
         - 每个应用和账号都显示未读数
@@ -455,7 +455,7 @@ pages:
       - - 有免费试用吗？
         - 有。下载 GlotChat，打开后点击“开始 7 天免费试用”，全部功能立即可用，无需付款。满意的话购买套餐，所有账号和设置都会保留。
       - - 支持哪些应用？
-        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信和 Discord —— 每个应用都可以添加多个账号，全部在一个窗口里。所有应用的聊天都双向翻译；语音和图片翻译在 WhatsApp 和 Telegram 中可用。
+        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads —— 每个应用都可以添加多个账号，全部在一个窗口里。所有应用的聊天都双向翻译；语音和图片翻译在 WhatsApp 和 Telegram 中可用。
       - - 我的账号安全吗？
         - GlotChat 为每个账号打开各应用的官方网页版（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads），各自运行在独立的会话中 —— 和浏览器一样，只是更有条理。它不会自动发送任何消息，所有消息都由你发送。和使用任何聊天软件一样，请不要群发骚扰信息。
       - - 翻译质量怎么样？
@@ -600,13 +600,13 @@ pages:
       - - 怎么付款？
         - 使用 USDT（TRC20、BEP20 或 ERC20），可按月或按年付费。我们在 Telegram 上发给你付款地址，收到付款后立即发送授权码。
       - - Telegram 账号单独计算吗？
-        - 单独计算。每个应用都有自己的数量：例如 Pro 套餐可用 15 个 WhatsApp 号码和 15 个 Telegram 账号，另外还有 15 个 Messenger、15 个 Instagram 和 15 个 Discord 账号。
+        - 单独计算。每个应用都有自己的数量：例如 Pro 套餐可用 15 个 WhatsApp 号码和 15 个 Telegram 账号，另外还有 15 个 Messenger、15 个 Instagram、15 个 Discord、15 个 BAND 和 15 个 Threads 账号。
       - - 一个月或一年到期后怎么办？
         - 按同样的价格续费 —— 新的时间会加在当前套餐之后，一天也不会少。你的账号、聊天和设置一直保存在你的电脑上。
       - - 可以升级或增加电脑吗？
         - 可以，随时都行。只需补差价（按剩余时间计算）。需要更多电脑或终身授权，可以向我们要定制报价。
       - - 有更新吗？
-        - 有。一年内发布的所有更新都包含在内，并自动安装。
+        - 有。套餐有效期内发布的所有更新都包含在内，并自动安装。
     - type: related
       k: 购买前
       h: 看清楚你能得到什么
@@ -812,7 +812,7 @@ pages:
         - 免费
         - 免费
         - 免费 / 付费
-        - 每年 69 USDT 起
+        - 每月 $9 起
       note: 两三个号码用免费方法就够了。号码多、客户说外语时，才需要 GlotChat。
     - type: faq
       soft: true
@@ -876,7 +876,7 @@ pages:
           - {icon: "🗂", h: "多个 BAND 账号", p: "每个账号独立，有自己的登录和通知 —— 数量按你的套餐。"}
           - {icon: "⚡", h: "快捷模板", p: "每天要写的回复保存一次，一键插入。"}
           - {icon: "🖱", h: "帖子和评论也能翻译", p: "在 BAND 上选中任意文字 —— 帖子、评论、公告 —— 一键翻译。"}
-          - {icon: "💬", h: "所有应用在一起", p: "WhatsApp、Telegram、Messenger、Instagram 和 Discord 在同一个窗口。", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "所有应用在一起", p: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在同一个窗口。", link: "all-in-one-messenger"}
       - type: faq
         k: "常见问题"
         h: "BAND 翻译 —— 常见问题"
@@ -1079,7 +1079,7 @@ pages:
         - 免费
         - 免费 / 按月
         - 按账号按月收费
-        - 每年 69 USDT 起
+        - 每月 $9 起
       note: 以上是各类工具的一般情况对比，不针对某一具体产品。功能会变化 —— 选择任何工具前请核实细节。
     - type: cards
       soft: true
@@ -1144,7 +1144,7 @@ pages:
           - ["语音和图片文字翻译", "✕", "✕", "✕", "✕", "✓ WhatsApp 和 Telegram"]
           - ["上百种其他应用（Slack、Gmail…）", "✓", "✓", "✓", "✓", "✕ 只做聊天应用"]
           - ["Windows / Mac / Linux", "✓ 三个都支持", "✓ 三个都支持", "✓ 三个都支持", "✓ 三个都支持", "仅 Windows"]
-          - ["价格", "有免费版；Pro 约 7 美元/月", "免费开源", "3 个服务免费；Pro 60 美元/年", "有免费版；Pro 约 8 美元/月", "免费 7 天；69 USDT/年起"]
+          - ["价格", "有免费版；Pro 约 7 美元/月", "免费开源", "3 个服务免费；Pro 60 美元/年", "有免费版；Pro 约 8 美元/月", "免费 7 天；每月 $9 起"]
         note: "2026 年 10 月根据各产品官网核对。翻译一栏的“✕”表示没有内置的双向聊天翻译（部分应用可以加装第三方插件）。功能和价格可能变化，购买前请再确认。Rambox、Ferdium、Franz 和 Wavebox 是其所有者的商标，GlotChat 与它们无关。"
       - type: cards
         soft: true
@@ -1171,7 +1171,7 @@ pages:
         h: "从 Rambox、Ferdium 或 Franz 换过来"
         items:
           - ["Rambox 能翻译消息吗？", "不能直接翻译。截至 2026 年 10 月，Rambox 没有内置的双向聊天翻译，需要另装第三方插件，而且看不到客户将读到什么。GlotChat 自带双向翻译。"]
-          - ["有免费又带翻译的 Rambox 替代软件吗？", "Ferdium 免费但不翻译。GlotChat 可以免费试用 7 天全部功能，之后每年 69 USDT 起 —— 比按月付费的 Rambox Pro 还便宜。"]
+          - ["有免费又带翻译的 Rambox 替代软件吗？", "Ferdium 免费但不翻译。GlotChat 可以免费试用 7 天全部功能，之后每年 $69 起 —— 比按月付费的 Rambox Pro 还便宜。"]
           - ["怎么从 Rambox 或 Ferdium 换到 GlotChat？", "不需要导入任何东西。安装 GlotChat，点击“添加账号”，选择应用，扫码或登录即可。每个账号大约一分钟。"]
           - ["GlotChat 支持 Mac 或 Linux 吗？", "暂时不支持 —— GlotChat 运行在 Windows 10 和 11 上。"]
           - ["GlotChat 支持哪些应用？", "WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads —— 每个应用都可以多开。"]
@@ -1721,7 +1721,7 @@ pages:
         | 一个窗口 | 否 | 否 | 是 |
         | 通知显示所属账号 | 部分 | 部分 | 是 |
         | 翻译 | 否 | 否 | 是（GlotChat） |
-        | 费用 | 免费 | 免费 | 付费（GlotChat 每年 69 USDT 起） |
+        | 费用 | 免费 | 免费 | 付费（GlotChat 每月 $9 起） |
 
         ## 这样做合规吗？账号会被封吗？
 
@@ -1913,7 +1913,7 @@ pages:
       open_first: true
       items:
       - - GlotChat 可以免费下载吗？
-        - 可以。下载免费，7 天试用期内全部功能可用，无需付款。试用结束后，套餐每年 69 USDT 起。
+        - 可以。下载免费，7 天试用期内全部功能可用，无需付款。试用结束后，套餐每月 $9 起。
       - - 为什么 Windows 提示“Windows 已保护你的电脑”？
         - Windows SmartScreen 对还不常见的新软件都会显示这个提示。点击<b>更多信息</b>，再点击<b>仍要运行</b>。请只从本页面下载 GlotChat —— 可以对比 SHA-256 校验值，确认是原始文件。
       - - 为什么安装包的版本比最新版旧？
@@ -2029,7 +2029,7 @@ pages:
       - - 不知道客户说什么语言怎么办？
         - 把“客户使用的语言”设为“自动检测（推荐）”，GlotChat 会识别每个聊天的语言，并用这个语言发送你的回复。
       - - 收费吗？
-        - 可以免费试用 7 天，包含全部功能。之后按年付费：入门版 69 USDT（5 个账号）、专业版 129 USDT（15 个账号）、企业版 249 USDT（不限账号）。
+        - 可以免费试用 7 天，包含全部功能。之后可按月或按年付费：入门版 $9/月或 $69/年（5 个账号）、专业版 $15/月或 $129/年（15 个账号）、企业版 $29/月或 $249/年（不限账号）。
     - type: related
       k: 继续阅读
       h: 相关教程
@@ -2115,7 +2115,7 @@ pages:
         | 语音 / 图片 | 语音转文字、图片识字 | ✓ 都能翻译 |
         | 电脑配置 | 分批启动、休眠、自动恢复 | ✓ 多账号稳定运行 |
         | 中文 | 中文界面 | ✓ |
-        | 价格 | 透明、可试用 | 每年 69 USDT 起，免费试用 7 天 |
+        | 价格 | 透明、可试用 | 每月 $9 起，免费试用 7 天 |
 
         说明：GlotChat 是 **Windows 电脑软件**，不支持 Mac；它**不提供群发功能**，专注于安全地聊天和翻译。
 
@@ -2397,7 +2397,7 @@ pages:
       - - 费用
         - 免费
         - 免费
-        - 每年 69 USDT 起
+        - 每月 $9 起
       note: Telegram 的账号限制可能会变化；以上为 2026 年 Telegram 桌面版的情况。
     - type: faq
       k: 常见问题
@@ -2455,8 +2455,12 @@ pages:
       - Messenger
       - Instagram
       - Discord
+      - BAND
+      - Threads
       rows:
       - - 多个账号并排运行
+        - ✓
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2468,7 +2472,11 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
+        - ✓
       - - 回复在发送前翻译
+        - ✓
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2480,7 +2488,11 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
+        - ✓
       - - 通知显示账号名称
+        - ✓
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2492,9 +2504,13 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
+        - ✓
       - - 语音转文字
         - ✓
         - ✓
+        - ✕
+        - ✕
         - ✕
         - ✕
         - ✕
@@ -2504,16 +2520,20 @@ pages:
         - ✕
         - ✕
         - ✕
+        - ✕
+        - ✕
       - - 快捷回复模板
         - ✓
         - ✓
-        - ✕
-        - ✕
-        - ✕
+        - ✓
+        - ✓
+        - ✓
+        - ✓
+        - ✓
       note: 在所有应用中，你还可以选中任意文字，一键翻译。
     - type: cards
       soft: true
-      k: 一个窗口代替六个
+      k: 一个窗口代替七个
       h: 不用再在应用、标签页和手机之间来回切换
       items:
       - icon: 🔒
@@ -2551,7 +2571,7 @@ pages:
       h: 聚合聊天软件 —— 常见问题
       items:
       - - GlotChat 支持哪些应用？
-        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信和 Discord。所有套餐都包含全部应用。
+        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads。所有套餐都包含全部应用。
       - - 同一个应用可以添加多个账号吗？
         - 可以。在套餐允许的范围内随意添加 —— 比如 3 个 WhatsApp 号码、2 个 Telegram 账号和 2 个 Instagram 账号。每个账号彼此隔离。
       - - 套餐里的账号数量怎么计算？
@@ -2859,7 +2879,7 @@ pages:
 
           - **适合：** 外贸、跨境电商、代理公司和面向海外客户的客服团队。
           - **不适合：** Mac 用户，或者需要 Slack、邮箱等办公应用的人。
-          - **价格：** 免费试用 7 天，之后每年 69、129 或 249 USDT（每个应用 5 个、15 个或不限账号）。
+          - **价格：** 免费试用 7 天，之后每月 $9、$15 或 $29（或每年 $69、$129、$249）（每个应用 5 个、15 个或不限账号）。
 
           ## 2. Rambox —— 最适合大量办公应用
 
@@ -2899,7 +2919,7 @@ pages:
           | 语音和图片翻译 | **支持**（WhatsApp、Telegram） | 不支持 | 不支持 | 不支持 | 不支持 |
           | 其他办公应用（Slack、Gmail…） | 不支持 | 支持 | 支持 | 支持 | 支持 |
           | Windows / Mac / Linux | Windows | 全部 | 全部 | 全部 | 全部 |
-          | 价格 | 69 USDT/年起 | 免费 / 约 7 美元/月 | 免费 | 免费 / 60 美元/年 | 免费 / 约 8 美元/月 |
+          | 价格 | 每月 $9 起 | 免费 / 约 7 美元/月 | 免费 | 免费 / 60 美元/年 | 免费 / 约 8 美元/月 |
 
           ## 怎么选
 
@@ -2976,7 +2996,7 @@ pages:
           | 语音消息翻译 | 一般不支持 | 支持（WhatsApp、Telegram） |
           | 图片文字翻译 | 一般不支持 | 支持 |
           | 消息去哪里翻译 | 通常是云端 | 你的电脑上（离线） |
-          | 价格 | 免费额度 / 按月付费 | 免费 7 天，69 USDT/年起 |
+          | 价格 | 免费额度 / 按月付费 | 免费 7 天，每月 $9 起 |
 
           ## 什么时候该从插件换到聚合聊天软件
 
@@ -3028,11 +3048,11 @@ pages:
 
           账号数量**按应用分别计算**：入门版可用 5 个 WhatsApp + 5 个 Telegram + 5 个 Instagram，以此类推。
 
-          | 套餐 | 每个应用账号数 | 电脑数 | 每年价格 |
+          | 套餐 | 每个应用账号数 | 电脑数 | 价格 |
           |---|---|---|---|
-          | 入门版 | 最多 5 个 | 1 台 | 69 USDT |
-          | 专业版 | 最多 15 个 | 1 台 | 129 USDT |
-          | 商业版 | 不限 | 最多 3 台 | 249 USDT |
+          | 入门版 | 最多 5 个 | 1 台 | $9/月 · $69/年 |
+          | 专业版 | 最多 15 个 | 1 台 | $15/月 · $129/年 |
+          | 商业版 | 不限 | 最多 3 台 | $29/月 · $249/年 |
 
           ## 3. 复制机器码
 
@@ -3061,7 +3081,7 @@ pages:
 
           ## 7. 粘贴授权码
 
-          年度授权码通常几分钟内送达。在 GlotChat 中打开 **设置 → 输入新授权码** 并粘贴。你的账号、登录和设置都保持试用时的样子。
+          授权码通常几分钟内送达。在 GlotChat 中打开 **设置 → 输入新授权码** 并粘贴。你的账号、登录和设置都保持试用时的样子。
 
           ## 安全提示
 
@@ -3181,7 +3201,7 @@ pages:
         cols: ["", "WhatsApp Business API 工具", "GlotChat"]
         rows:
           - ["开通", "Meta 企业认证、服务商、模板审核", "扫一下二维码 —— 1 分钟"]
-          - ["费用", "月费 + 按会话收费", "69 USDT/年起，不按消息收费"]
+          - ["费用", "月费 + 按会话收费", "每月 $9 起，不按消息收费"]
           - ["现有号码和聊天记录", "通常要迁移到 API", "保留在手机上，不变"]
           - ["翻译", "很少自带", "✓ 每个聊天，双向翻译"]
           - ["适合", "大规模自动化营销", "真人和客户聊天"]
