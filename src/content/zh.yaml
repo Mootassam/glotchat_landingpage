@@ -25,7 +25,7 @@ ui:
     tg_accounts_s: 多个 Telegram 账号并排使用
     more_apps: 更多应用
     all_in_one: 聚合聊天软件
-    all_in_one_s: 6 个应用一个窗口，全部翻译
+    all_in_one_s: 7 个应用一个窗口，全部翻译
     ms: Messenger 翻译器
     ms_s: Facebook 聊天，任何语言
     ig: Instagram 私信翻译
@@ -34,6 +34,10 @@ ui:
     dc_s: 服务器和私信，任何语言
     bd: "BAND 翻译"
     bd_s: "BAND 聊天，任何语言"
+    th: "Threads 翻译"
+    th_s: "Threads 私信，任何语言"
+    aitr: "AI 聊天翻译"
+    aitr_s: "本地离线 AI 翻译 + 一键改错"
     alt: "Rambox 替代软件"
     buy: "购买方法"
     safe: "安全吗？"
@@ -103,7 +107,7 @@ ui:
     translate: 文字、语音和图片翻译
     templates: 快捷回复 · 中英文界面
     updates: 包含所有更新
-    apps: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND
+    apps: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads
   buy: 在 Telegram 购买{plan}
   try: 或先免费试用 7 天
   start_free: "免费试用 7 天"
@@ -114,7 +118,7 @@ ui:
   guarantee: "14 天退款保证 —— 放心购买，无需任何理由。"
   final:
     h: 你的下一位海外客户，正在输入消息。
-    p: 下载 GlotChat，点击“开始 7 天免费试用”，添加你的 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 账号。想先聊聊？给我们发消息 —— 可以在线演示，也可以解答任何问题。
+    p: 下载 GlotChat，点击“开始 7 天免费试用”，添加你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 账号。想先聊聊？给我们发消息 —— 可以在线演示，也可以解答任何问题。
     k: 免费试用 7 天
     tg: 在 Telegram 上联系我们
     points:
@@ -136,22 +140,22 @@ ui:
     'no': 不用了，谢谢
     tg: 或者问我们一个问题
   footer:
-    tagline: WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 集中在一个窗口，每位客户都用他的语言沟通。专为跨境生意打造。
+    tagline: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 集中在一个窗口，每位客户都用他的语言沟通。专为跨境生意打造。
     product: 产品
     resources: 资源
     privacy: 隐私政策（英文）
     terms: 使用条款（英文）
     refund: 退款政策
-    trademark: WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 是其各自所有者的商标。GlotChat 是独立产品，与上述公司没有任何隶属、认可或赞助关系。
+    trademark: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 是其各自所有者的商标。GlotChat 是独立产品，与上述公司没有任何隶属、认可或赞助关系。
   og_kicker: "多合一聚合聊天软件 · 自动翻译（电脑版）"
   og_sub: 文字、语音和图片在你的电脑上离线翻译。
   og_chips:
-  - 6 个应用一个窗口
+  - 7 个应用一个窗口
   - 49 种语言
   - 免费试用 7 天
-  app_description: "多合一聚合聊天软件（Windows 桌面版）：在一个窗口中运行多个 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 账号（每个账号独立隔离，可单独设置通知和代理），在电脑上离线翻译聊天，支持 49 种语言（WhatsApp 和 Telegram 还可翻译语音和图片文字），发送前可核对译文。"
+  app_description: "多合一聚合聊天软件（Windows 桌面版）：在一个窗口中运行多个 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 账号（每个账号独立隔离，可单独设置通知和代理），在电脑上离线翻译聊天，支持 49 种语言（WhatsApp 和 Telegram 还可翻译语音和图片文字），发送前可核对译文。"
   feature_list:
-  - 一个窗口运行多个 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 账号
+  - 一个窗口运行多个 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 账号
   - 每个账号独立会话，可单独设置代理
   - 按账号显示通知
   - 49 种语言双向聊天翻译
@@ -164,7 +168,7 @@ ui:
   - 在电脑上离线翻译
   - 中文和英文界面
   msg:
-    general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 多开 + 翻译），可以介绍一下吗？
+    general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多开 + 翻译），可以介绍一下吗？
     demo: 你好！可以给我在线演示一下 GlotChat 吗？
     trial: 你好！我想试用 GlotChat，我大约有 __ 个账号（WhatsApp / Telegram / Messenger / Instagram / Discord / BAND）。
     usecase: 你好！我想试用 GlotChat。我的行业：__ · 客户说的语言：__
@@ -181,7 +185,7 @@ ui:
     os_short: Windows 10 和 11（64 位）
     no_admin: 无需管理员权限
     alt_html: 下载遇到问题？我们可以在 Telegram 上直接发送安装文件：
-    card_sub: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 多开翻译（电脑版）
+    card_sub: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多开翻译（电脑版）
     sha: SHA-256 校验值
     copy_sha: 复制校验值
     phone_h: 在手机上浏览？
@@ -214,27 +218,27 @@ ui:
 pages:
   home:
     title: "GlotChat – 多合一聚合聊天软件 | WhatsApp、Telegram 多开自动翻译（电脑版）"
-    description: "GlotChat 是电脑版多合一聚合聊天软件：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 多个账号在一个窗口，所有聊天自动翻译，支持 49 种语言，发送前可核对译文。免费试用 7 天。"
+    description: "GlotChat 是电脑版多合一聚合聊天软件：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多个账号在一个窗口，所有聊天自动翻译，支持 49 种语言，发送前可核对译文。免费试用 7 天。"
     keywords: "多合一聊天软件,聚合聊天软件,All-in-one messenger,GlotChat,WhatsApp翻译,Telegram翻译,WhatsApp多开,Telegram多开,Messenger翻译,Instagram私信翻译,Discord翻译,外贸WhatsApp翻译软件"
-    og_title: "GlotChat – 多合一聚合聊天软件：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 一个窗口，每个聊天自动翻译"
+    og_title: "GlotChat – 多合一聚合聊天软件：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 一个窗口，每个聊天自动翻译"
     og_heading: "多合一聚合聊天软件。所有应用，所有账号，所有语言。"
     short: 首页
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "6 款聊天应用 · 49 种语言 · 翻译在本机运行，保护隐私"
+      eyebrow: "7 款聊天应用 · 49 种语言 · 翻译在本机运行，保护隐私"
       h1: "GlotChat 多合一聚合聊天软件。<span class=\"grad\">所有应用，任何语言。</span>"
-      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND —— 每个应用想开多少账号都行 —— 全部在电脑上的一个窗口里。客户的消息用中文阅读，回复用客户的语言发出，发送前就知道对方会读到什么。"
+      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads —— 每个应用想开多少账号都行 —— 全部在电脑上的一个窗口里。客户的消息用中文阅读，回复用客户的语言发出，发送前就知道对方会读到什么。"
       micro:
       - 免费试用 7 天，无需付款
       - Telegram 真人客服回复
       - "每月 $9 起"
-      media_alt: "GlotChat 聚合聊天软件：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 账号在一个窗口，聊天自动翻译"
+      media_alt: "GlotChat 聚合聊天软件：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 账号在一个窗口，聊天自动翻译"
       chapters:
       - id: apps
         icon: 🧩
         label: 所有应用
-        cap: WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 并排运行 —— 一键切换，每个聊天都翻译。
+        cap: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 并排运行 —— 一键切换，每个聊天都翻译。
       - id: accounts
         icon: 👥
         label: 添加账号
@@ -258,7 +262,7 @@ pages:
     - type: facts
       label: "关键数据"
       items:
-      - ["6", "个聊天应用，一个窗口"]
+      - ["7", "个聊天应用，一个窗口"]
       - ["∞", "多账号互相隔离，并排使用"]
       - ["49", "种语言，在你的电脑上翻译"]
       - ["$0", "无需信用卡"]
@@ -267,7 +271,7 @@ pages:
       id: apps
       k: 一个软件，管理所有聊天
       h: "所有聊天应用，<em>一个窗口。</em>"
-      p: "WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 并排打开 —— 每个账号互不干扰，每条聊天都能翻译。"
+      p: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 并排打开 —— 每个账号互不干扰，每条聊天都能翻译。"
       items:
       - icon: wa
         cls: wa
@@ -299,7 +303,9 @@ pages:
         p: 多个 Discord 账号的服务器和私信，每条消息和你写的内容都能翻译。
         link: discord-translator
         more: Discord 翻译器
-      note: 所有套餐都包含这 6 个应用。每个应用都翻译文字消息；语音和图片翻译在 WhatsApp 和 Telegram 中可用。
+      - {icon: bd, cls: bd, name: "BAND", p: "多个 BAND 账号同时在线 —— 与团队、群组和合作伙伴的聊天双向翻译。", link: "band-translator", more: "BAND 翻译"}
+      - {icon: th, cls: th, name: "Threads", p: "你运营的每个 Threads 账号的私信 —— 用 Instagram 登录，用任何语言阅读和回复。", link: "threads-translator", more: "Threads 翻译"}
+      note: 所有套餐都包含这 7 个应用。每个应用都翻译文字消息；语音和图片翻译在 WhatsApp 和 Telegram 中可用。
       link:
       - all-in-one-messenger
       - 查看 GlotChat 在每个应用中的功能
@@ -308,6 +314,14 @@ pages:
       k: 功能演示
       h: 看看 GlotChat 怎么工作 —— 几段短视频
       rows:
+      - media: video:chat
+        tag: 1.6 新功能
+        h: "✨ AI 翻译，就在你的电脑上"
+        p: "打开 GlotChat AI，每条聊天都由运行在你自己电脑上的 AI 模型翻译 —— 措辞自然，看得懂网络用语、优惠和价格。免费下载一次，之后离线可用，消息不上传云端。"
+        ticks:
+        - "看得懂电商用语：满200减30 → “30 off when you spend 200 or more”"
+        - "✨ 一键改错：发送前自动修正拼写和语法"
+        - "免费 —— 无需 API 密钥，没有额外费用，下载后无需联网"
       - media: video:accounts
         h: 所有号码、所有账号，一个窗口
         p: 需要多少个 WhatsApp 和 Telegram 账号就加多少个。每个账号独立：独立登录、颜色、语言和通知。
@@ -412,7 +426,7 @@ pages:
       - 客户聊天内容被粘贴到在线翻译网站
       good_h: 使用 GlotChat
       good:
-      - WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 在一个窗口
+      - WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在一个窗口
       - 每条消息下方自动显示翻译
       - 发送前就能看到客户将读到的内容
       - 语音转成中文文字
@@ -443,7 +457,7 @@ pages:
       - - 支持哪些应用？
         - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信和 Discord —— 每个应用都可以添加多个账号，全部在一个窗口里。所有应用的聊天都双向翻译；语音和图片翻译在 WhatsApp 和 Telegram 中可用。
       - - 我的账号安全吗？
-        - GlotChat 为每个账号打开各应用的官方网页版（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND），各自运行在独立的会话中 —— 和浏览器一样，只是更有条理。它不会自动发送任何消息，所有消息都由你发送。和使用任何聊天软件一样，请不要群发骚扰信息。
+        - GlotChat 为每个账号打开各应用的官方网页版（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads），各自运行在独立的会话中 —— 和浏览器一样，只是更有条理。它不会自动发送任何消息，所有消息都由你发送。和使用任何聊天软件一样，请不要群发骚扰信息。
       - - 翻译质量怎么样？
         - 日常商务沟通（价格、订单、预约、问题）非常好用。而且你不用猜：发送前 GlotChat 会显示客户将读到的内容、检查每个数字，还能换几种说法。合同或医疗用语，请让专业人士核对。
       - - 翻译需要联网吗？
@@ -524,7 +538,11 @@ pages:
         - ✓
         - ✓
         - ✓
-      - - BAND (测试版)
+      - - BAND
+        - ✓
+        - ✓
+        - ✓
+      - - Threads
         - ✓
         - ✓
         - ✓
@@ -866,13 +884,121 @@ pages:
           - ["BAND 聊天可以自动翻译吗？", "可以。在 GlotChat 中，你打开的 BAND 聊天里每条消息都会自动翻译并显示在原文下方。你的回复在发送前翻译。"]
           - ["可以同时登录多个 BAND 账号吗？", "可以。每个 BAND 账号在独立会话中并排运行 —— 入门版 5 个，专业版 15 个，商业版不限。"]
           - ["可以用 Google 登录吗？", "BAND 不允许在桌面应用里使用 Google 登录。请先在 BAND 中绑定邮箱（设置 → 账号 → 绑定邮箱），然后在 GlotChat 中用这个邮箱和密码登录。"]
-          - ["为什么 BAND 标着“测试版”？", "BAND 现在已经可以在 GlotChat 中使用 —— 登录、聊天、翻译和发送都没问题。测试版表示我们还在继续完善。如果遇到问题，在 Telegram 上告诉我们，我们会修复。"]
           - ["是官方的 BAND 吗？", "是的。GlotChat 为每个账号打开官方 BAND 网站（band.us），不会自己发送任何消息。"]
       - type: related
         k: "继续了解"
         h: "相关"
         items: ["all-in-one-messenger", "telegram-translator", "discord-translator"]
 
+  threads-translator:
+    title: "Threads 翻译 — 电脑上翻译 Threads 私信"
+    description: "在 Windows 上翻译 Threads 私信，多个 Threads 账号同时在线，和 WhatsApp、Telegram 在同一个窗口。AI 或离线翻译，免费试用 7 天。"
+    keywords: "threads 翻译, threads 私信翻译, threads 电脑版, threads 多开, threads 多账号, threads 外贸, threads 自动翻译, threads 聊天翻译"
+    short: "Threads 翻译"
+    icon: "🧵"
+    og_heading: "Threads 翻译 —— 每条私信都是你的语言"
+    og_sub: "电脑上多个 Threads 账号，每条消息自动翻译。"
+    blocks:
+      - type: hero
+        k: "Threads 电脑版翻译"
+        h1: "用<span class=\"grad\">任何语言</span>回复 Threads 私信"
+        lead: "买家和粉丝在 Threads 上用西班牙语、阿拉伯语或日语给你发消息？GlotChat 把每条 Threads 私信翻译在原文下方，你的回复在发送前翻译好。多个 Threads 账号并排在线，和 WhatsApp、Telegram、Instagram 等应用在同一个窗口。"
+      - type: steps
+        soft: false
+        k: "使用方法"
+        h: "三步搞定 Threads 私信翻译"
+        items:
+          - ["登录一次", "在 GlotChat 添加 Threads 账号，用这个账号对应的 Instagram 登录。之后一直保持登录。"]
+          - ["用你的语言阅读", "打开消息和聊天：每条消息的原文下方都显示译文。"]
+          - ["用对方的语言回复", "用你的语言输入，按回车或点发送。确认对方会读到的意思，再发送 —— 只发一次，已经翻译好。"]
+      - type: split
+        k: "Threads 多账号"
+        h: "你运营的每个 Threads 账号，同时在线"
+        p: "品牌号、店铺号、个人号？GlotChat 让每个 Threads 账号在独立的会话中运行，每个账号的新消息都会提醒你 —— 已经翻译好，通知上显示账号名称。"
+        ticks: ["不用反复退出登录", "每个账号单独显示未读数", "每个账号可单独设置代理"]
+        mock:
+          top: "<span>用 <b>西班牙语</b> 发送</span><span>原文：中文</span>"
+          main: "¡Sí, tenemos la talla M! El envío sale mañana."
+          notes: [["back", "↩ 对方会读到：有的，我们有 M 码！明天发货。"]]
+      - type: cards
+        soft: true
+        k: "功能"
+        h: "为 Threads 上的品牌和卖家打造"
+        items:
+          - {icon: "🌐", h: "每条私信都翻译", p: "收到的 Threads 消息自动翻译成你的语言 —— 用 GlotChat AI 或经典离线翻译，在你的电脑上完成。"}
+          - {icon: "↩", h: "“对方会读到”核对", p: "发送前看到回复的回译，价格和数字都会检查。"}
+          - {icon: "✨", h: "一键改错", p: "一键修正你写的拼写和语法，再翻译发送。", link: "ai-chat-translator"}
+          - {icon: "⚡", h: "快捷回复", p: "保存每天都要写的回复，一键插入 —— 同样自动翻译。"}
+          - {icon: "🗂", h: "多个 Threads 账号", p: "每个账号相互隔离，独立登录、独立通知 —— 数量按你的套餐。"}
+          - {icon: "💬", h: "所有应用在一起", p: "WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 都在同一个窗口。", link: "all-in-one-messenger"}
+      - type: faq
+        k: "常见问题"
+        h: "Threads 翻译 —— 常见问题"
+        items:
+          - ["可以翻译 Threads 私信吗？", "可以。在 GlotChat 里打开 Threads 聊天，每条消息都会翻译并显示在原文下方。你的回复在发送前翻译 —— 不会重复发送。"]
+          - ["在 GlotChat 里怎么登录 Threads？", "Threads 用 Instagram 登录。点击“使用 Instagram 继续”，输入这个 Threads 账号对应的 Instagram 用户名和密码。如果 Instagram 要求验证码，会发到你的手机或邮箱。"]
+          - ["可以同时使用多个 Threads 账号吗？", "可以。每个 Threads 账号在独立的会话中并排运行 —— 入门版每个应用 5 个，专业版 15 个，企业版不限。"]
+          - ["Threads 的帖子也能翻译吗？", "选中 Threads 上的任何文字 —— 帖子、回复 —— 一键翻译。私信会自动翻译。"]
+          - ["是官方的 Threads 吗？", "是的。GlotChat 为每个账号打开 Threads 官方网站（threads.com），从不自动发送任何内容。"]
+      - type: related
+        k: "继续了解"
+        h: "相关页面"
+        items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
+  ai-chat-translator:
+    title: "AI 聊天翻译软件 — 本地离线、隐私安全、免费"
+    description: "GlotChat AI 用运行在你电脑上的 AI 模型翻译 WhatsApp、Telegram、Instagram 等聊天：措辞自然，一键改错，不上云，无 API 费用。"
+    keywords: "AI 聊天翻译, AI 翻译软件, 离线 AI 翻译, WhatsApp AI 翻译, 外贸 AI 翻译, 本地 AI 翻译, 跨境电商翻译软件, 聊天翻译插件, 一键改错, AI 改语法"
+    short: "AI 聊天翻译"
+    icon: "✨"
+    og_heading: "在你电脑上运行的 AI 聊天翻译"
+    og_sub: "翻译自然，一键改错 —— 离线、私密、免费。"
+    blocks:
+      - type: hero
+        k: "GlotChat AI"
+        h1: "每个聊天都用 AI 翻译 —— <span class=\"grad\">在你的电脑上运行</span>"
+        lead: "GlotChat AI 用安装在你自己电脑上的 AI 模型，翻译你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 聊天。它看得懂口语、电商用语、优惠和价格 —— 而且从不把客户的消息发到云端。"
+      - type: steps
+        soft: false
+        k: "使用方法"
+        h: "三步开启 AI 翻译"
+        items:
+          - ["选择 AI 翻译", "在 GlotChat 打开“语言”页面，选择 ✨ AI 翻译。"]
+          - ["下载一次", "点击“下载 AI”（约 1.6 GB，只需一次）。下载时可以继续聊天 —— 网络断开会暂停，恢复后从断点继续。"]
+          - ["用任何语言聊天", "之后每个聊天都由你电脑上的 AI 翻译 —— 36 种语言已就绪，无需再下载。"]
+      - type: split
+        k: "为什么用 AI"
+        h: "翻译读起来像真人写的"
+        p: "逐字翻译经常把电商用语翻错。GlotChat AI 理解整句话，所以优惠活动、尺码、发货问题和日常聊天，都会翻成母语者的说法。"
+        ticks: ["满200减30 → “30 off when you spend 200 or more”", "打8折 → “20% off”", "亲，明天能发货吗？ → “Hi, can you ship tomorrow?”"]
+        mock:
+          top: "<span>由 <b>GlotChat AI</b> 翻译</span><span>原文：中文</span>"
+          main: "Does this bag come in black? 30 off when you spend 200 or more"
+          notes: [["back", "这款包包有黑色的吗？满200减30"]]
+      - type: cards
+        soft: true
+        k: "功能"
+        h: "为你的聊天服务的 AI"
+        items:
+          - {icon: "🔒", h: "天生私密", p: "AI 在你的电脑上运行，客户消息从不上传给任何 AI 公司。"}
+          - {icon: "✨", h: "一键改错", p: "一键修正你写的拼写和语法（可撤销），再翻译发送。"}
+          - {icon: "↻", h: "重新翻译", p: "对译文不满意？一键让 AI 再翻一次。"}
+          - {icon: "💸", h: "没有 API 费用", p: "不需要 ChatGPT 或 DeepL 订阅，不需要密钥，没有按字计费。GlotChat 已包含。"}
+          - {icon: "📴", h: "离线可用", p: "下载一次之后，没有网络也能继续翻译。"}
+          - {icon: "🔀", h: "翻译方式由你选", p: "更喜欢经典离线翻译（49 种语言）或自己的 DeepL 密钥？随时在“语言”页面切换。"}
+      - type: faq
+        k: "常见问题"
+        h: "GlotChat AI —— 常见问题"
+        items:
+          - ["GlotChat AI 免费吗？", "免费。所有 GlotChat 套餐和免费试用都包含 AI 翻译，不需要 API 密钥，也没有按条计费。"]
+          - ["AI 会把我的消息发到云端吗？", "不会。AI 模型下载一次后在你自己的电脑上运行，聊天内容留在你的电脑里。"]
+          - ["需要什么配置的电脑？", "Windows 10 或 11，8 GB 或以上内存效果最好，约 2 GB 可用磁盘空间。普通笔记本每条消息需要几秒钟。"]
+          - ["AI 支持哪些语言？", "36 种语言，包括英语、中文（简体和繁体）、西班牙语、阿拉伯语、葡萄牙语、俄语、法语、德语、日语、韩语、土耳其语、越南语、印尼语、泰语和印地语。"]
+          - ["一键改错会改变我的意思吗？", "不会。它只修正你自己文字里的拼写、语法和标点，一键即可撤销。"]
+          - ["需要哪个版本？", "GlotChat 1.6 或更新版本。GlotChat 会自动更新 —— 联网打开即可安装最新版。"]
+      - type: related
+        k: "继续了解"
+        h: "相关页面"
+        items: ["whatsapp-translator", "translate/chinese-english", "is-it-safe"]
   compare:
     title: WhatsApp 和 Telegram 多账号 + 翻译：哪种方法最好？
     description: WhatsApp 网页版、Telegram 桌面版、浏览器多用户、翻译插件，还是多开软件？为跨境团队做的客观对比。
@@ -1011,7 +1137,7 @@ pages:
         hl: 5
         cols: ["", "Rambox", "Ferdium", "Franz", "Wavebox", "GlotChat"]
         rows:
-          - ["多个聊天应用一个窗口", "✓", "✓", "✓", "✓", "✓ 6 个聊天应用"]
+          - ["多个聊天应用一个窗口", "✓", "✓", "✓", "✓", "✓ 7 个聊天应用"]
           - ["同一应用多个账号", "✓", "✓", "✓", "✓", "✓"]
           - ["内置双向聊天翻译", "✕", "✕", "✕", "✕", "✓ 49 种语言"]
           - ["发送前查看客户将读到的内容", "✕", "✕", "✕", "✕", "✓"]
@@ -1037,7 +1163,7 @@ pages:
           - {icon: "🌐", h: "翻译显示在原文下方", p: "每条收到的消息下方都显示翻译，支持 49 种语言。"}
           - {icon: "↩", h: "发送前检查", p: "用中文输入，发送前先看客户将读到的回译。"}
           - {icon: "🎙", h: "语音和图片", p: "WhatsApp 和 Telegram 的语音转文字并翻译，图片中的文字也能翻译。"}
-          - {icon: "🗂", h: "按应用计算账号", p: "每个应用 5 个、15 个或不限 —— WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND。"}
+          - {icon: "🗂", h: "按应用计算账号", p: "每个应用 5 个、15 个或不限 —— WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads。"}
           - {icon: "🔒", h: "离线翻译", p: "翻译在你的电脑上完成，聊天内容不会发到云端翻译（除非你开启 DeepL）。"}
           - {icon: "⚡", h: "快捷模板", p: "常用回复保存一次，在每个应用里一键插入。"}
       - type: faq
@@ -1048,7 +1174,7 @@ pages:
           - ["有免费又带翻译的 Rambox 替代软件吗？", "Ferdium 免费但不翻译。GlotChat 可以免费试用 7 天全部功能，之后每年 69 USDT 起 —— 比按月付费的 Rambox Pro 还便宜。"]
           - ["怎么从 Rambox 或 Ferdium 换到 GlotChat？", "不需要导入任何东西。安装 GlotChat，点击“添加账号”，选择应用，扫码或登录即可。每个账号大约一分钟。"]
           - ["GlotChat 支持 Mac 或 Linux 吗？", "暂时不支持 —— GlotChat 运行在 Windows 10 和 11 上。"]
-          - ["GlotChat 支持哪些应用？", "WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord 和 BAND —— 每个应用都可以多开。"]
+          - ["GlotChat 支持哪些应用？", "WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads —— 每个应用都可以多开。"]
       - type: related
         k: "详细了解"
         h: "继续看看"
@@ -1730,9 +1856,9 @@ pages:
     - type: dl_hero
       k: 免费下载 · Windows 10 和 11
       h1: 下载 GlotChat <span class="grad">Windows 版</span>
-      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 一个窗口搞定，每条消息在你的电脑上翻译。大约 1 分钟装好，全部功能免费用 7 天。"
+      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 一个窗口搞定，每条消息在你的电脑上翻译。大约 1 分钟装好，全部功能免费用 7 天。"
       card:
-      - "6 个聊天应用，多个账号"
+      - "7 个聊天应用，多个账号"
       - 文字、语音、图片翻译
       - 发送前“对方将读到”核对
       - 免费试用 7 天，无需付款
@@ -2293,20 +2419,20 @@ pages:
       - multiple-whatsapp-accounts
       - pricing
   all-in-one-messenger:
-    title: 聚合聊天软件（电脑版）：6 个应用一个窗口 + 翻译 | GlotChat
-    description: WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 在 Windows 上一个窗口运行。每个应用多个账号，彼此隔离，所有聊天都翻译。免费试用。
+    title: 聚合聊天软件（电脑版）：7 个应用一个窗口 + 翻译 | GlotChat
+    description: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在 Windows 上一个窗口运行。每个应用多个账号，彼此隔离，所有聊天都翻译。免费试用。
     keywords: 聚合聊天软件,多平台聊天管理,WhatsApp Telegram Messenger 聚合,社交账号多开,聚合聊天翻译软件,电脑版聊天聚合
     short: 聚合聊天软件
     icon: 🧩
-    og_heading: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND —— 一个窗口
+    og_heading: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads —— 一个窗口
     og_sub: 所有聊天在你的电脑上离线翻译 —— 发送前可核对。
     blocks:
     - type: hero
       k: 电脑版聚合聊天软件
       h1: 所有聊天应用、所有账号 —— <span class="grad">一个窗口，用你的语言</span>
-      lead: WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 在电脑上并排运行。每个应用添加多个账号，一键切换，用中文阅读和回复每一位客户 —— 离线翻译，发送前核对。
+      lead: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在电脑上并排运行。每个应用添加多个账号，一键切换，用中文阅读和回复每一位客户 —— 离线翻译，发送前核对。
       media: video:apps
-      media_alt: 在 GlotChat 中切换 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND，每个聊天都已翻译
+      media_alt: 在 GlotChat 中切换 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，每个聊天都已翻译
     - type: facts
       label: 关键数据
       items:
@@ -2398,7 +2524,7 @@ pages:
         p: 每个应用、每个账号都显示未读数，每条通知都标明账号。点击通知直接打开对应聊天。
       - icon: 🌐
         h: 每个聊天都翻译
-        p: 收到的消息在原文下方显示翻译；你的回复在发送前翻译 —— 6 个应用都可以。
+        p: 收到的消息在原文下方显示翻译；你的回复在发送前翻译 —— 7 个应用都可以。
       - icon: ↩
         h: 发送前核对
         p: 看到客户将读到的内容（回译成中文）。不满意？换个说法。
@@ -2413,9 +2539,9 @@ pages:
       h: 几分钟添加你的所有应用
       items:
       - - 添加账号
-        - 点击“添加账号”，选择应用：WhatsApp、Telegram、Messenger、Instagram、Discord 或 BAND。设置名称和你的语言。
+        - 点击“添加账号”，选择应用：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 或 Threads。设置名称和你的语言。
       - - 登录一次
-        - 扫描二维码（WhatsApp、Telegram），或用平时的账号密码登录（Messenger、Instagram、Discord、BAND）。之后保持登录。
+        - 扫描二维码（WhatsApp、Telegram），或用平时的账号密码登录（Messenger、Instagram、Discord、BAND、Threads）。之后保持登录。
       - - 用任何语言聊天
         - 打开聊天：消息已经是中文。你用中文写，客户读到他的语言。
       cta: 下载并免费试用所有应用
@@ -2431,8 +2557,8 @@ pages:
       - - 套餐里的账号数量怎么计算？
         - 按应用分别计算：入门版每个应用 5 个账号，专业版每个应用 15 个，商业版不限 —— 例如入门版可以同时使用 5 个 WhatsApp、5 个 Telegram 和 5 个 Instagram。
       - - 每个应用都能翻译语音和图片吗？
-        - 语音和图片文字翻译在 WhatsApp 和 Telegram 中可用。在 Messenger、Instagram、Discord 和 BAND 中，文字消息双向翻译。
-      - - 是官方的 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 吗？
+        - 语音和图片文字翻译在 WhatsApp 和 Telegram 中可用。在 Messenger、Instagram、Discord、BAND 和 Threads 中，文字消息双向翻译。
+      - - 是官方的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 吗？
         - 是的。GlotChat 为每个账号打开各应用的官方网页版，运行在独立会话中 —— 和浏览器一样，只是更有条理，并且带翻译。它不会自动发送任何消息。
       - - 支持 Mac 或手机吗？
         - GlotChat 是 Windows 10 / 11 桌面软件。你的手机照常使用。
@@ -2491,7 +2617,7 @@ pages:
         p: 需要的话，可以给每个 Messenger 账号设置独立的 HTTP 或 SOCKS5 代理。
       - icon: 💬
         h: 所有应用在一起
-        p: WhatsApp、Telegram、Instagram、Discord 和 BAND 在同一个窗口，同样翻译。
+        p: WhatsApp、Telegram、Instagram、Discord、BAND 和 Threads 在同一个窗口，同样翻译。
         link: all-in-one-messenger
     - type: split
       k: Messenger 多开
@@ -2729,7 +2855,7 @@ pages:
 
           ## 1. GlotChat —— 最适合和外国客户聊天
 
-          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND** 放进一个窗口，每个应用都能多开。最大的不同：每个聊天都**双向翻译**，支持 49 种语言。收到的消息在原文下方显示翻译，你的回复在发送前翻译 —— 还会先显示客户将读到的内容。在 WhatsApp 和 Telegram 上，语音和图片中的文字也能翻译。翻译在电脑上离线完成。
+          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads** 放进一个窗口，每个应用都能多开。最大的不同：每个聊天都**双向翻译**，支持 49 种语言。收到的消息在原文下方显示翻译，你的回复在发送前翻译 —— 还会先显示客户将读到的内容。在 WhatsApp 和 Telegram 上，语音和图片中的文字也能翻译。翻译在电脑上离线完成。
 
           - **适合：** 外贸、跨境电商、代理公司和面向海外客户的客服团队。
           - **不适合：** Mac 用户，或者需要 Slack、邮箱等办公应用的人。
@@ -2792,7 +2918,7 @@ pages:
         h: "快速回答"
         items:
           - ["聚合聊天软件哪个好？", "看你的需要。客户说外语，选 GlotChat —— 这里只有它能双向翻译聊天。需要大量办公应用，选 Rambox 或 Wavebox。想要免费开源，选 Ferdium。"]
-          - ["哪款聚合聊天软件能翻译消息？", "GlotChat 能翻译 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 的每个聊天，双向翻译，49 种语言，在电脑上离线完成。"]
+          - ["哪款聚合聊天软件能翻译消息？", "GlotChat 能翻译 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 的每个聊天，双向翻译，49 种语言，在电脑上离线完成。"]
           - ["一个软件能登录多个 WhatsApp 吗？", "可以。名单里的五款都能并排打开多个 WhatsApp 账号。"]
           - ["有免费的聚合聊天软件吗？", "Ferdium 免费。Rambox、Franz 和 Wavebox 有功能有限的免费版。GlotChat 可以免费试用 7 天全部功能。"]
       - type: related
@@ -2834,7 +2960,7 @@ pages:
 
           聚合聊天软件是电脑上的独立软件，把多个平台、多个账号放进一个窗口。GlotChat 这样的软件还**自带翻译**：
 
-          - WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 在同一个窗口，**每个应用都能多开**。
+          - WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在同一个窗口，**每个应用都能多开**。
           - 每个聊天**双向翻译**，49 种语言，发送前先显示客户将读到的内容。
           - WhatsApp 和 Telegram 的**语音转文字并翻译**，图片里的文字也能翻译。
           - 翻译在电脑上**离线**完成，聊天内容不发到云端。
@@ -2973,7 +3099,7 @@ pages:
         k: "GlotChat 怎么工作"
         h: "官方应用，只是更有条理 —— 没有任何隐藏操作"
         items:
-          - {icon: "✅", h: "官方网页版", p: "每个账号打开的都是官方 WhatsApp Web、Telegram Web、Messenger、Instagram、Discord 或 BAND 网站 —— 和浏览器里看到的一样。"}
+          - {icon: "✅", h: "官方网页版", p: "每个账号打开的都是官方 WhatsApp Web、Telegram Web、Messenger、Instagram、Discord、BAND 或 Threads 网站 —— 和浏览器里看到的一样。"}
           - {icon: "🔗", h: "官方关联方式", p: "WhatsApp 账号通过 WhatsApp 自己的“关联设备”功能，用手机扫码关联。"}
           - {icon: "🤚", h: "绝不自动发送", p: "GlotChat 只发送你写好并确认的内容。没有机器人、没有群发、没有自动回复。"}
           - {icon: "💻", h: "聊天留在你的电脑上", p: "消息、联系人和媒体只保存在你的电脑上。我们永远收不到。"}
@@ -3082,7 +3208,7 @@ pages:
       - type: hero
         k: "中文 ↔ 英语"
         h1: "中文 ↔ 英语聊天翻译 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客户用英语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的英语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND，在电脑上离线完成。"
+        lead: "客户用英语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的英语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在电脑上离线完成。"
       - type: split
         k: "英语客户"
         h: "用中文读，用英语回"
@@ -3126,7 +3252,7 @@ pages:
       - type: hero
         k: "中文 ↔ 西班牙语"
         h1: "中文 ↔ 西班牙语聊天翻译 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客户用西班牙语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的西班牙语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND，在电脑上离线完成。"
+        lead: "客户用西班牙语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的西班牙语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在电脑上离线完成。"
       - type: split
         k: "西班牙语客户"
         h: "用中文读，用西班牙语回"
@@ -3170,7 +3296,7 @@ pages:
       - type: hero
         k: "中文 ↔ 阿拉伯语"
         h1: "中文 ↔ 阿拉伯语聊天翻译 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客户用阿拉伯语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的阿拉伯语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND，在电脑上离线完成。"
+        lead: "客户用阿拉伯语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的阿拉伯语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在电脑上离线完成。"
       - type: split
         k: "阿拉伯语客户"
         h: "用中文读，用阿拉伯语回"
@@ -3214,7 +3340,7 @@ pages:
       - type: hero
         k: "中文 ↔ 俄语"
         h1: "中文 ↔ 俄语聊天翻译 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客户用俄语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的俄语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND，在电脑上离线完成。"
+        lead: "客户用俄语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的俄语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在电脑上离线完成。"
       - type: split
         k: "俄语客户"
         h: "用中文读，用俄语回"
@@ -3258,7 +3384,7 @@ pages:
       - type: hero
         k: "中文 ↔ 葡萄牙语"
         h1: "中文 ↔ 葡萄牙语聊天翻译 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客户用葡萄牙语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的葡萄牙语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND，在电脑上离线完成。"
+        lead: "客户用葡萄牙语发消息？GlotChat 把每条消息翻译成中文显示在原文下方，你用中文写的回复在发送前翻译成地道的葡萄牙语。支持 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在电脑上离线完成。"
       - type: split
         k: "葡萄牙语客户"
         h: "用中文读，用葡萄牙语回"

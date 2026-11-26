@@ -1,1030 +1,1094 @@
 {
 "404.html": {
-"hash": "d2f7a0aabeb37fcf",
-"date": "2026-11-12"
+"hash": "ee72578f92f1168d",
+"date": "2026-11-25"
+},
+"ai-chat-translator/index.html": {
+"hash": "5f7b3c84fb1875be",
+"date": "2026-11-25"
 },
 "all-in-one-messenger/index.html": {
-"hash": "4c501be34251c960",
-"date": "2026-11-21"
+"hash": "83399e2a5b53897b",
+"date": "2026-11-25"
+},
+"ar/ai-chat-translator/index.html": {
+"hash": "3c53cf4c1540a2ca",
+"date": "2026-11-25"
 },
 "ar/all-in-one-messenger/index.html": {
-"hash": "a880f98e5ca0c045",
-"date": "2026-11-21"
+"hash": "0b69c4ebf80198dd",
+"date": "2026-11-25"
 },
 "ar/band-translator/index.html": {
-"hash": "d48b19ef317fb7b9",
-"date": "2026-11-21"
+"hash": "7cc07e8ae4c7a805",
+"date": "2026-11-25"
 },
 "ar/compare/index.html": {
-"hash": "50d269b283f4e449",
-"date": "2026-11-21"
+"hash": "2b6e01b2695bcfe9",
+"date": "2026-11-25"
 },
 "ar/discord-translator/index.html": {
-"hash": "968375c202bb843b",
-"date": "2026-11-21"
+"hash": "45bcb78502db037f",
+"date": "2026-11-25"
 },
 "ar/download/index.html": {
-"hash": "f47332f2bb7beb9c",
-"date": "2026-11-21"
+"hash": "0285c57852f5fb32",
+"date": "2026-11-25"
 },
 "ar/for/clinics/index.html": {
-"hash": "b01e60d02ba8d701",
-"date": "2026-11-21"
+"hash": "846435d5eedaaa5b",
+"date": "2026-11-25"
 },
 "ar/for/exporters/index.html": {
-"hash": "a5f18a01207f9d54",
-"date": "2026-11-21"
+"hash": "629c7a438ba0d4b1",
+"date": "2026-11-25"
 },
 "ar/for/marketing/index.html": {
-"hash": "fdedcaca8080e865",
-"date": "2026-11-21"
+"hash": "1a400472546b736d",
+"date": "2026-11-25"
 },
 "ar/for/real-estate/index.html": {
-"hash": "ad2f179e94c08d05",
-"date": "2026-11-21"
+"hash": "e8855f5ebe329038",
+"date": "2026-11-25"
 },
 "ar/for/travel/index.html": {
-"hash": "68dceedc2a3e9bb8",
-"date": "2026-11-21"
+"hash": "68eeb95b9efa4367",
+"date": "2026-11-25"
 },
 "ar/guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "dc68729c934bff47",
-"date": "2026-11-21"
+"hash": "d51d6eaa7f41f8f0",
+"date": "2026-11-25"
 },
 "ar/guides/index.html": {
-"hash": "eb46ea0148013bd3",
-"date": "2026-11-21"
+"hash": "76192ed7b5304d89",
+"date": "2026-11-25"
 },
 "ar/guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "fd85d59a206f5cb0",
-"date": "2026-11-21"
+"hash": "8f63e445ef17d188",
+"date": "2026-11-25"
 },
 "ar/guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "adb844fc1e0a59b7",
-"date": "2026-11-21"
+"hash": "9abc98831b4ff1fb",
+"date": "2026-11-25"
 },
 "ar/how-to-buy/index.html": {
-"hash": "8368f57bcbd58843",
-"date": "2026-11-21"
+"hash": "b3ee8477c058ab19",
+"date": "2026-11-25"
 },
 "ar/index.html": {
-"hash": "41d3a9ec46538f7a",
-"date": "2026-11-21"
+"hash": "df93b72628e0b7fd",
+"date": "2026-11-25"
 },
 "ar/instagram-dm-translator/index.html": {
-"hash": "2c74f08bd83bbb5b",
-"date": "2026-11-21"
+"hash": "e2ff93adf16bf6f2",
+"date": "2026-11-25"
 },
 "ar/is-it-safe/index.html": {
-"hash": "9233134a3729c09c",
-"date": "2026-11-21"
+"hash": "9b9ccf35e34e36d6",
+"date": "2026-11-25"
 },
 "ar/messenger-translator/index.html": {
-"hash": "a2f1e6856d759295",
-"date": "2026-11-21"
+"hash": "a01ec8ae8bc6a1e5",
+"date": "2026-11-25"
 },
 "ar/multiple-telegram-accounts/index.html": {
-"hash": "74e0effb6164b75b",
-"date": "2026-11-21"
+"hash": "766332a98c603bf7",
+"date": "2026-11-25"
 },
 "ar/multiple-whatsapp-accounts/index.html": {
-"hash": "228acc7d47a7b5b3",
-"date": "2026-11-21"
+"hash": "33c4fcc593a3d612",
+"date": "2026-11-25"
 },
 "ar/multiple-whatsapp-business-accounts/index.html": {
-"hash": "2480c4cd303bda55",
-"date": "2026-11-21"
+"hash": "8988ac7fee740c7b",
+"date": "2026-11-25"
 },
 "ar/pricing/index.html": {
-"hash": "b3890ab0b0f730e7",
-"date": "2026-11-21"
+"hash": "e13923ba715acacf",
+"date": "2026-11-25"
 },
 "ar/rambox-alternative/index.html": {
-"hash": "93ff168548608340",
-"date": "2026-11-21"
+"hash": "ded3e628465c8bc2",
+"date": "2026-11-25"
 },
 "ar/telegram-translator/index.html": {
-"hash": "52c2c01705a0a331",
-"date": "2026-11-21"
+"hash": "a1b73cf6fb13920a",
+"date": "2026-11-25"
+},
+"ar/threads-translator/index.html": {
+"hash": "ab55df828df9ced9",
+"date": "2026-11-25"
 },
 "ar/translate/arabic-english/index.html": {
-"hash": "d70848dcc65d05b4",
-"date": "2026-11-21"
+"hash": "b104c481984aef9c",
+"date": "2026-11-25"
 },
 "ar/whatsapp-translator/index.html": {
-"hash": "7e4ab6b6fd57946f",
-"date": "2026-11-21"
+"hash": "d0d2f85168c9777d",
+"date": "2026-11-25"
 },
 "band-translator/index.html": {
-"hash": "10dbde409e2cedc3",
-"date": "2026-11-21"
+"hash": "d46def2fd303ec7d",
+"date": "2026-11-25"
 },
 "compare/index.html": {
-"hash": "6eba06c843c26954",
-"date": "2026-11-21"
+"hash": "345c1749770a5b04",
+"date": "2026-11-25"
 },
 "discord-translator/index.html": {
-"hash": "18f4242b6b993137",
-"date": "2026-11-21"
+"hash": "9be2482b4dc46389",
+"date": "2026-11-25"
 },
 "download/index.html": {
-"hash": "9aec638349f6eaeb",
-"date": "2026-11-21"
+"hash": "d3800fc01d9d8334",
+"date": "2026-11-25"
+},
+"es/ai-chat-translator/index.html": {
+"hash": "223c101cb746e8c3",
+"date": "2026-11-25"
 },
 "es/all-in-one-messenger/index.html": {
-"hash": "c1343b15feeffd5b",
-"date": "2026-11-21"
+"hash": "57f85bad90967f5a",
+"date": "2026-11-25"
 },
 "es/band-translator/index.html": {
-"hash": "42d57d1d353d6e35",
-"date": "2026-11-21"
+"hash": "e848f2b19f02abc6",
+"date": "2026-11-25"
 },
 "es/compare/index.html": {
-"hash": "664a2f4fecc662e2",
-"date": "2026-11-21"
+"hash": "da54798ad5792fe2",
+"date": "2026-11-25"
 },
 "es/discord-translator/index.html": {
-"hash": "7c0903e738d045bc",
-"date": "2026-11-21"
+"hash": "283dcca4a1d1f225",
+"date": "2026-11-25"
 },
 "es/download/index.html": {
-"hash": "15d2b1197cee9ffa",
-"date": "2026-11-21"
+"hash": "229caa490ed630f3",
+"date": "2026-11-25"
 },
 "es/for/clinics/index.html": {
-"hash": "b174294874f1c6ff",
-"date": "2026-11-21"
+"hash": "c71a51717196c7ad",
+"date": "2026-11-25"
 },
 "es/for/exporters/index.html": {
-"hash": "b082b2de99267c92",
-"date": "2026-11-21"
+"hash": "a3cf73990921dba3",
+"date": "2026-11-25"
 },
 "es/for/marketing/index.html": {
-"hash": "4df2033293265f2d",
-"date": "2026-11-21"
+"hash": "96eb519285990954",
+"date": "2026-11-25"
 },
 "es/for/real-estate/index.html": {
-"hash": "d27b113fcfd3b9cf",
-"date": "2026-11-21"
+"hash": "0d17515e3965ce7f",
+"date": "2026-11-25"
 },
 "es/for/travel/index.html": {
-"hash": "af0fa6217746680e",
-"date": "2026-11-21"
+"hash": "1c0399301159f639",
+"date": "2026-11-25"
 },
 "es/guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "4e6b94eae5e06889",
-"date": "2026-11-21"
+"hash": "e9eda0aa4882489b",
+"date": "2026-11-25"
 },
 "es/guides/index.html": {
-"hash": "32bc555ddbea3568",
-"date": "2026-11-21"
+"hash": "fb0294cfb133ff9a",
+"date": "2026-11-25"
 },
 "es/guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "bf1e1c3d9a4b1e97",
-"date": "2026-11-21"
+"hash": "8a950e84ada59526",
+"date": "2026-11-25"
 },
 "es/guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "387540b1133c6bfe",
-"date": "2026-11-21"
+"hash": "cc319c98dd42b0d7",
+"date": "2026-11-25"
 },
 "es/how-to-buy/index.html": {
-"hash": "13bc3b9d20c4503d",
-"date": "2026-11-21"
+"hash": "4cffd8086960a7fd",
+"date": "2026-11-25"
 },
 "es/index.html": {
-"hash": "9e908209c5ee0483",
-"date": "2026-11-21"
+"hash": "dbd273ee624ff59d",
+"date": "2026-11-25"
 },
 "es/instagram-dm-translator/index.html": {
-"hash": "accba37f2da81e8e",
-"date": "2026-11-21"
+"hash": "3d187c40ae6566c9",
+"date": "2026-11-25"
 },
 "es/is-it-safe/index.html": {
-"hash": "281ddec93b8f7a7f",
-"date": "2026-11-21"
+"hash": "1e50362ef0764b54",
+"date": "2026-11-25"
 },
 "es/messenger-translator/index.html": {
-"hash": "e01caae2ac111be0",
-"date": "2026-11-21"
+"hash": "b7d3fa36dec784e0",
+"date": "2026-11-25"
 },
 "es/multiple-telegram-accounts/index.html": {
-"hash": "6612b0beaa81b593",
-"date": "2026-11-21"
+"hash": "c5a7622b6a8aada7",
+"date": "2026-11-25"
 },
 "es/multiple-whatsapp-accounts/index.html": {
-"hash": "44724def9f332916",
-"date": "2026-11-21"
+"hash": "cbe1dfeeb7197d32",
+"date": "2026-11-25"
 },
 "es/multiple-whatsapp-business-accounts/index.html": {
-"hash": "7c0535cd155a7822",
-"date": "2026-11-21"
+"hash": "0399c8d57880edd5",
+"date": "2026-11-25"
 },
 "es/pricing/index.html": {
-"hash": "33fc3abdb9d7abe9",
-"date": "2026-11-21"
+"hash": "7573ef8df9a83392",
+"date": "2026-11-25"
 },
 "es/rambox-alternative/index.html": {
-"hash": "2ac40f112eafcdf5",
-"date": "2026-11-21"
+"hash": "7b3db4f0efc15189",
+"date": "2026-11-25"
 },
 "es/telegram-translator/index.html": {
-"hash": "ce525987a3b7aec1",
-"date": "2026-11-21"
+"hash": "54a42d509fce3392",
+"date": "2026-11-25"
+},
+"es/threads-translator/index.html": {
+"hash": "b8dd5785e3eb47f1",
+"date": "2026-11-25"
 },
 "es/translate/spanish-english/index.html": {
-"hash": "ee6ceea62f47ea59",
-"date": "2026-11-21"
+"hash": "97969d01738208c5",
+"date": "2026-11-25"
 },
 "es/whatsapp-translator/index.html": {
-"hash": "e8092e6a36cf3bc1",
-"date": "2026-11-21"
+"hash": "3f3a370b3e1c8011",
+"date": "2026-11-25"
 },
 "for/clinics/index.html": {
-"hash": "9b08826415205e97",
-"date": "2026-11-21"
+"hash": "a8ba89838bb537cf",
+"date": "2026-11-25"
 },
 "for/exporters/index.html": {
-"hash": "49d7ca7bc8d86d15",
-"date": "2026-11-21"
+"hash": "8f3ee8e3a1003a66",
+"date": "2026-11-25"
 },
 "for/marketing/index.html": {
-"hash": "a1edc925db39b0bd",
-"date": "2026-11-21"
+"hash": "7584de15427effac",
+"date": "2026-11-25"
 },
 "for/real-estate/index.html": {
-"hash": "c294420e51ea279c",
-"date": "2026-11-21"
+"hash": "0b5f2ce5e0c902ec",
+"date": "2026-11-25"
 },
 "for/travel/index.html": {
-"hash": "07623c73dbd4a4c7",
-"date": "2026-11-21"
+"hash": "8af4531e9c742730",
+"date": "2026-11-25"
 },
 "guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "cdcf1122492a81da",
-"date": "2026-11-21"
+"hash": "be2f7b2427c36364",
+"date": "2026-11-25"
 },
 "guides/best-whatsapp-multi-account-software/index.html": {
-"hash": "03987a28811c8618",
-"date": "2026-11-21"
+"hash": "0bac2a1e71e60273",
+"date": "2026-11-25"
 },
 "guides/index.html": {
-"hash": "39beb508d89a494c",
-"date": "2026-11-21"
+"hash": "5feac21b319363a0",
+"date": "2026-11-25"
 },
 "guides/multiple-telegram-accounts-on-pc/index.html": {
-"hash": "0e5235a28ddfb0a1",
-"date": "2026-11-21"
+"hash": "50b291d2fb83eefc",
+"date": "2026-11-25"
 },
 "guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "ae71b8c13effd485",
-"date": "2026-11-21"
+"hash": "4ffbd1586d5091fa",
+"date": "2026-11-25"
 },
 "guides/translate-telegram-messages-on-pc/index.html": {
-"hash": "cf7cebf68fa72cd6",
-"date": "2026-11-21"
+"hash": "f4f42063cea9ca7d",
+"date": "2026-11-25"
 },
 "guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "a79227eb077e7adb",
-"date": "2026-11-21"
+"hash": "afa2a96e933a97ca",
+"date": "2026-11-25"
 },
 "guides/whatsapp-on-two-phones/index.html": {
-"hash": "65ae39773244c07b",
-"date": "2026-11-21"
+"hash": "e022f061d5662974",
+"date": "2026-11-25"
 },
 "how-to-buy/index.html": {
-"hash": "d8a6f87244a3911c",
-"date": "2026-11-21"
+"hash": "326e4199c043e699",
+"date": "2026-11-25"
 },
 "index.html": {
-"hash": "5dac78a49709b878",
-"date": "2026-11-21"
+"hash": "a09733424a3a9fa8",
+"date": "2026-11-25"
 },
 "instagram-dm-translator/index.html": {
-"hash": "b811365b736547d0",
-"date": "2026-11-21"
+"hash": "042e33d910268f1e",
+"date": "2026-11-25"
 },
 "is-it-safe/index.html": {
-"hash": "f879519a92ddfc00",
-"date": "2026-11-21"
+"hash": "d6703165f24dfbe2",
+"date": "2026-11-25"
 },
 "messenger-translator/index.html": {
-"hash": "ef3c17c42f71bb14",
-"date": "2026-11-21"
+"hash": "c091ae1eadfb88ce",
+"date": "2026-11-25"
 },
 "multiple-telegram-accounts/index.html": {
-"hash": "8c3239a76fed8556",
-"date": "2026-11-21"
+"hash": "73dc7c00d9a84135",
+"date": "2026-11-25"
 },
 "multiple-whatsapp-accounts/index.html": {
-"hash": "151f1d7959350bf5",
-"date": "2026-11-21"
+"hash": "a0dd60ff18852162",
+"date": "2026-11-25"
 },
 "multiple-whatsapp-business-accounts/index.html": {
-"hash": "5de4049612119785",
-"date": "2026-11-21"
+"hash": "efd281fd4a69d835",
+"date": "2026-11-25"
 },
 "pricing/index.html": {
-"hash": "8f0b4bf73780a1cf",
-"date": "2026-11-21"
+"hash": "0c7e7c198120cf6f",
+"date": "2026-11-25"
 },
 "privacy/index.html": {
-"hash": "700feef72daf495c",
-"date": "2026-11-12"
+"hash": "93dc3d2cf4213937",
+"date": "2026-11-25"
+},
+"pt/ai-chat-translator/index.html": {
+"hash": "513b2376a808babd",
+"date": "2026-11-25"
 },
 "pt/all-in-one-messenger/index.html": {
-"hash": "562674bd528c34f8",
-"date": "2026-11-21"
+"hash": "aae4b65e28426b94",
+"date": "2026-11-25"
 },
 "pt/band-translator/index.html": {
-"hash": "67a360f86d9c6e9a",
-"date": "2026-11-21"
+"hash": "80b78a47a2b78de0",
+"date": "2026-11-25"
 },
 "pt/compare/index.html": {
-"hash": "c4c4601e82d58596",
-"date": "2026-11-21"
+"hash": "d9edd4971110eb76",
+"date": "2026-11-25"
 },
 "pt/discord-translator/index.html": {
-"hash": "169f43c0f2d30a1d",
-"date": "2026-11-21"
+"hash": "cc35244554436981",
+"date": "2026-11-25"
 },
 "pt/download/index.html": {
-"hash": "d7b81fb901c8a9b3",
-"date": "2026-11-21"
+"hash": "45270ac270af073a",
+"date": "2026-11-25"
 },
 "pt/for/clinics/index.html": {
-"hash": "fc81e7d69b33ddd3",
-"date": "2026-11-21"
+"hash": "6a44472b288a0682",
+"date": "2026-11-25"
 },
 "pt/for/exporters/index.html": {
-"hash": "3131058ac8ba27e3",
-"date": "2026-11-21"
+"hash": "729aca99d981694c",
+"date": "2026-11-25"
 },
 "pt/for/marketing/index.html": {
-"hash": "613606a2faae524d",
-"date": "2026-11-21"
+"hash": "a4c5919491e53396",
+"date": "2026-11-25"
 },
 "pt/for/real-estate/index.html": {
-"hash": "51f51abe7d355576",
-"date": "2026-11-21"
+"hash": "4a822e17110b25b3",
+"date": "2026-11-25"
 },
 "pt/for/travel/index.html": {
-"hash": "3ae3d44f1cb63752",
-"date": "2026-11-21"
+"hash": "56cecaf93f5032d4",
+"date": "2026-11-25"
 },
 "pt/guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "19e512f9e52d1117",
-"date": "2026-11-21"
+"hash": "23a0088176118214",
+"date": "2026-11-25"
 },
 "pt/guides/index.html": {
-"hash": "34c33fb2b4b42180",
-"date": "2026-11-21"
+"hash": "d975b9140d35d211",
+"date": "2026-11-25"
 },
 "pt/guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "1dba5eb18a44fdea",
-"date": "2026-11-21"
+"hash": "11c4ae1024d04939",
+"date": "2026-11-25"
 },
 "pt/guides/translate-telegram-messages-on-pc/index.html": {
-"hash": "5869d9a62ad4106d",
-"date": "2026-11-21"
+"hash": "3e74d3a4cc8965b0",
+"date": "2026-11-25"
 },
 "pt/guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "1b14ac50d3c7c428",
-"date": "2026-11-21"
+"hash": "4391e4141605ba98",
+"date": "2026-11-25"
 },
 "pt/guides/whatsapp-on-two-phones/index.html": {
-"hash": "57b9ee38739b27ab",
-"date": "2026-11-21"
+"hash": "2677be58b3f207d0",
+"date": "2026-11-25"
 },
 "pt/how-to-buy/index.html": {
-"hash": "9c69862fbfdb5621",
-"date": "2026-11-21"
+"hash": "8f135a4b1fede878",
+"date": "2026-11-25"
 },
 "pt/index.html": {
-"hash": "fa1aa30fdbd79d1b",
-"date": "2026-11-21"
+"hash": "85b198498161f4a7",
+"date": "2026-11-25"
 },
 "pt/instagram-dm-translator/index.html": {
-"hash": "b3601e2cdafb8364",
-"date": "2026-11-21"
+"hash": "99246a8b5e05ff07",
+"date": "2026-11-25"
 },
 "pt/is-it-safe/index.html": {
-"hash": "77d4d776a98bdaa2",
-"date": "2026-11-21"
+"hash": "de97f99e5d0cbcfb",
+"date": "2026-11-25"
 },
 "pt/messenger-translator/index.html": {
-"hash": "f67be19e4a429302",
-"date": "2026-11-21"
+"hash": "9116a3711452554f",
+"date": "2026-11-25"
 },
 "pt/multiple-telegram-accounts/index.html": {
-"hash": "7e5b482dea7a7a1e",
-"date": "2026-11-21"
+"hash": "4432a42fa4755ebc",
+"date": "2026-11-25"
 },
 "pt/multiple-whatsapp-accounts/index.html": {
-"hash": "3b23bab3f743e653",
-"date": "2026-11-21"
+"hash": "12c3d9045c3d850f",
+"date": "2026-11-25"
 },
 "pt/multiple-whatsapp-business-accounts/index.html": {
-"hash": "b15eb0066d2e6c2e",
-"date": "2026-11-21"
+"hash": "e04f46916764a882",
+"date": "2026-11-25"
 },
 "pt/pricing/index.html": {
-"hash": "827f396d6bd878c2",
-"date": "2026-11-21"
+"hash": "b026210f2e77ee82",
+"date": "2026-11-25"
 },
 "pt/rambox-alternative/index.html": {
-"hash": "d221d2c17b466de4",
-"date": "2026-11-21"
+"hash": "de301a9e0a63296f",
+"date": "2026-11-25"
 },
 "pt/telegram-translator/index.html": {
-"hash": "9dbdcece0d62fa4a",
-"date": "2026-11-21"
+"hash": "4f2bbb11f9c187f4",
+"date": "2026-11-25"
+},
+"pt/threads-translator/index.html": {
+"hash": "38832cb256c52f28",
+"date": "2026-11-25"
 },
 "pt/translate/portuguese-english/index.html": {
-"hash": "6d4aa701af985b47",
-"date": "2026-11-21"
+"hash": "6af6904ecf64ad50",
+"date": "2026-11-25"
 },
 "pt/whatsapp-translator/index.html": {
-"hash": "d982957a8dfd5cf4",
-"date": "2026-11-21"
+"hash": "de8a58adb4c152e0",
+"date": "2026-11-25"
 },
 "rambox-alternative/index.html": {
-"hash": "a7c6366ca0798290",
-"date": "2026-11-21"
+"hash": "8e71806691625cce",
+"date": "2026-11-25"
 },
 "refund/index.html": {
-"hash": "82db850a86c47727",
-"date": "2026-11-12"
+"hash": "510253a1873df285",
+"date": "2026-11-25"
+},
+"ru/ai-chat-translator/index.html": {
+"hash": "bfe3ce23fc029711",
+"date": "2026-11-25"
 },
 "ru/all-in-one-messenger/index.html": {
-"hash": "e4030a5ec65ed274",
-"date": "2026-11-21"
+"hash": "5242bd56da264b21",
+"date": "2026-11-25"
 },
 "ru/band-translator/index.html": {
-"hash": "0e126e9414cd84d0",
-"date": "2026-11-21"
+"hash": "43e73223626b7992",
+"date": "2026-11-25"
 },
 "ru/compare/index.html": {
-"hash": "36ba79b34b6a8d7f",
-"date": "2026-11-21"
+"hash": "91b804916e3063ca",
+"date": "2026-11-25"
 },
 "ru/discord-translator/index.html": {
-"hash": "948fea7ad170608a",
-"date": "2026-11-21"
+"hash": "16186b6b48543015",
+"date": "2026-11-25"
 },
 "ru/download/index.html": {
-"hash": "ac87c69b48de7fb8",
-"date": "2026-11-21"
+"hash": "8f127cc458cdc452",
+"date": "2026-11-25"
 },
 "ru/for/clinics/index.html": {
-"hash": "fb85fa4d17a048c1",
-"date": "2026-11-21"
+"hash": "7879cb1f5b1c0603",
+"date": "2026-11-25"
 },
 "ru/for/exporters/index.html": {
-"hash": "0665aa04fff6433e",
-"date": "2026-11-21"
+"hash": "d00de34d74b83633",
+"date": "2026-11-25"
 },
 "ru/for/marketing/index.html": {
-"hash": "3cd74769b761bb7b",
-"date": "2026-11-21"
+"hash": "aadeef3752d866a7",
+"date": "2026-11-25"
 },
 "ru/for/real-estate/index.html": {
-"hash": "6175324ba8169e75",
-"date": "2026-11-21"
+"hash": "52fd16db46d6e321",
+"date": "2026-11-25"
 },
 "ru/for/travel/index.html": {
-"hash": "73efd1fff060b628",
-"date": "2026-11-21"
+"hash": "ed31ca76e8dd138f",
+"date": "2026-11-25"
 },
 "ru/guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "06a4176919299e93",
-"date": "2026-11-21"
+"hash": "37875b1eaf417143",
+"date": "2026-11-25"
 },
 "ru/guides/index.html": {
-"hash": "083a45c1f408c4ce",
-"date": "2026-11-21"
+"hash": "f7a6941057d83f80",
+"date": "2026-11-25"
 },
 "ru/guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "5dfaab8e86cbe78c",
-"date": "2026-11-21"
+"hash": "bfa1b9526a57c244",
+"date": "2026-11-25"
 },
 "ru/guides/translate-telegram-messages-on-pc/index.html": {
-"hash": "d9b797d1edc62db3",
-"date": "2026-11-21"
+"hash": "0067ac4b1c670b9c",
+"date": "2026-11-25"
 },
 "ru/guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "01d5474785600827",
-"date": "2026-11-21"
+"hash": "0d738bd50bf446e4",
+"date": "2026-11-25"
 },
 "ru/guides/whatsapp-on-two-phones/index.html": {
-"hash": "bdad134b430c6b19",
-"date": "2026-11-21"
+"hash": "f1391528051a4386",
+"date": "2026-11-25"
 },
 "ru/how-to-buy/index.html": {
-"hash": "77b068bbdcab2944",
-"date": "2026-11-21"
+"hash": "1970683d4f31bd42",
+"date": "2026-11-25"
 },
 "ru/index.html": {
-"hash": "bb7de185da5a39de",
-"date": "2026-11-21"
+"hash": "46a8dba5afdbcf2e",
+"date": "2026-11-25"
 },
 "ru/instagram-dm-translator/index.html": {
-"hash": "242aacb87039e584",
-"date": "2026-11-21"
+"hash": "06d6077ccd7c4f82",
+"date": "2026-11-25"
 },
 "ru/is-it-safe/index.html": {
-"hash": "3f507f0267ad4497",
-"date": "2026-11-21"
+"hash": "418b35fa07790b1e",
+"date": "2026-11-25"
 },
 "ru/messenger-translator/index.html": {
-"hash": "9adc9f464ec4697a",
-"date": "2026-11-21"
+"hash": "309366f3f7790bc0",
+"date": "2026-11-25"
 },
 "ru/multiple-telegram-accounts/index.html": {
-"hash": "3300c429657c91f9",
-"date": "2026-11-21"
+"hash": "cecb5f72e3342f88",
+"date": "2026-11-25"
 },
 "ru/multiple-whatsapp-accounts/index.html": {
-"hash": "d308709a393c6caa",
-"date": "2026-11-21"
+"hash": "19bb634bc42f7cff",
+"date": "2026-11-25"
 },
 "ru/multiple-whatsapp-business-accounts/index.html": {
-"hash": "0625a10b406cfb21",
-"date": "2026-11-21"
+"hash": "9446b74887eefb15",
+"date": "2026-11-25"
 },
 "ru/pricing/index.html": {
-"hash": "56f37d5a262dbde0",
-"date": "2026-11-21"
+"hash": "3b90e8b52bbfac23",
+"date": "2026-11-25"
 },
 "ru/rambox-alternative/index.html": {
-"hash": "939112c9ac21c755",
-"date": "2026-11-21"
+"hash": "d040b90c63d77d95",
+"date": "2026-11-25"
 },
 "ru/telegram-translator/index.html": {
-"hash": "ae236ece87ff34f6",
-"date": "2026-11-21"
+"hash": "55aebd810ebdcb09",
+"date": "2026-11-25"
+},
+"ru/threads-translator/index.html": {
+"hash": "6e3cd369ff774236",
+"date": "2026-11-25"
 },
 "ru/translate/russian-english/index.html": {
-"hash": "9524b46d1b811f95",
-"date": "2026-11-21"
+"hash": "57572d3ea6402dc3",
+"date": "2026-11-25"
 },
 "ru/whatsapp-translator/index.html": {
-"hash": "06835b0414a9e7ed",
-"date": "2026-11-21"
+"hash": "bdfa7ba5d162f33e",
+"date": "2026-11-25"
 },
 "telegram-translator/index.html": {
-"hash": "a993a721566cb948",
-"date": "2026-11-21"
+"hash": "0d4cf58fdbdacd6c",
+"date": "2026-11-25"
 },
 "terms/index.html": {
-"hash": "0bd48204fa0252a2",
-"date": "2026-11-12"
+"hash": "fcfdb65646128e3c",
+"date": "2026-11-25"
+},
+"threads-translator/index.html": {
+"hash": "bd3217f68b0c7838",
+"date": "2026-11-25"
+},
+"tr/ai-chat-translator/index.html": {
+"hash": "4502ffd88daa0de1",
+"date": "2026-11-25"
 },
 "tr/all-in-one-messenger/index.html": {
-"hash": "ad47bfacd51b1f09",
-"date": "2026-11-21"
+"hash": "dac88538d27ed2c9",
+"date": "2026-11-25"
 },
 "tr/band-translator/index.html": {
-"hash": "3ba9f7a789d744aa",
-"date": "2026-11-21"
+"hash": "7f30f536971b0c1e",
+"date": "2026-11-25"
 },
 "tr/compare/index.html": {
-"hash": "7d0596d2a851bc5c",
-"date": "2026-11-21"
+"hash": "f24ac2d43b42888f",
+"date": "2026-11-25"
 },
 "tr/discord-translator/index.html": {
-"hash": "d1bf035099a68a40",
-"date": "2026-11-21"
+"hash": "50c48a05ea0c9f8a",
+"date": "2026-11-25"
 },
 "tr/download/index.html": {
-"hash": "060139fc6e896ac5",
-"date": "2026-11-21"
+"hash": "a9b247d27c8d3dff",
+"date": "2026-11-25"
 },
 "tr/for/clinics/index.html": {
-"hash": "abf6cc5df266d543",
-"date": "2026-11-21"
+"hash": "0d1e63513d5ca4f4",
+"date": "2026-11-25"
 },
 "tr/for/exporters/index.html": {
-"hash": "70a43971820ea1d0",
-"date": "2026-11-21"
+"hash": "ef148bdf5f8b4583",
+"date": "2026-11-25"
 },
 "tr/for/marketing/index.html": {
-"hash": "00e24ab009aacc2c",
-"date": "2026-11-21"
+"hash": "eee0b867bdc259d3",
+"date": "2026-11-25"
 },
 "tr/for/real-estate/index.html": {
-"hash": "21b76c954cf31021",
-"date": "2026-11-21"
+"hash": "15db868fa1743041",
+"date": "2026-11-25"
 },
 "tr/for/travel/index.html": {
-"hash": "6cdb238c48e9d449",
-"date": "2026-11-21"
+"hash": "cb19b355b50ceaa2",
+"date": "2026-11-25"
 },
 "tr/guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "cd4026e5b354b58e",
-"date": "2026-11-21"
+"hash": "ed191988e5f42c0d",
+"date": "2026-11-25"
 },
 "tr/guides/index.html": {
-"hash": "514c3fb973e060c1",
-"date": "2026-11-21"
+"hash": "efd32ed805e9bf43",
+"date": "2026-11-25"
 },
 "tr/guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "287bd7d868bdaea4",
-"date": "2026-11-21"
+"hash": "a5a75701af29154c",
+"date": "2026-11-25"
 },
 "tr/guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "291870a5b8914c03",
-"date": "2026-11-21"
+"hash": "8b6a3029660236d4",
+"date": "2026-11-25"
 },
 "tr/how-to-buy/index.html": {
-"hash": "ecef40435dc4e9ad",
-"date": "2026-11-21"
+"hash": "a86856c8d0dcb9aa",
+"date": "2026-11-25"
 },
 "tr/index.html": {
-"hash": "543783248caf8c15",
-"date": "2026-11-21"
+"hash": "bcfcb57efc392cfd",
+"date": "2026-11-25"
 },
 "tr/instagram-dm-translator/index.html": {
-"hash": "9b22ee2401e9ce51",
-"date": "2026-11-21"
+"hash": "76e990d91ecb2ffc",
+"date": "2026-11-25"
 },
 "tr/is-it-safe/index.html": {
-"hash": "8c535eab07fe69f8",
-"date": "2026-11-21"
+"hash": "c3645b45e2ea3f81",
+"date": "2026-11-25"
 },
 "tr/messenger-translator/index.html": {
-"hash": "8be17b8b6f8d60c6",
-"date": "2026-11-21"
+"hash": "5630ba1f40df46ec",
+"date": "2026-11-25"
 },
 "tr/multiple-telegram-accounts/index.html": {
-"hash": "35aec08fb8fb5902",
-"date": "2026-11-21"
+"hash": "d128f98ee02ef4b8",
+"date": "2026-11-25"
 },
 "tr/multiple-whatsapp-accounts/index.html": {
-"hash": "d1f32ca7a2e633d9",
-"date": "2026-11-21"
+"hash": "2fc281659a4ee257",
+"date": "2026-11-25"
 },
 "tr/multiple-whatsapp-business-accounts/index.html": {
-"hash": "155052d4d5b46497",
-"date": "2026-11-21"
+"hash": "dd8fd8293826decc",
+"date": "2026-11-25"
 },
 "tr/pricing/index.html": {
-"hash": "830062cb4eff2a87",
-"date": "2026-11-21"
+"hash": "5f028385a12d6e69",
+"date": "2026-11-25"
 },
 "tr/rambox-alternative/index.html": {
-"hash": "1f3c49f307566931",
-"date": "2026-11-21"
+"hash": "653b840ca89e0ef9",
+"date": "2026-11-25"
 },
 "tr/telegram-translator/index.html": {
-"hash": "a81ffd70dc280eef",
-"date": "2026-11-21"
+"hash": "05be61c3326b1422",
+"date": "2026-11-25"
+},
+"tr/threads-translator/index.html": {
+"hash": "12de981582bdba30",
+"date": "2026-11-25"
 },
 "tr/translate/turkish-english/index.html": {
-"hash": "8c8766414a84129e",
-"date": "2026-11-21"
+"hash": "2d76cdebf5e67861",
+"date": "2026-11-25"
 },
 "tr/whatsapp-translator/index.html": {
-"hash": "f4da49369e836705",
-"date": "2026-11-21"
+"hash": "021b886eba94e1d1",
+"date": "2026-11-25"
 },
 "translate/arabic-english/index.html": {
-"hash": "c873568a2a3cac1b",
-"date": "2026-11-21"
+"hash": "4198f696269ea38a",
+"date": "2026-11-25"
 },
 "translate/chinese-english/index.html": {
-"hash": "33eb16d356923cb2",
-"date": "2026-11-21"
+"hash": "f6d4d16e1a3a6a66",
+"date": "2026-11-25"
 },
 "translate/french-english/index.html": {
-"hash": "a203b737d2848f16",
-"date": "2026-11-21"
+"hash": "ee44bd0e82a52de2",
+"date": "2026-11-25"
 },
 "translate/indonesian-english/index.html": {
-"hash": "abc255c25d2d1307",
-"date": "2026-11-21"
+"hash": "582b88e28b9b6165",
+"date": "2026-11-25"
 },
 "translate/korean-english/index.html": {
-"hash": "539e9811d1f2ab67",
-"date": "2026-11-21"
+"hash": "aadd562ae1323bae",
+"date": "2026-11-25"
 },
 "translate/portuguese-english/index.html": {
-"hash": "dfece8984892d0d9",
-"date": "2026-11-21"
+"hash": "7cca80851a489b06",
+"date": "2026-11-25"
 },
 "translate/russian-english/index.html": {
-"hash": "624377543b0b1035",
-"date": "2026-11-21"
+"hash": "ffa957676d623959",
+"date": "2026-11-25"
 },
 "translate/spanish-english/index.html": {
-"hash": "20f2f4da0d9896a3",
-"date": "2026-11-21"
+"hash": "b040ec9fb452c3b8",
+"date": "2026-11-25"
 },
 "translate/turkish-english/index.html": {
-"hash": "2e11b40160937d1f",
-"date": "2026-11-21"
+"hash": "d1bf7a59a2822a3a",
+"date": "2026-11-25"
 },
 "translate/vietnamese-english/index.html": {
-"hash": "cc50574883d1e18f",
-"date": "2026-11-21"
+"hash": "dddfa6a59b482618",
+"date": "2026-11-25"
 },
 "whatsapp-translator/index.html": {
-"hash": "a999386c60e93bb3",
-"date": "2026-11-21"
+"hash": "d306d625c4c248d9",
+"date": "2026-11-25"
+},
+"zh-hant/ai-chat-translator/index.html": {
+"hash": "0584d85c6624d986",
+"date": "2026-11-25"
 },
 "zh-hant/all-in-one-messenger/index.html": {
-"hash": "47d07df02f9c9478",
-"date": "2026-11-21"
+"hash": "22dafd5d28cb0fad",
+"date": "2026-11-25"
 },
 "zh-hant/band-translator/index.html": {
-"hash": "dbf0ffa40552c4f6",
-"date": "2026-11-21"
+"hash": "0c4c0d68ceab8867",
+"date": "2026-11-25"
 },
 "zh-hant/compare/index.html": {
-"hash": "770bf69c37d1521b",
-"date": "2026-11-21"
+"hash": "395770b4281538e0",
+"date": "2026-11-25"
 },
 "zh-hant/discord-translator/index.html": {
-"hash": "1af35f2d3718f76a",
-"date": "2026-11-21"
+"hash": "b13a15d5d0e816ce",
+"date": "2026-11-25"
 },
 "zh-hant/download/index.html": {
-"hash": "098be6e5b8af70a3",
-"date": "2026-11-21"
+"hash": "1fab0163d4105dea",
+"date": "2026-11-25"
 },
 "zh-hant/for/clinics/index.html": {
-"hash": "ae7c5b703adfbce3",
-"date": "2026-11-21"
+"hash": "bb7c211a03d36d84",
+"date": "2026-11-25"
 },
 "zh-hant/for/exporters/index.html": {
-"hash": "5d975fb62cbdfe76",
-"date": "2026-11-21"
+"hash": "0d21be43f83608bd",
+"date": "2026-11-25"
 },
 "zh-hant/for/marketing/index.html": {
-"hash": "6db84dab5b049d76",
-"date": "2026-11-21"
+"hash": "a4807ea6a0744c8a",
+"date": "2026-11-25"
 },
 "zh-hant/for/real-estate/index.html": {
-"hash": "af968266b85f4d62",
-"date": "2026-11-21"
+"hash": "ebf7d60e1348a417",
+"date": "2026-11-25"
 },
 "zh-hant/for/travel/index.html": {
-"hash": "ee6495eedc219e5e",
-"date": "2026-11-21"
+"hash": "d5e79c074d892c62",
+"date": "2026-11-25"
 },
 "zh-hant/guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "306ec5b10d95ef58",
-"date": "2026-11-21"
+"hash": "993c3a960179b8c6",
+"date": "2026-11-25"
 },
 "zh-hant/guides/best-whatsapp-multi-account-software/index.html": {
-"hash": "96a0aaa4e99507d4",
-"date": "2026-11-21"
+"hash": "b89575e1746a9a8a",
+"date": "2026-11-25"
 },
 "zh-hant/guides/foreign-trade-whatsapp-tips/index.html": {
-"hash": "586df29d6b2d2ac5",
-"date": "2026-11-21"
+"hash": "1898d583fab90789",
+"date": "2026-11-25"
 },
 "zh-hant/guides/index.html": {
-"hash": "ed47cd2c83f43167",
-"date": "2026-11-21"
+"hash": "ea9dac4c2b19763f",
+"date": "2026-11-25"
 },
 "zh-hant/guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "9c093553af404ede",
-"date": "2026-11-21"
+"hash": "96720b7857c981bd",
+"date": "2026-11-25"
 },
 "zh-hant/guides/translate-telegram-messages-on-pc/index.html": {
-"hash": "c0060397199220d2",
-"date": "2026-11-21"
+"hash": "804d9f3c8a9970ff",
+"date": "2026-11-25"
 },
 "zh-hant/guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "c07bac72a3448392",
-"date": "2026-11-21"
+"hash": "1e29333a6015fbe8",
+"date": "2026-11-25"
 },
 "zh-hant/guides/whatsapp-auto-translate-setup/index.html": {
-"hash": "2670bffcd1f94daf",
-"date": "2026-11-21"
+"hash": "c201945c5482b902",
+"date": "2026-11-25"
 },
 "zh-hant/guides/whatsapp-on-two-phones/index.html": {
-"hash": "8c6ad82f306700ac",
-"date": "2026-11-21"
+"hash": "80be70d50ef8daaa",
+"date": "2026-11-25"
 },
 "zh-hant/guides/whatsapp-translation-plugin-vs-app/index.html": {
-"hash": "8060499dcb85bd0a",
-"date": "2026-11-21"
+"hash": "44b651795ecd6b1c",
+"date": "2026-11-25"
 },
 "zh-hant/how-to-buy/index.html": {
-"hash": "5e32ea958b068ec9",
-"date": "2026-11-21"
+"hash": "8733ba3940a615dc",
+"date": "2026-11-25"
 },
 "zh-hant/index.html": {
-"hash": "ceb7d452b88922a4",
-"date": "2026-11-21"
+"hash": "a6858fdfc469f093",
+"date": "2026-11-25"
 },
 "zh-hant/instagram-dm-translator/index.html": {
-"hash": "cfe14f883ab8a987",
-"date": "2026-11-21"
+"hash": "c924f3b6db7a648f",
+"date": "2026-11-25"
 },
 "zh-hant/is-it-safe/index.html": {
-"hash": "4c4b13d269e09f34",
-"date": "2026-11-21"
+"hash": "a3af44a5ced1c861",
+"date": "2026-11-25"
 },
 "zh-hant/messenger-translator/index.html": {
-"hash": "17aad0b44ee990bf",
-"date": "2026-11-21"
+"hash": "c6e2695e68060115",
+"date": "2026-11-25"
 },
 "zh-hant/multiple-telegram-accounts/index.html": {
-"hash": "ebaefd29617e5aa6",
-"date": "2026-11-21"
+"hash": "97bebb4b2b7a8219",
+"date": "2026-11-25"
 },
 "zh-hant/multiple-whatsapp-accounts/index.html": {
-"hash": "ed0c9da640ed5fe6",
-"date": "2026-11-21"
+"hash": "278f7d9d87fd1d81",
+"date": "2026-11-25"
 },
 "zh-hant/multiple-whatsapp-business-accounts/index.html": {
-"hash": "b54e1e8d77f2f712",
-"date": "2026-11-21"
+"hash": "a05cdb2ff66095e7",
+"date": "2026-11-25"
 },
 "zh-hant/pricing/index.html": {
-"hash": "fb03e222d4a436ff",
-"date": "2026-11-21"
+"hash": "440c9cafa38b9900",
+"date": "2026-11-25"
 },
 "zh-hant/rambox-alternative/index.html": {
-"hash": "a66287f6beef29b1",
-"date": "2026-11-21"
+"hash": "12e2dc5073a53839",
+"date": "2026-11-25"
 },
 "zh-hant/telegram-translator/index.html": {
-"hash": "3619494dc1bce877",
-"date": "2026-11-21"
+"hash": "93fd176ae1e0a88d",
+"date": "2026-11-25"
+},
+"zh-hant/threads-translator/index.html": {
+"hash": "ab40a45e34252bf1",
+"date": "2026-11-25"
 },
 "zh-hant/translate/chinese-arabic/index.html": {
-"hash": "5fba398d11eb8efc",
-"date": "2026-11-21"
+"hash": "cf41f9fcfbbb91aa",
+"date": "2026-11-25"
 },
 "zh-hant/translate/chinese-english/index.html": {
-"hash": "1ffe1b9182a38841",
-"date": "2026-11-21"
+"hash": "351321a1559c22ac",
+"date": "2026-11-25"
 },
 "zh-hant/translate/chinese-portuguese/index.html": {
-"hash": "90391a9cc969469d",
-"date": "2026-11-21"
+"hash": "15ff60768e4b9dcf",
+"date": "2026-11-25"
 },
 "zh-hant/translate/chinese-russian/index.html": {
-"hash": "c1615fd43976fe5f",
-"date": "2026-11-21"
+"hash": "b003f726a8fa15e9",
+"date": "2026-11-25"
 },
 "zh-hant/translate/chinese-spanish/index.html": {
-"hash": "48859323df46765a",
-"date": "2026-11-21"
+"hash": "a0910a592666d26f",
+"date": "2026-11-25"
 },
 "zh-hant/whatsapp-translator/index.html": {
-"hash": "c027bd1f6c31a666",
-"date": "2026-11-21"
+"hash": "efb8f64ea4b77d30",
+"date": "2026-11-25"
+},
+"zh/ai-chat-translator/index.html": {
+"hash": "df732cbb7113985d",
+"date": "2026-11-25"
 },
 "zh/all-in-one-messenger/index.html": {
-"hash": "1acb878cb384c986",
-"date": "2026-11-21"
+"hash": "c3adfe60cb9896d5",
+"date": "2026-11-25"
 },
 "zh/band-translator/index.html": {
-"hash": "9936e731412981e1",
-"date": "2026-11-21"
+"hash": "95cf7e96d0cf3223",
+"date": "2026-11-25"
 },
 "zh/compare/index.html": {
-"hash": "2cc794fb046c5e5e",
-"date": "2026-11-21"
+"hash": "7623e80351dd4e05",
+"date": "2026-11-25"
 },
 "zh/discord-translator/index.html": {
-"hash": "8ae07053cd2016e5",
-"date": "2026-11-21"
+"hash": "b9fb18d30d3519fd",
+"date": "2026-11-25"
 },
 "zh/download/index.html": {
-"hash": "5581f1ca0fee34a4",
-"date": "2026-11-21"
+"hash": "47e3a725a04e95f3",
+"date": "2026-11-25"
 },
 "zh/for/clinics/index.html": {
-"hash": "2aa27e11b2102c8e",
-"date": "2026-11-21"
+"hash": "878605e2056e7012",
+"date": "2026-11-25"
 },
 "zh/for/exporters/index.html": {
-"hash": "1ea077ecf2824e2f",
-"date": "2026-11-21"
+"hash": "723a73f056e2a1eb",
+"date": "2026-11-25"
 },
 "zh/for/marketing/index.html": {
-"hash": "5642181acaaa2178",
-"date": "2026-11-21"
+"hash": "f6c2748ef4d18226",
+"date": "2026-11-25"
 },
 "zh/for/real-estate/index.html": {
-"hash": "2f7f31c0cda41d28",
-"date": "2026-11-21"
+"hash": "879ed96fc666141f",
+"date": "2026-11-25"
 },
 "zh/for/travel/index.html": {
-"hash": "36f96da0ceb97c97",
-"date": "2026-11-21"
+"hash": "2eeb0523a9025934",
+"date": "2026-11-25"
 },
 "zh/guides/best-all-in-one-messenger-apps/index.html": {
-"hash": "c00320854ab97a2e",
-"date": "2026-11-21"
+"hash": "e42b1b54287a3371",
+"date": "2026-11-25"
 },
 "zh/guides/best-whatsapp-multi-account-software/index.html": {
-"hash": "ebd45e8a5fdb1700",
-"date": "2026-11-21"
+"hash": "0a9e923f3750b0a0",
+"date": "2026-11-25"
 },
 "zh/guides/foreign-trade-whatsapp-tips/index.html": {
-"hash": "d22b9e1e2a7e7901",
-"date": "2026-11-21"
+"hash": "5b42a2297868455c",
+"date": "2026-11-25"
 },
 "zh/guides/index.html": {
-"hash": "05519b7fd44e9cbc",
-"date": "2026-11-21"
+"hash": "d050b95d1f180607",
+"date": "2026-11-25"
 },
 "zh/guides/multiple-whatsapp-accounts-on-pc/index.html": {
-"hash": "5d863ac9b4aabcc6",
-"date": "2026-11-21"
+"hash": "f9050242d000bca6",
+"date": "2026-11-25"
 },
 "zh/guides/translate-telegram-messages-on-pc/index.html": {
-"hash": "4af026255aef7443",
-"date": "2026-11-21"
+"hash": "6e9469acfa49462e",
+"date": "2026-11-25"
 },
 "zh/guides/translate-whatsapp-messages-on-pc/index.html": {
-"hash": "8fc9175d625c4aae",
-"date": "2026-11-21"
+"hash": "bbfa74041e1ddea4",
+"date": "2026-11-25"
 },
 "zh/guides/whatsapp-auto-translate-setup/index.html": {
-"hash": "8b484aaac12b6092",
-"date": "2026-11-21"
+"hash": "9e5b98247b1fed19",
+"date": "2026-11-25"
 },
 "zh/guides/whatsapp-on-two-phones/index.html": {
-"hash": "58bba463d6affa80",
-"date": "2026-11-21"
+"hash": "b749309d6b39c06b",
+"date": "2026-11-25"
 },
 "zh/guides/whatsapp-translation-plugin-vs-app/index.html": {
-"hash": "4f359a93cce50852",
-"date": "2026-11-21"
+"hash": "2c0803ee0796da3a",
+"date": "2026-11-25"
 },
 "zh/how-to-buy/index.html": {
-"hash": "4c9fe611d1634996",
-"date": "2026-11-21"
+"hash": "889e21c7bfa023f7",
+"date": "2026-11-25"
 },
 "zh/index.html": {
-"hash": "a261cc8f0a2f8e39",
-"date": "2026-11-21"
+"hash": "212464d2e7cf3ade",
+"date": "2026-11-25"
 },
 "zh/instagram-dm-translator/index.html": {
-"hash": "a62068d66852322a",
-"date": "2026-11-21"
+"hash": "99b20de2fc054421",
+"date": "2026-11-25"
 },
 "zh/is-it-safe/index.html": {
-"hash": "64e4db8eab7a425f",
-"date": "2026-11-21"
+"hash": "572504c3c0480542",
+"date": "2026-11-25"
 },
 "zh/messenger-translator/index.html": {
-"hash": "bcfffcf71cb19b73",
-"date": "2026-11-21"
+"hash": "721350b249b4db04",
+"date": "2026-11-25"
 },
 "zh/multiple-telegram-accounts/index.html": {
-"hash": "57fce141c218f2d1",
-"date": "2026-11-21"
+"hash": "d8f47b2cc8185a1a",
+"date": "2026-11-25"
 },
 "zh/multiple-whatsapp-accounts/index.html": {
-"hash": "96ebc5199b3cd404",
-"date": "2026-11-21"
+"hash": "dcb336d55bb29a50",
+"date": "2026-11-25"
 },
 "zh/multiple-whatsapp-business-accounts/index.html": {
-"hash": "f495e881c6f6a1d0",
-"date": "2026-11-21"
+"hash": "d8d2f083616ab8d3",
+"date": "2026-11-25"
 },
 "zh/pricing/index.html": {
-"hash": "d82f82c2cc7123a3",
-"date": "2026-11-21"
+"hash": "dacae3f958cbb2c0",
+"date": "2026-11-25"
 },
 "zh/rambox-alternative/index.html": {
-"hash": "d703dbe4bcb91443",
-"date": "2026-11-21"
+"hash": "48084df6e03e5fea",
+"date": "2026-11-25"
 },
 "zh/telegram-translator/index.html": {
-"hash": "f19b459993e4502d",
-"date": "2026-11-21"
+"hash": "c197350fe85d8851",
+"date": "2026-11-25"
+},
+"zh/threads-translator/index.html": {
+"hash": "a237143938c75bfb",
+"date": "2026-11-25"
 },
 "zh/translate/chinese-arabic/index.html": {
-"hash": "4f16f6073d1aa67a",
-"date": "2026-11-21"
+"hash": "c005f244753c0ce8",
+"date": "2026-11-25"
 },
 "zh/translate/chinese-english/index.html": {
-"hash": "66b06089c44d704c",
-"date": "2026-11-21"
+"hash": "e7caf07ed2f869e0",
+"date": "2026-11-25"
 },
 "zh/translate/chinese-portuguese/index.html": {
-"hash": "ada808a21a884d3c",
-"date": "2026-11-21"
+"hash": "68630dedf61cd601",
+"date": "2026-11-25"
 },
 "zh/translate/chinese-russian/index.html": {
-"hash": "16200902cae7bed5",
-"date": "2026-11-21"
+"hash": "192c3c84776ba742",
+"date": "2026-11-25"
 },
 "zh/translate/chinese-spanish/index.html": {
-"hash": "e9138379aff81be8",
-"date": "2026-11-21"
+"hash": "3d07d456e22616bc",
+"date": "2026-11-25"
 },
 "zh/whatsapp-translator/index.html": {
-"hash": "f6f9bb6a1de1979e",
-"date": "2026-11-21"
+"hash": "9412916f649bf838",
+"date": "2026-11-25"
 }
 }

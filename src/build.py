@@ -44,6 +44,8 @@ ICONS = {
     "ms": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5C6.6 2.5 2.5 6.4 2.5 11.6c0 2.8 1.2 5.2 3.1 6.9v3.2l2.9-1.6c1.1.3 2.2.5 3.5.5 5.4 0 9.5-3.9 9.5-9S17.4 2.5 12 2.5zm1 12.2-2.4-2.6-4.7 2.6 5.2-5.5 2.5 2.6 4.6-2.6-5.2 5.5z"/></svg>',
     "ig": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>',
     "bd": '<img class="ai" src="/assets/img/app-band.png" width="18" height="18" alt="">',
+    "th": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.9 11.1c-.1 0-.2-.1-.3-.1-.2-3-1.8-4.7-4.6-4.7-1.6 0-3 .7-3.8 2l1.5 1c.6-.9 1.6-1.1 2.3-1.1 1 0 1.7.3 2.1.8.3.4.5.9.6 1.6-.8-.1-1.7-.2-2.6-.1-2.6.1-4.2 1.7-4.1 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.7 2.8.7 1.4-.1 2.5-.6 3.2-1.6.6-.7.9-1.7 1-2.9.6.4 1.1.9 1.4 1.5.5 1.1.5 2.8-.9 4.2-1.2 1.2-2.7 1.7-4.9 1.7-2.5 0-4.4-.8-5.6-2.4C4.4 16.5 3.8 14.4 3.8 12s.6-4.5 1.8-6c1.2-1.6 3.1-2.4 5.6-2.4 2.5 0 4.4.8 5.7 2.4.6.8 1.1 1.7 1.4 2.9l1.8-.5c-.4-1.4-1-2.6-1.8-3.6C16.6 2.8 14.2 1.8 11.2 1.8 8.2 1.8 5.8 2.8 4.2 4.8 2.8 6.6 2 9 2 12s.8 5.4 2.2 7.2c1.6 2 4 3 7 3 2.7 0 4.6-.7 6.1-2.2 2-2 1.9-4.5 1.3-6-.5-1.1-1.4-2-2.7-2.9zm-4.6 4.4c-1.1.1-2.2-.4-2.3-1.4 0-.8.6-1.6 2.3-1.7h.6c.6 0 1.2.1 1.8.2-.2 2.4-1.3 2.8-2.4 2.9z"/></svg>',
+    "aitr": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9zM5 15l.7 1.8 1.8.7-1.8.7L5 20l-.7-1.8-1.8-.7 1.8-.7z"/></svg>',
     "dc": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.3 5.4A16.5 16.5 0 0 0 15.2 4l-.5 1a15 15 0 0 0-5.4 0l-.5-1a16.4 16.4 0 0 0-4.1 1.4C2.1 9.3 1.4 13.1 1.8 16.9a16.6 16.6 0 0 0 5 2.6l1.1-1.7a10.7 10.7 0 0 1-1.7-.8l.4-.3a11.8 11.8 0 0 0 10.2 0l.4.3-1.7.8 1.1 1.7a16.5 16.5 0 0 0 5-2.6c.5-4.4-.8-8.2-2.3-11.5zM8.5 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>',
 }
 IMAGES = {
@@ -281,6 +283,9 @@ def build(make_og=True):
 
             alts = [{"hreflang": cfg.LANGS[l]["hreflang"], "url": cfg.SITE + path_of(l, pid), "og": cfg.LANGS[l]["og"]}
                     for l in available.get(pid, [lang])]
+            # Chinese readers across Asia: Hong Kong / Taiwan / Macau -> Traditional, Singapore / Malaysia / China -> Simplified
+            alts += [{"hreflang": rg, "url": cfg.SITE + path_of(l, pid), "og": None}
+                     for l in available.get(pid, [lang]) for rg in REGIONS.get(l, ())]
             if not page.get("special") and "en" in available.get(pid, []):
                 alts.append({"hreflang": "x-default", "url": cfg.SITE + path_of("en", pid), "og": None})
             if page.get("special") or page.get("single"):
@@ -496,12 +501,17 @@ def write_sitemap(entries, available, lastmod):
         if len(langs) > 1:
             for l in langs:
                 out.append(f'    <xhtml:link rel="alternate" hreflang="{cfg.LANGS[l]["hreflang"]}" href="{S}{path_of(l, pid)}"/>')
+                for rg in REGIONS.get(l, ()):
+                    out.append(f'    <xhtml:link rel="alternate" hreflang="{rg}" href="{S}{path_of(l, pid)}"/>')
             if "en" in langs:  # Chinese-only guides have no English page to be the default
                 out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{S}{path_of("en", pid)}"/>')
         out.append("  </url>")
     out.append("</urlset>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
+
+
+REGIONS = {"zh": ("zh-CN", "zh-SG", "zh-MY"), "zh-hant": ("zh-HK", "zh-TW", "zh-MO")}
 
 
 def write_llms(en, available):
