@@ -11,7 +11,7 @@ ui:
   nav:
     product: Produto
     translator: Tradutor de WhatsApp
-    translator_s: Conversas, áudios e fotos em 49 idiomas
+    translator_s: Conversas, áudios e fotos em todos os principais idiomas
     accounts: Várias contas de WhatsApp
     accounts_s: Todos os seus números numa janela no PC
     compare: Comparar
@@ -56,7 +56,7 @@ ui:
   - WhatsApp Web e Telegram oficiais por dentro
   - As conversas ficam no seu PC
   - Windows 10 e 11
-  - 49 idiomas, sem internet
+  - Todos os principais idiomas, sem internet
   breadcrumb: Navegação estrutural
   breadcrumb_home: Início
   updated: Atualizado
@@ -151,14 +151,14 @@ ui:
   og_sub: Texto, áudios e fotos traduzidos offline no seu PC.
   og_chips:
   - 7 apps, uma janela
-  - 49 idiomas
+  - Todos os principais idiomas
   - 7 dias grátis
-  app_description: "App de mensagens tudo em um para Windows que reúne muitas contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela — cada uma isolada, com suas notificações e seu proxy — e traduz as conversas sem internet em 49 idiomas (e, no WhatsApp e no Telegram, também áudios e fotos), conferindo cada tradução antes do envio."
+  app_description: "App de mensagens tudo em um para Windows que reúne muitas contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela — cada uma isolada, com suas notificações e seu proxy — e traduz as conversas sem internet em todos os principais idiomas (e, no WhatsApp e no Telegram, também áudios e fotos), conferindo cada tradução antes do envio."
   feature_list:
   - Várias contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela
   - Sessão isolada e proxy opcional por conta
   - Notificações por conta
-  - Tradução das conversas nos dois sentidos em 49 idiomas
+  - Tradução das conversas nos dois sentidos em todos os principais idiomas
   - Conferência por retrotradução antes de enviar
   - Preços e números verificados em cada tradução
   - Transcrição e tradução de áudios com progresso
@@ -226,7 +226,7 @@ pages:
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "7 apps de chat · 49 idiomas · tradução privada no seu PC"
+      eyebrow: "7 apps de chat · Todos os principais idiomas · tradução privada no seu PC"
       h1: "GlotChat: mensageiro tudo em um. <span class=\"grad\">Todos os apps. Todos os idiomas.</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads — com quantas contas de cada um você precisar — numa única janela no seu PC. Leia cada cliente em português e responda no idioma dele sabendo exatamente o que ele vai ler."
       micro:
@@ -264,7 +264,7 @@ pages:
       items:
       - ["7", "apps de chat em uma janela"]
       - ["∞", "contas separadas, lado a lado"]
-      - ["49", "idiomas, traduzidos no seu PC"]
+      - ["AI", "tradução em todos os principais idiomas, no seu PC"]
       - ["$0", "sem cartão de crédito"]
       - ["7 dias", "grátis para começar — upgrade depois"]
     - type: apps
@@ -545,7 +545,7 @@ pages:
         - ✓
         - ✓
         - ✓
-      - - Tradução das conversas nos dois sentidos (49 idiomas)
+      - - Tradução das conversas nos dois sentidos (todos os principais idiomas)
         - ✓
         - ✓
         - ✓
@@ -611,8 +611,8 @@ pages:
       h: Veja exatamente o que você recebe
       items: ["how-to-buy", "is-it-safe", "compare"]
   whatsapp-translator:
-    title: Tradutor de WhatsApp para PC – Conversas, áudios e fotos offline
-    description: 'Traduza conversas de WhatsApp nos dois sentidos no PC: mensagens, áudios e texto de fotos, em 49 idiomas, sem internet — com conferência antes de enviar.'
+    title: "Tradutor de WhatsApp para PC – Traduza para Português e Mais"
+    description: "Traduza o WhatsApp para português no PC, nos dois sentidos: mensagens, áudios e texto de fotos, em todos os principais idiomas, conferindo antes de enviar."
     keywords: tradutor whatsapp, tradutor de whatsapp para pc, traduzir mensagens do whatsapp, traduzir áudio do whatsapp, whatsapp tradução automática
     short: Tradutor de WhatsApp
     icon: 🌐
@@ -621,7 +621,7 @@ pages:
     - type: hero
       k: Tradutor de WhatsApp para PC
       h1: Traduza cada conversa do WhatsApp — <span class="grad">nos dois sentidos, dentro do WhatsApp</span>
-      lead: As mensagens dos clientes são traduzidas embaixo do original. Suas respostas são traduzidas antes de sair — e você vê o que o cliente vai ler. Áudios e fotos também, em 49 idiomas, sem internet no seu PC.
+      lead: As mensagens dos clientes são traduzidas embaixo do original. Suas respostas são traduzidas antes de sair — e você vê o que o cliente vai ler. Áudios e fotos também, em todos os principais idiomas, sem internet no seu PC.
       media: video:chat
       media_alt: Uma conversa de WhatsApp traduzida do espanhol para o português no GlotChat
     - type: steps
@@ -676,7 +676,7 @@ pages:
         - - info
           - 'Você escreveu: sim temos tamanho L, frete pra madri gratis essa semana'
     - type: langs
-      k: 49 idiomas
+      k: Todos os principais idiomas
       h: Traduza entre qualquer um destes idiomas
       p: Qualquer par funciona — português para chinês, árabe para espanhol, russo para inglês. Os áudios são reconhecidos em cerca de 100 idiomas falados.
     - type: related
@@ -806,7 +806,7 @@ pages:
         - ✕
         - ✕
         - ✕
-        - ✓ 49 idiomas
+        - ✓ Todos os principais idiomas
       - - Custo
         - Grátis
         - Grátis
@@ -837,7 +837,7 @@ pages:
       - pricing
   band-translator:
     title: "Tradutor do BAND e várias contas do BAND no PC"
-    description: "Traduza os chats do BAND no Windows e mantenha várias contas do BAND abertas lado a lado, junto ao WhatsApp e Telegram. 49 idiomas, offline. Teste grátis 7 dias."
+    description: "Traduza os chats do BAND no Windows e mantenha várias contas do BAND abertas lado a lado, junto ao WhatsApp e Telegram. Todos os idiomas. Teste grátis 7 dias."
     keywords: "tradutor band, traduzir chat band, band app pc, várias contas band, band multicontas"
     short: "Tradutor do BAND"
     icon: "👥"
@@ -870,7 +870,7 @@ pages:
         k: "O que você ganha"
         h: "Para equipes, grupos e parceiros no BAND"
         items:
-          - {icon: "🌐", h: "Cada chat traduzido", p: "As mensagens de chat do BAND são traduzidas sozinhas para o seu idioma — 49 idiomas, offline no seu PC."}
+          - {icon: "🌐", h: "Cada chat traduzido", p: "As mensagens de chat do BAND são traduzidas sozinhas para o seu idioma — Todos os principais idiomas, offline no seu PC."}
           - {icon: "↩", h: "Conferência «Vão ler»", p: "Veja sua resposta traduzida de volta antes do envio, com preços e números conferidos."}
           - {icon: "🗂", h: "Muitas contas do BAND", p: "Cada conta isolada, com seu próprio login e notificações — quantas o seu plano incluir."}
           - {icon: "⚡", h: "Modelos", p: "Salve as respostas que você escreve todo dia e insira com um clique."}
@@ -983,7 +983,7 @@ pages:
           - {icon: "↻", h: "Traduzir de novo", p: "Não gostou da tradução? Um clique pede outra para a IA."}
           - {icon: "💸", h: "Sem custo de API", p: "Sem assinatura do ChatGPT ou DeepL, sem chave, sem custo por palavra. Incluído no GlotChat."}
           - {icon: "📴", h: "Funciona offline", p: "Depois do download único, a tradução continua funcionando sem internet."}
-          - {icon: "🔀", h: "Você escolhe o motor", p: "Prefere o tradutor clássico offline (49 idiomas) ou a sua própria chave do DeepL? Troque quando quiser em Idiomas."}
+          - {icon: "🔀", h: "Você escolhe o motor", p: "Prefere o tradutor clássico offline (todos os principais idiomas) ou a sua própria chave do DeepL? Troque quando quiser em Idiomas."}
       - type: faq
         k: "Perguntas"
         h: "GlotChat AI — perguntas"
@@ -1138,7 +1138,7 @@ pages:
         rows:
           - ["Apps de chat numa janela", "✓", "✓", "✓", "✓", "✓ 7 apps de chat"]
           - ["Várias contas do mesmo app", "✓", "✓", "✓", "✓", "✓"]
-          - ["Tradução de chats integrada, nos dois sentidos", "✕", "✕", "✕", "✕", "✓ 49 idiomas"]
+          - ["Tradução de chats integrada, nos dois sentidos", "✕", "✕", "✕", "✕", "✓ Todos os principais idiomas"]
           - ["Ver o que o cliente vai ler antes de enviar", "✕", "✕", "✕", "✕", "✓"]
           - ["Áudios e texto em fotos traduzidos", "✕", "✕", "✕", "✕", "✓ WhatsApp e Telegram"]
           - ["Centenas de outros apps (Slack, Gmail…)", "✓", "✓", "✓", "✓", "✕ só apps de chat"]
@@ -1159,7 +1159,7 @@ pages:
         k: "O que o GlotChat acrescenta"
         h: "Tudo o que um mensageiro tudo em um faz — e ainda traduz"
         items:
-          - {icon: "🌐", h: "Traduzido embaixo do original", p: "Cada mensagem recebida mostra a tradução logo abaixo, em 49 idiomas."}
+          - {icon: "🌐", h: "Traduzido embaixo do original", p: "Cada mensagem recebida mostra a tradução logo abaixo, em todos os principais idiomas."}
           - {icon: "↩", h: "Conferido antes do envio", p: "Escreva no seu idioma. Veja o que o cliente vai ler, traduzido de volta, antes de enviar."}
           - {icon: "🎙", h: "Áudios e fotos", p: "Áudios transformados em texto e texto em fotos traduzido, no WhatsApp e no Telegram."}
           - {icon: "🗂", h: "Contas por app", p: "5, 15 ou ilimitadas contas de cada app: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads."}
@@ -1290,7 +1290,7 @@ pages:
       - - Cada corretor pode manter o próprio número de WhatsApp?
         - Sim. Cada número é uma conta separada e isolada no GlotChat. Nomeie por corretor ou empreendimento; as notificações sempre mostram para qual número a mensagem chegou.
       - - De quais idiomas as mensagens dos compradores são traduzidas?
-        - 49 idiomas para texto — entre eles inglês, espanhol, francês, alemão, italiano, russo e chinês — e cerca de 100 para áudios.
+        - Todos os principais idiomas para texto — entre eles inglês, espanhol, francês, alemão, italiano, russo e chinês — e cerca de 100 para áudios.
       - - Vários corretores podem usar em computadores diferentes?
         - O Business cobre até 3 computadores. Para uma equipe maior, peça uma proposta personalizada.
     - type: related
@@ -1377,7 +1377,7 @@ pages:
     blocks:
     - type: hero
       k: Para exportadores, importadores e atacadistas
-      h1: Fale com compradores e fornecedores em 49 idiomas — <span class="grad">escrevendo em português</span>
+      h1: Fale com compradores e fornecedores em todos os principais idiomas — <span class="grad">escrevendo em português</span>
       lead: Cotações, amostras, condições de pagamento e avisos de embarque passam pelo WhatsApp. O GlotChat mantém todos os seus números de vendas numa janela e traduz cada mensagem, áudio e foto de pedido, offline.
       media: video:photo
       media_alt: Um print de pedido traduzido no GlotChat
@@ -1537,7 +1537,7 @@ pages:
           3. Digite sua resposta no seu idioma — antes de enviar, o GlotChat mostra **o que a outra pessoa vai ler**, confere cada número e sugere outras formulações.
           4. Áudios e texto em fotos também são traduzidos, e a tradução roda **no seu PC**, então as conversas não vão para a nuvem.
 
-          **Bom para:** conversas de verdade, clientes que escrevem em outros idiomas e quem também usa WhatsApp — o GlotChat abre contas do WhatsApp na mesma janela. Traduz 49 idiomas offline.
+          **Bom para:** conversas de verdade, clientes que escrevem em outros idiomas e quem também usa WhatsApp — o GlotChat abre contas do WhatsApp na mesma janela. Traduz todos os principais idiomas offline.
 
           ## Qual forma escolher?
 
@@ -1652,8 +1652,8 @@ pages:
         items: ["guides/multiple-whatsapp-accounts-on-pc", "multiple-whatsapp-accounts", "compare"]
 
   guides/multiple-whatsapp-accounts-on-pc:
-    title: Como Usar Várias Contas de WhatsApp em um PC (2026)
-    description: '3 jeitos de usar duas ou mais contas de WhatsApp no Windows: WhatsApp Desktop + Web, perfis de navegador ou um app multicontas. Passos e dicas.'
+    title: "Como Usar 2 ou Mais Contas de WhatsApp no PC ou Notebook (2026)"
+    description: "Use duas ou mais contas de WhatsApp no mesmo PC ou notebook: WhatsApp Desktop + Web (grátis), perfis do Chrome ou um app para todos os números. Passo a passo."
     short: Várias contas em um PC
     icon: 🗂
     article: true
@@ -1746,19 +1746,19 @@ pages:
       - multiple-whatsapp-accounts
       - compare
   guides/translate-whatsapp-messages-on-pc:
-    title: Como Traduzir Mensagens do WhatsApp no PC (Texto, Áudio, Fotos)
-    description: 'Como traduzir conversas do WhatsApp no computador: copiar e colar, extensões ou tradução embutida — mais áudios, fotos e dicas de privacidade.'
+    title: "Como Traduzir Mensagens do WhatsApp para Português no PC (2026)"
+    description: "Traduza mensagens do WhatsApp para português no computador: copiar e colar grátis, extensões ou tradução automática nos dois sentidos, e também áudios e prints."
     short: Traduzir WhatsApp no PC
     icon: 🌐
     article: true
     published: '2026-10-11'
-    updated: '2026-10-11'
+    updated: '2026-12-04'
     og_heading: Como traduzir mensagens, áudios e fotos do WhatsApp no PC
     blocks:
     - type: hero
       k: Guia
-      h1: Como traduzir mensagens do WhatsApp no PC — texto, áudios e fotos
-      lead: As opções, do grátis e manual ao totalmente automático, o que cada uma faz com as mensagens dos seus clientes e dicas para traduções em que eles confiem.
+      h1: Como traduzir mensagens do WhatsApp para português no PC — texto, áudios e fotos
+      lead: Recebeu uma mensagem em inglês, espanhol, chinês ou árabe? Veja como traduzir conversas do WhatsApp para português no computador, do grátis e manual ao totalmente automático, e como responder no idioma do cliente.
       no_cta: true
     - type: prose
       toc: true
@@ -1766,6 +1766,12 @@ pages:
         Quando os clientes escrevem num idioma que você não fala, cada mensagem vira um pequeno projeto. Estes são os jeitos de traduzir o WhatsApp no computador, do mais simples ao mais rápido.
 
         > **Resposta rápida:** para uma mensagem de vez em quando, copie para um tradutor online. Para conversas diárias com clientes estrangeiros, use tradução embutida no seu WhatsApp — de preferência uma que também traduza áudios e fotos, e que traduza no seu PC para as conversas continuarem privadas.
+
+        ## Como traduzir uma mensagem do WhatsApp para português em 10 segundos
+
+        Para traduzir só uma mensagem: no celular, toque e segure a mensagem → **Copiar**, abra um tradutor e cole. No PC, selecione o texto no WhatsApp Web, copie com **Ctrl+C** e cole no tradutor. Funciona, mas a resposta também precisa ser traduzida para o idioma do cliente, e é aí que o trabalho manual pesa.
+
+        Se você conversa todos os dias com clientes estrangeiros, o mais rápido é a **tradução automática nos dois sentidos**: a mensagem do cliente chega já traduzida para português, você responde em português e o cliente recebe no idioma dele. Veja as opções abaixo.
 
         ## Opção 1: Copiar e colar num tradutor online (grátis, manual)
 
@@ -1790,7 +1796,7 @@ pages:
         3. **Áudios:** clique em *Transcrever* para transformar um áudio em texto e traduzir.
         4. **Fotos:** clique em *Ler texto* para ler e traduzir notas fiscais, tabelas de preço ou prints.
 
-        A tradução funciona **offline no seu PC** em 49 idiomas, então as mensagens não vão para o Google, o DeepL ou um serviço de IA.
+        A tradução funciona **offline no seu PC** em todos os principais idiomas, então as mensagens não vão para o Google, o DeepL ou um serviço de IA.
 
         ## Como traduzir áudios do WhatsApp
 
@@ -1926,7 +1932,7 @@ pages:
       - whatsapp-translator
   telegram-translator:
     title: Tradutor de Telegram para PC – Traduza cada conversa sozinho
-    description: 'Traduza conversas do Telegram nos dois sentidos no Windows: mensagens embaixo do original e suas respostas antes de enviar. 49 idiomas, offline. 7 dias grátis.'
+    description: 'Traduza conversas do Telegram nos dois sentidos no Windows: mensagens embaixo do original e suas respostas antes de enviar. Todos os idiomas. 7 dias grátis.'
     keywords: tradutor telegram, traduzir mensagens do telegram, telegram tradução automática, tradutor telegram pc
     short: Tradutor de Telegram
     icon: ✈️
@@ -1935,7 +1941,7 @@ pages:
     - type: hero
       k: Tradutor de Telegram para PC
       h1: Fale com cada cliente do Telegram <span class="grad">no idioma dele</span>
-      lead: Abra uma conversa e cada mensagem já está traduzida embaixo do original. Escreva sua resposta em português — o GlotChat traduz, mostra o que o cliente vai ler e envia. 49 idiomas, sem internet no seu PC.
+      lead: Abra uma conversa e cada mensagem já está traduzida embaixo do original. Escreva sua resposta em português — o GlotChat traduz, mostra o que o cliente vai ler e envia. Todos os principais idiomas, sem internet no seu PC.
       media: video:telegram
       media_alt: Uma conversa de Telegram traduzida do russo para o português no GlotChat
     - type: steps
@@ -1990,7 +1996,7 @@ pages:
           - '↩ Ele vai ler: Sim, podemos enviar o pedido amanhã. Pagamento na entrega.'
     - type: langs
       soft: true
-      k: 49 idiomas
+      k: Todos os principais idiomas
       h: Conversas do Telegram em qualquer um destes idiomas
       p: Russo, árabe, persa, turco, espanhol, chinês, hindi e mais 42 — qualquer par funciona.
     - type: faq
@@ -2039,8 +2045,8 @@ pages:
         - janela para Telegram + WhatsApp
       - - 1 proxy
         - por conta, se quiser
-      - - '49'
-        - idiomas de tradução
+      - - AI
+        - tradução, todos os principais idiomas
     - type: cards
       k: Feito para muitas contas
       h: Telegram para cada loja, pessoa da equipe e mercado
@@ -2093,7 +2099,7 @@ pages:
       - - Suas respostas traduzidas
         - ✕
         - ✕
-        - ✓ 49 idiomas
+        - ✓ Todos os principais idiomas
       - - Custo
         - Grátis
         - Grátis
@@ -2140,8 +2146,8 @@ pages:
         - apps de conversa numa janela
       - - "∞"
         - "contas separadas, lado a lado"
-      - - '49'
-        - idiomas de tradução, sem internet
+      - - AI
+        - tradução, todos os principais idiomas
       - - '1'
         - plano para todos os apps
     - type: table
@@ -2291,7 +2297,7 @@ pages:
       - discord-translator
   messenger-translator:
     title: Tradutor do Facebook Messenger e várias contas no PC
-    description: Traduza as conversas do Facebook Messenger nos dois sentidos no Windows e mantenha várias contas do Messenger abertas lado a lado. 49 idiomas, sem internet.
+    description: Traduza as conversas do Facebook Messenger nos dois sentidos no Windows e mantenha várias contas do Messenger abertas lado a lado. Todos os idiomas.
     keywords: tradutor messenger, tradutor facebook messenger, traduzir mensagens do messenger, várias contas do messenger, facebook multicontas pc, messenger tradução automática
     short: Tradutor do Messenger
     icon: 💬
@@ -2322,7 +2328,7 @@ pages:
       items:
       - icon: 🌐
         h: Tradução nos dois sentidos
-        p: Mensagens recebidas traduzidas automaticamente; suas respostas, antes do envio. 49 idiomas, qualquer par.
+        p: Mensagens recebidas traduzidas automaticamente; suas respostas, antes do envio. Todos os principais idiomas, qualquer par.
       - icon: ↩
         h: Conferência “Ele vai ler”
         p: Veja sua tradução traduzida de volta para o português antes do envio. Preços e números são conferidos.
@@ -2376,7 +2382,7 @@ pages:
       - whatsapp-translator
   instagram-dm-translator:
     title: Tradutor de DM do Instagram e várias contas no PC
-    description: Traduza as mensagens do Instagram Direct nos dois sentidos no Windows e mantenha várias contas do Instagram abertas lado a lado. 49 idiomas, sem internet.
+    description: Traduza as mensagens do Instagram Direct nos dois sentidos no Windows e mantenha várias contas do Instagram abertas lado a lado. Todos os idiomas.
     keywords: tradutor instagram, traduzir mensagens do instagram, tradutor dm instagram, várias contas do instagram no pc, instagram direct no pc, instagram multicontas
     short: Tradutor de DM do Instagram
     icon: 📸
@@ -2407,7 +2413,7 @@ pages:
       items:
       - icon: 🌐
         h: Tradução nos dois sentidos
-        p: DMs traduzidas automaticamente; suas respostas, antes do envio. 49 idiomas, qualquer par.
+        p: DMs traduzidas automaticamente; suas respostas, antes do envio. Todos os principais idiomas, qualquer par.
       - icon: ↩
         h: Conferência “Ele vai ler”
         p: Veja sua resposta traduzida de volta antes do envio. Preços, tamanhos e números conferidos.
@@ -2461,7 +2467,7 @@ pages:
       - whatsapp-translator
   discord-translator:
     title: Tradutor do Discord e várias contas do Discord no PC
-    description: Traduza mensagens do Discord em servidores e DMs no Windows e mantenha várias contas do Discord abertas lado a lado. 49 idiomas, sem internet. 7 dias grátis.
+    description: Traduza mensagens do Discord em servidores e DMs no Windows e mantenha várias contas do Discord abertas lado a lado. Todos os idiomas. 7 dias grátis.
     keywords: tradutor discord, traduzir mensagens do discord, discord tradução automática, várias contas do discord, discord multicontas pc
     short: Tradutor do Discord
     icon: 🎮
@@ -2492,7 +2498,7 @@ pages:
       items:
       - icon: 🌐
         h: Servidores e DMs
-        p: Mensagens de canais e DMs traduzidas automaticamente, em 49 idiomas.
+        p: Mensagens de canais e DMs traduzidas automaticamente, em todos os principais idiomas.
       - icon: ↩
         h: Conferência “Ele vai ler”
         p: Veja sua resposta traduzida de volta antes do envio — com preços e números conferidos.
@@ -2575,7 +2581,7 @@ pages:
 
           ## 1. GlotChat — o melhor para clientes de outros idiomas
 
-          O GlotChat junta **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads** numa janela no Windows, com várias contas de cada app. O que o torna diferente: cada chat é **traduzido nos dois sentidos** em 49 idiomas. As mensagens recebidas mostram a tradução embaixo do original e sua resposta é traduzida antes do envio — mostrando antes o que o cliente vai ler. No WhatsApp e no Telegram, áudios e texto em fotos também são traduzidos. O tradutor roda offline no seu PC.
+          O GlotChat junta **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads** numa janela no Windows, com várias contas de cada app. O que o torna diferente: cada chat é **traduzido nos dois sentidos** em todos os principais idiomas. As mensagens recebidas mostram a tradução embaixo do original e sua resposta é traduzida antes do envio — mostrando antes o que o cliente vai ler. No WhatsApp e no Telegram, áudios e texto em fotos também são traduzidos. O tradutor roda offline no seu PC.
 
           - **Ideal para:** vendedores, exportadores, agências e equipes de suporte com clientes internacionais.
           - **Não é para:** quem usa Mac, nem quem precisa de Slack, e-mail e outros apps de trabalho.
@@ -2615,7 +2621,7 @@ pages:
           |---|---|---|---|---|---|
           | WhatsApp, Telegram, Messenger, Instagram | Sim | Sim | Sim | Sim | Sim |
           | Várias contas de um app | Sim | Sim | Sim | Sim | Sim |
-          | Tradução de chats nos dois sentidos | **Sim, 49 idiomas** | Não | Não | Não | Não |
+          | Tradução de chats nos dois sentidos | **Sim, todos os principais idiomas** | Não | Não | Não | Não |
           | Áudios e fotos traduzidos | **Sim** (WhatsApp, Telegram) | Não | Não | Não | Não |
           | Outros apps de trabalho (Slack, Gmail…) | Não | Sim | Sim | Sim | Sim |
           | Windows / Mac / Linux | Windows | Todos | Todos | Todos | Todos |
@@ -2638,7 +2644,7 @@ pages:
         h: "Respostas rápidas"
         items:
           - ["Qual é o melhor mensageiro tudo em um?", "Depende do que você precisa. Para clientes de outros idiomas, o GlotChat: é o único da lista que traduz os chats nos dois sentidos. Para muitos apps de trabalho, Rambox ou Wavebox. Grátis e de código aberto, Ferdium."]
-          - ["Qual mensageiro tudo em um traduz mensagens?", "O GlotChat traduz cada chat do WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads, nos dois sentidos, em 49 idiomas — offline no seu PC."]
+          - ["Qual mensageiro tudo em um traduz mensagens?", "O GlotChat traduz cada chat do WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads, nos dois sentidos, em todos os principais idiomas — offline no seu PC."]
           - ["Posso usar várias contas do WhatsApp num só app?", "Sim. Os cinco apps desta lista abrem várias contas do WhatsApp lado a lado."]
           - ["Existe mensageiro tudo em um grátis?", "O Ferdium é grátis. Rambox, Franz e Wavebox têm planos grátis limitados. O GlotChat é grátis por 7 dias com todos os recursos."]
       - type: related
@@ -2812,7 +2818,7 @@ pages:
         h: "Tudo o que o WhatsApp Business Web faz, em cada número"
         items:
           - {icon: "🏷", h: "Etiquetas, catálogo, respostas rápidas", p: "Os recursos Business que você conhece do WhatsApp Web funcionam normalmente, em cada número."}
-          - {icon: "🌐", h: "Cada conversa traduzida", p: "Mensagens dos clientes traduzidas embaixo do original e suas respostas antes do envio: 49 idiomas."}
+          - {icon: "🌐", h: "Cada conversa traduzida", p: "Mensagens dos clientes traduzidas embaixo do original e suas respostas antes do envio: Todos os principais idiomas."}
           - {icon: "🎙", h: "Áudios e fotos", p: "Áudios transformados em texto e traduzidos; texto em fotos e prints também."}
           - {icon: "🧱", h: "Cada número isolado", p: "Sessões separadas, notificações separadas e um proxy opcional por número."}
           - {icon: "⚡", h: "Modelos compartilhados", p: "Preços, prazos de entrega e dados de pagamento salvos uma vez e inseridos em qualquer conversa."}
@@ -2870,7 +2876,7 @@ pages:
           - {icon: "🖼", h: "Fotos e prints", p: "O texto das fotos — tabelas de preço, etiquetas, recibos — lido e traduzido."}
           - {icon: "🔢", h: "Números conferidos", p: "Cada preço, quantidade, data e telefone da sua resposta é conferido antes do envio."}
           - {icon: "🗂", h: "Muitas contas", p: "Várias contas de WhatsApp e Telegram lado a lado, todas traduzidas do mesmo jeito."}
-          - {icon: "🌍", h: "Qualquer par de 49 idiomas", p: "Português e inglês hoje, português e chinês amanhã: qualquer combinação funciona."}
+          - {icon: "🌍", h: "Qualquer par de idiomas", p: "Português e inglês hoje, português e chinês amanhã: qualquer combinação funciona."}
       - type: faq
         k: "Perguntas"
         h: "Tradução português ↔ inglês — perguntas"

@@ -6,7 +6,7 @@ ui:
   beta: "Beta"
   nav:
     translator: "Tradutor de WhatsApp"
-    translator_s: "Conversas, áudios e fotos em 49 idiomas"
+    translator_s: "Conversas, áudios e fotos em todos os principais idiomas"
     accounts: "Várias contas de WhatsApp"
     accounts_s: "Todos os seus números numa janela no PC"
     tg_translator: "Tradutor de Telegram"
@@ -15,7 +15,7 @@ ui:
     tg_accounts_s: "Todas as suas contas de Telegram lado a lado"
   cta_trial: "Baixe grátis — teste de 7 dias"
   micro: ["7 dias grátis — sem cartão nem pagamento", "Uma pessoa de verdade responde no Telegram", "A partir de 69 USDT por ano"]
-  trust: ["WhatsApp Web e Telegram oficiais por dentro", "As conversas ficam no seu PC", "Windows 10 e 11", "49 idiomas, sem internet"]
+  trust: ["WhatsApp Web e Telegram oficiais por dentro", "As conversas ficam no seu PC", "Windows 10 e 11", "Todos os principais idiomas, sem internet"]
   faq_more: "Outra dúvida? Pergunte a uma pessoa de verdade no Telegram:"
   finder:
     q: "Quantas contas você usa (WhatsApp + Telegram)?"
@@ -39,9 +39,9 @@ ui:
     tagline: "Todas as contas de WhatsApp e Telegram numa janela, cada cliente no idioma dele. Feito para empresas que vendem para outros países."
     trademark: "WhatsApp, Telegram, Messenger, Instagram e Discord são marcas de seus respectivos donos. O GlotChat é um produto independente e não é afiliado, endossado nem patrocinado por nenhum deles."
   og_kicker: "Tradutor multicontas de WhatsApp + Telegram para PC"
-  og_chips: ["WhatsApp + Telegram", "49 idiomas", "7 dias de teste grátis"]
-  app_description: "App de desktop para Windows que roda várias contas de WhatsApp e Telegram numa janela — cada uma isolada, com notificações e proxy próprios — e traduz mensagens, áudios e fotos sem internet em 49 idiomas, conferindo cada tradução antes do envio."
-  feature_list: ["Várias contas de WhatsApp e Telegram numa janela", "Messenger, Instagram e Discord (beta)", "Sessão isolada e proxy opcional por conta", "Notificações por conta", "Tradução das conversas nos dois sentidos em 49 idiomas", "Conferência por retrotradução antes de enviar", "Preços e números verificados em cada tradução", "Transcrição e tradução de áudios com progresso", "Tradução do texto de fotos (OCR)", "Lista de palavras que não são traduzidas para marcas", "Modelos de resposta rápida", "Tradução sem internet no seu PC", "Interface em inglês, chinês e russo"]
+  og_chips: ["WhatsApp + Telegram", "Todos os principais idiomas", "7 dias de teste grátis"]
+  app_description: "App de desktop para Windows que roda várias contas de WhatsApp e Telegram numa janela — cada uma isolada, com notificações e proxy próprios — e traduz mensagens, áudios e fotos sem internet em todos os principais idiomas, conferindo cada tradução antes do envio."
+  feature_list: ["Várias contas de WhatsApp e Telegram numa janela", "Messenger, Instagram e Discord (beta)", "Sessão isolada e proxy opcional por conta", "Notificações por conta", "Tradução das conversas nos dois sentidos em todos os principais idiomas", "Conferência por retrotradução antes de enviar", "Preços e números verificados em cada tradução", "Transcrição e tradução de áudios com progresso", "Tradução do texto de fotos (OCR)", "Lista de palavras que não são traduzidas para marcas", "Modelos de resposta rápida", "Tradução sem internet no seu PC", "Interface em inglês, chinês e russo"]
   msg:
     general: "Olá! Tenho interesse no GlotChat (contas de WhatsApp e Telegram + tradução). Pode me contar mais?"
     demo: "Olá! Vocês podem me mostrar o GlotChat numa demonstração ao vivo?"
@@ -58,7 +58,7 @@ ui:
 pages:
   home:
     title: "Tradutor de WhatsApp e Telegram multicontas para PC | GlotChat"
-    description: "Todas as suas contas de WhatsApp e Telegram numa janela no Windows. Conversas, áudios e fotos traduzidos sem internet em 49 idiomas. 7 dias grátis."
+    description: "Todas as suas contas de WhatsApp e Telegram numa janela no Windows. Conversas, áudios e fotos traduzidos sem internet em todos os principais idiomas. 7 dias grátis."
     keywords: "tradutor whatsapp pc, tradutor telegram, várias contas whatsapp pc, whatsapp multicontas, traduzir mensagens whatsapp, telegram várias contas"
     og_title: "GlotChat – Todas as suas contas de WhatsApp e Telegram numa janela, cada cliente no idioma dele"
     og_heading: "WhatsApp e Telegram numa janela. Cada cliente no idioma dele."
@@ -85,7 +85,7 @@ pages:
       - {id: photo, icon: "📷", label: "Fotos", cap: "Fotos de notas, pedidos e documentos: o texto é lido e traduzido."}
     - type: facts
       label: "Números principais"
-      items: [["2 + 3", "WhatsApp e Telegram, + 3 apps em beta"], ["27+", "contas ao mesmo tempo (testado)"], ["49", "idiomas de tradução, sem internet"], ["0", "mensagens enviadas a um tradutor na nuvem"]]
+      items: [["2 + 3", "WhatsApp e Telegram, + 3 apps em beta"], ["27+", "contas ao mesmo tempo (testado)"], ["AI", "tradução em todos os principais idiomas, no seu PC"], ["0", "mensagens enviadas a um tradutor na nuvem"]]
     - type: apps
       id: apps
       k: "Um app para todas as conversas"
@@ -259,7 +259,7 @@ pages:
           - ["WhatsApp e WhatsApp Business", "✓", "✓", "✓"]
           - ["Telegram", "✓", "✓", "✓"]
           - ["Messenger, Instagram, Discord (beta)", "✓", "✓", "✓"]
-          - ["Tradução das conversas nos dois sentidos (49 idiomas)", "✓", "✓", "✓"]
+          - ["Tradução das conversas nos dois sentidos (todos os principais idiomas)", "✓", "✓", "✓"]
           - ["Conferência “Ele vai ler” + números", "✓", "✓", "✓"]
           - ["Áudios → texto (~100 idiomas)", "✓", "✓", "✓"]
           - ["Texto de fotos traduzido", "✓", "✓", "✓"]
@@ -290,7 +290,7 @@ pages:
 
   whatsapp-translator:
     title: "Tradutor de WhatsApp para PC – Conversas, áudios e fotos offline"
-    description: "Traduza conversas de WhatsApp nos dois sentidos no PC: mensagens, áudios e texto de fotos, em 49 idiomas, sem internet — com conferência antes de enviar."
+    description: "Traduza conversas de WhatsApp nos dois sentidos no PC: mensagens, áudios e texto de fotos, em todos os principais idiomas, sem internet — com conferência antes de enviar."
     keywords: "tradutor whatsapp, tradutor de whatsapp para pc, traduzir mensagens do whatsapp, traduzir áudio do whatsapp, whatsapp tradução automática"
     short: "Tradutor de WhatsApp"
     icon: "🌐"
@@ -299,7 +299,7 @@ pages:
       - type: hero
         k: "Tradutor de WhatsApp para PC"
         h1: "Traduza cada conversa do WhatsApp — <span class=\"grad\">nos dois sentidos, dentro do WhatsApp</span>"
-        lead: "As mensagens dos clientes são traduzidas embaixo do original. Suas respostas são traduzidas antes de sair — e você vê o que o cliente vai ler. Áudios e fotos também, em 49 idiomas, sem internet no seu PC."
+        lead: "As mensagens dos clientes são traduzidas embaixo do original. Suas respostas são traduzidas antes de sair — e você vê o que o cliente vai ler. Áudios e fotos também, em todos os principais idiomas, sem internet no seu PC."
         media: "video:chat"
         media_alt: "Uma conversa de WhatsApp traduzida do espanhol para o português no GlotChat"
       - type: steps
@@ -332,7 +332,7 @@ pages:
           main: "¡Sí, tenemos la talla L! El envío a Madrid es gratis esta semana."
           notes: [["back", "↩ Ele vai ler: Sim, temos o tamanho L! O frete para Madri é grátis esta semana."], ["info", "Você escreveu: sim temos tamanho L, frete pra madri gratis essa semana"]]
       - type: langs
-        k: "49 idiomas"
+        k: "Todos os principais idiomas"
         h: "Traduza entre qualquer um destes idiomas"
         p: "Qualquer par funciona — português para chinês, árabe para espanhol, russo para inglês. Os áudios são reconhecidos em cerca de 100 idiomas falados."
       - type: faq
@@ -353,7 +353,7 @@ pages:
 
   telegram-translator:
     title: "Tradutor de Telegram para PC – Traduza cada conversa sozinho"
-    description: "Traduza conversas do Telegram nos dois sentidos no Windows: mensagens embaixo do original e suas respostas antes de enviar. 49 idiomas, offline. 7 dias grátis."
+    description: "Traduza conversas do Telegram nos dois sentidos no Windows: mensagens embaixo do original e suas respostas antes de enviar. Todos os principais idiomas, offline. 7 dias grátis."
     keywords: "tradutor telegram, traduzir mensagens do telegram, telegram tradução automática, tradutor telegram pc"
     short: "Tradutor de Telegram"
     icon: "✈️"
@@ -362,7 +362,7 @@ pages:
       - type: hero
         k: "Tradutor de Telegram para PC"
         h1: "Fale com cada cliente do Telegram <span class=\"grad\">no idioma dele</span>"
-        lead: "Abra uma conversa e cada mensagem já está traduzida embaixo do original. Escreva sua resposta em português — o GlotChat traduz, mostra o que o cliente vai ler e envia. 49 idiomas, sem internet no seu PC."
+        lead: "Abra uma conversa e cada mensagem já está traduzida embaixo do original. Escreva sua resposta em português — o GlotChat traduz, mostra o que o cliente vai ler e envia. Todos os principais idiomas, sem internet no seu PC."
         media: "video:telegram"
         media_alt: "Uma conversa de Telegram traduzida do russo para o português no GlotChat"
       - type: steps
@@ -396,7 +396,7 @@ pages:
           notes: [["back", "↩ Ele vai ler: Sim, podemos enviar o pedido amanhã. Pagamento na entrega."]]
       - type: langs
         soft: true
-        k: "49 idiomas"
+        k: "Todos os principais idiomas"
         h: "Conversas do Telegram em qualquer um destes idiomas"
         p: "Russo, árabe, persa, turco, espanhol, chinês, hindi e mais 42 — qualquer par funciona."
       - type: faq
@@ -461,7 +461,7 @@ pages:
           - ["Proxy por conta", "✕", "~ com extensões", "~", "✓"]
           - ["Reinicia contas travadas", "✕", "✕", "✕", "✓"]
           - ["Telegram na mesma janela", "✕", "✕", "✕", "✓"]
-          - ["Tradução integrada", "✕", "✕", "✕", "✓ 49 idiomas"]
+          - ["Tradução integrada", "✕", "✕", "✕", "✓ Todos os principais idiomas"]
           - ["Custo", "Grátis", "Grátis", "Grátis / pago", "A partir de 69 USDT / ano"]
         note: "Os métodos grátis servem para dois ou três números. O GlotChat é para quando você tem muitos — e conversa com clientes em outros idiomas."
       - type: faq
@@ -495,7 +495,7 @@ pages:
         media_alt: "Várias contas de Telegram no GlotChat"
       - type: facts
         label: "Números principais"
-        items: [["3+", "sem limite de 3 contas"], ["1", "janela para Telegram + WhatsApp"], ["1 proxy", "por conta, se quiser"], ["49", "idiomas de tradução"]]
+        items: [["3+", "sem limite de 3 contas"], ["1", "janela para Telegram + WhatsApp"], ["1 proxy", "por conta, se quiser"], ["AI", "tradução em todos os principais idiomas, no seu PC"]]
       - type: cards
         k: "Feito para muitas contas"
         h: "Telegram para cada loja, pessoa da equipe e mercado"
@@ -517,7 +517,7 @@ pages:
           - ["Notificação mostra a conta", "~", "~", "✓"]
           - ["Proxy por conta", "✕ um para todas", "~ com extensões", "✓"]
           - ["WhatsApp na mesma janela", "✕", "✕", "✓"]
-          - ["Suas respostas traduzidas", "✕", "✕", "✓ 49 idiomas"]
+          - ["Suas respostas traduzidas", "✕", "✕", "✓ Todos os principais idiomas"]
           - ["Custo", "Grátis", "Grátis", "A partir de 69 USDT / ano"]
         note: "Os limites de contas do Telegram podem mudar; isto reflete o Telegram Desktop em 2026."
       - type: faq

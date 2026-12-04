@@ -17,7 +17,7 @@ pages:
         media_alt: "Switching between WhatsApp, Telegram, Messenger, Instagram and Discord in GlotChat, each chat translated"
       - type: facts
         label: "Key facts"
-        items: [["5", "chat apps in one window"], ["27+", "accounts at once (tested)"], ["49", "translation languages, offline"], ["1", "plan for every app"]]
+        items: [["5", "chat apps in one window"], ["27+", "accounts at once (tested)"], ["AI", "translation, every major language"], ["1", "plan for every app"]]
       - type: table
         id: apps
         k: "Supported apps"
@@ -72,7 +72,7 @@ pages:
   # ================================================================ MESSENGER (new)
   messenger-translator:
     title: "Facebook Messenger Translator & Multiple Accounts on PC"
-    description: "Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. 49 languages, offline. Free 7-day trial."
+    description: "Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. Every major language, offline. Free 7-day trial."
     keywords: "messenger translator, facebook messenger translator, translate messenger messages, multiple messenger accounts, facebook messenger multiple accounts pc, messenger auto translate"
     short: "Messenger translator"
     icon: "💬"
@@ -97,7 +97,7 @@ pages:
         k: "What you get"
         h: "Everything that makes selling on Messenger easier"
         items:
-          - {icon: "🌐", h: "Two-way translation", p: "Incoming messages translated automatically; your replies translated before sending. 49 languages, any pair."}
+          - {icon: "🌐", h: "Two-way translation", p: "Incoming messages translated automatically; your replies translated before sending. Every major language, any pair."}
           - {icon: "↩", h: "“They will read” check", p: "See your translation translated back into your language before it goes out. Prices and numbers are checked."}
           - {icon: "🗂", h: "Many Messenger accounts", p: "Keep several Facebook accounts' Messenger open at once — each isolated, with its own notifications."}
           - {icon: "🔔", h: "Notifications per account", p: "Every notification names the account it belongs to. Click it and the right chat opens."}
@@ -129,7 +129,7 @@ pages:
   # ================================================================ INSTAGRAM (new)
   instagram-dm-translator:
     title: "Instagram DM Translator & Multiple Instagram Accounts on PC"
-    description: "Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. 49 languages, offline. Free 7-day trial."
+    description: "Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. Every major language, offline. Free 7-day trial."
     keywords: "instagram dm translator, instagram translator, translate instagram messages, multiple instagram accounts on pc, instagram direct on pc, instagram multi account"
     short: "Instagram DM translator"
     icon: "📸"
@@ -154,7 +154,7 @@ pages:
         k: "What you get"
         h: "Built for shops and creators selling on Instagram"
         items:
-          - {icon: "🌐", h: "Two-way translation", p: "DMs translated automatically; your replies translated before sending. 49 languages, any pair."}
+          - {icon: "🌐", h: "Two-way translation", p: "DMs translated automatically; your replies translated before sending. Every major language, any pair."}
           - {icon: "↩", h: "“They will read” check", p: "See your reply translated back before it goes out. Prices, sizes and numbers are checked."}
           - {icon: "🗂", h: "Many Instagram accounts", p: "Your shop, your brand and your personal account open at once — each isolated, no switching."}
           - {icon: "🔔", h: "Notifications per account", p: "Know which Instagram account got the message. Click the notification and the right chat opens."}
@@ -186,7 +186,7 @@ pages:
   # ================================================================ DISCORD (new)
   discord-translator:
     title: "Discord Translator & Multiple Discord Accounts on PC"
-    description: "Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. 49 languages, offline. Free 7-day trial."
+    description: "Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. Every major language, offline. Free 7-day trial."
     keywords: "discord translator, translate discord messages, discord auto translate, multiple discord accounts, discord multi account pc, discord translation"
     short: "Discord translator"
     icon: "🎮"
@@ -211,7 +211,7 @@ pages:
         k: "What you get"
         h: "For communities, studios and sellers on Discord"
         items:
-          - {icon: "🌐", h: "Servers and DMs", p: "Messages in channels and direct messages translated automatically, 49 languages."}
+          - {icon: "🌐", h: "Servers and DMs", p: "Messages in channels and direct messages translated automatically, every major language."}
           - {icon: "↩", h: "“They will read” check", p: "See your reply translated back before it goes out — with prices and numbers checked."}
           - {icon: "🗂", h: "Many Discord accounts", p: "Your studio, support and personal accounts open at once — each isolated, each with its own notifications."}
           - {icon: "🔔", h: "Notifications per account", p: "Every notification names the account. Click it and the right conversation opens."}

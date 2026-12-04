@@ -11,7 +11,7 @@ ui:
   nav:
     product: Ürün
     translator: WhatsApp çevirmeni
-    translator_s: Sohbetler, sesli mesajlar ve fotoğraflar, 49 dil
+    translator_s: Sohbetler, sesli mesajlar ve fotoğraflar, tüm yaygın diller
     accounts: Birden fazla WhatsApp hesabı
     accounts_s: Tüm numaralarınız PC'de tek pencerede
     compare: Karşılaştır
@@ -56,7 +56,7 @@ ui:
   - Resmi WhatsApp Web ve Telegram içinde
   - Sohbetler bilgisayarınızda kalır
   - Windows 10 ve 11
-  - 49 dil, çevrimdışı
+  - Tüm yaygın diller, çevrimdışı
   breadcrumb: Sayfa yolu
   breadcrumb_home: Ana sayfa
   updated: Güncellendi
@@ -151,14 +151,14 @@ ui:
   og_sub: Metin, sesli notlar ve fotoğraflar bilgisayarınızda çevrimdışı çevrilir.
   og_chips:
   - 7 uygulama, tek pencere
-  - 49 dil
+  - Tüm yaygın diller
   - 7 gün ücretsiz deneme
-  app_description: "Birçok WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesabını tek pencerede çalıştıran hepsi bir arada Windows mesajlaşma uygulaması — her hesap yalıtılmış, kendi bildirimleri ve proxy'si ile — sohbetleri 49 dilde bilgisayarınızda çevrimdışı çevirir (WhatsApp ve Telegram'da sesli mesajlar ve fotoğraflar da), her çeviriyi göndermeden önce kontrol eder."
+  app_description: "Birçok WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesabını tek pencerede çalıştıran hepsi bir arada Windows mesajlaşma uygulaması — her hesap yalıtılmış, kendi bildirimleri ve proxy'si ile — sohbetleri tüm yaygın dillerde bilgisayarınızda çevrimdışı çevirir (WhatsApp ve Telegram'da sesli mesajlar ve fotoğraflar da), her çeviriyi göndermeden önce kontrol eder."
   feature_list:
   - Birden fazla WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesabı tek pencerede
   - Hesap başına yalıtılmış oturum ve isteğe bağlı proxy
   - Hesap başına bildirimler
-  - 49 dilde çift yönlü sohbet çevirisi
+  - Tüm yaygın dillerde çift yönlü sohbet çevirisi
   - Göndermeden önce geri çeviri kontrolü
   - Her çeviride fiyat ve rakam kontrolü
   - İlerleme gösteren sesli mesaj yazıya dökme ve çeviri
@@ -226,7 +226,7 @@ pages:
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "6 sohbet uygulaması · 49 dil · çeviri bilgisayarınızda, gizli"
+      eyebrow: "6 sohbet uygulaması · Tüm yaygın diller · çeviri bilgisayarınızda, gizli"
       h1: "GlotChat: hepsi bir arada mesajlaşma. <span class=\"grad\">Her uygulama. Her dil.</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads — her birinden istediğiniz kadar hesap — bilgisayarınızda tek pencerede. Her müşteriyi Türkçe okuyun, onun dilinde yanıtlayın ve ne okuyacağını tam olarak bilin."
       micro:
@@ -264,7 +264,7 @@ pages:
       items:
       - ["7", "sohbet uygulaması tek pencerede"]
       - ["∞", "ayrı hesap, yan yana"]
-      - ["49", "dil, bilgisayarınızda çeviri"]
+      - ["AI", "tüm yaygın dillere çeviri, bilgisayarınızda"]
       - ["$0", "kredi kartı gerekmez"]
       - ["7 gün", "ücretsiz başlayın, sonra yükseltin"]
     - type: apps
@@ -545,7 +545,7 @@ pages:
         - ✓
         - ✓
         - ✓
-      - - Çift yönlü sohbet çevirisi (49 dil)
+      - - Çift yönlü sohbet çevirisi (tüm yaygın diller)
         - ✓
         - ✓
         - ✓
@@ -612,7 +612,7 @@ pages:
       items: ["how-to-buy", "is-it-safe", "compare"]
   whatsapp-translator:
     title: PC için WhatsApp Çevirmeni – Sohbet, Ses ve Fotoğraf, Çevrimdışı
-    description: 'WhatsApp sohbetlerini PC''de iki yönlü çevirin: mesajlar, sesli mesajlar ve fotoğraftaki metinler, 49 dilde, çevrimdışı — göndermeden önce kontrolle.'
+    description: 'WhatsApp sohbetlerini PC''de iki yönlü çevirin: mesajlar, sesli mesajlar ve fotoğraftaki metinler, tüm yaygın dillerde, çevrimdışı — göndermeden önce kontrolle.'
     keywords: whatsapp çevirmen, whatsapp mesaj çevirme, whatsapp otomatik çeviri, whatsapp sesli mesaj çeviri, pc whatsapp çeviri
     short: WhatsApp çevirmeni
     icon: 🌐
@@ -621,7 +621,7 @@ pages:
     - type: hero
       k: PC için WhatsApp çevirmeni
       h1: Her WhatsApp sohbetini çevirin — <span class="grad">iki yönde, WhatsApp'ın içinde</span>
-      lead: Müşteri mesajları orijinalin altında çevrilir. Yanıtlarınız gönderilmeden önce çevrilir — ve müşterinin ne okuyacağını görürsünüz. Sesli mesajlar ve fotoğraflar da; 49 dilde, kendi bilgisayarınızda çevrimdışı.
+      lead: Müşteri mesajları orijinalin altında çevrilir. Yanıtlarınız gönderilmeden önce çevrilir — ve müşterinin ne okuyacağını görürsünüz. Sesli mesajlar ve fotoğraflar da; tüm yaygın dillerde, kendi bilgisayarınızda çevrimdışı.
       media: video:chat
       media_alt: GlotChat içinde İspanyolcadan Türkçeye çevrilen bir WhatsApp sohbeti
     - type: steps
@@ -676,7 +676,7 @@ pages:
         - - info
           - 'Yazdığınız: evet L beden var bu hafta madride kargo bedava'
     - type: langs
-      k: 49 dil
+      k: Tüm yaygın diller
       h: Bu dillerden herhangi ikisi arasında çevirin
       p: Her çift çalışır — Türkçeden Arapçaya, Rusçadan İspanyolcaya, Çinceden Portekizceye. Sesli mesajlar yaklaşık 100 konuşma dilinde tanınır.
     - type: related
@@ -806,7 +806,7 @@ pages:
         - ✕
         - ✕
         - ✕
-        - ✓ 49 dil
+        - ✓ Tüm yaygın diller
       - - Maliyet
         - Ücretsiz
         - Ücretsiz
@@ -837,7 +837,7 @@ pages:
       - pricing
   band-translator:
     title: "BAND Çevirmeni ve PC'de Birden Fazla BAND Hesabı"
-    description: "BAND sohbetlerini Windows'ta çevirin, birden fazla BAND hesabını WhatsApp ve Telegram'ın yanında açık tutun. 49 dil, çevrimdışı. 7 gün ücretsiz deneyin."
+    description: "BAND sohbetlerini Windows'ta çevirin, birden fazla BAND hesabını WhatsApp ve Telegram'ın yanında açık tutun. Tüm yaygın diller, çevrimdışı. 7 gün ücretsiz deneyin."
     keywords: "band çeviri, band çevirmen, band sohbet çevirisi, band pc, birden fazla band hesabı"
     short: "BAND çevirmeni"
     icon: "👥"
@@ -870,7 +870,7 @@ pages:
         k: "Neler elde edersiniz"
         h: "BAND'daki ekipler, gruplar ve iş ortakları için"
         items:
-          - {icon: "🌐", h: "Her sohbet çevrilir", p: "Gelen BAND sohbet mesajları otomatik olarak dilinize çevrilir — 49 dil, PC'nizde çevrimdışı."}
+          - {icon: "🌐", h: "Her sohbet çevrilir", p: "Gelen BAND sohbet mesajları otomatik olarak dilinize çevrilir — Tüm yaygın diller, PC'nizde çevrimdışı."}
           - {icon: "↩", h: "“Okuyacakları” kontrolü", p: "Yanıtınızın geri çevirisini göndermeden önce görün; fiyatlar ve rakamlar kontrol edilir."}
           - {icon: "🗂", h: "Çok sayıda BAND hesabı", p: "Her hesap yalıtılmış, kendi girişi ve bildirimleriyle — paketiniz kadar."}
           - {icon: "⚡", h: "Şablonlar", p: "Her gün yazdığınız yanıtları kaydedin, tek tıkla ekleyin."}
@@ -983,7 +983,7 @@ pages:
           - {icon: "↻", h: "Yeniden çevir", p: "Çeviriyi beğenmediniz mi? Tek tıkla yapay zekâdan başka bir çeviri isteyin."}
           - {icon: "💸", h: "API ücreti yok", p: "ChatGPT veya DeepL aboneliği yok, anahtar yok, kelime başına ücret yok. GlotChat'e dahil."}
           - {icon: "📴", h: "Çevrimdışı çalışır", p: "Tek seferlik indirmeden sonra çeviri internetsiz devam eder."}
-          - {icon: "🔀", h: "Motoru siz seçin", p: "Klasik çevrimdışı çevirmeni (49 dil) veya kendi DeepL anahtarınızı mı tercih edersiniz? Diller sayfasından istediğiniz an değiştirin."}
+          - {icon: "🔀", h: "Motoru siz seçin", p: "Klasik çevrimdışı çevirmeni (tüm yaygın diller) veya kendi DeepL anahtarınızı mı tercih edersiniz? Diller sayfasından istediğiniz an değiştirin."}
       - type: faq
         k: "SSS"
         h: "GlotChat AI — sorular"
@@ -1138,7 +1138,7 @@ pages:
         rows:
           - ["Sohbet uygulamaları tek pencerede", "✓", "✓", "✓", "✓", "✓ 6 sohbet uygulaması"]
           - ["Aynı uygulamadan birden fazla hesap", "✓", "✓", "✓", "✓", "✓"]
-          - ["Yerleşik iki yönlü sohbet çevirisi", "✕", "✕", "✕", "✕", "✓ 49 dil"]
+          - ["Yerleşik iki yönlü sohbet çevirisi", "✕", "✕", "✕", "✕", "✓ Tüm yaygın diller"]
           - ["Göndermeden önce müşterinin ne okuyacağını görme", "✕", "✕", "✕", "✕", "✓"]
           - ["Sesli mesaj ve fotoğraftaki metin çevirisi", "✕", "✕", "✕", "✕", "✓ WhatsApp ve Telegram"]
           - ["Yüzlerce başka uygulama (Slack, Gmail…)", "✓", "✓", "✓", "✓", "✕ yalnızca sohbet uygulamaları"]
@@ -1159,7 +1159,7 @@ pages:
         k: "GlotChat'in kattıkları"
         h: "Hepsi bir arada bir mesajlaşma uygulamasının yaptığı her şey — artı çeviri"
         items:
-          - {icon: "🌐", h: "Orijinalin altında çeviri", p: "Gelen her mesajın çevirisi hemen altında, 49 dilde."}
+          - {icon: "🌐", h: "Orijinalin altında çeviri", p: "Gelen her mesajın çevirisi hemen altında, tüm yaygın dillerde."}
           - {icon: "↩", h: "Göndermeden önce kontrol", p: "Kendi dilinizde yazın. Müşterinin ne okuyacağını geri çeviriyle göndermeden önce görün."}
           - {icon: "🎙", h: "Sesli mesajlar ve fotoğraflar", p: "WhatsApp ve Telegram'da sesli mesajlar metne dönüşür, fotoğraftaki metin çevrilir."}
           - {icon: "🗂", h: "Uygulama başına hesap", p: "Her uygulamadan 5, 15 veya sınırsız hesap: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads."}
@@ -1290,7 +1290,7 @@ pages:
       - - Her danışman kendi WhatsApp numarasını tutabilir mi?
         - Evet. Her numara GlotChat'te ayrı ve izole bir hesaptır. Danışmana veya projeye göre adlandırın; bildirimler mesajın hangi numaraya geldiğini her zaman gösterir.
       - - Alıcı mesajları hangi dillerden çevrilir?
-        - Metin için Rusça, Arapça, Farsça, Almanca, İngilizce, Çince ve Fransızca dahil 49 dil; sesli notlar için yaklaşık 100 dil.
+        - Metin için Rusça, Arapça, Farsça, Almanca, İngilizce, Çince ve Fransızca dahil tüm yaygın diller; sesli notlar için yaklaşık 100 dil.
       - - Birkaç danışman farklı bilgisayarlarda kullanabilir mi?
         - Kurumsal paket 3 bilgisayara kadar kapsar. Daha büyük ekipler için özel teklif isteyin.
     - type: related
@@ -1377,7 +1377,7 @@ pages:
     blocks:
     - type: hero
       k: İhracatçılar, tüccarlar ve toptancılar için
-      h1: Alıcılarla 49 dilde konuşun — <span class="grad">siz Türkçe yazarken</span>
+      h1: Alıcılarla tüm yaygın dillerde konuşun — <span class="grad">siz Türkçe yazarken</span>
       lead: Teklifler, numuneler, ödeme koşulları ve sevkiyat güncellemeleri WhatsApp'ta yürür. GlotChat tüm satış numaralarını tek pencerede tutar ve her mesajı, sesli notu ve sipariş fotoğrafını çevrimdışı çevirir.
       media: video:photo
       media_alt: GlotChat'te çevrilen bir sipariş ekran görüntüsü
@@ -1625,7 +1625,7 @@ pages:
         3. **Sesli notlar:** bir sesli mesajı metne dönüştürüp çevirmek için *Yazıya dök*'e tıklayın.
         4. **Fotoğraflar:** faturaları, fiyat listelerini veya ekran görüntülerini okuyup çevirmek için *Metni oku*'ya tıklayın.
 
-        Çeviri 49 dilde **bilgisayarınızda çevrimdışı** çalışır, böylece mesajlar Google'a, DeepL'e veya bir yapay zekâ servisine gönderilmez.
+        Çeviri tüm yaygın dillerde **bilgisayarınızda çevrimdışı** çalışır, böylece mesajlar Google'a, DeepL'e veya bir yapay zekâ servisine gönderilmez.
 
         ## WhatsApp sesli mesajları nasıl çevrilir
 
@@ -1761,7 +1761,7 @@ pages:
       - whatsapp-translator
   telegram-translator:
     title: PC için Telegram Çevirmeni – Her Sohbeti Otomatik Çevirin
-    description: 'Telegram sohbetlerini Windows''ta iki yönlü çevirin: gelen mesajlar orijinalin altında, yanıtlarınız göndermeden önce. 49 dil, çevrimdışı. 7 gün ücretsiz.'
+    description: 'Telegram sohbetlerini Windows''ta iki yönlü çevirin: gelen mesajlar orijinalin altında, yanıtlarınız göndermeden önce. Tüm yaygın diller, çevrimdışı. 7 gün ücretsiz.'
     keywords: telegram çevirmen, telegram mesaj çevirme, telegram otomatik çeviri, pc telegram çeviri
     short: Telegram çevirmeni
     icon: ✈️
@@ -1770,7 +1770,7 @@ pages:
     - type: hero
       k: PC için Telegram çevirmeni
       h1: Her Telegram müşterisiyle <span class="grad">kendi dilinde konuşun</span>
-      lead: Bir sohbet açın, her mesaj orijinalin altında zaten çevrilmiş. Yanıtınızı Türkçe yazın — GlotChat çevirir, müşterinin ne okuyacağını gösterir ve gönderir. 49 dil, bilgisayarınızda çevrimdışı.
+      lead: Bir sohbet açın, her mesaj orijinalin altında zaten çevrilmiş. Yanıtınızı Türkçe yazın — GlotChat çevirir, müşterinin ne okuyacağını gösterir ve gönderir. Tüm yaygın diller, bilgisayarınızda çevrimdışı.
       media: video:telegram
       media_alt: GlotChat içinde çevrilen bir Telegram sohbeti
     - type: steps
@@ -1825,7 +1825,7 @@ pages:
           - '↩ Okuyacağı: Evet, siparişi yarın gönderebiliriz. Ödeme teslimatta.'
     - type: langs
       soft: true
-      k: 49 dil
+      k: Tüm yaygın diller
       h: Bu dillerin herhangi birinde Telegram sohbetleri
       p: Rusça, Arapça, Farsça, İspanyolca, Çince, Hintçe ve 43 dil daha — her çift çalışır.
     - type: faq
@@ -1874,8 +1874,8 @@ pages:
         - pencere Telegram + WhatsApp için
       - - 1 proxy
         - isterseniz hesap başına
-      - - '49'
-        - çeviri dili
+      - - AI
+        - tüm yaygın dillere çeviri
     - type: cards
       k: Çok hesap için yapıldı
       h: Her mağaza, ekip üyesi ve pazar için Telegram
@@ -1928,7 +1928,7 @@ pages:
       - - Yanıtlarınız çevrilir
         - ✕
         - ✕
-        - ✓ 49 dil
+        - ✓ Tüm yaygın diller
       - - Maliyet
         - Ücretsiz
         - Ücretsiz
@@ -1975,8 +1975,8 @@ pages:
         - mesajlaşma uygulaması tek pencerede
       - - "∞"
         - "ayrı hesap, yan yana"
-      - - '49'
-        - çeviri dili, çevrimdışı
+      - - AI
+        - tüm yaygın dillere çeviri
       - - '1'
         - paket, tüm uygulamalar
     - type: table
@@ -2126,7 +2126,7 @@ pages:
       - discord-translator
   messenger-translator:
     title: PC için Facebook Messenger Çevirmeni ve Çoklu Hesap
-    description: Facebook Messenger sohbetlerini Windows'ta iki yönlü çevirin ve birkaç Messenger hesabını yan yana açık tutun. 49 dil, çevrimdışı. 7 gün ücretsiz.
+    description: Facebook Messenger sohbetlerini Windows'ta iki yönlü çevirin ve birkaç Messenger hesabını yan yana açık tutun. Tüm yaygın diller, çevrimdışı. 7 gün ücretsiz.
     keywords: messenger çevirmen, facebook messenger çeviri, messenger mesaj çevirme, birden fazla messenger hesabı, facebook çoklu hesap pc, messenger otomatik çeviri
     short: Messenger çevirmeni
     icon: 💬
@@ -2157,7 +2157,7 @@ pages:
       items:
       - icon: 🌐
         h: İki yönlü çeviri
-        p: Gelen mesajlar otomatik çevrilir; yanıtlarınız göndermeden önce çevrilir. 49 dil, her dil çifti.
+        p: Gelen mesajlar otomatik çevrilir; yanıtlarınız göndermeden önce çevrilir. Tüm yaygın diller, her dil çifti.
       - icon: ↩
         h: “Okuyacağı” kontrolü
         p: Çevirinizin Türkçeye geri çevrilmiş halini gönderilmeden önce görün. Fiyatlar ve rakamlar kontrol edilir.
@@ -2211,7 +2211,7 @@ pages:
       - whatsapp-translator
   instagram-dm-translator:
     title: PC için Instagram DM Çevirmeni ve Çoklu Instagram Hesabı
-    description: Instagram DM'lerini Windows'ta iki yönlü çevirin ve birkaç Instagram hesabını yan yana açık tutun. 49 dil, çevrimdışı. 7 gün ücretsiz deneme.
+    description: Instagram DM'lerini Windows'ta iki yönlü çevirin ve birkaç Instagram hesabını yan yana açık tutun. Tüm yaygın diller, çevrimdışı. 7 gün ücretsiz deneme.
     keywords: instagram dm çeviri, instagram çevirmen, instagram mesaj çevirme, birden fazla instagram hesabı pc, instagram dm bilgisayar, instagram çoklu hesap
     short: Instagram DM çevirmeni
     icon: 📸
@@ -2242,7 +2242,7 @@ pages:
       items:
       - icon: 🌐
         h: İki yönlü çeviri
-        p: DM'ler otomatik çevrilir; yanıtlarınız göndermeden önce çevrilir. 49 dil, her dil çifti.
+        p: DM'ler otomatik çevrilir; yanıtlarınız göndermeden önce çevrilir. Tüm yaygın diller, her dil çifti.
       - icon: ↩
         h: “Okuyacağı” kontrolü
         p: Yanıtınızın geri çevrilmiş halini gönderilmeden önce görün. Fiyatlar, bedenler ve rakamlar kontrol edilir.
@@ -2296,7 +2296,7 @@ pages:
       - whatsapp-translator
   discord-translator:
     title: PC için Discord Çevirmeni ve Çoklu Discord Hesabı
-    description: Discord mesajlarını sunucularda ve DM'lerde Windows'ta çevirin, birkaç Discord hesabını yan yana açık tutun. 49 dil, çevrimdışı. 7 gün ücretsiz.
+    description: Discord mesajlarını sunucularda ve DM'lerde Windows'ta çevirin, birkaç Discord hesabını yan yana açık tutun. Tüm yaygın diller, çevrimdışı. 7 gün ücretsiz.
     keywords: discord çevirmen, discord mesaj çevirme, discord otomatik çeviri, birden fazla discord hesabı, discord çoklu hesap pc
     short: Discord çevirmeni
     icon: 🎮
@@ -2327,7 +2327,7 @@ pages:
       items:
       - icon: 🌐
         h: Sunucular ve DM'ler
-        p: Kanallardaki ve özel mesajlardaki mesajlar otomatik çevrilir, 49 dil.
+        p: Kanallardaki ve özel mesajlardaki mesajlar otomatik çevrilir, tüm yaygın diller.
       - icon: ↩
         h: “Okuyacağı” kontrolü
         p: Yanıtınızın geri çevrilmiş halini gönderilmeden önce görün — fiyatlar ve rakamlar kontrol edilir.
@@ -2410,7 +2410,7 @@ pages:
 
           ## 1. GlotChat — başka dillerdeki müşteriler için en iyisi
 
-          GlotChat, Windows'ta **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads**'ı tek pencerede, her uygulamadan birden fazla hesapla çalıştırır. Farkı: her sohbet 49 dilde **iki yönlü çevrilir**. Gelen mesajların çevirisi orijinalin altında görünür, yanıtınız göndermeden önce çevrilir — müşterinin ne okuyacağı önce gösterilir. WhatsApp ve Telegram'da sesli mesajlar ve fotoğraftaki metinler de çevrilir. Çevirmen PC'nizde çevrimdışı çalışır.
+          GlotChat, Windows'ta **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads**'ı tek pencerede, her uygulamadan birden fazla hesapla çalıştırır. Farkı: her sohbet tüm yaygın dillerde **iki yönlü çevrilir**. Gelen mesajların çevirisi orijinalin altında görünür, yanıtınız göndermeden önce çevrilir — müşterinin ne okuyacağı önce gösterilir. WhatsApp ve Telegram'da sesli mesajlar ve fotoğraftaki metinler de çevrilir. Çevirmen PC'nizde çevrimdışı çalışır.
 
           - **Kimler için:** yurt dışı müşterisi olan satıcılar, ihracatçılar, ajanslar ve destek ekipleri.
           - **Kimler için değil:** Mac kullanıcıları ve Slack, e-posta gibi iş uygulamalarına ihtiyaç duyanlar.
@@ -2450,7 +2450,7 @@ pages:
           |---|---|---|---|---|---|
           | WhatsApp, Telegram, Messenger, Instagram | Evet | Evet | Evet | Evet | Evet |
           | Bir uygulamadan birden fazla hesap | Evet | Evet | Evet | Evet | Evet |
-          | İki yönlü sohbet çevirisi | **Evet, 49 dil** | Hayır | Hayır | Hayır | Hayır |
+          | İki yönlü sohbet çevirisi | **Evet, tüm yaygın diller** | Hayır | Hayır | Hayır | Hayır |
           | Sesli mesaj ve fotoğraf çevirisi | **Evet** (WhatsApp, Telegram) | Hayır | Hayır | Hayır | Hayır |
           | Diğer iş uygulamaları (Slack, Gmail…) | Hayır | Evet | Evet | Evet | Evet |
           | Windows / Mac / Linux | Windows | Hepsi | Hepsi | Hepsi | Hepsi |
@@ -2473,7 +2473,7 @@ pages:
         h: "Kısa cevaplar"
         items:
           - ["En iyi hepsi bir arada mesajlaşma uygulaması hangisi?", "İhtiyacınıza bağlı. Başka dillerdeki müşteriler için GlotChat: listede sohbetleri iki yönlü çeviren tek uygulama. Çok sayıda iş uygulaması için Rambox veya Wavebox. Ücretsiz ve açık kaynak için Ferdium."]
-          - ["Hangi hepsi bir arada mesajlaşma uygulaması mesajları çeviriyor?", "GlotChat; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads'daki her sohbeti iki yönlü, 49 dilde çevirir — PC'nizde çevrimdışı."]
+          - ["Hangi hepsi bir arada mesajlaşma uygulaması mesajları çeviriyor?", "GlotChat; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads'daki her sohbeti iki yönlü, tüm yaygın dillerde çevirir — PC'nizde çevrimdışı."]
           - ["Tek uygulamada birden fazla WhatsApp hesabı kullanabilir miyim?", "Evet. Bu listedeki beş uygulamanın hepsi birden fazla WhatsApp hesabını yan yana açabilir."]
           - ["Ücretsiz bir hepsi bir arada mesajlaşma uygulaması var mı?", "Ferdium ücretsiz. Rambox, Franz ve Wavebox'ın sınırlı ücretsiz paketleri var. GlotChat tüm özellikleriyle 7 gün ücretsiz."]
       - type: related
@@ -2647,7 +2647,7 @@ pages:
         h: "WhatsApp Business Web'in yaptığı her şey — her numarada"
         items:
           - {icon: "🏷", h: "Etiketler, katalog, hızlı yanıtlar", p: "WhatsApp Web'den bildiğiniz Business özellikleri her numarada her zamanki gibi çalışır."}
-          - {icon: "🌐", h: "Her sohbet çevrilir", p: "Müşteri mesajları orijinalin altında çevrilir, yanıtlarınız göndermeden önce — 49 dil."}
+          - {icon: "🌐", h: "Her sohbet çevrilir", p: "Müşteri mesajları orijinalin altında çevrilir, yanıtlarınız göndermeden önce — Tüm yaygın diller."}
           - {icon: "🎙", h: "Sesli mesajlar ve fotoğraflar", p: "Sesli mesajlar metne dönüştürülüp çevrilir; fotoğraf ve ekran görüntülerindeki metin de."}
           - {icon: "🧱", h: "Her numara yalıtılmış", p: "Ayrı oturumlar, ayrı bildirimler ve numara başına isteğe bağlı proxy."}
           - {icon: "⚡", h: "Ortak şablonlar", p: "Fiyatlar, teslim süreleri ve ödeme bilgileri bir kez kaydedilir, her sohbete eklenir."}
@@ -2705,7 +2705,7 @@ pages:
           - {icon: "🖼", h: "Fotoğraflar ve ekran görüntüleri", p: "Fotoğraflardaki metin — fiyat listeleri, etiketler, fişler — okunur ve çevrilir."}
           - {icon: "🔢", h: "Rakamlar kontrol edilir", p: "Yanıtınızdaki her fiyat, adet, tarih ve telefon numarası göndermeden önce kontrol edilir."}
           - {icon: "🗂", h: "Çok sayıda hesap", p: "Birden fazla WhatsApp ve Telegram hesabı yan yana — hepsi aynı şekilde çevrilir."}
-          - {icon: "🌍", h: "49 dilden her çift", p: "Bugün Türkçe-İngilizce, yarın Türkçe-Arapça — her kombinasyon çalışır."}
+          - {icon: "🌍", h: "Her dil çifti", p: "Bugün Türkçe-İngilizce, yarın Türkçe-Arapça — her kombinasyon çalışır."}
       - type: faq
         k: "SSS"
         h: "Türkçe ↔ İngilizce çeviri — sorular"

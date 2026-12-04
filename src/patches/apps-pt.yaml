@@ -20,8 +20,8 @@ ui:
   footer:
     tagline: "WhatsApp, Telegram, Messenger, Instagram e Discord numa janela, cada cliente no idioma dele. Feito para empresas que vendem para outros países."
   og_kicker: "Tradutor de WhatsApp, Telegram, Messenger, Instagram e Discord para PC"
-  og_chips: ["5 apps, uma janela", "49 idiomas", "7 dias grátis"]
-  app_description: "App para Windows que reúne muitas contas de WhatsApp, Telegram, Messenger, Instagram e Discord numa janela — cada uma isolada, com suas notificações e seu proxy — e traduz as conversas sem internet em 49 idiomas (e, no WhatsApp e no Telegram, também áudios e fotos), conferindo cada tradução antes do envio."
+  og_chips: ["5 apps, uma janela", "Todos os principais idiomas", "7 dias grátis"]
+  app_description: "App para Windows que reúne muitas contas de WhatsApp, Telegram, Messenger, Instagram e Discord numa janela — cada uma isolada, com suas notificações e seu proxy — e traduz as conversas sem internet em todos os principais idiomas (e, no WhatsApp e no Telegram, também áudios e fotos), conferindo cada tradução antes do envio."
   feature_first: "Várias contas de WhatsApp, Telegram, Messenger, Instagram e Discord numa janela"
   msg:
     general: "Olá! Tenho interesse no GlotChat (WhatsApp, Telegram, Messenger, Instagram e Discord + tradução). Pode me contar mais?"
@@ -31,7 +31,7 @@ ui:
 
 home:
   title: "Tradutor de WhatsApp e Telegram multicontas para PC | GlotChat"
-  description: "Contas de WhatsApp, Telegram, Messenger, Instagram e Discord numa janela no Windows. Cada conversa traduzida sem internet em 49 idiomas. 7 dias grátis."
+  description: "Contas de WhatsApp, Telegram, Messenger, Instagram e Discord numa janela no Windows. Cada conversa traduzida sem internet em todos os principais idiomas. 7 dias grátis."
   keywords: "tradutor whatsapp pc, tradutor telegram, várias contas whatsapp, whatsapp multicontas, tradutor messenger, tradutor instagram, tradutor discord, mensageiro tudo em um"
   og_title: "GlotChat – WhatsApp, Telegram, Messenger, Instagram e Discord numa janela, cada cliente no idioma dele"
   og_heading: "Todos os seus apps de conversa numa janela. Cada cliente no idioma dele."
@@ -78,7 +78,7 @@ pages:
         media_alt: "Alternando entre WhatsApp, Telegram, Messenger, Instagram e Discord no GlotChat, cada conversa traduzida"
       - type: facts
         label: "Principais números"
-        items: [["5", "apps de conversa numa janela"], ["27+", "contas ao mesmo tempo (testado)"], ["49", "idiomas de tradução, sem internet"], ["1", "plano para todos os apps"]]
+        items: [["5", "apps de conversa numa janela"], ["27+", "contas ao mesmo tempo (testado)"], ["AI", "tradução em todos os principais idiomas, no seu PC"], ["1", "plano para todos os apps"]]
       - type: table
         id: apps
         k: "Apps compatíveis"
@@ -132,7 +132,7 @@ pages:
 
   messenger-translator:
     title: "Tradutor do Facebook Messenger e várias contas no PC"
-    description: "Traduza as conversas do Facebook Messenger nos dois sentidos no Windows e mantenha várias contas do Messenger abertas lado a lado. 49 idiomas, sem internet."
+    description: "Traduza as conversas do Facebook Messenger nos dois sentidos no Windows e mantenha várias contas do Messenger abertas lado a lado. Todos os principais idiomas, sem internet."
     keywords: "tradutor messenger, tradutor facebook messenger, traduzir mensagens do messenger, várias contas do messenger, facebook multicontas pc, messenger tradução automática"
     short: "Tradutor do Messenger"
     icon: "💬"
@@ -157,7 +157,7 @@ pages:
         k: "O que você ganha"
         h: "Tudo o que facilita vender pelo Messenger"
         items:
-          - {icon: "🌐", h: "Tradução nos dois sentidos", p: "Mensagens recebidas traduzidas automaticamente; suas respostas, antes do envio. 49 idiomas, qualquer par."}
+          - {icon: "🌐", h: "Tradução nos dois sentidos", p: "Mensagens recebidas traduzidas automaticamente; suas respostas, antes do envio. Todos os principais idiomas, qualquer par."}
           - {icon: "↩", h: "Conferência “Ele vai ler”", p: "Veja sua tradução traduzida de volta para o português antes do envio. Preços e números são conferidos."}
           - {icon: "🗂", h: "Várias contas do Messenger", p: "O Messenger de várias contas do Facebook aberto ao mesmo tempo — cada uma isolada, com suas notificações."}
           - {icon: "🔔", h: "Notificações por conta", p: "Cada notificação mostra a conta a que pertence. Clique e a conversa certa abre."}
@@ -188,7 +188,7 @@ pages:
 
   instagram-dm-translator:
     title: "Tradutor de DM do Instagram e várias contas no PC"
-    description: "Traduza as mensagens do Instagram Direct nos dois sentidos no Windows e mantenha várias contas do Instagram abertas lado a lado. 49 idiomas, sem internet."
+    description: "Traduza as mensagens do Instagram Direct nos dois sentidos no Windows e mantenha várias contas do Instagram abertas lado a lado. Todos os principais idiomas, sem internet."
     keywords: "tradutor instagram, traduzir mensagens do instagram, tradutor dm instagram, várias contas do instagram no pc, instagram direct no pc, instagram multicontas"
     short: "Tradutor de DM do Instagram"
     icon: "📸"
@@ -213,7 +213,7 @@ pages:
         k: "O que você ganha"
         h: "Feito para lojas e criadores que vendem no Instagram"
         items:
-          - {icon: "🌐", h: "Tradução nos dois sentidos", p: "DMs traduzidas automaticamente; suas respostas, antes do envio. 49 idiomas, qualquer par."}
+          - {icon: "🌐", h: "Tradução nos dois sentidos", p: "DMs traduzidas automaticamente; suas respostas, antes do envio. Todos os principais idiomas, qualquer par."}
           - {icon: "↩", h: "Conferência “Ele vai ler”", p: "Veja sua resposta traduzida de volta antes do envio. Preços, tamanhos e números conferidos."}
           - {icon: "🗂", h: "Várias contas do Instagram", p: "Sua loja, sua marca e sua conta pessoal abertas ao mesmo tempo — cada uma isolada, sem trocar de conta."}
           - {icon: "🔔", h: "Notificações por conta", p: "Saiba qual conta do Instagram recebeu a mensagem. Clique na notificação e a conversa certa abre."}
@@ -244,7 +244,7 @@ pages:
 
   discord-translator:
     title: "Tradutor do Discord e várias contas do Discord no PC"
-    description: "Traduza mensagens do Discord em servidores e DMs no Windows e mantenha várias contas do Discord abertas lado a lado. 49 idiomas, sem internet. 7 dias grátis."
+    description: "Traduza mensagens do Discord em servidores e DMs no Windows e mantenha várias contas do Discord abertas lado a lado. Todos os principais idiomas, sem internet. 7 dias grátis."
     keywords: "tradutor discord, traduzir mensagens do discord, discord tradução automática, várias contas do discord, discord multicontas pc"
     short: "Tradutor do Discord"
     icon: "🎮"
@@ -269,7 +269,7 @@ pages:
         k: "O que você ganha"
         h: "Para comunidades, estúdios e vendedores no Discord"
         items:
-          - {icon: "🌐", h: "Servidores e DMs", p: "Mensagens de canais e DMs traduzidas automaticamente, em 49 idiomas."}
+          - {icon: "🌐", h: "Servidores e DMs", p: "Mensagens de canais e DMs traduzidas automaticamente, em todos os principais idiomas."}
           - {icon: "↩", h: "Conferência “Ele vai ler”", p: "Veja sua resposta traduzida de volta antes do envio — com preços e números conferidos."}
           - {icon: "🗂", h: "Várias contas do Discord", p: "Suas contas de estúdio, suporte e pessoal abertas ao mesmo tempo — cada uma isolada, com suas notificações."}
           - {icon: "🔔", h: "Notificações por conta", p: "Cada notificação mostra a conta. Clique e a conversa certa abre."}

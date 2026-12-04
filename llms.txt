@@ -1,6 +1,6 @@
 # GlotChat
 
-> All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats offline in 49 languages (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent.
+> All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats offline in every major language (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent.
 
 GlotChat is a Windows desktop app — an all-in-one messenger for business. It opens the official websites of WhatsApp, Telegram, Facebook Messenger, Instagram and Discord for each account in its own isolated session, several accounts per app, and adds offline two-way translation of messages in every app (plus voice notes and text in photos on WhatsApp and Telegram). Before a reply is sent, it shows the translation translated back into the writer's language and checks that prices, numbers and links are unchanged. It is an independent product, not affiliated with WhatsApp, Meta, Telegram or Discord.
 
@@ -9,7 +9,7 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 - Platform: Windows 10, Windows 11 (64-bit)
 - Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord (several accounts of each; all apps in every plan)
 - Accounts: tested with 27 accounts at the same time; each uses about 300–450 MB of memory
-- Translation: 49 languages, offline on the user's PC; voice notes recognised in about 100 languages
+- Translation: every major language — AI translation that runs on the user's own PC (plus a classic offline engine and optional DeepL); voice notes recognised in about 100 languages
 - Free trial: 7 days, every feature, no payment — starts with one click in the app ("Start my free 7-day trial"), one trial per computer
 - Download (Windows installer, version 1.6.0, 382 MB): https://download.glotchat.com/GlotChat-Setup-1.6.0.exe — install guide: https://www.glotchat.com/download/
 - Prices (paid in USDT TRC20 · BEP20 · ERC20, monthly or yearly): Starter 9 USDT a month or 69 USDT a year (up to 5 accounts per app, 1 PC), Pro 15 USDT a month or 129 USDT a year (up to 15 accounts per app, 1 PC), Business 29 USDT a month or 249 USDT a year (unlimited accounts per app, 3 PCs)
@@ -20,15 +20,15 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 
 - [Home](https://www.glotchat.com/): All-in-one messenger for PC: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads in one window, every chat translated by AI. 7 days free.
 - [Pricing](https://www.glotchat.com/pricing/): GlotChat plans: Starter $9, Pro $15, Business $29 a month — or $69, $129, $249 a year (save up to 36%). Every feature, free 7-day trial, pay in USDT.
-- [WhatsApp translator](https://www.glotchat.com/whatsapp-translator/): Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in 49 languages, offline — with a check before you send. Free trial.
-- [Telegram translator](https://www.glotchat.com/telegram-translator/): Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. 49 languages, offline. Free 7-day trial.
+- [WhatsApp translator](https://www.glotchat.com/whatsapp-translator/): Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in every major language, offline — with a check before you send. Free trial.
+- [Telegram translator](https://www.glotchat.com/telegram-translator/): Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. Every major language, offline. Free 7-day trial.
 - [Multiple WhatsApp accounts](https://www.glotchat.com/multiple-whatsapp-accounts/): Run 2, 10 or more WhatsApp accounts side by side on Windows. Isolated sessions, a proxy per account, notifications per account, built-in translation.
 - [Multiple Telegram accounts](https://www.glotchat.com/multiple-telegram-accounts/): Use many Telegram accounts at once on Windows — each isolated, with its own notifications and proxy, plus built-in translation. Beyond Telegram's 3-account limit.
 - [All-in-one messenger](https://www.glotchat.com/all-in-one-messenger/): WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in one window on Windows. Many accounts per app, every chat translated. Free trial.
-- [Messenger translator](https://www.glotchat.com/messenger-translator/): Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. 49 languages, offline. Free 7-day trial.
-- [Instagram DM translator](https://www.glotchat.com/instagram-dm-translator/): Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. 49 languages, offline. Free 7-day trial.
-- [Discord translator](https://www.glotchat.com/discord-translator/): Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. 49 languages, offline. Free 7-day trial.
-- [BAND translator](https://www.glotchat.com/band-translator/): Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. 49 languages, offline. Free 7-day trial.
+- [Messenger translator](https://www.glotchat.com/messenger-translator/): Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. Every major language, offline. Free 7-day trial.
+- [Instagram DM translator](https://www.glotchat.com/instagram-dm-translator/): Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. Every major language, offline. Free 7-day trial.
+- [Discord translator](https://www.glotchat.com/discord-translator/): Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. Every major language, offline. Free 7-day trial.
+- [BAND translator](https://www.glotchat.com/band-translator/): Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. Every major language, offline. Free 7-day trial.
 - [Threads translator](https://www.glotchat.com/threads-translator/): Translate Threads direct messages on Windows and keep several Threads profiles open side by side, next to WhatsApp and Telegram. AI or offline. 7 days free.
 - [AI chat translator](https://www.glotchat.com/ai-chat-translator/): GlotChat AI translates WhatsApp, Telegram, Instagram and more with an AI model that runs on your own PC: natural wording, Fix mistakes, no cloud, no API fee.
 - [Compare](https://www.glotchat.com/compare/): WhatsApp Web, Telegram Desktop, browser profiles, translator extensions or a multi-account app? An honest comparison for teams selling across borders.
@@ -39,12 +39,12 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 - [Exporters & wholesalers](https://www.glotchat.com/for/exporters/): Quote and negotiate with foreign buyers on WhatsApp and Telegram in Arabic, Spanish, Russian or Portuguese while you write in your language. One window.
 - [Travel & tourism](https://www.glotchat.com/for/travel/): Handle bookings and questions from tourists worldwide on WhatsApp and Telegram. Every booking account in one window, chats and voice notes translated offline.
 - [Guides](https://www.glotchat.com/guides/): Practical guides to using multiple WhatsApp and Telegram accounts on a PC and translating messages, voice notes and photos for international customers.
-- [Multiple WhatsApp accounts on one PC](https://www.glotchat.com/guides/multiple-whatsapp-accounts-on-pc/): 3 ways to run two or more WhatsApp accounts on Windows: WhatsApp Desktop + Web, browser profiles, or a multi-account app. Steps, limits and tips.
+- [Multiple WhatsApp accounts on one PC](https://www.glotchat.com/guides/multiple-whatsapp-accounts-on-pc/): Run 2 or more WhatsApp accounts on one Windows PC or laptop: WhatsApp Desktop + Web (free), Chrome profiles, or one app for every number. Easy steps + tips.
 - [Translate Telegram on PC](https://www.glotchat.com/guides/translate-telegram-messages-on-pc/): Translate Telegram chats on Windows both ways — messages, voice notes and photo text. Copy-paste, a bot, or an app that translates right in the chat.
 - [WhatsApp on two phones](https://www.glotchat.com/guides/whatsapp-on-two-phones/): Use one WhatsApp account on two phones, or run several WhatsApp numbers at once on your PC — linked devices, dual accounts and a multi-account app explained.
 - [Best WhatsApp multi-account software](https://www.glotchat.com/guides/best-whatsapp-multi-account-software/): The best ways to run multiple WhatsApp accounts on a Windows PC in 2026, compared — Desktop, browser profiles, Rambox and GlotChat, with limits and cost.
-- [Translate WhatsApp on PC](https://www.glotchat.com/guides/translate-whatsapp-messages-on-pc/): How to translate WhatsApp chats on a computer: copy-paste, browser extensions or built-in translation — plus voice notes and photos, and privacy tips.
-- [Multiple Telegram accounts on PC](https://www.glotchat.com/guides/multiple-telegram-accounts-on-pc/): How to run more than one Telegram account on Windows: Telegram Desktop's account switcher, Telegram Web in browser profiles, or a multi-account app.
+- [Translate WhatsApp on PC](https://www.glotchat.com/guides/translate-whatsapp-messages-on-pc/): Translate WhatsApp messages to English or any language on PC: free copy-paste, extensions, or automatic two-way translation, plus voice notes and screenshots.
+- [Multiple Telegram accounts on PC](https://www.glotchat.com/guides/multiple-telegram-accounts-on-pc/): Run more than 3 Telegram accounts on Windows: Telegram Desktop's switcher, Telegram Web in browser profiles, or one window for all accounts. Steps and tips.
 - [Best all-in-one messenger apps](https://www.glotchat.com/guides/best-all-in-one-messenger-apps/): GlotChat, Rambox, Ferdium, Franz and Wavebox compared: supported apps, multiple accounts, translation and price. Pick the right all-in-one messenger.
 - [How to buy](https://www.glotchat.com/how-to-buy/): Never paid with USDT? Here's how to buy a GlotChat plan step by step: get USDT on Binance or OKX, pick the right network, send it and receive your key.
 - [Is it safe?](https://www.glotchat.com/is-it-safe/): How GlotChat works, what stays on your PC, and what really gets WhatsApp and Telegram accounts banned — plus 7 tips to keep your numbers safe.
@@ -63,3 +63,4 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 - [Terms of use](https://www.glotchat.com/terms/): The terms for using the GlotChat app and website: licenses, free trial, payments, acceptable use and limits of liability.
 - [Refund policy](https://www.glotchat.com/refund/): GlotChat's 14-day money-back guarantee: how to get a refund for a card, PayPal or crypto payment, and how to cancel automatic renewal.
 - [Download](https://www.glotchat.com/download/): Download GlotChat free for Windows 10 & 11: WhatsApp and Telegram accounts in one window with offline translation. 7-day free trial, no card.
+- [Translate screenshots & photos](https://www.glotchat.com/guides/translate-whatsapp-screenshots/): Translate text in WhatsApp screenshots, price lists and photos: phone camera translation, the Windows Snipping Tool, or one click inside the chat.

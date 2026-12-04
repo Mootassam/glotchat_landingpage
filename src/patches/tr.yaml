@@ -6,7 +6,7 @@ ui:
   beta: "Beta"
   nav:
     translator: "WhatsApp çevirmeni"
-    translator_s: "Sohbetler, sesli mesajlar ve fotoğraflar, 49 dil"
+    translator_s: "Sohbetler, sesli mesajlar ve fotoğraflar, tüm yaygın diller"
     accounts: "Birden fazla WhatsApp hesabı"
     accounts_s: "Tüm numaralarınız PC'de tek pencerede"
     tg_translator: "Telegram çevirmeni"
@@ -15,7 +15,7 @@ ui:
     tg_accounts_s: "Tüm Telegram hesaplarınız yan yana"
   cta_trial: "Ücretsiz indir — 7 gün deneme"
   micro: ["7 gün ücretsiz — kart yok, ödeme yok", "Telegram'da gerçek kişi yanıtlar", "Yılda 69 USDT'den başlayan fiyatlar"]
-  trust: ["Resmi WhatsApp Web ve Telegram içinde", "Sohbetler bilgisayarınızda kalır", "Windows 10 ve 11", "49 dil, çevrimdışı"]
+  trust: ["Resmi WhatsApp Web ve Telegram içinde", "Sohbetler bilgisayarınızda kalır", "Windows 10 ve 11", "Tüm yaygın diller, çevrimdışı"]
   faq_more: "Başka bir sorunuz mu var? Telegram'da gerçek bir kişiye sorun:"
   finder:
     q: "Kaç hesap kullanıyorsunuz (WhatsApp + Telegram)?"
@@ -39,9 +39,9 @@ ui:
     tagline: "Tüm WhatsApp ve Telegram hesapları tek pencerede, her müşteri kendi dilinde. Sınır ötesi satış yapan işletmeler için."
     trademark: "WhatsApp, Telegram, Messenger, Instagram ve Discord ilgili sahiplerinin ticari markalarıdır. GlotChat bağımsız bir üründür; hiçbiriyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir."
   og_kicker: "PC için WhatsApp + Telegram çoklu hesap çevirmeni"
-  og_chips: ["WhatsApp + Telegram", "49 dil", "7 gün ücretsiz deneme"]
-  app_description: "Birçok WhatsApp ve Telegram hesabını tek pencerede çalıştıran Windows masaüstü uygulaması — her biri yalıtılmış, kendi bildirimleri ve proxy'siyle — mesajları, sesli mesajları ve fotoğrafları 49 dilde çevrimdışı çevirir, her çeviriyi göndermeden önce kontrol ettirir."
-  feature_list: ["Tek pencerede birden fazla WhatsApp ve Telegram hesabı", "Messenger, Instagram ve Discord (beta)", "Hesap başına yalıtılmış oturum ve isteğe bağlı proxy", "Hesap başına bildirimler", "49 dilde çift yönlü sohbet çevirisi", "Göndermeden önce geri çeviri kontrolü", "Her çeviride fiyat ve rakam kontrolü", "İlerleme gösteren sesli mesaj yazıya dökme ve çeviri", "Fotoğraftaki metni çevirme (OCR)", "Marka adları için çevrilmeyecekler listesi", "Hızlı yanıt şablonları", "Bilgisayarınızda çevrimdışı çeviri", "İngilizce, Çince ve Rusça arayüz"]
+  og_chips: ["WhatsApp + Telegram", "Tüm yaygın diller", "7 gün ücretsiz deneme"]
+  app_description: "Birçok WhatsApp ve Telegram hesabını tek pencerede çalıştıran Windows masaüstü uygulaması — her biri yalıtılmış, kendi bildirimleri ve proxy'siyle — mesajları, sesli mesajları ve fotoğrafları tüm yaygın dillerde çevrimdışı çevirir, her çeviriyi göndermeden önce kontrol ettirir."
+  feature_list: ["Tek pencerede birden fazla WhatsApp ve Telegram hesabı", "Messenger, Instagram ve Discord (beta)", "Hesap başına yalıtılmış oturum ve isteğe bağlı proxy", "Hesap başına bildirimler", "Tüm yaygın dillerde çift yönlü sohbet çevirisi", "Göndermeden önce geri çeviri kontrolü", "Her çeviride fiyat ve rakam kontrolü", "İlerleme gösteren sesli mesaj yazıya dökme ve çeviri", "Fotoğraftaki metni çevirme (OCR)", "Marka adları için çevrilmeyecekler listesi", "Hızlı yanıt şablonları", "Bilgisayarınızda çevrimdışı çeviri", "İngilizce, Çince ve Rusça arayüz"]
   msg:
     general: "Merhaba! GlotChat ile ilgileniyorum (WhatsApp ve Telegram hesapları + çeviri). Biraz bilgi verebilir misiniz?"
     demo: "Merhaba! GlotChat'i bana canlı gösterebilir misiniz?"
@@ -58,7 +58,7 @@ ui:
 pages:
   home:
     title: "PC için WhatsApp ve Telegram Çoklu Hesap Çevirmeni | GlotChat"
-    description: "Tüm WhatsApp ve Telegram hesaplarınız Windows'ta tek pencerede. Sohbetler, sesli mesajlar ve fotoğraflar 49 dilde çevrimdışı çevrilir. 7 gün ücretsiz."
+    description: "Tüm WhatsApp ve Telegram hesaplarınız Windows'ta tek pencerede. Sohbetler, sesli mesajlar ve fotoğraflar tüm yaygın dillerde çevrimdışı çevrilir. 7 gün ücretsiz."
     keywords: "whatsapp çevirmen, telegram çevirmen, birden fazla whatsapp hesabı, whatsapp çoklu hesap, whatsapp mesaj çevirme, telegram çoklu hesap"
     og_title: "GlotChat – Tüm WhatsApp ve Telegram hesaplarınız tek pencerede, her müşteri kendi dilinde"
     og_heading: "WhatsApp ve Telegram tek pencerede. Her müşteri kendi dilinde."
@@ -85,7 +85,7 @@ pages:
       - {id: photo, icon: "📷", label: "Fotoğraflar", cap: "Fatura, sipariş ve belge fotoğrafları: metin okunur ve çevrilir."}
     - type: facts
       label: "Temel bilgiler"
-      items: [["2 + 3", "WhatsApp ve Telegram, + 3 beta uygulama"], ["27+", "hesap aynı anda (test edildi)"], ["49", "çeviri dili, çevrimdışı"], ["0", "buluta gönderilen mesaj"]]
+      items: [["2 + 3", "WhatsApp ve Telegram, + 3 beta uygulama"], ["27+", "hesap aynı anda (test edildi)"], ["AI", "tüm yaygın dillere çeviri, bilgisayarınızda"], ["0", "buluta gönderilen mesaj"]]
     - type: apps
       id: apps
       k: "Tüm sohbetler için tek uygulama"
@@ -259,7 +259,7 @@ pages:
           - ["WhatsApp ve WhatsApp Business", "✓", "✓", "✓"]
           - ["Telegram", "✓", "✓", "✓"]
           - ["Messenger, Instagram, Discord (beta)", "✓", "✓", "✓"]
-          - ["Çift yönlü sohbet çevirisi (49 dil)", "✓", "✓", "✓"]
+          - ["Çift yönlü sohbet çevirisi (tüm yaygın diller)", "✓", "✓", "✓"]
           - ["“Okuyacağı” kontrolü + rakam kontrolü", "✓", "✓", "✓"]
           - ["Sesli mesaj → metin (~100 dil)", "✓", "✓", "✓"]
           - ["Fotoğraftaki metnin çevirisi", "✓", "✓", "✓"]
@@ -290,7 +290,7 @@ pages:
 
   whatsapp-translator:
     title: "PC için WhatsApp Çevirmeni – Sohbet, Ses ve Fotoğraf, Çevrimdışı"
-    description: "WhatsApp sohbetlerini PC'de iki yönlü çevirin: mesajlar, sesli mesajlar ve fotoğraftaki metinler, 49 dilde, çevrimdışı — göndermeden önce kontrolle."
+    description: "WhatsApp sohbetlerini PC'de iki yönlü çevirin: mesajlar, sesli mesajlar ve fotoğraftaki metinler, tüm yaygın dillerde, çevrimdışı — göndermeden önce kontrolle."
     keywords: "whatsapp çevirmen, whatsapp mesaj çevirme, whatsapp otomatik çeviri, whatsapp sesli mesaj çeviri, pc whatsapp çeviri"
     short: "WhatsApp çevirmeni"
     icon: "🌐"
@@ -299,7 +299,7 @@ pages:
       - type: hero
         k: "PC için WhatsApp çevirmeni"
         h1: "Her WhatsApp sohbetini çevirin — <span class=\"grad\">iki yönde, WhatsApp'ın içinde</span>"
-        lead: "Müşteri mesajları orijinalin altında çevrilir. Yanıtlarınız gönderilmeden önce çevrilir — ve müşterinin ne okuyacağını görürsünüz. Sesli mesajlar ve fotoğraflar da; 49 dilde, kendi bilgisayarınızda çevrimdışı."
+        lead: "Müşteri mesajları orijinalin altında çevrilir. Yanıtlarınız gönderilmeden önce çevrilir — ve müşterinin ne okuyacağını görürsünüz. Sesli mesajlar ve fotoğraflar da; tüm yaygın dillerde, kendi bilgisayarınızda çevrimdışı."
         media: "video:chat"
         media_alt: "GlotChat içinde İspanyolcadan Türkçeye çevrilen bir WhatsApp sohbeti"
       - type: steps
@@ -332,7 +332,7 @@ pages:
           main: "¡Sí, tenemos la talla L! El envío a Madrid es gratis esta semana."
           notes: [["back", "↩ Okuyacağı: Evet, L bedenimiz var! Bu hafta Madrid'e kargo ücretsiz."], ["info", "Yazdığınız: evet L beden var bu hafta madride kargo bedava"]]
       - type: langs
-        k: "49 dil"
+        k: "Tüm yaygın diller"
         h: "Bu dillerden herhangi ikisi arasında çevirin"
         p: "Her çift çalışır — Türkçeden Arapçaya, Rusçadan İspanyolcaya, Çinceden Portekizceye. Sesli mesajlar yaklaşık 100 konuşma dilinde tanınır."
       - type: faq
@@ -353,7 +353,7 @@ pages:
 
   telegram-translator:
     title: "PC için Telegram Çevirmeni – Her Sohbeti Otomatik Çevirin"
-    description: "Telegram sohbetlerini Windows'ta iki yönlü çevirin: gelen mesajlar orijinalin altında, yanıtlarınız göndermeden önce. 49 dil, çevrimdışı. 7 gün ücretsiz."
+    description: "Telegram sohbetlerini Windows'ta iki yönlü çevirin: gelen mesajlar orijinalin altında, yanıtlarınız göndermeden önce. Tüm yaygın diller, çevrimdışı. 7 gün ücretsiz."
     keywords: "telegram çevirmen, telegram mesaj çevirme, telegram otomatik çeviri, pc telegram çeviri"
     short: "Telegram çevirmeni"
     icon: "✈️"
@@ -362,7 +362,7 @@ pages:
       - type: hero
         k: "PC için Telegram çevirmeni"
         h1: "Her Telegram müşterisiyle <span class=\"grad\">kendi dilinde konuşun</span>"
-        lead: "Bir sohbet açın, her mesaj orijinalin altında zaten çevrilmiş. Yanıtınızı Türkçe yazın — GlotChat çevirir, müşterinin ne okuyacağını gösterir ve gönderir. 49 dil, bilgisayarınızda çevrimdışı."
+        lead: "Bir sohbet açın, her mesaj orijinalin altında zaten çevrilmiş. Yanıtınızı Türkçe yazın — GlotChat çevirir, müşterinin ne okuyacağını gösterir ve gönderir. Tüm yaygın diller, bilgisayarınızda çevrimdışı."
         media: "video:telegram"
         media_alt: "GlotChat içinde çevrilen bir Telegram sohbeti"
       - type: steps
@@ -396,7 +396,7 @@ pages:
           notes: [["back", "↩ Okuyacağı: Evet, siparişi yarın gönderebiliriz. Ödeme teslimatta."]]
       - type: langs
         soft: true
-        k: "49 dil"
+        k: "Tüm yaygın diller"
         h: "Bu dillerin herhangi birinde Telegram sohbetleri"
         p: "Rusça, Arapça, Farsça, İspanyolca, Çince, Hintçe ve 43 dil daha — her çift çalışır."
       - type: faq
@@ -461,7 +461,7 @@ pages:
           - ["Hesap başına proxy", "✕", "~ eklentilerle", "~", "✓"]
           - ["Donan hesapları yeniden başlatır", "✕", "✕", "✕", "✓"]
           - ["Telegram aynı pencerede", "✕", "✕", "✕", "✓"]
-          - ["Yerleşik çeviri", "✕", "✕", "✕", "✓ 49 dil"]
+          - ["Yerleşik çeviri", "✕", "✕", "✕", "✓ Tüm yaygın diller"]
           - ["Maliyet", "Ücretsiz", "Ücretsiz", "Ücretsiz / ücretli", "Yılda 69 USDT'den"]
         note: "İki üç numara için ücretsiz yöntemler yeterlidir. GlotChat, çok numara yönettiğinizde — ve başka dillerde müşterilerle konuştuğunuzda — içindir."
       - type: faq
@@ -495,7 +495,7 @@ pages:
         media_alt: "GlotChat'te birkaç Telegram hesabı"
       - type: facts
         label: "Temel bilgiler"
-        items: [["3+", "3 hesap sınırı yok"], ["1", "pencere Telegram + WhatsApp için"], ["1 proxy", "isterseniz hesap başına"], ["49", "çeviri dili"]]
+        items: [["3+", "3 hesap sınırı yok"], ["1", "pencere Telegram + WhatsApp için"], ["1 proxy", "isterseniz hesap başına"], ["AI", "tüm yaygın dillere çeviri, bilgisayarınızda"]]
       - type: cards
         k: "Çok hesap için yapıldı"
         h: "Her mağaza, ekip üyesi ve pazar için Telegram"
@@ -517,7 +517,7 @@ pages:
           - ["Bildirim hesabı gösterir", "~", "~", "✓"]
           - ["Hesap başına proxy", "✕ hepsi için bir tane", "~ eklentilerle", "✓"]
           - ["WhatsApp aynı pencerede", "✕", "✕", "✓"]
-          - ["Yanıtlarınız çevrilir", "✕", "✕", "✓ 49 dil"]
+          - ["Yanıtlarınız çevrilir", "✕", "✕", "✓ Tüm yaygın diller"]
           - ["Maliyet", "Ücretsiz", "Ücretsiz", "Yılda 69 USDT'den"]
         note: "Telegram'ın hesap sınırları değişebilir; bu tablo 2026 itibarıyla Telegram Desktop'u yansıtır."
       - type: faq

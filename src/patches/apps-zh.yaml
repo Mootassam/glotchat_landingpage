@@ -20,8 +20,8 @@ ui:
   footer:
     tagline: "WhatsApp、Telegram、Messenger、Instagram 和 Discord 集中在一个窗口，每位客户都用他的语言沟通。专为跨境生意打造。"
   og_kicker: "WhatsApp、Telegram、Messenger、Instagram、Discord 多开翻译（电脑版）"
-  og_chips: ["5 个应用一个窗口", "49 种语言", "免费试用 7 天"]
-  app_description: "Windows 桌面软件：在一个窗口中运行多个 WhatsApp、Telegram、Messenger、Instagram 和 Discord 账号（每个账号独立隔离，可单独设置通知和代理），在电脑上离线翻译聊天，支持 49 种语言（WhatsApp 和 Telegram 还可翻译语音和图片文字），发送前可核对译文。"
+  og_chips: ["5 个应用一个窗口", "全球主流语言", "免费试用 7 天"]
+  app_description: "Windows 桌面软件：在一个窗口中运行多个 WhatsApp、Telegram、Messenger、Instagram 和 Discord 账号（每个账号独立隔离，可单独设置通知和代理），在电脑上离线翻译聊天，支持全球主流语言（WhatsApp 和 Telegram 还可翻译语音和图片文字），发送前可核对译文。"
   feature_first: "一个窗口运行多个 WhatsApp、Telegram、Messenger、Instagram 和 Discord 账号"
   msg:
     general: "你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord 多开 + 翻译），可以介绍一下吗？"
@@ -31,7 +31,7 @@ ui:
 
 home:
   title: "WhatsApp、Telegram 多开翻译软件（电脑版）| GlotChat"
-  description: "一个窗口管理 WhatsApp、Telegram、Messenger、Instagram 和 Discord 账号，所有聊天在电脑上离线翻译，支持 49 种语言，发送前可核对译文。免费试用 7 天。"
+  description: "一个窗口管理 WhatsApp、Telegram、Messenger、Instagram 和 Discord 账号，所有聊天在电脑上离线翻译，支持全球主流语言，发送前可核对译文。免费试用 7 天。"
   keywords: "WhatsApp翻译,Telegram翻译,WhatsApp多开,Telegram多开,Messenger翻译,Instagram私信翻译,Discord翻译,聚合聊天软件,外贸WhatsApp翻译软件"
   og_title: "GlotChat —— WhatsApp、Telegram、Messenger、Instagram、Discord 一个窗口，每位客户都用他的语言"
   og_heading: "所有聊天应用一个窗口，每位客户都用他的语言"
@@ -78,7 +78,7 @@ pages:
         media_alt: "在 GlotChat 中切换 WhatsApp、Telegram、Messenger、Instagram 和 Discord，每个聊天都已翻译"
       - type: facts
         label: "关键数据"
-        items: [["5", "个聊天应用，一个窗口"], ["27+", "个账号同时运行（实测）"], ["49", "种翻译语言，离线"], ["1", "个套餐包含所有应用"]]
+        items: [["5", "个聊天应用，一个窗口"], ["27+", "个账号同时运行（实测）"], ["AI", "全球主流语言，在你的电脑上翻译"], ["1", "个套餐包含所有应用"]]
       - type: table
         id: apps
         k: "支持的应用"
@@ -132,7 +132,7 @@ pages:
 
   messenger-translator:
     title: "Facebook Messenger 翻译器 + Messenger 多开（电脑版）"
-    description: "在 Windows 上双向翻译 Facebook Messenger 聊天，多个 Messenger 账号并排运行。49 种语言，离线翻译。免费试用 7 天。"
+    description: "在 Windows 上双向翻译 Facebook Messenger 聊天，多个 Messenger 账号并排运行。全球主流语言，离线翻译。免费试用 7 天。"
     keywords: "Messenger翻译,Facebook Messenger翻译,Messenger多开,Facebook多开,Messenger自动翻译,Facebook外贸翻译"
     short: "Messenger 翻译器"
     icon: "💬"
@@ -157,7 +157,7 @@ pages:
         k: "你能得到什么"
         h: "让 Messenger 销售更轻松"
         items:
-          - {icon: "🌐", h: "双向翻译", p: "收到的消息自动翻译；你的回复在发送前翻译。49 种语言，任意组合。"}
+          - {icon: "🌐", h: "双向翻译", p: "收到的消息自动翻译；你的回复在发送前翻译。全球主流语言，任意组合。"}
           - {icon: "↩", h: "“对方将读到”核对", p: "发送前看到译文回译成中文的内容。价格和数字会自动检查。"}
           - {icon: "🗂", h: "Messenger 多开", p: "多个 Facebook 账号的 Messenger 同时打开 —— 彼此隔离，各自有通知。"}
           - {icon: "🔔", h: "按账号显示通知", p: "每条通知都标明所属账号。点击即可打开对应聊天。"}
@@ -188,7 +188,7 @@ pages:
 
   instagram-dm-translator:
     title: "Instagram 私信翻译器 + Instagram 多开（电脑版）"
-    description: "在 Windows 上双向翻译 Instagram 私信，多个 Instagram 账号并排运行。49 种语言，离线翻译。免费试用 7 天。"
+    description: "在 Windows 上双向翻译 Instagram 私信，多个 Instagram 账号并排运行。全球主流语言，离线翻译。免费试用 7 天。"
     keywords: "Instagram私信翻译,Instagram翻译,Instagram多开,Instagram电脑版,ins私信翻译,Instagram外贸"
     short: "Instagram 私信翻译"
     icon: "📸"
@@ -213,7 +213,7 @@ pages:
         k: "你能得到什么"
         h: "为在 Instagram 上卖货的店铺和博主打造"
         items:
-          - {icon: "🌐", h: "双向翻译", p: "私信自动翻译；你的回复在发送前翻译。49 种语言，任意组合。"}
+          - {icon: "🌐", h: "双向翻译", p: "私信自动翻译；你的回复在发送前翻译。全球主流语言，任意组合。"}
           - {icon: "↩", h: "“对方将读到”核对", p: "发送前看到回复回译成中文的内容。价格、尺码和数字会自动检查。"}
           - {icon: "🗂", h: "Instagram 多开", p: "店铺号、品牌号和个人号同时打开 —— 彼此隔离，无需切换。"}
           - {icon: "🔔", h: "按账号显示通知", p: "知道是哪个 Instagram 账号收到了消息。点击通知直接打开对应聊天。"}
@@ -244,7 +244,7 @@ pages:
 
   discord-translator:
     title: "Discord 翻译器 + Discord 多开（电脑版）"
-    description: "在 Windows 上翻译 Discord 服务器和私信中的消息，多个 Discord 账号并排运行。49 种语言，离线翻译。免费试用 7 天。"
+    description: "在 Windows 上翻译 Discord 服务器和私信中的消息，多个 Discord 账号并排运行。全球主流语言，离线翻译。免费试用 7 天。"
     keywords: "Discord翻译,Discord翻译器,Discord自动翻译,Discord多开,Discord电脑版多账号"
     short: "Discord 翻译器"
     icon: "🎮"
@@ -269,7 +269,7 @@ pages:
         k: "你能得到什么"
         h: "为 Discord 上的社区、工作室和卖家打造"
         items:
-          - {icon: "🌐", h: "服务器和私信", p: "频道和私信中的消息自动翻译，49 种语言。"}
+          - {icon: "🌐", h: "服务器和私信", p: "频道和私信中的消息自动翻译，全球主流语言。"}
           - {icon: "↩", h: "“对方将读到”核对", p: "发送前看到回复回译成中文的内容 —— 价格和数字会自动检查。"}
           - {icon: "🗂", h: "Discord 多开", p: "工作室号、客服号和个人号同时打开 —— 彼此隔离，各自有通知。"}
           - {icon: "🔔", h: "按账号显示通知", p: "每条通知都标明账号。点击即可打开对应对话。"}

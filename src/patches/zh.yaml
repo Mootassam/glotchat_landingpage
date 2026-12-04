@@ -6,7 +6,7 @@ ui:
   beta: "测试版"
   nav:
     translator: "WhatsApp 翻译器"
-    translator_s: "聊天、语音和图片，49 种语言"
+    translator_s: "聊天、语音和图片，全球主流语言"
     accounts: "WhatsApp 多开"
     accounts_s: "所有号码集中在一个窗口"
     tg_translator: "Telegram 翻译器"
@@ -15,7 +15,7 @@ ui:
     tg_accounts_s: "多个 Telegram 账号并排使用"
   cta_trial: "免费下载 · 试用 7 天"
   micro: ["免费试用 7 天，无需付款", "Telegram 真人客服回复", "每年 69 USDT 起"]
-  trust: ["内置官方 WhatsApp 网页版和 Telegram", "聊天记录只在你的电脑上", "Windows 10 和 11", "49 种语言，离线翻译"]
+  trust: ["内置官方 WhatsApp 网页版和 Telegram", "聊天记录只在你的电脑上", "Windows 10 和 11", "全球主流语言，离线翻译"]
   faq_more: "还有其他问题？在 Telegram 上直接问我们："
   finder:
     q: "你一共使用多少个账号（WhatsApp + Telegram）？"
@@ -39,9 +39,9 @@ ui:
     tagline: "所有 WhatsApp 和 Telegram 账号集中在一个窗口，每位客户都用他的语言沟通。专为跨境生意打造。"
     trademark: "WhatsApp、Telegram、Messenger、Instagram 和 Discord 是其各自所有者的商标。GlotChat 是独立产品，与上述公司没有任何隶属、认可或赞助关系。"
   og_kicker: "WhatsApp + Telegram 多开翻译软件（电脑版）"
-  og_chips: ["WhatsApp + Telegram", "49 种语言", "免费试用 7 天"]
-  app_description: "Windows 桌面软件：在一个窗口中运行多个 WhatsApp 和 Telegram 账号（每个账号独立隔离，可单独设置通知和代理），并在电脑上离线翻译消息、语音和图片中的文字，支持 49 种语言，发送前可核对译文。"
-  feature_list: ["一个窗口运行多个 WhatsApp 和 Telegram 账号", "Messenger、Instagram、Discord（测试版）", "每个账号独立会话，可单独设置代理", "按账号显示通知", "49 种语言双向聊天翻译", "发送前回译核对", "自动检查译文中的价格和数字", "语音消息转文字并翻译（显示进度）", "图片文字识别并翻译（OCR）", "品牌名“不翻译”列表", "快捷回复模板", "在电脑上离线翻译", "中文、英文和俄文界面"]
+  og_chips: ["WhatsApp + Telegram", "全球主流语言", "免费试用 7 天"]
+  app_description: "Windows 桌面软件：在一个窗口中运行多个 WhatsApp 和 Telegram 账号（每个账号独立隔离，可单独设置通知和代理），并在电脑上离线翻译消息、语音和图片中的文字，支持全球主流语言，发送前可核对译文。"
+  feature_list: ["一个窗口运行多个 WhatsApp 和 Telegram 账号", "Messenger、Instagram、Discord（测试版）", "每个账号独立会话，可单独设置代理", "按账号显示通知", "全球主流语言双向聊天翻译", "发送前回译核对", "自动检查译文中的价格和数字", "语音消息转文字并翻译（显示进度）", "图片文字识别并翻译（OCR）", "品牌名“不翻译”列表", "快捷回复模板", "在电脑上离线翻译", "中文、英文和俄文界面"]
   msg:
     general: "你好！我想了解 GlotChat（WhatsApp 和 Telegram 多开 + 翻译），可以介绍一下吗？"
     demo: "你好！可以给我在线演示一下 GlotChat 吗？"
@@ -58,7 +58,7 @@ ui:
 pages:
   home:
     title: "WhatsApp 和 Telegram 多开翻译软件（电脑版）| GlotChat"
-    description: "一个窗口管理所有 WhatsApp 和 Telegram 账号，聊天、语音、图片在电脑上离线翻译，支持 49 种语言，发送前可核对译文。免费试用 7 天。"
+    description: "一个窗口管理所有 WhatsApp 和 Telegram 账号，聊天、语音、图片在电脑上离线翻译，支持全球主流语言，发送前可核对译文。免费试用 7 天。"
     keywords: "WhatsApp翻译,Telegram翻译,WhatsApp多开,Telegram多开,WhatsApp电脑版多开,外贸WhatsApp翻译软件,WhatsApp自动翻译,TG翻译"
     og_title: "GlotChat —— 所有 WhatsApp 和 Telegram 账号一个窗口，每位客户都用他的语言"
     og_heading: "WhatsApp 和 Telegram 一个窗口，每位客户都用他的语言"
@@ -85,7 +85,7 @@ pages:
       - {id: photo, icon: "📷", label: "图片", cap: "发票、订单、文件的照片：识别文字并翻译。"}
     - type: facts
       label: "关键数据"
-      items: [["2 + 3", "WhatsApp 和 Telegram，另有 3 个测试版应用"], ["27+", "个账号同时运行（实测）"], ["49", "种翻译语言，离线"], ["0", "条消息发送到云端翻译"]]
+      items: [["2 + 3", "WhatsApp 和 Telegram，另有 3 个测试版应用"], ["27+", "个账号同时运行（实测）"], ["AI", "全球主流语言，在你的电脑上翻译"], ["0", "条消息发送到云端翻译"]]
     - type: apps
       id: apps
       k: "一个软件，管理所有聊天"
@@ -260,7 +260,7 @@ pages:
           - ["WhatsApp 和 WhatsApp Business", "✓", "✓", "✓"]
           - ["Telegram", "✓", "✓", "✓"]
           - ["Messenger、Instagram、Discord（测试版）", "✓", "✓", "✓"]
-          - ["双向聊天翻译（49 种语言）", "✓", "✓", "✓"]
+          - ["双向聊天翻译（全球主流语言）", "✓", "✓", "✓"]
           - ["“对方将读到”核对 + 数字检查", "✓", "✓", "✓"]
           - ["语音转文字（约 100 种语言）", "✓", "✓", "✓"]
           - ["图片文字翻译", "✓", "✓", "✓"]
@@ -291,7 +291,7 @@ pages:
 
   whatsapp-translator:
     title: "WhatsApp 翻译器电脑版 —— 聊天、语音、图片离线翻译"
-    description: "在电脑上双向翻译 WhatsApp：消息、语音和图片文字，49 种语言，离线翻译，发送前可核对译文。免费试用 7 天。"
+    description: "在电脑上双向翻译 WhatsApp：消息、语音和图片文字，全球主流语言，离线翻译，发送前可核对译文。免费试用 7 天。"
     keywords: "WhatsApp翻译,WhatsApp翻译软件,WhatsApp自动翻译,WhatsApp语音翻译,WhatsApp电脑版翻译,外贸WhatsApp翻译"
     short: "WhatsApp 翻译器"
     icon: "🌐"
@@ -300,7 +300,7 @@ pages:
       - type: hero
         k: "WhatsApp 翻译器（电脑版）"
         h1: "每个 WhatsApp 聊天都能翻译 —— <span class=\"grad\">双向翻译，就在 WhatsApp 里</span>"
-        lead: "客户的消息在原文下方显示翻译。你的回复在发送前翻译 —— 并且你能看到客户将读到什么。语音和图片也一样，49 种语言，在你的电脑上离线完成。"
+        lead: "客户的消息在原文下方显示翻译。你的回复在发送前翻译 —— 并且你能看到客户将读到什么。语音和图片也一样，全球主流语言，在你的电脑上离线完成。"
         media: "video:chat"
         media_alt: "GlotChat 把西班牙语 WhatsApp 聊天翻译成中文"
       - type: steps
@@ -333,7 +333,7 @@ pages:
           main: "¡Sí, tenemos la talla L! El envío a Madrid es gratis esta semana."
           notes: [["back", "↩ 对方将读到：有 L 码！本周寄到马德里免运费。"], ["info", "你写的是：有L码，这周寄马德里包邮"]]
       - type: langs
-        k: "49 种语言"
+        k: "全球主流语言"
         h: "以下任意两种语言之间互译"
         p: "任意组合都可以 —— 中文到阿拉伯语、土耳其语到西班牙语、俄语到葡萄牙语。语音消息可识别约 100 种口语语言。"
       - type: faq
@@ -354,7 +354,7 @@ pages:
 
   telegram-translator:
     title: "Telegram 翻译器电脑版 —— 每个聊天自动翻译"
-    description: "在 Windows 上双向翻译 Telegram：收到的消息在原文下方显示翻译，回复在发送前翻译。49 种语言，离线翻译。免费试用 7 天。"
+    description: "在 Windows 上双向翻译 Telegram：收到的消息在原文下方显示翻译，回复在发送前翻译。全球主流语言，离线翻译。免费试用 7 天。"
     keywords: "Telegram翻译,TG翻译,Telegram翻译软件,Telegram自动翻译,电报翻译,Telegram电脑版翻译"
     short: "Telegram 翻译器"
     icon: "✈️"
@@ -363,7 +363,7 @@ pages:
       - type: hero
         k: "Telegram 翻译器（电脑版）"
         h1: "用客户的语言，<span class=\"grad\">和每位 Telegram 客户沟通</span>"
-        lead: "打开聊天，每条消息都已经在原文下方翻译好。用中文写回复 —— GlotChat 翻译、显示客户将读到的内容，然后发送。49 种语言，在你的电脑上离线完成。"
+        lead: "打开聊天，每条消息都已经在原文下方翻译好。用中文写回复 —— GlotChat 翻译、显示客户将读到的内容，然后发送。全球主流语言，在你的电脑上离线完成。"
         media: "video:telegram"
         media_alt: "GlotChat 把俄语 Telegram 聊天翻译成中文"
       - type: steps
@@ -397,7 +397,7 @@ pages:
           notes: [["back", "↩ 对方将读到：可以，我们明天就能发货。货到付款。"]]
       - type: langs
         soft: true
-        k: "49 种语言"
+        k: "全球主流语言"
         h: "以下任意语言的 Telegram 聊天"
         p: "俄语、阿拉伯语、波斯语、土耳其语、西班牙语、印地语等 —— 任意组合都可以。"
       - type: faq
@@ -462,7 +462,7 @@ pages:
           - ["每个账号独立代理", "✕", "~ 需要插件", "~", "✓"]
           - ["自动重启卡住的账号", "✕", "✕", "✕", "✓"]
           - ["Telegram 在同一个窗口", "✕", "✕", "✕", "✓"]
-          - ["内置翻译", "✕", "✕", "✕", "✓ 49 种语言"]
+          - ["内置翻译", "✕", "✕", "✕", "✓ 全球主流语言"]
           - ["费用", "免费", "免费", "免费 / 付费", "每年 69 USDT 起"]
         note: "两三个号码用免费方法就够了。号码多、客户说外语时，才需要 GlotChat。"
       - type: faq
@@ -496,7 +496,7 @@ pages:
         media_alt: "GlotChat 中的多个 Telegram 账号"
       - type: facts
         label: "关键数据"
-        items: [["3+", "没有 3 个账号的限制"], ["1", "个窗口管理 Telegram + WhatsApp"], ["1 个代理", "每个账号可单独设置"], ["49", "种翻译语言"]]
+        items: [["3+", "没有 3 个账号的限制"], ["1", "个窗口管理 Telegram + WhatsApp"], ["1 个代理", "每个账号可单独设置"], ["AI", "全球主流语言，在你的电脑上翻译"]]
       - type: cards
         k: "为多账号打造"
         h: "每个店铺、每个员工、每个市场都有自己的 Telegram"
@@ -518,7 +518,7 @@ pages:
           - ["通知显示账号", "~", "~", "✓"]
           - ["每个账号独立代理", "✕ 所有账号共用", "~ 需要插件", "✓"]
           - ["WhatsApp 在同一个窗口", "✕", "✕", "✓"]
-          - ["你的回复自动翻译", "✕", "✕", "✓ 49 种语言"]
+          - ["你的回复自动翻译", "✕", "✕", "✓ 全球主流语言"]
           - ["费用", "免费", "免费", "每年 69 USDT 起"]
         note: "Telegram 的账号限制可能会变化；以上为 2026 年 Telegram 桌面版的情况。"
       - type: faq

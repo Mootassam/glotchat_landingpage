@@ -13,7 +13,7 @@ ui:
   nav:
     product: "Product"
     translator: "WhatsApp translator"
-    translator_s: "Chats, voice notes & photos in 49 languages"
+    translator_s: "Chats, voice notes & photos in every major language"
     accounts: "Multiple WhatsApp accounts"
     accounts_s: "Every number in one window on your PC"
     tg_translator: "Telegram translator"
@@ -51,7 +51,7 @@ ui:
   expand: "Watch full screen"
   demo_label: "GlotChat demo"
   micro: ["7 days free — no card, no payment", "Real person replies on Telegram", "From $9 / month"]
-  trust: ["Official WhatsApp Web & Telegram inside", "Chats stay on your PC", "Windows 10 & 11", "49 languages, offline"]
+  trust: ["Official WhatsApp Web & Telegram inside", "Chats stay on your PC", "Windows 10 & 11", "Every major language, offline"]
   breadcrumb: "Breadcrumb"
   breadcrumb_home: "Home"
   updated: "Updated"
@@ -133,9 +133,9 @@ ui:
     trademark: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads are trademarks of their respective owners. GlotChat is an independent product and is not affiliated with, endorsed or sponsored by any of them."
   og_kicker: "All-in-one messenger with translation for PC"
   og_sub: "Text, voice notes & photos translated offline on your PC."
-  og_chips: ["7 apps, one window", "49 languages", "7-day free trial"]
-  app_description: "All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats offline in 49 languages (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent."
-  feature_list: ["Multiple WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window", "Isolated session and optional proxy per account", "Notifications per account", "Two-way chat translation in 49 languages", "Back-translation check before sending", "Prices and numbers checked in every translation", "Voice message transcription and translation with progress", "Text-in-photo translation (OCR)", "Never-translate list for brand names", "Quick-reply templates", "Offline translation on your PC", "English, Chinese and Russian interface"]
+  og_chips: ["7 apps, one window", "Every major language", "7-day free trial"]
+  app_description: "All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats offline in every major language (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent."
+  feature_list: ["Multiple WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window", "Isolated session and optional proxy per account", "Notifications per account", "Two-way chat translation in every major language", "Back-translation check before sending", "Prices and numbers checked in every translation", "Voice message transcription and translation with progress", "Text-in-photo translation (OCR)", "Never-translate list for brand names", "Quick-reply templates", "Offline translation on your PC", "English, Chinese and Russian interface"]
   msg:
     general: "Hi! I'm interested in GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads + translation). Can you tell me more?"
     demo: "Hi! Can you show me GlotChat in a live demo?"
@@ -194,7 +194,7 @@ pages:
     icon: "🏠"
     blocks:
     - type: hero_home
-      eyebrow: "7 chat apps · AI translation on your PC · 49 languages"
+      eyebrow: "7 chat apps · AI translation on your PC · Every major language"
       h1: "GlotChat, the all-in-one messenger. <span class=\"grad\">Every app. Every language.</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads — as many accounts of each as you need — in one window on your PC. Read every customer in your language and reply in theirs, knowing exactly what they'll read."
       micro:
@@ -232,7 +232,7 @@ pages:
       items:
       - ["7", "chat apps in one window"]
       - ["∞", "separate accounts, side by side"]
-      - ["49", "languages, translated on your PC"]
+      - ["AI", "translation in every major language, on your PC"]
       - ["$0", "no credit card required"]
       - ["7 days", "free to start — upgrade later"]
     - type: apps
@@ -454,7 +454,7 @@ pages:
           - ["Messenger, Instagram & Discord", "✓", "✓", "✓"]
           - ["BAND", "✓", "✓", "✓"]
           - ["Threads", "✓", "✓", "✓"]
-          - ["Two-way chat translation (49 languages)", "✓", "✓", "✓"]
+          - ["Two-way chat translation (every major language)", "✓", "✓", "✓"]
           - ["“They will read” check + number check", "✓", "✓", "✓"]
           - ["Voice notes → text (~100 languages)", "✓", "✓", "✓"]
           - ["Text in photos translated", "✓", "✓", "✓"]
@@ -486,7 +486,7 @@ pages:
   # ================================================================ WHATSAPP TRANSLATOR
   whatsapp-translator:
     title: "WhatsApp Translator for PC – Chats, Voice & Photos, Offline"
-    description: "Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in 49 languages, offline — with a check before you send. Free trial."
+    description: "Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in every major language, offline — with a check before you send. Free trial."
     keywords: "whatsapp translator, whatsapp translator pc, translate whatsapp messages, whatsapp auto translate, whatsapp voice message translator"
     short: "WhatsApp translator"
     icon: "🌐"
@@ -495,7 +495,7 @@ pages:
       - type: hero
         k: "WhatsApp translator for PC"
         h1: "Translate every WhatsApp chat — <span class=\"grad\">both ways, right inside WhatsApp</span>"
-        lead: "Customer messages are translated under the original. Your replies are translated before they're sent — and you see what the customer will read. Voice notes and photos too, in 49 languages, offline on your own PC."
+        lead: "Customer messages are translated under the original. Your replies are translated before they're sent — and you see what the customer will read. Voice notes and photos too, in every major language, offline on your own PC."
         media: "video:chat"
         media_alt: "A WhatsApp chat translated between Spanish and English inside GlotChat"
       - type: steps
@@ -537,7 +537,7 @@ pages:
         media: "video:voice"
         alt: "A WhatsApp voice note transcribed and translated in GlotChat"
       - type: langs
-        k: "49 languages"
+        k: "Every major language"
         h: "Translate between any of these languages"
         p: "Any pair works — Arabic to Chinese, Turkish to Spanish, Russian to Portuguese. Voice notes are recognised in about 100 spoken languages."
       - type: related
@@ -563,7 +563,7 @@ pages:
   # ================================================================ TELEGRAM TRANSLATOR (new)
   telegram-translator:
     title: "Telegram Translator for PC – Auto-Translate Every Chat"
-    description: "Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. 49 languages, offline. Free 7-day trial."
+    description: "Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. Every major language, offline. Free 7-day trial."
     keywords: "telegram translator, telegram translator pc, translate telegram messages, telegram auto translate, telegram chat translator"
     short: "Telegram translator"
     icon: "✈️"
@@ -572,7 +572,7 @@ pages:
       - type: hero
         k: "Telegram translator for PC"
         h1: "Talk to every Telegram customer <span class=\"grad\">in their language</span>"
-        lead: "Open a chat and every message is already translated under the original. Write your reply in your language — GlotChat translates it, shows what the customer will read, and sends it. 49 languages, offline on your PC."
+        lead: "Open a chat and every message is already translated under the original. Write your reply in your language — GlotChat translates it, shows what the customer will read, and sends it. Every major language, offline on your PC."
         media: "video:telegram"
         media_alt: "A Telegram chat translated between Russian and English inside GlotChat"
       - type: steps
@@ -606,7 +606,7 @@ pages:
           notes: [["back", "↩ They will read: Yes, we can send the order tomorrow. Payment on delivery."]]
       - type: langs
         soft: true
-        k: "49 languages"
+        k: "Every major language"
         h: "Telegram chats in any of these languages"
         p: "Russian, Arabic, Persian, Turkish, Spanish, Chinese, Hindi and 42 more — any pair works."
       - type: faq
@@ -672,7 +672,7 @@ pages:
           - ["Proxy per account", "✕", "~ with extensions", "~", "✓"]
           - ["Restarts frozen accounts", "✕", "✕", "✕", "✓"]
           - ["Telegram in the same window", "✕", "✕", "✕", "✓"]
-          - ["Built-in translation", "✕", "✕", "✕", "✓ 49 languages"]
+          - ["Built-in translation", "✕", "✕", "✕", "✓ Every major language"]
           - ["Cost", "Free", "Free", "Free / paid", "From $9 / month"]
         note: "Free methods work fine for two or three numbers. GlotChat is for when you run many — and talk to customers in other languages."
       - type: faq
@@ -707,7 +707,7 @@ pages:
         media_alt: "Several Telegram accounts in GlotChat"
       - type: facts
         label: "Key facts"
-        items: [["3+", "no 3-account limit"], ["1", "window for Telegram + WhatsApp"], ["1 proxy", "per account, if you want"], ["49", "translation languages"]]
+        items: [["3+", "no 3-account limit"], ["1", "window for Telegram + WhatsApp"], ["1 proxy", "per account, if you want"], ["AI", "translation, every major language"]]
       - type: cards
         k: "Built for many logins"
         h: "Run Telegram for every shop, team member and market"
@@ -729,7 +729,7 @@ pages:
           - ["Notifications show the account", "~", "~", "✓"]
           - ["Proxy per account", "✕ one for all", "~ with extensions", "✓"]
           - ["WhatsApp in the same window", "✕", "✕", "✓"]
-          - ["Your replies translated", "✕", "✕", "✓ 49 languages"]
+          - ["Your replies translated", "✕", "✕", "✓ Every major language"]
           - ["Cost", "Free", "Free", "From $9 / month"]
         note: "Telegram's account limits can change; this reflects Telegram Desktop as of 2026."
       - type: faq
@@ -763,7 +763,7 @@ pages:
         media_alt: "Switching between WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in GlotChat, each chat translated"
       - type: facts
         label: "Key facts"
-        items: [["7", "chat apps in one window"], ["∞", "separate accounts, side by side"], ["49", "translation languages, offline"], ["1", "plan for every app"]]
+        items: [["7", "chat apps in one window"], ["∞", "separate accounts, side by side"], ["AI", "translation, every major language"], ["1", "plan for every app"]]
       - type: table
         id: apps
         k: "Supported apps"
@@ -818,7 +818,7 @@ pages:
   # ================================================================ MESSENGER (new)
   messenger-translator:
     title: "Facebook Messenger Translator & Multiple Accounts on PC"
-    description: "Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. 49 languages, offline. Free 7-day trial."
+    description: "Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. Every major language, offline. Free 7-day trial."
     keywords: "messenger translator, facebook messenger translator, translate messenger messages, multiple messenger accounts, facebook messenger multiple accounts pc, messenger auto translate"
     short: "Messenger translator"
     icon: "💬"
@@ -844,7 +844,7 @@ pages:
         k: "What you get"
         h: "Everything that makes selling on Messenger easier"
         items:
-          - {icon: "🌐", h: "Two-way translation", p: "Incoming messages translated automatically; your replies translated before sending. 49 languages, any pair."}
+          - {icon: "🌐", h: "Two-way translation", p: "Incoming messages translated automatically; your replies translated before sending. Every major language, any pair."}
           - {icon: "↩", h: "“They will read” check", p: "See your translation translated back into your language before it goes out. Prices and numbers are checked."}
           - {icon: "🗂", h: "Many Messenger accounts", p: "Keep several Facebook accounts' Messenger open at once — each isolated, with its own notifications."}
           - {icon: "🔔", h: "Notifications per account", p: "Every notification names the account it belongs to. Click it and the right chat opens."}
@@ -876,7 +876,7 @@ pages:
   # ================================================================ INSTAGRAM (new)
   instagram-dm-translator:
     title: "Instagram DM Translator & Multiple Instagram Accounts on PC"
-    description: "Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. 49 languages, offline. Free 7-day trial."
+    description: "Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. Every major language, offline. Free 7-day trial."
     keywords: "instagram dm translator, instagram translator, translate instagram messages, multiple instagram accounts on pc, instagram direct on pc, instagram multi account"
     short: "Instagram DM translator"
     icon: "📸"
@@ -902,7 +902,7 @@ pages:
         k: "What you get"
         h: "Built for shops and creators selling on Instagram"
         items:
-          - {icon: "🌐", h: "Two-way translation", p: "DMs translated automatically; your replies translated before sending. 49 languages, any pair."}
+          - {icon: "🌐", h: "Two-way translation", p: "DMs translated automatically; your replies translated before sending. Every major language, any pair."}
           - {icon: "↩", h: "“They will read” check", p: "See your reply translated back before it goes out. Prices, sizes and numbers are checked."}
           - {icon: "🗂", h: "Many Instagram accounts", p: "Your shop, your brand and your personal account open at once — each isolated, no switching."}
           - {icon: "🔔", h: "Notifications per account", p: "Know which Instagram account got the message. Click the notification and the right chat opens."}
@@ -934,7 +934,7 @@ pages:
   # ================================================================ DISCORD (new)
   discord-translator:
     title: "Discord Translator & Multiple Discord Accounts on PC"
-    description: "Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. 49 languages, offline. Free 7-day trial."
+    description: "Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. Every major language, offline. Free 7-day trial."
     keywords: "discord translator, translate discord messages, discord auto translate, multiple discord accounts, discord multi account pc, discord translation"
     short: "Discord translator"
     icon: "🎮"
@@ -960,7 +960,7 @@ pages:
         k: "What you get"
         h: "For communities, studios and sellers on Discord"
         items:
-          - {icon: "🌐", h: "Servers and DMs", p: "Messages in channels and direct messages translated automatically, 49 languages."}
+          - {icon: "🌐", h: "Servers and DMs", p: "Messages in channels and direct messages translated automatically, every major language."}
           - {icon: "↩", h: "“They will read” check", p: "See your reply translated back before it goes out — with prices and numbers checked."}
           - {icon: "🗂", h: "Many Discord accounts", p: "Your studio, support and personal accounts open at once — each isolated, each with its own notifications."}
           - {icon: "🔔", h: "Notifications per account", p: "Every notification names the account. Click it and the right conversation opens."}
@@ -992,7 +992,7 @@ pages:
   # ================================================================ COMPARE
   band-translator:
     title: "BAND Translator & Multiple BAND Accounts on PC"
-    description: "Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. 49 languages, offline. Free 7-day trial."
+    description: "Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. Every major language, offline. Free 7-day trial."
     keywords: "band translator, band app translator, translate band chat, band app pc, multiple band accounts, band multi account, band.us translation"
     short: "BAND translator"
     icon: "👥"
@@ -1025,7 +1025,7 @@ pages:
         k: "What you get"
         h: "For teams, groups and partners on BAND"
         items:
-          - {icon: "🌐", h: "Every chat translated", p: "Incoming BAND chat messages translated automatically into your language — 49 languages, offline on your PC."}
+          - {icon: "🌐", h: "Every chat translated", p: "Incoming BAND chat messages translated automatically into your language — Every major language, offline on your PC."}
           - {icon: "↩", h: "“They will read” check", p: "See your reply translated back before it goes out, with prices and numbers checked."}
           - {icon: "🗂", h: "Many BAND accounts", p: "Each account isolated, with its own login and notifications — as many as your plan includes."}
           - {icon: "⚡", h: "Templates", p: "Save the answers you write every day and insert them with one click."}
@@ -1138,7 +1138,7 @@ pages:
           - {icon: "↻", h: "Translate again", p: "Not happy with a translation? One click asks the AI for another one."}
           - {icon: "💸", h: "No API fee", p: "No ChatGPT or DeepL subscription, no key, no per-word cost. It is included in GlotChat."}
           - {icon: "📴", h: "Works offline", p: "After the one-time download, translation keeps working without internet."}
-          - {icon: "🔀", h: "Your choice of engine", p: "Prefer the classic offline translator (49 languages) or your own DeepL key? Switch any time on the Languages page."}
+          - {icon: "🔀", h: "Your choice of engine", p: "Prefer the classic offline translator (all major languages) or your own DeepL key? Switch any time on the Languages page."}
       - type: faq
         k: "FAQ"
         h: "GlotChat AI — questions"
@@ -1227,7 +1227,7 @@ pages:
         rows:
           - ["Chat apps in one window", "✓", "✓", "✓", "✓", "✓ 7 chat apps"]
           - ["Several accounts of the same app", "✓", "✓", "✓", "✓", "✓"]
-          - ["Built-in two-way chat translation", "✕", "✕", "✕", "✕", "✓ 49 languages"]
+          - ["Built-in two-way chat translation", "✕", "✕", "✕", "✕", "✓ Every major language"]
           - ["See what the customer will read before sending", "✕", "✕", "✕", "✕", "✓"]
           - ["Voice notes and photo text translated", "✕", "✕", "✕", "✕", "✓ WhatsApp & Telegram"]
           - ["Hundreds of other apps (Slack, Gmail…)", "✓", "✓", "✓", "✓", "✕ chat apps only"]
@@ -1248,7 +1248,7 @@ pages:
         k: "What GlotChat adds"
         h: "Everything an all-in-one messenger does — plus translation"
         items:
-          - {icon: "🌐", h: "Translated under the original", p: "Every incoming message shows its translation right below it, in 49 languages."}
+          - {icon: "🌐", h: "Translated under the original", p: "Every incoming message shows its translation right below it, in every major language."}
           - {icon: "↩", h: "Checked before sending", p: "Write in your language. See what the customer will read, translated back, before it goes."}
           - {icon: "🎙", h: "Voice notes and photos", p: "Voice notes turned into text and text in photos translated, on WhatsApp and Telegram."}
           - {icon: "🗂", h: "Accounts per app", p: "5, 15 or unlimited accounts of each app — WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads."}
@@ -1359,7 +1359,7 @@ pages:
         h: "Real estate questions"
         items:
           - ["Can each agent keep their own WhatsApp number?", "Yes. Each number is a separate, isolated account in GlotChat. Name them by agent or by project, and notifications always show which one a message is for."]
-          - ["Which languages do our buyers' messages get translated from?", "49 languages for text — including Russian, Arabic, Chinese, Hindi, Persian, French, German and Turkish — and about 100 for voice notes."]
+          - ["Which languages do our buyers' messages get translated from?", "Every major language for text — including Russian, Arabic, Chinese, Hindi, Persian, French, German and Turkish — and about 100 for voice notes."]
           - ["Can several agents use it on different computers?", "Business covers up to 3 computers. For a bigger team, ask us for a custom offer."]
       - type: related
         k: "More"
@@ -1420,7 +1420,7 @@ pages:
     blocks:
       - type: hero
         k: "For exporters, traders & wholesalers"
-        h1: "Talk to buyers in 49 languages — <span class=\"grad\">while you write in yours</span>"
+        h1: "Talk to buyers in their own language — <span class=\"grad\">while you write in yours</span>"
         lead: "Quotes, samples, payment terms and shipping updates happen on WhatsApp and Telegram. GlotChat keeps every sales account in one window and translates every message, voice note and photo of an order — offline."
         media: "video:photo"
         media_alt: "An order screenshot translated in GlotChat"
@@ -1498,13 +1498,13 @@ pages:
       - type: guides_list
 
   guides/multiple-whatsapp-accounts-on-pc:
-    title: "How to Use Multiple WhatsApp Accounts on One PC (2026)"
-    description: "3 ways to run two or more WhatsApp accounts on Windows: WhatsApp Desktop + Web, browser profiles, or a multi-account app. Steps, limits and tips."
+    title: "How to Use 2+ WhatsApp Accounts on One PC or Laptop (2026)"
+    description: "Run 2 or more WhatsApp accounts on one Windows PC or laptop: WhatsApp Desktop + Web (free), Chrome profiles, or one app for every number. Easy steps + tips."
     short: "Multiple WhatsApp accounts on one PC"
     icon: "🗂"
     article: true
     published: "2026-10-11"
-    updated: "2026-10-27"
+    updated: "2026-12-04"
     og_heading: "How to use multiple WhatsApp accounts on one PC"
     blocks:
       - type: hero
@@ -1582,6 +1582,9 @@ pages:
           - ["Can I use two WhatsApp accounts on one computer?", "Yes. The simplest way is the WhatsApp Desktop app for one account and WhatsApp Web in a browser for the second."]
           - ["How many WhatsApp accounts can I use on one PC?", "There's no fixed limit when each account runs in its own session; memory is the limit."]
           - ["Do I need to keep my phones on?", "No, linked devices work while the phone is off. But open WhatsApp on each phone at least every two weeks, or the linked device is logged out."]
+          - ["Can I open 2 WhatsApp accounts on WhatsApp Web?", "Not in the same browser window: one browser profile holds one WhatsApp Web session. Use a second browser profile (or a different browser) for the second account, or an app that gives every account its own session in one window."]
+          - ["Can I have two WhatsApp accounts on a laptop?", "Yes. A laptop works exactly like a desktop PC: WhatsApp Desktop + WhatsApp Web for two accounts, or a multi-account app for more. Each account needs about 300–450 MB of memory."]
+          - ["How do I switch WhatsApp accounts on a laptop?", "WhatsApp Desktop shows one account at a time. With two browser profiles you switch windows; in GlotChat every account is in one list and you switch with a click or Ctrl+K."]
       - type: related
         k: "Next"
         h: "Keep reading"
@@ -1637,7 +1640,7 @@ pages:
           3. Type your reply in your own language — before it sends, GlotChat shows **what the other person will read**, checks every number, and offers other wordings.
           4. Voice notes and photo text are translated too, and translation runs **on your own PC**, so your chats aren't sent to a cloud service.
 
-          **Good for:** real conversations, customers who write in other languages, and anyone who also uses WhatsApp — GlotChat runs WhatsApp accounts in the same window. It translates 49 languages offline.
+          **Good for:** real conversations, customers who write in other languages, and anyone who also uses WhatsApp — GlotChat runs WhatsApp accounts in the same window. It translates every major language offline.
 
           ## Which method should you choose?
 
@@ -1802,7 +1805,7 @@ pages:
           GlotChat is a Windows app made specifically for running many messaging accounts in one window, with translation built in.
 
           - **Accounts:** as many as you need, each in its own isolated session.
-          - **Good:** one window, per-account notifications, optional proxy per account, and **two-way translation** in 49 languages that runs on your PC — with a check of what the other person will read before you send. Telegram, Messenger, Instagram, Discord, BAND and Threads run in the same window.
+          - **Good:** one window, per-account notifications, optional proxy per account, and **two-way translation** in every major language that runs on your PC — with a check of what the other person will read before you send. Telegram, Messenger, Instagram, Discord, BAND and Threads run in the same window.
           - **Limits:** Windows only, and it's paid after the trial (7 days free, then from $9 a month).
 
           ## Side-by-side
@@ -1836,13 +1839,13 @@ pages:
         items: ["guides/multiple-whatsapp-accounts-on-pc", "guides/whatsapp-on-two-phones", "compare"]
 
   guides/translate-whatsapp-messages-on-pc:
-    title: "How to Translate WhatsApp Messages on PC (Text, Voice, Photos)"
-    description: "How to translate WhatsApp chats on a computer: copy-paste, browser extensions or built-in translation — plus voice notes and photos, and privacy tips."
+    title: "How to Translate WhatsApp Messages on PC – Free & Automatic"
+    description: "Translate WhatsApp messages to English or any language on PC: free copy-paste, extensions, or automatic two-way translation, plus voice notes and screenshots."
     short: "Translate WhatsApp on PC"
     icon: "🌐"
     article: true
     published: "2026-10-11"
-    updated: "2026-10-27"
+    updated: "2026-12-04"
     og_heading: "How to translate WhatsApp messages, voice notes and photos on PC"
     blocks:
       - type: hero
@@ -1881,7 +1884,7 @@ pages:
           4. **Voice notes:** click *Transcribe* to turn a voice message into text and translate it.
           5. **Photos:** click *Read text* to read and translate invoices, price lists or screenshots.
 
-          Translation runs **offline on your PC** in 49 languages, so messages aren't sent to Google, DeepL or an AI service. The same works for Telegram accounts in GlotChat.
+          Translation runs **offline on your PC** in every major language, so messages aren't sent to Google, DeepL or an AI service. The same works for Telegram accounts in GlotChat.
 
           ## How to translate WhatsApp voice messages
 
@@ -1921,11 +1924,11 @@ pages:
       - type: related
         k: "Next"
         h: "Keep reading"
-        items: ["guides/multiple-whatsapp-accounts-on-pc", "whatsapp-translator", "pricing"]
+        items: ["guides/translate-whatsapp-screenshots", "guides/multiple-whatsapp-accounts-on-pc", "whatsapp-translator"]
 
   guides/multiple-telegram-accounts-on-pc:
-    title: "How to Use Multiple Telegram Accounts on PC (2026 Guide)"
-    description: "How to run more than one Telegram account on Windows: Telegram Desktop's account switcher, Telegram Web in browser profiles, or a multi-account app."
+    title: "Multiple Telegram Accounts on PC: Beat the 3-Account Limit (2026)"
+    description: "Run more than 3 Telegram accounts on Windows: Telegram Desktop's switcher, Telegram Web in browser profiles, or one window for all accounts. Steps and tips."
     short: "Multiple Telegram accounts on PC"
     icon: "✈️"
     article: true
@@ -2037,7 +2040,7 @@ pages:
 
           ## 1. GlotChat — best for customers in other languages
 
-          GlotChat runs **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads** in one window on Windows, with several accounts of each app. What makes it different: every chat is **translated both ways** in 49 languages. Incoming messages show a translation under the original, and your reply is translated before you send it — with what the customer will read shown first. On WhatsApp and Telegram, voice notes and text in photos are translated too. The translator runs offline on your PC.
+          GlotChat runs **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads** in one window on Windows, with several accounts of each app. What makes it different: every chat is **translated both ways** in every major language. Incoming messages show a translation under the original, and your reply is translated before you send it — with what the customer will read shown first. On WhatsApp and Telegram, voice notes and text in photos are translated too. The translator runs offline on your PC.
 
           - **Best for:** sellers, exporters, agencies and support teams with international customers.
           - **Not for:** Mac users, or people who need Slack, email and other work apps.
@@ -2077,7 +2080,7 @@ pages:
           |---|---|---|---|---|---|
           | WhatsApp, Telegram, Messenger, Instagram | Yes | Yes | Yes | Yes | Yes |
           | Several accounts of one app | Yes | Yes | Yes | Yes | Yes |
-          | Two-way chat translation | **Yes, 49 languages** | No | No | No | No |
+          | Two-way chat translation | **Yes, every major language** | No | No | No | No |
           | Voice notes & photos translated | **Yes** (WhatsApp, Telegram) | No | No | No | No |
           | Other work apps (Slack, Gmail…) | No | Yes | Yes | Yes | Yes |
           | Windows / Mac / Linux | Windows | All | All | All | All |
@@ -2100,7 +2103,7 @@ pages:
         h: "Quick answers"
         items:
           - ["What is the best all-in-one messenger app?", "It depends on what you need. For customers in other languages, GlotChat — it's the only one here that translates chats both ways. For many work apps, Rambox or Wavebox. For free and open source, Ferdium."]
-          - ["Which all-in-one messenger translates messages?", "GlotChat translates every chat in WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, both ways, in 49 languages — offline on your PC."]
+          - ["Which all-in-one messenger translates messages?", "GlotChat translates every chat in WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, both ways, in every major language — offline on your PC."]
           - ["Can I use several WhatsApp accounts in one app?", "Yes. All five apps in this list can open several WhatsApp accounts side by side."]
           - ["Is there a free all-in-one messenger?", "Ferdium is free. Rambox, Franz and Wavebox have limited free plans. GlotChat is free for 7 days with every feature."]
       - type: related
@@ -2277,7 +2280,7 @@ pages:
         h: "Everything WhatsApp Business Web does — for every number"
         items:
           - {icon: "🏷", h: "Labels, catalog, quick replies", p: "The Business features you know from WhatsApp Web work as usual, on every number."}
-          - {icon: "🌐", h: "Every chat translated", p: "Customers' messages translated under the original, your replies translated before you send them — 49 languages."}
+          - {icon: "🌐", h: "Every chat translated", p: "Customers' messages translated under the original, your replies translated before you send them — Every major language."}
           - {icon: "🎙", h: "Voice notes and photos", p: "Voice notes turned into text and translated; text in photos and screenshots translated too."}
           - {icon: "🧱", h: "Each number isolated", p: "Separate sessions, separate notifications and an optional proxy per number."}
           - {icon: "⚡", h: "Shared templates", p: "Prices, delivery times and payment details saved once and inserted in any chat."}
@@ -2337,7 +2340,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Chinese."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Chinese to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Chinese to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Chinese ↔ English translation — questions"
@@ -2382,7 +2385,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Arabic."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Arabic to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Arabic to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Arabic ↔ English translation — questions"
@@ -2427,7 +2430,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Spanish."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Spanish to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Spanish to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Spanish ↔ English translation — questions"
@@ -2472,7 +2475,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Portuguese."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Portuguese to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Portuguese to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Portuguese ↔ English translation — questions"
@@ -2517,7 +2520,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Russian."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Russian to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Russian to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Russian ↔ English translation — questions"
@@ -2562,7 +2565,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Turkish."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Turkish to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Turkish to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Turkish ↔ English translation — questions"
@@ -2607,7 +2610,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from French."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "French to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "French to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "French ↔ English translation — questions"
@@ -2652,7 +2655,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Korean."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Korean to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Korean to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Korean ↔ English translation — questions"
@@ -2697,7 +2700,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Vietnamese."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Vietnamese to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Vietnamese to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Vietnamese ↔ English translation — questions"
@@ -2742,7 +2745,7 @@ pages:
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Indonesian."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
-          - {icon: "🌍", h: "Any pair of 49 languages", p: "Indonesian to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
+          - {icon: "🌍", h: "Any language pair", p: "Indonesian to English today, Arabic to Spanish tomorrow — any combination works.", link: "whatsapp-translator"}
       - type: faq
         k: "FAQ"
         h: "Indonesian ↔ English translation — questions"
@@ -3038,3 +3041,90 @@ pages:
       - pricing
       - telegram-translator
       - whatsapp-translator
+  guides/translate-whatsapp-screenshots:
+    title: "How to Translate WhatsApp Screenshots & Photos (PC + Phone)"
+    description: "Translate text in WhatsApp screenshots, price lists and photos: phone camera translation, the Windows Snipping Tool, or one click inside the chat."
+    keywords: whatsapp chat screenshot translation, translate whatsapp screenshot, translate text in image whatsapp, whatsapp photo translation, translate screenshot to english
+    short: Translate screenshots & photos
+    icon: 🖼
+    article: true
+    published: '2026-12-04'
+    updated: '2026-12-04'
+    og_heading: How to translate WhatsApp screenshots and photos
+    blocks:
+    - type: hero
+      k: Guide
+      h1: How to Translate WhatsApp Screenshots and Photos
+      lead: Price lists, invoices, chat screenshots, product labels — when the text is inside a picture, you can't just copy it. Here are three ways to read it in your language, from free to one click.
+      no_cta: true
+    - type: prose
+      toc: true
+      md: |
+        Text inside an image can't be copied and pasted, so translating a screenshot takes two steps: **recognise the text (OCR), then translate it**. Every method below does both — they differ in speed and privacy.
+
+        > **Quick answer:** for one picture now and then, use your phone's camera translation or the Windows Snipping Tool's text actions. If customers send you photos and screenshots every day, use an app that recognises and translates the image right inside the chat.
+
+        ## Option 1: Phone camera translation (free)
+
+        1. Open the picture in WhatsApp and save it to your gallery (or take a screenshot).
+        2. Open a translator app on your phone and choose **Camera** or **Import image**.
+        3. The translation is drawn over the picture.
+
+        **Good for:** the occasional photo. **Downside:** you switch apps every time, and if you reply from a computer you have to pick up the phone again.
+
+        ## Option 2: Windows Snipping Tool + a translator (free)
+
+        1. Press **Win + Shift + S** and select the part of the picture with text.
+        2. In the Windows 11 Snipping Tool, click **Text actions** and copy the recognised text.
+        3. Paste it into a translation website.
+
+        **Good for:** a few images on a PC. **Downside:** several steps per picture, and the text is sent to a translation website.
+
+        ## Option 3: One click inside the chat (GlotChat)
+
+        Open a WhatsApp or Telegram chat in GlotChat and every image has a **Read text** button:
+
+        1. Click **Read text** — GlotChat recognises the text in the picture on your own PC.
+        2. The text is translated into your language and shown under the image.
+        3. Reply in your language; the customer receives theirs.
+
+        It reads Latin script, Arabic, Cyrillic, Chinese, Korean, Thai and more. Recognition and translation run on your computer, so the image is never uploaded to a translation service.
+
+        ## What about voice notes?
+
+        Voice notes also need two steps: transcribe, then translate. In GlotChat, click **Transcribe** under a voice note and both happen at once, for about 100 spoken languages.
+
+        ## Which option fits you?
+
+        | | Phone camera | Snipping Tool | GlotChat |
+        |---|---|---|---|
+        | Cost | Free | Free | 7 days free, then from $9/month |
+        | Steps | 4–5 | 3–4 | 1 click |
+        | Translation shown in the chat | No | No | Yes |
+        | Voice notes | No | No | Yes |
+        | Image stays on your PC | Not always | No | Yes |
+
+        ## Tips
+
+        - **Double-check prices and numbers** — on a blurry photo OCR can read an 8 as a 3.
+        - **Ask for the original photo**, not a screenshot of a screenshot.
+        - **Contracts and official documents** deserve a human check; machine translation is great for everyday conversation.
+
+        Customers send you photos and voice notes every day? [Download GlotChat and try it free for 7 days](/download/).
+    - type: faq
+      k: FAQ
+      h: Quick answers
+      items:
+      - - Can WhatsApp translate a picture?
+        - No. WhatsApp has no built-in image translation. Use your phone's camera translation, the Windows Snipping Tool's text actions, or GlotChat's Read text button, which recognises and translates the image inside the chat.
+      - - Is my screenshot uploaded when I translate it?
+        - Phone translator apps and translation websites usually send the image or text to an online service. GlotChat recognises and translates it on your own PC.
+      - - Which scripts can be recognised?
+        - GlotChat reads Latin script (English, Spanish, Portuguese and more), Arabic, Cyrillic (Russian), Chinese, Korean, Thai and others, and translates the text into your language.
+    - type: related
+      k: Keep reading
+      h: Related
+      items:
+      - guides/translate-whatsapp-messages-on-pc
+      - whatsapp-translator
+      - guides/multiple-whatsapp-accounts-on-pc
