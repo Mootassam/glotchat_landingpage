@@ -1532,7 +1532,79 @@ pages:
       k: Rehber
       h1: Tek bilgisayarda birden fazla WhatsApp hesabı nasıl kullanılır
       lead: 2026'da işe yarayan üç yöntem — ücretsiz iki hesap hilesinden onlarca numarayı tek pencerede çalıştırmaya kadar — adımlar, sınırlar ve dikkat edilecekler.
-      no_cta: true
+      media: video:accounts
+      media_alt: "GlotChat: bir bilgisayarda tek pencerede açık 8 WhatsApp hesabı, sohbetler çevrilmiş"
+    - type: showcase
+      id: glotchat-demo
+      k: "En kolay yol: GlotChat"
+      h: "Tüm WhatsApp numaralarınız. <span class=\"grad\">Tek pencere. Her dil.</span>"
+      p: "Yöntem 3 gerçek bir bilgisayarda böyle görünür: 8 numaranın hepsi aynı anda açık."
+      rows:
+      - media: video:accounts
+        h: "Tüm WhatsApp numaralarınız yan yana"
+        p: "Mağaza, destek, ihracat, her ülke, her satış temsilcisi: her numarayı QR kodunu tarayarak bir kez ekleyin. Her biri kendi ayrı oturumunda bağlı kalır."
+        ticks:
+        - "Business planında sınırsız hesap"
+        - "Her hesabın kendi adı, rengi ve proxy'si"
+        - "WhatsApp ve WhatsApp Business ile çalışır"
+      - media: video:chat
+        tag: "Bilgisayarınızda yapay zekâ"
+        h: "Her sohbet otomatik çevrilir"
+        p: "Müşteriler kendi dillerinde yazar, siz kendi dilinizde okursunuz. Kendi dilinizde yanıtlarsınız, müşteri kendi dilinde alır; göndermeden önce ne okuyacağını görürsünüz."
+        ticks:
+        - "Yapay zekâ çevirisi bilgisayarınızda çevrimdışı çalışır: gizli, buluta hiçbir şey gitmez"
+        - "Mesaj başına ücret yok, karakter sınırı yok"
+        - "Fiyatlar, tarihler ve telefon numaraları kontrol edilir"
+      - media: video:notify
+        h: "Asla yanlış numaradan yanıt vermeyin"
+        p: "Her bildirim hangi hesaba ait olduğunu gösterir ve zaten çevrilmiştir. Tıklayın, doğru sohbet açılsın."
+        ticks:
+        - "Her numara için okunmamış sayısı"
+        - "Günlük sorular için hızlı yanıtlar"
+        - "Donan hesaplar kendiliğinden yeniden başlar"
+      - media: video:voice
+        h: "Sesli mesajlar ve fotoğraflar da çevrilir"
+        p: "Tek tıkla sesli mesaj kendi dilinizde metne dönüşür. Fatura ve fiyat listesi fotoğrafları okunur ve çevrilir."
+        ticks:
+        - "Yaklaşık 100 konuşma dili"
+        - "Ses kaydı bilgisayarınızda kalır"
+        - "WhatsApp ve Telegram'da çalışır"
+      extras:
+      - "✈️ Telegram hesapları aynı pencerede"
+      - "💬 Messenger, Instagram, Discord, BAND ve Threads da"
+      - "🀄 English, 中文 ve Русский arayüz"
+      - "💻 Windows 10 ve 11, masaüstü veya dizüstü"
+    - type: promise
+      id: private
+      k: "Müşteriler neden GlotChat'e geçiyor"
+      h: "Çeviri: <span class=\"grad\">gizli, çevrimdışı ve sınırsız</span>"
+      p: "Çoğu sohbet çevirmeni her mesajı buluta gönderir ve karakter başına ücret alır. GlotChat'in yapay zekâsı kendi bilgisayarınızda çevirir."
+      items:
+      - icon: "🔒"
+        h: "%100 gizli"
+        p: "Müşterilerinizin mesajları, fiyatları ve telefon numaraları bilgisayarınızdan çıkmaz. Hiçbir şey bir çeviri sunucusuna yüklenmez."
+      - icon: "📴"
+        h: "Çevrimdışı çalışır"
+        p: "Yapay zekâyı bir kez indirin, sonra internetsiz çevirir."
+      - icon: "♾️"
+        h: "Karakter sınırı yok"
+        p: "Uzun mesajları gün boyu, tüm hesaplarda çevirin. Kota yok, satın alınacak çeviri kredisi yok."
+      - icon: "💸"
+        h: "Ekstra çeviri ücreti yok"
+        p: "Yapay zekâ çevirisi her plana dahil: API anahtarı yok, mesaj başına ücret yok, sürpriz fatura yok."
+      bad_h: "Tipik bulut çevirmenleri"
+      bad:
+      - "Mesajları bulut sunucusuna gönderir"
+      - "Karakter veya mesaj başına ücret alır"
+      - "İnternet yoksa çevirmez"
+      - "Aylık karakter sınırı"
+      good_h: "GlotChat AI"
+      good:
+      - "Bilgisayarınızda çevirir"
+      - "Mesaj başına ücret yok"
+      - "Çevrimdışı çalışır"
+      - "Karakter sınırı yok"
+      note: "İsteğe bağlı DeepL yalnızca siz açarsanız internet kullanır."
     - type: prose
       toc: true
       md: |
@@ -1595,6 +1667,18 @@ pages:
         - **Müşterinin dilinde yanıt verin.** Alıcıyı kazanmanın en hızlı yolu — ve dahili çeviriyle ek zaman almaz.
 
         Yöntem 3'ü kendi numaralarınızda görmek ister misiniz? [GlotChat'i 7 gün ücretsiz deneyin](https://t.me/GlotChat).
+    - type: steps
+      id: start
+      k: "10 dakikada başlayın"
+      h: "Bugün tüm WhatsApp numaralarınızı tek pencereye toplayın"
+      items:
+      - - "GlotChat'i indirin"
+        - "Windows 10 veya 11'e yaklaşık bir dakikada kurun."
+      - - "Numaralarınızı ekleyin"
+        - "Hesap ekle'ye tıklayın ve her telefonla QR kodunu tarayın (WhatsApp → Bağlı cihazlar)."
+      - - "Çeviriyi açın"
+        - "Dilinizi seçin: her sohbet iki yönde çevrilir. 7 gün ücretsiz, kart gerekmez."
+      cta: Ücretsiz indir — 7 gün deneme
     - type: faq
       k: SSS
       h: Kısa yanıtlar

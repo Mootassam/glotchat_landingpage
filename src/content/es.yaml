@@ -1532,7 +1532,79 @@ pages:
       k: Guía
       h1: Cómo usar varias cuentas de WhatsApp en un PC
       lead: Tres métodos que funcionan en 2026 — desde el truco gratuito de dos cuentas hasta manejar decenas de números en una ventana — con los pasos, los límites y lo que hay que vigilar.
-      no_cta: true
+      media: video:accounts
+      media_alt: "GlotChat: 8 cuentas de WhatsApp abiertas en una ventana en un PC, chats traducidos"
+    - type: showcase
+      id: glotchat-demo
+      k: "La forma más fácil: GlotChat"
+      h: "Todos tus números de WhatsApp. <span class=\"grad\">Una ventana. Cada idioma.</span>"
+      p: "Así se ve el método 3 en un PC real: los 8 números están abiertos a la vez."
+      rows:
+      - media: video:accounts
+        h: "Todos tus números de WhatsApp, uno al lado del otro"
+        p: "Tienda, soporte, exportación, cada país, cada vendedor: añade cada número una vez escaneando su código QR. Cada uno sigue conectado, en su propia sesión aislada."
+        ticks:
+        - "Sin límite de cuentas con el plan Business"
+        - "Cada cuenta con su nombre, color y proxy"
+        - "Funciona con WhatsApp y WhatsApp Business"
+      - media: video:chat
+        tag: "IA en tu PC"
+        h: "Cada chat traducido automáticamente"
+        p: "Tus clientes escriben en su idioma y tú lees en el tuyo. Respondes en tu idioma y ellos reciben el suyo; antes de enviar, ves lo que leerán."
+        ticks:
+        - "La traducción con IA funciona sin conexión en tu PC: privada, nada va a la nube"
+        - "Sin pago por mensaje, sin límite de caracteres"
+        - "Se revisan precios, fechas y teléfonos"
+      - media: video:notify
+        h: "Nunca respondas desde el número equivocado"
+        p: "Cada notificación indica de qué cuenta es, ya traducida. Haz clic y se abre el chat correcto."
+        ticks:
+        - "Mensajes sin leer de cada número"
+        - "Respuestas rápidas para las preguntas de cada día"
+        - "Las cuentas bloqueadas se reinician solas"
+      - media: video:voice
+        h: "Notas de voz y fotos, también traducidas"
+        p: "Con un clic, una nota de voz se convierte en texto en tu idioma. Las fotos de facturas y listas de precios se leen y se traducen."
+        ticks:
+        - "Unos 100 idiomas hablados"
+        - "El audio se queda en tu PC"
+        - "Funciona en WhatsApp y Telegram"
+      extras:
+      - "✈️ Cuentas de Telegram en la misma ventana"
+      - "💬 También Messenger, Instagram, Discord, BAND y Threads"
+      - "🀄 Interfaz en English, 中文 y Русский"
+      - "💻 Windows 10 y 11, PC o portátil"
+    - type: promise
+      id: private
+      k: "Por qué los clientes se cambian a GlotChat"
+      h: "Traducción <span class=\"grad\">privada, sin conexión e ilimitada</span>"
+      p: "La mayoría de los traductores de chat envían cada mensaje a la nube y cobran por carácter. La IA de GlotChat traduce en tu propio PC."
+      items:
+      - icon: "🔒"
+        h: "100 % privada"
+        p: "Los mensajes, precios y teléfonos de tus clientes nunca salen de tu ordenador. Nada se sube a un servidor de traducción."
+      - icon: "📴"
+        h: "Funciona sin conexión"
+        p: "Descarga la IA una vez y traduce sin internet."
+      - icon: "♾️"
+        h: "Sin límite de caracteres"
+        p: "Traduce mensajes largos, todo el día, en todas tus cuentas. Sin cuotas ni créditos de traducción que comprar."
+      - icon: "💸"
+        h: "Sin costes extra de traducción"
+        p: "La traducción con IA está incluida en todos los planes: sin clave API, sin pago por mensaje, sin facturas sorpresa."
+      bad_h: "Traductores en la nube típicos"
+      bad:
+      - "Envían tus mensajes a un servidor en la nube"
+      - "Cobran por carácter o por mensaje"
+      - "Sin internet no traducen"
+      - "Límite mensual de caracteres"
+      good_h: "GlotChat AI"
+      good:
+      - "Traduce en tu PC"
+      - "Sin pago por mensaje"
+      - "Funciona sin conexión"
+      - "Sin límite de caracteres"
+      note: "DeepL (opcional) solo usa internet si lo activas."
     - type: prose
       toc: true
       md: |
@@ -1595,6 +1667,18 @@ pages:
         - **Responde en el idioma del cliente.** Es la forma más rápida de ganar una venta — y con la traducción integrada no te quita tiempo extra.
 
         ¿Quieres ver el Método 3 en tus propios números? [Prueba GlotChat gratis 7 días](https://t.me/GlotChat).
+    - type: steps
+      id: start
+      k: "Empieza en 10 minutos"
+      h: "Pon hoy todos tus números de WhatsApp en una ventana"
+      items:
+      - - "Descarga GlotChat"
+        - "Instálalo en Windows 10 u 11 en un minuto."
+      - - "Añade tus números"
+        - "Haz clic en Añadir cuenta y escanea el código QR con cada teléfono (WhatsApp → Dispositivos vinculados)."
+      - - "Activa la traducción"
+        - "Elige tu idioma: cada chat se traduce en los dos sentidos. Gratis 7 días, sin tarjeta."
+      cta: Descarga gratis — 7 días de prueba
     - type: faq
       k: Preguntas frecuentes
       h: Respuestas rápidas
