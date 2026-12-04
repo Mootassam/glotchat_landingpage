@@ -11,7 +11,41 @@
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } return null; }
+  /* -------- our own analytics (license server → admin "Website & growth"): no cookies, the IP is never stored.
+     view = page shown, leave = seconds really on screen since the last one + how far down, plus every tracked click.
+     Not counted: robots / automated browsers, and the owner (open the site once with ?gcme=1; ?gcme=0 undoes it). -------- */
+  var BEACON = 'https://glotchat-license.vercel.app/api/v1/p';
+  var me = false, ref = document.referrer, qs = location.search;
+  try {
+    var mm = /[?&]gcme=([01])/.exec(location.search); if (mm) localStorage.setItem('gc-me', mm[1]);
+    me = localStorage.getItem('gc-me') === '1';
+    var sr = sessionStorage.getItem('gc-ref');                      // came through the language redirect: keep the real source
+    if (sr !== null) { ref = sr; qs = sessionStorage.getItem('gc-qs') || qs; sessionStorage.removeItem('gc-ref'); sessionStorage.removeItem('gc-qs'); }
+  } catch (e) { /* private mode */ }
+  var utm = (function () { try { var p = new URLSearchParams(qs); return { s: p.get('utm_source') || '', m: p.get('utm_medium') || '', c: p.get('utm_campaign') || '' }; } catch (e) { return {}; } })();
+  var pvid = Math.random().toString(36).slice(2, 12);              // this page view (groups its view, leaves and clicks)
+  var off = me || navigator.webdriver || !/(^|\.)glotchat\.com$/.test(location.hostname);
+  function beacon(e, extra) {
+    if (off) return;
+    var b = { e: e, p: location.pathname, r: ref, u: utm, w: screen.width, k: pvid };
+    for (var x in extra) if (Object.prototype.hasOwnProperty.call(extra, x)) b[x] = extra[x];
+    var body = JSON.stringify(b);
+    try { if (navigator.sendBeacon && navigator.sendBeacon(BEACON, new Blob([body], { type: 'text/plain' }))) return; } catch (er) { /* fall back */ }
+    try { fetch(BEACON, { method: 'POST', body: body, keepalive: true, mode: 'no-cors', headers: { 'Content-Type': 'text/plain' } }); } catch (er) { /* never break the page */ }
+  }
+  var shownAt = 0, seen = 0, deepest = 0, viewed = false, redirecting = false;
+  function scrolled() { var h = document.documentElement; var v = ((window.scrollY || h.scrollTop) + window.innerHeight) / Math.max(1, h.scrollHeight) * 100; if (v > deepest) deepest = Math.min(100, v); }
+  function startAnalytics() {
+    if (redirecting) return;
+    function show() { if (document.visibilityState !== 'visible') return; shownAt = Date.now(); if (!viewed) { viewed = true; scrolled(); beacon('view'); } }
+    function hide() { if (!viewed) return; if (shownAt) { seen += Date.now() - shownAt; shownAt = 0; } if (seen >= 500) { beacon('leave', { t: seen / 1000, s: deepest }); seen = 0; } }
+    window.addEventListener('scroll', scrolled, { passive: true });
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') hide(); else show(); });
+    window.addEventListener('pagehide', hide);
+    show();
+  }
   function track(name, data) {
+    beacon(name, { d: data || {} });
     try { if (window.va) window.va('event', { name: name, data: data }); } catch (e) { /* optional */ }
     // Also send to Microsoft Clarity (free): a named event + a tag for the "place", so
     // downloads, buy clicks etc. are countable and recordings are filterable there.
@@ -26,9 +60,14 @@
       var tag = String(prefs[i]).toLowerCase(), code = tag.split('-')[0];
       if (code === 'en') return;
       if (/^zh-(tw|hk|mo|hant)/.test(tag)) code = 'zh-hant';        // Taiwan / Hong Kong / Macau read 繁體
-      if (GC.alts && GC.alts[code]) { store('gc-lang', code); location.replace(GC.alts[code] + location.hash); return; }
+      if (GC.alts && GC.alts[code]) {
+        store('gc-lang', code); redirecting = true;
+        try { sessionStorage.setItem('gc-ref', document.referrer); sessionStorage.setItem('gc-qs', location.search); } catch (e) { /* private mode */ }
+        location.replace(GC.alts[code] + location.search + location.hash); return;
+      }
     }
   })();
+  startAnalytics();
   $$('[data-lang]').forEach(function (a) { a.addEventListener('click', function () { store('gc-lang', a.getAttribute('data-lang')); track('language', { lang: a.getAttribute('data-lang') }); }); });
 
   /* -------- gentle, dismissible "read this in your language" bar --------

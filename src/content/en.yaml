@@ -2912,6 +2912,7 @@ pages:
           ## This website
 
           - **Analytics.** We use Vercel Web Analytics, which counts page views and button clicks without cookies and without identifying individual visitors.
+          - **Our own visit counter.** Our license server also counts page views, time on page, scroll depth and button clicks, so we can see which pages help people try GlotChat. It uses no cookies and never stores your IP address: a visit is recorded under a one-way code made from your network and browser, plus your country, device type and the site you came from. To see whether the site leads to free trials, that code is compared with the one stored when a trial starts; network codes are deleted after 60 days and visit records after about 13 months.
           - **Microsoft Clarity.** To see where the site is confusing, we use Microsoft Clarity, which records how visitors move, click and scroll on our pages (with text you type hidden) and uses cookies to do so. Microsoft processes this data under the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
           - **Local storage.** The site remembers your language choice in your browser.
           - **Telegram.** When you click a contact button, Telegram opens with a pre-written message. Your conversation with us on Telegram is subject to Telegram's privacy policy.
