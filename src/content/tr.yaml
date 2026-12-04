@@ -259,6 +259,38 @@ pages:
         icon: 📷
         label: Fotoğraflar
         cap: 'Fatura, sipariş ve belge fotoğrafları: metin okunur ve çevrilir.'
+    - type: promise
+      id: private
+      k: "Müşteriler neden GlotChat'e geçiyor"
+      h: "Çeviri: <span class=\"grad\">gizli, çevrimdışı ve sınırsız</span>"
+      p: "Çoğu sohbet çevirmeni her mesajı buluta gönderir ve karakter başına ücret alır. GlotChat'in yapay zekâsı kendi bilgisayarınızda çevirir."
+      items:
+      - icon: "🔒"
+        h: "%100 gizli"
+        p: "Müşterilerinizin mesajları, fiyatları ve telefon numaraları bilgisayarınızdan çıkmaz. Hiçbir şey bir çeviri sunucusuna yüklenmez."
+      - icon: "📴"
+        h: "Çevrimdışı çalışır"
+        p: "Yapay zekâyı bir kez indirin, sonra internetsiz çevirir."
+      - icon: "♾️"
+        h: "Karakter sınırı yok"
+        p: "Uzun mesajları gün boyu, tüm hesaplarda çevirin. Kota yok, satın alınacak çeviri kredisi yok."
+      - icon: "💸"
+        h: "Ekstra çeviri ücreti yok"
+        p: "Yapay zekâ çevirisi her plana dahil: API anahtarı yok, mesaj başına ücret yok, sürpriz fatura yok."
+      bad_h: "Tipik bulut çevirmenleri"
+      bad:
+      - "Mesajları bulut sunucusuna gönderir"
+      - "Karakter veya mesaj başına ücret alır"
+      - "İnternet yoksa çevirmez"
+      - "Aylık karakter sınırı"
+      good_h: "GlotChat AI"
+      good:
+      - "Bilgisayarınızda çevirir"
+      - "Mesaj başına ücret yok"
+      - "Çevrimdışı çalışır"
+      - "Karakter sınırı yok"
+      note: "İsteğe bağlı DeepL yalnızca siz açarsanız internet kullanır."
+      cta: "7 gün ücretsiz deneyin"
     - type: facts
       label: "Temel bilgiler"
       items:

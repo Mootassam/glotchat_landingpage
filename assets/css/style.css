@@ -286,6 +286,29 @@ a.card.rel .more { margin-top: 14px; }
 .tcard { display: flex; flex-direction: column; gap: 18px; padding: 22px; border-radius: 22px; background: rgba(255, 255, 255, .045); border: 1px solid rgba(255, 255, 255, .09); }
 .tcard h3 { font-size: 19px; font-weight: 750; }
 .tcard p { color: #a9b6c8; font-size: 15.5px; margin-top: 8px; }
+/* "private, offline, unlimited": the promise band on the home page */
+.promise .pgrid { display: grid; gap: 16px; }
+.pcard { padding: 26px 22px; border-radius: 22px; background: linear-gradient(160deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .025)); border: 1px solid rgba(255, 255, 255, .1); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.pcard:hover { transform: translateY(-4px); border-color: rgba(94, 234, 212, .5); box-shadow: 0 24px 50px -24px rgba(15, 181, 126, .55); }
+.pic { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 17px; background: var(--grad); font-size: 27px; line-height: 1; margin-bottom: 18px; box-shadow: 0 12px 30px -10px rgba(10, 132, 214, .7); }
+.pcard h3 { font-size: 21px; font-weight: 800; }
+.pcard p { color: #a9b6c8; font-size: 15.5px; margin-top: 8px; }
+.pvs { display: grid; gap: 16px; margin-top: 22px; }
+.pvs > div { border-radius: 20px; padding: 22px 24px; }
+.pvs h3 { font-size: 16px; font-weight: 750; margin-bottom: 12px; }
+.pvs ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pvs li { display: flex; align-items: center; gap: 11px; font-size: 15.5px; font-weight: 550; }
+.pvs li::before { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 800; }
+.pvs .bad { background: rgba(255, 255, 255, .03); border: 1px solid rgba(255, 255, 255, .08); }
+.sec.dark .pvs .bad h3 { color: #8b98aa; }
+.pvs .bad li { color: #8b98aa; }
+.pvs .bad li::before { content: "✕"; background: rgba(240, 68, 56, .18); color: #f97066; }
+.pvs .good { background: linear-gradient(135deg, rgba(15, 181, 126, .2), rgba(110, 86, 255, .2)); border: 1px solid rgba(94, 234, 212, .45); }
+.pvs .good li { color: #fff; }
+.pvs .good li::before { content: "✓"; background: var(--brand); color: #fff; }
+.pnote { text-align: center; color: #7d8aa0; font-size: 13.5px; margin-top: 18px; }
+@media (min-width: 640px) { .promise .pgrid, .pvs { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .promise .pgrid { grid-template-columns: repeat(4, 1fr); } }
 /* mini panels (HTML pictures of GlotChat) */
 .mm { background: #fff; color: #1f2933; border-radius: 14px; padding: 13px 14px; font-size: 13.5px; line-height: 1.45; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .6); border-top: 3px solid var(--violet); text-align: start; }
 .mm-top { display: flex; justify-content: space-between; gap: 10px; font-weight: 650; color: #3e4c59; font-size: 12.5px; margin-bottom: 8px; }

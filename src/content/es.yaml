@@ -259,6 +259,38 @@ pages:
         icon: 📷
         label: Fotos
         cap: 'Fotos de facturas, pedidos y documentos: el texto se lee y se traduce.'
+    - type: promise
+      id: private
+      k: "Por qué los clientes se cambian a GlotChat"
+      h: "Traducción <span class=\"grad\">privada, sin conexión e ilimitada</span>"
+      p: "La mayoría de los traductores de chat envían cada mensaje a la nube y cobran por carácter. La IA de GlotChat traduce en tu propio PC."
+      items:
+      - icon: "🔒"
+        h: "100 % privada"
+        p: "Los mensajes, precios y teléfonos de tus clientes nunca salen de tu ordenador. Nada se sube a un servidor de traducción."
+      - icon: "📴"
+        h: "Funciona sin conexión"
+        p: "Descarga la IA una vez y traduce sin internet."
+      - icon: "♾️"
+        h: "Sin límite de caracteres"
+        p: "Traduce mensajes largos, todo el día, en todas tus cuentas. Sin cuotas ni créditos de traducción que comprar."
+      - icon: "💸"
+        h: "Sin costes extra de traducción"
+        p: "La traducción con IA está incluida en todos los planes: sin clave API, sin pago por mensaje, sin facturas sorpresa."
+      bad_h: "Traductores en la nube típicos"
+      bad:
+      - "Envían tus mensajes a un servidor en la nube"
+      - "Cobran por carácter o por mensaje"
+      - "Sin internet no traducen"
+      - "Límite mensual de caracteres"
+      good_h: "GlotChat AI"
+      good:
+      - "Traduce en tu PC"
+      - "Sin pago por mensaje"
+      - "Funciona sin conexión"
+      - "Sin límite de caracteres"
+      note: "DeepL (opcional) solo usa internet si lo activas."
+      cta: "Pruébalo gratis 7 días"
     - type: facts
       label: "Datos clave"
       items:

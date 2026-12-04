@@ -227,6 +227,38 @@ pages:
         icon: 📷
         label: Photos
         cap: 'Photos of invoices, orders and documents: the text is read and translated.'
+    - type: promise
+      id: private
+      k: "Why customers switch to GlotChat"
+      h: "Translation that's <span class=\"grad\">private, offline and unlimited</span>"
+      p: "Most chat translators send every message to a cloud service and charge you per character. GlotChat's AI translates on your own PC."
+      items:
+      - icon: "🔒"
+        h: "100% private"
+        p: "Your customers' messages, prices and phone numbers never leave your computer. Nothing is uploaded to a translation server."
+      - icon: "📴"
+        h: "Works offline"
+        p: "Download the AI once, then it translates without the internet."
+      - icon: "♾️"
+        h: "No character limit"
+        p: "Translate long messages, all day, on every account. No quotas, no translation credits to buy."
+      - icon: "💸"
+        h: "No extra translation fees"
+        p: "AI translation is included in every plan: no API key, no per-message cost, no surprise bill."
+      bad_h: "Typical cloud translators"
+      bad:
+      - "Send your messages to a cloud server"
+      - "Charge per character or per message"
+      - "Stop translating without internet"
+      - "Monthly character limits"
+      good_h: "GlotChat AI"
+      good:
+      - "Translates on your PC"
+      - "No per-message fees"
+      - "Works offline"
+      - "No character limit"
+      note: "Optional DeepL uses the internet only if you turn it on."
+      cta: "Try it free for 7 days"
     - type: facts
       label: "Key facts"
       items:

@@ -205,6 +205,25 @@
   </div>
 </section>
 
+{%- elif t == 'promise' %}
+<section class="sec dark promise"{% if b.id %} id="{{ b.id }}"{% endif %}>
+  <div class="mesh dim" aria-hidden="true"></div>
+  <div class="wrap">
+    {{ head(b) }}
+    <div class="pgrid">
+      {%- for c in b['items'] %}
+      <article class="pcard"><span class="pic" aria-hidden="true">{{ c.icon }}</span><h3>{{ c.h }}</h3><p>{{ c.p }}</p></article>
+      {%- endfor %}
+    </div>
+    <div class="pvs">
+      <div class="bad"><h3>{{ b.bad_h }}</h3><ul>{% for s in b.bad %}<li>{{ s }}</li>{% endfor %}</ul></div>
+      <div class="good"><h3>{{ b.good_h }}</h3><ul>{% for s in b.good %}<li>{{ s }}</li>{% endfor %}</ul></div>
+    </div>
+    {%- if b.note %}<p class="pnote">{{ b.note }}</p>{% endif %}
+    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'promise-' ~ page_id, b.cta, 'btn dl lg') }}</div>{% endif %}
+  </div>
+</section>
+
 {%- elif t == 'facts' %}
 <section class="facts" aria-label="{{ b.label or '' }}">
   <div class="wrap facts-in n{{ b['items']|length }}">{% for big, txt in b['items'] %}<div><b>{{ big }}</b><span>{{ txt }}</span></div>{% endfor %}</div>
