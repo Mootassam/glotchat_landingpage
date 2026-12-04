@@ -106,7 +106,7 @@ ui:
   unlimited_accounts: <b>不限</b>帳號數量
   plan_f:
     translate: 文字、語音和圖片翻譯
-    templates: 快捷回覆 · 簡體簡體中文 / 英文介面
+    templates: 快捷回覆 · 簡體中文、英文、俄文介面
     updates: 包含所有更新
     apps: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads
   buy: 在 Telegram 購買{plan}
@@ -167,7 +167,7 @@ ui:
   - 品牌名「不翻譯」列表
   - 快捷回覆模板
   - 在電腦上離線翻譯
-  - 中文和英文介面
+  - 簡體中文、英文和俄文介面
   msg:
     general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多開 + 翻譯），可以介紹一下嗎？
     demo: 你好！可以給我線上演示一下 GlotChat 嗎？
@@ -377,7 +377,7 @@ pages:
       - 🔔 通知顯示帳號名稱
       - 🛡 離線、私密翻譯
       - 🩹 卡住的帳號自動重啟
-      - 🀄 中文和英文介面
+      - 🀄 簡體中文、英文和俄文介面
     - type: cards
       id: who
       who: true
@@ -1958,7 +1958,7 @@ pages:
 
         > **簡短回答：**WhatsApp 本身沒有自動翻譯功能。在電腦上用 GlotChat 開啟你的 WhatsApp 帳號，收到的訊息會自動在原文下方顯示中文翻譯；你用中文輸入，按 Enter 前就能看到譯文，確認後發出。
 
-        > GlotChat 的介面目前是簡體中文和英文，下文的按鈕名稱以繁體字顯示。
+        > GlotChat 的介面目前是簡體中文、英文和俄文，下文的按鈕名稱以繁體字顯示。
 
           ## 第 1 步：安裝 GlotChat，開始免費試用
 

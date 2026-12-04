@@ -105,7 +105,7 @@ ui:
   unlimited_accounts: <b>不限</b>账号数量
   plan_f:
     translate: 文字、语音和图片翻译
-    templates: 快捷回复 · 中英文界面
+    templates: 快捷回复 · 中文、英文、俄文界面
     updates: 包含所有更新
     apps: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads
   buy: 在 Telegram 购买{plan}
@@ -166,7 +166,7 @@ ui:
   - 品牌名“不翻译”列表
   - 快捷回复模板
   - 在电脑上离线翻译
-  - 中文和英文界面
+  - 中文、英文和俄文界面
   msg:
     general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多开 + 翻译），可以介绍一下吗？
     demo: 你好！可以给我在线演示一下 GlotChat 吗？
@@ -376,7 +376,7 @@ pages:
       - 🔔 通知显示账号名称
       - 🛡 离线、私密翻译
       - 🩹 卡住的账号自动重启
-      - 🀄 中文和英文界面
+      - 🀄 中文、英文和俄文界面
     - type: cards
       id: who
       who: true

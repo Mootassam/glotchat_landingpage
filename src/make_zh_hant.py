@@ -30,6 +30,8 @@ FIXES = [
     ("中英文介面", "簡體中文 / 英文介面"),
     ("中文 / 英文介面", "簡體中文 / 英文介面"),
     ("介面也有中文版", "介面也有簡體中文版"),
+    ("中文、英文、俄文介面", "簡體中文、英文、俄文介面"),
+    ("中文、英文和俄文介面", "簡體中文、英文和俄文介面"),
 ]
 
 
@@ -42,7 +44,7 @@ def convert(text: str) -> str:
     out = re.sub(r"(QR Code|Android|Enter)(?=[一-鿿])", r"\1 ", out)
     out = out.replace("](/zh/", "](/zh-hant/").replace('"/zh/', '"/zh-hant/')
     # the setup guide names the app's buttons: they are in 简体 in the app itself
-    out = out.replace("## 第 1 步：", "> GlotChat 的介面目前是簡體中文和英文，下文的按鈕名稱以繁體字顯示。\n\n          ## 第 1 步：", 1)
+    out = out.replace("## 第 1 步：", "> GlotChat 的介面目前是簡體中文、英文和俄文，下文的按鈕名稱以繁體字顯示。\n\n          ## 第 1 步：", 1)
     return "# GENERATED from zh.yaml by src/make_zh_hant.py: do not edit by hand.\n" + out
 
 

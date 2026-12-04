@@ -93,7 +93,7 @@ ui:
   plan_f:
     apps: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads"
     translate: "Text, voice & photo translation"
-    templates: "Quick replies · EN / 中文 interface"
+    templates: "Quick replies · EN / 中文 / RU interface"
     updates: "All updates included"
   buy: "Get {plan} on Telegram"
   try: "or try it free for 7 days"
@@ -135,7 +135,7 @@ ui:
   og_sub: "Text, voice notes & photos translated offline on your PC."
   og_chips: ["7 apps, one window", "49 languages", "7-day free trial"]
   app_description: "All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats offline in 49 languages (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent."
-  feature_list: ["Multiple WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window", "Isolated session and optional proxy per account", "Notifications per account", "Two-way chat translation in 49 languages", "Back-translation check before sending", "Prices and numbers checked in every translation", "Voice message transcription and translation with progress", "Text-in-photo translation (OCR)", "Never-translate list for brand names", "Quick-reply templates", "Offline translation on your PC", "English and Chinese interface"]
+  feature_list: ["Multiple WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window", "Isolated session and optional proxy per account", "Notifications per account", "Two-way chat translation in 49 languages", "Back-translation check before sending", "Prices and numbers checked in every translation", "Voice message transcription and translation with progress", "Text-in-photo translation (OCR)", "Never-translate list for brand names", "Quick-reply templates", "Offline translation on your PC", "English, Chinese and Russian interface"]
   msg:
     general: "Hi! I'm interested in GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads + translation). Can you tell me more?"
     demo: "Hi! Can you show me GlotChat in a live demo?"
@@ -313,7 +313,7 @@ pages:
       - 🔔 Notifications name the account
       - 🛡 Offline & private translation
       - 🩹 Frozen accounts restart by themselves
-      - 🀄 English & 中文 interface
+      - 🀄 English, 中文 & Русский interface
     - type: cards
       id: who
       who: true

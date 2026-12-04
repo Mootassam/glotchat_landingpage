@@ -105,7 +105,7 @@ ui:
   unlimited_accounts: <b>Sınırsız</b> hesap
   plan_f:
     translate: Metin, ses ve fotoğraf çevirisi
-    templates: Hızlı yanıtlar · EN / 中文 arayüz
+    templates: Hızlı yanıtlar · EN / 中文 / RU arayüz
     updates: Tüm güncellemeler dahil
     apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads
   buy: '{plan} paketini Telegram''dan alın'
@@ -166,7 +166,7 @@ ui:
   - Marka adları için çevrilmeyecekler listesi
   - Hızlı yanıt şablonları
   - Bilgisayarınızda çevrimdışı çeviri
-  - İngilizce ve Çince arayüz
+  - İngilizce, Çince ve Rusça arayüz
   msg:
     general: Merhaba! GlotChat ile ilgileniyorum (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads + çeviri). Biraz bilgi verebilir misiniz?
     demo: Merhaba! GlotChat'i bana canlı gösterebilir misiniz?
@@ -376,7 +376,7 @@ pages:
       - 🔔 Bildirimler hesabı belirtir
       - 🛡 Çevrimdışı ve gizli çeviri
       - 🩹 Donan hesaplar kendini yeniden başlatır
-      - 🀄 İngilizce ve Çince arayüz
+      - 🀄 İngilizce, Çince ve Rusça arayüz
     - type: cards
       id: who
       who: true

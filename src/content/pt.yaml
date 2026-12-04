@@ -105,7 +105,7 @@ ui:
   unlimited_accounts: Contas <b>ilimitadas</b>
   plan_f:
     translate: Tradução de texto, áudio e fotos
-    templates: Respostas rápidas · interface EN / 中文
+    templates: Respostas rápidas · interface EN / 中文 / RU
     updates: Todas as atualizações incluídas
     apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads
   buy: Assinar o {plan} pelo Telegram
@@ -166,7 +166,7 @@ ui:
   - Lista de palavras que não são traduzidas para marcas
   - Modelos de resposta rápida
   - Tradução sem internet no seu PC
-  - Interface em inglês e chinês
+  - Interface em inglês, chinês e russo
   msg:
     general: Olá! Tenho interesse no GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads + tradução). Pode me contar mais?
     demo: Olá! Vocês podem me mostrar o GlotChat numa demonstração ao vivo?
@@ -376,7 +376,7 @@ pages:
       - 🔔 Notificações dizem a conta
       - 🛡 Tradução privada sem internet
       - 🩹 Contas travadas reiniciam sozinhas
-      - 🀄 Interface em inglês e chinês
+      - 🀄 Interface em inglês, chinês e russo
     - type: cards
       id: who
       who: true

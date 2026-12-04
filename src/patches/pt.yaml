@@ -41,7 +41,7 @@ ui:
   og_kicker: "Tradutor multicontas de WhatsApp + Telegram para PC"
   og_chips: ["WhatsApp + Telegram", "49 idiomas", "7 dias de teste grátis"]
   app_description: "App de desktop para Windows que roda várias contas de WhatsApp e Telegram numa janela — cada uma isolada, com notificações e proxy próprios — e traduz mensagens, áudios e fotos sem internet em 49 idiomas, conferindo cada tradução antes do envio."
-  feature_list: ["Várias contas de WhatsApp e Telegram numa janela", "Messenger, Instagram e Discord (beta)", "Sessão isolada e proxy opcional por conta", "Notificações por conta", "Tradução das conversas nos dois sentidos em 49 idiomas", "Conferência por retrotradução antes de enviar", "Preços e números verificados em cada tradução", "Transcrição e tradução de áudios com progresso", "Tradução do texto de fotos (OCR)", "Lista de palavras que não são traduzidas para marcas", "Modelos de resposta rápida", "Tradução sem internet no seu PC", "Interface em inglês e chinês"]
+  feature_list: ["Várias contas de WhatsApp e Telegram numa janela", "Messenger, Instagram e Discord (beta)", "Sessão isolada e proxy opcional por conta", "Notificações por conta", "Tradução das conversas nos dois sentidos em 49 idiomas", "Conferência por retrotradução antes de enviar", "Preços e números verificados em cada tradução", "Transcrição e tradução de áudios com progresso", "Tradução do texto de fotos (OCR)", "Lista de palavras que não são traduzidas para marcas", "Modelos de resposta rápida", "Tradução sem internet no seu PC", "Interface em inglês, chinês e russo"]
   msg:
     general: "Olá! Tenho interesse no GlotChat (contas de WhatsApp e Telegram + tradução). Pode me contar mais?"
     demo: "Olá! Vocês podem me mostrar o GlotChat numa demonstração ao vivo?"
@@ -125,7 +125,7 @@ pages:
         h: "Leia o texto de fotos e documentos"
         p: "Notas fiscais, pedidos, tabelas de preços, prints — lidos e traduzidos com um clique."
         ticks: ["Latino, árabe, cirílico, chinês e mais", "O cliente não é avisado"]
-      extras: ["⚡ Respostas rápidas", "🔔 Notificações dizem a conta", "🛡 Tradução privada sem internet", "🩹 Contas travadas reiniciam sozinhas", "🀄 Interface em inglês e chinês"]
+      extras: ["⚡ Respostas rápidas", "🔔 Notificações dizem a conta", "🛡 Tradução privada sem internet", "🩹 Contas travadas reiniciam sozinhas", "🀄 Interface em inglês, chinês e russo"]
     - type: trust
       id: trust
       k: "Tradução confiável"
