@@ -181,6 +181,23 @@ def ld(obj):
 
 
 # ------------------------------------------------------------------ build
+MILLION = {"en": " million", "es": " millones", "pt": " milhões", "tr": " milyon", "ru": " млн", "ar": " مليون"}
+def fmt_chars(n, lang):
+    """2,000,000 -> "2 million" / "200 万"; 50,000 -> "50,000" / "5 万" (plan cards, trial line)"""
+    n = int(n)
+    dec = "." if lang in ("en", "ar") else ","
+    if lang.startswith("zh"):
+        if n >= 10000:
+            x = n / 10000
+            return (f"{x:.1f}".rstrip("0").rstrip(".")) + (" 萬" if lang == "zh-hant" else " 万")
+        return f"{n:,}"
+    if n >= 1_000_000:
+        x = f"{n / 1_000_000:.1f}".rstrip("0").rstrip(".").replace(".", dec)
+        return x + MILLION.get(lang, " million")
+    sep = {"en": ",", "ar": ",", "ru": " "}.get(lang, ".")
+    return f"{n:,}".replace(",", sep)
+
+
 def build(make_og=True):
     content = load_content()
     problems = validate(content)
@@ -321,6 +338,7 @@ def build(make_og=True):
                 preload = (f"/assets/media/{name}-{vlang}-land.webp?v={mv}", f"/assets/media/{name}-{vlang}-port.webp?v={mv}")
 
             html = tpl.render(
+                fmt_chars=lambda n, _l=lang: fmt_chars(n, _l),
                 cfg=cfg, L=L, lang=lang, ui=ui, page=page, page_id=pid, url=url, alternates=alts,
                 lang_menu=lang_menu, link=link, home_url=link("home"), tg=f"https://t.me/{cfg.TELEGRAM_USER}", dl=cfg.DOWNLOAD,
                 icon_tg=ICON_TG, icons=ICONS, industries=industries, guides=guides, registry=registry, crumbs=crumbs,
@@ -528,11 +546,11 @@ def write_llms(en, available):
              f"- Platform: {cfg.FACTS['os']} (64-bit)",
              "- Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord (several accounts of each; all apps in every plan)",
              f"- Accounts: tested with {cfg.FACTS['accounts_tested']} accounts at the same time; each uses about {cfg.FACTS['ram_per_account']} of memory",
-             f"- Translation: every major language — AI translation that runs on the user's own PC (plus a classic offline engine and optional DeepL); voice notes recognised in about {cfg.FACTS['voice_languages']} languages",
-             f"- Free trial: {cfg.TRIAL_DAYS} days, every feature, no payment — starts with one click in the app (\"Start my free 7-day trial\"), one trial per computer",
+             f"- Translation: every major language — online AI translation (Claude, ChatGPT or Qwen) included in every plan; Pro and Business add DeepL and an AI that runs on the user's own PC; voice notes recognised in about {cfg.FACTS['voice_languages']} languages",
+             f"- Free trial: {cfg.TRIAL_CHARS:,} characters of AI translation (Claude, ChatGPT, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app (\"Start my free trial\"), one trial per computer",
              f"- Download (Windows installer, version {cfg.DOWNLOAD['version']}, {cfg.DOWNLOAD['size_mb']} MB): {cfg.DOWNLOAD['url']} — install guide: {S}{path_of('en', 'download')}",
              "- Prices (paid in USDT " + cfg.PAY_NETWORKS + ", monthly or yearly): " + ", ".join(
-                 f"{p['id']} {p['month']} USDT a month or {p['price']} USDT a year ({'unlimited' if p['accounts'] is None else 'up to ' + str(p['accounts'])} accounts per app, {p['pcs']} PC{'s' if p['pcs'] > 1 else ''})" for p in cfg.PLANS),
+                 f"{p['id']} {p['month']} USDT a month or {p['price']} USDT a year ({'unlimited' if p['accounts'] is None else 'up to ' + str(p['accounts'])} accounts per app, {p['chars'] / 1e6:g} million characters of AI translation a month, {p['pcs']} PC{'s' if p['pcs'] > 1 else ''})" for p in cfg.PLANS),
              f"- Contact / purchase: Telegram https://t.me/{cfg.TELEGRAM_USER}",
              f"- Website languages: " + ", ".join(cfg.LANGS[l]["name"] for l in available["home"]), "",
              "## Pages", ""]

@@ -6,7 +6,7 @@ ui:
   lang_label: Idioma
   close: Fechar
   contact: Fale com a gente
-  promo_html: "<b>Teste o GlotChat grátis por 7 dias</b> — todos os apps e recursos, sem cartão."
+  promo_html: "<b>Teste o GlotChat grátis: 50 mil caracteres de tradução com IA</b> — contas ilimitadas, sem cartão, sem limite de tempo."
   promo_go: "Baixar grátis →"
   nav:
     product: Produto
@@ -43,13 +43,13 @@ ui:
     safe: "É seguro?"
     wab: "Contas do WhatsApp Business"
     pairs: "Pares de idiomas populares"
-  cta_trial: Baixe grátis — teste de 7 dias
+  cta_trial: Baixe grátis — 50 mil caracteres
   cta_demo: Veja funcionando
   cta_live: Peça uma demonstração ao vivo
   expand: Ver em tela cheia
   demo_label: Demonstração do GlotChat
   micro:
-  - 7 dias grátis — sem cartão nem pagamento
+  - 50 mil caracteres grátis — sem cartão nem limite de tempo
   - Uma pessoa de verdade responde no Telegram
   - A partir de $9 por mês
   trust:
@@ -75,7 +75,7 @@ ui:
   finder:
     q: Quantas contas você usa em um só app (o que você mais usa)?
     a: 'Melhor para você:'
-    btn: Teste grátis por 7 dias
+    btn: Teste grátis — 50 mil caracteres
   plans:
     Starter:
       name: Starter
@@ -102,15 +102,23 @@ ui:
   buy_app_p: "Pague dentro do GlotChat em cerca de um minuto. Prefere falar com uma pessoa? Peça pelo Telegram — respondemos em minutos."
   buy_app: [["Clique em “Comprar” no GlotChat", "Escolha seu plano, mensal ou anual. Os preços aparecem no app, com o plano que combina com suas contas."], ["Pague com USDT ou outra cripto", "Abre um pagamento cripto seguro: USDT na rede TRC20, BEP20 ou ERC20, ou mais de 300 moedas."], ["O GlotChat desbloqueia sozinho", "Cerca de um minuto depois do pagamento — sem copiar chave nenhuma. Contas, logins e configurações continuam como estão."]]
   up_to_accounts: Até <b>{n}</b> contas por app
+  plan_chars: "<b>{n}</b> de caracteres de tradução com IA / mês"
+  plan_msgs: "≈ {m} mensagens"
+  trial_strip: "<b>Teste grátis:</b> {n} caracteres de tradução com IA (cerca de {m} mensagens), contas ilimitadas, sem cartão e sem limite de tempo."
+  value_line: "4,5 milhões de caracteres por $15 — outros tradutores de chat cobram $80+ pela mesma quantidade"
+  price_promise: "Promessa de preço: seu preço nunca sobe enquanto você renovar"
   unlimited_accounts: Contas <b>ilimitadas</b>
   plan_f:
     translate: Tradução de texto, áudio e fotos
+    engines: "Tradução com Claude, ChatGPT e Qwen"
+    extras: "+ DeepL e IA no seu próprio PC (offline)"
+    no_extras: "Sem DeepL / IA no seu PC"
     templates: Respostas rápidas · interface EN / 中文 / RU
     updates: Todas as atualizações incluídas
     apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads
   buy: Assinar o {plan} pelo Telegram
-  try: ou teste grátis por 7 dias
-  start_free: "Comece grátis — 7 dias"
+  try: ou teste grátis — 50 mil caracteres
+  start_free: "Comece grátis — 50 mil caracteres"
   buy_now: "ou compre agora pelo Telegram"
   custom_html: <b>Precisa de mais computadores, de uma configuração para equipe ou de licença vitalícia?</b> Conte o que precisa — fazemos uma proposta.
   custom_btn: Pedir proposta personalizada
@@ -118,11 +126,11 @@ ui:
   guarantee: "Garantia de reembolso de 14 dias — compre sem risco, sem perguntas."
   final:
     h: Seu próximo cliente estrangeiro já está digitando.
-    p: Baixe o GlotChat, clique em “Iniciar meu teste grátis de 7 dias” e adicione suas contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads. Prefere conversar antes? Mande uma mensagem — mostramos o GlotChat ao vivo ou tiramos qualquer dúvida.
-    k: Grátis por 7 dias
+    p: Baixe o GlotChat, clique em “Iniciar meu teste grátis” e adicione suas contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads. Prefere conversar antes? Mande uma mensagem — mostramos o GlotChat ao vivo ou tiramos qualquer dúvida.
+    k: 50 mil caracteres grátis
     tg: Fale com a gente no Telegram
     points:
-    - Todos os recursos liberados
+    - 50 mil caracteres grátis
     - Sem cartão nem pagamento
     - Pronto em 10 minutos
     - Suas conversas ficam no seu PC
@@ -135,7 +143,7 @@ ui:
   mbar: Chat
   leave:
     h: Antes de sair — teste grátis
-    p: Baixe o GlotChat e comece um teste de 7 dias com todos os recursos — um clique no app, sem pagamento e sem compromisso.
+    p: "Baixe o GlotChat e comece seu teste grátis: 50 mil caracteres de tradução com IA e contas ilimitadas — um clique no app, sem pagamento e sem limite de tempo."
     btn: Baixar e testar grátis
     'no': Não, obrigado
     tg: Ou faça uma pergunta
@@ -152,7 +160,7 @@ ui:
   og_chips:
   - 7 apps, uma janela
   - Todos os principais idiomas
-  - 7 dias grátis
+  - 50 mil caracteres grátis
   app_description: "App de mensagens tudo em um para Windows que reúne muitas contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela — cada uma isolada, com suas notificações e seu proxy — e traduz as conversas sem internet em todos os principais idiomas (e, no WhatsApp e no Telegram, também áudios e fotos), conferindo cada tradução antes do envio."
   feature_list:
   - Várias contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela
@@ -192,7 +200,7 @@ ui:
     phone_p: O GlotChat é um aplicativo para PC com Windows. Envie este link para você mesmo e baixe no computador.
     phone_send: Enviar o link para o meu PC
     free_h: "Teste o GlotChat grátis — sem risco"
-    free: ["Sem cartão de crédito", "Todos os recursos grátis por 7 dias", "Nada para cancelar"]
+    free: ["Sem cartão de crédito", "50 mil caracteres grátis", "Nada para cancelar"]
     mock:
       downloads: Downloads
       done: Concluído
@@ -206,9 +214,9 @@ ui:
       ss_run: Executar assim mesmo
       ss_dont: Não executar
       act_title: Welcome to GlotChat
-      act_sub: Try every feature free for 7 days — no payment, no card. Or enter the license key you bought.
-      act_trial: Start my free 7-day trial
-      act_mid: Starts instantly · every feature · one free trial per PC
+      act_sub: "Try GlotChat free: 50,000 characters of AI translation (about 500 messages) and unlimited accounts. No card, no time limit."
+      act_trial: Start my free trial
+      act_mid: Starts instantly · Claude, ChatGPT and Qwen · unlimited accounts · one free trial per PC
       act_btn: I already have a license key
     autoupdate: se atualiza sozinho para a versão mais nova
   apps_label: Funciona com
@@ -218,7 +226,7 @@ ui:
 pages:
   home:
     title: "GlotChat – Mensageiro tudo em um com tradução para PC"
-    description: "Mensageiro tudo em um para PC: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela, cada conversa traduzida. 7 dias grátis."
+    description: "Mensageiro tudo em um para PC: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela, cada conversa traduzida. 50 mil caracteres grátis."
     keywords: "mensageiro tudo em um, app de mensagens tudo em um para pc, all in one messenger, GlotChat, tradutor whatsapp pc, tradutor telegram, várias contas whatsapp, whatsapp multicontas, tradutor messenger, tradutor instagram, tradutor discord"
     og_title: "GlotChat – mensageiro tudo em um: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela, cada conversa traduzida"
     og_heading: "Mensageiro tudo em um. Todos os apps, todas as contas, todos os idiomas."
@@ -230,7 +238,7 @@ pages:
       h1: "GlotChat: mensageiro tudo em um. <span class=\"grad\">Todos os apps. Todos os idiomas.</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads — com quantas contas de cada um você precisar — numa única janela no seu PC. Leia cada cliente em português e responda no idioma dele sabendo exatamente o que ele vai ler."
       micro:
-      - 7 dias grátis — sem cartão nem pagamento
+      - 50 mil caracteres grátis — sem cartão nem limite de tempo
       - Uma pessoa de verdade responde no Telegram
       - "A partir de $9 por mês"
       media_alt: "GlotChat, mensageiro tudo em um: contas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela, conversas traduzidas"
@@ -290,7 +298,7 @@ pages:
       - "Funciona offline"
       - "Sem limite de caracteres"
       note: "O DeepL (opcional) só usa a internet se você ativá-lo."
-      cta: "Teste grátis por 7 dias"
+      cta: "Teste grátis — 50 mil caracteres"
     - type: facts
       label: "Números principais"
       items:
@@ -298,7 +306,7 @@ pages:
       - ["∞", "contas separadas, lado a lado"]
       - ["AI", "tradução em todos os principais idiomas, no seu PC"]
       - ["$0", "sem cartão de crédito"]
-      - ["7 dias", "grátis para começar — upgrade depois"]
+      - ["50 mil", "caracteres grátis para começar — sem limite de tempo"]
     - type: apps
       id: apps
       k: Um app para todas as conversas
@@ -465,19 +473,19 @@ pages:
       - Tudo traduzido sem internet, no seu próprio PC
     - type: steps
       k: Teste antes de pagar
-      h: Grátis por 7 dias. Pronto em 10 minutos.
+      h: 50 mil caracteres grátis. Pronto em 10 minutos.
       items:
       - - Baixe o GlotChat
         - Pegue o instalador para Windows no nosso site e instale em cerca de um minuto — sem precisar de administrador.
       - - Inicie o teste grátis com um clique
-        - Abra o GlotChat e clique em “Iniciar meu teste grátis de 7 dias”. Tudo é liberado na hora — sem pagamento, sem mensagem.
+        - Abra o GlotChat e clique em “Iniciar meu teste grátis”. Você recebe 50 mil caracteres de tradução com IA na hora — sem pagamento, sem mensagem.
       - - Gostou? Continue.
         - Pague em USDT e receba sua chave anual. Suas contas e configurações ficam do jeito que estão — nada para configurar de novo.
       cta: Baixar e iniciar meu teste grátis
     - type: plans
       k: Preços
       h: Planos anuais simples. Teste grátis primeiro.
-      p: Todo plano inclui todos os recursos, todos os apps e todas as atualizações. Comece com 7 dias grátis — pague só se gostar.
+      p: Todo plano inclui os 7 apps, tradução com Claude e ChatGPT e todas as atualizações. Comece com 50 mil caracteres grátis — pague só se gostar.
       more: Comparar planos em detalhes
       soft: false
     - type: faq
@@ -485,7 +493,7 @@ pages:
       h: Perguntas, respondidas
       items:
       - - Existe teste grátis?
-        - Sim. Baixe o GlotChat, abra e clique em “Iniciar meu teste grátis de 7 dias” — tudo é liberado na hora, sem pagamento. Se gostar, você compra um plano e mantém todas as contas e configurações.
+        - Sim. Baixe o GlotChat, abra e clique em “Iniciar meu teste grátis” — você recebe 50 mil caracteres de tradução com IA e contas ilimitadas na hora, sem pagamento e sem limite de tempo. Se gostar, você compra um plano e mantém todas as contas e configurações.
       - - Com quais apps funciona?
         - WhatsApp e WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND e Threads — várias contas de cada um, numa janela. As conversas são traduzidas nos dois sentidos em todos os apps; áudios e fotos, no WhatsApp e no Telegram.
       - - É seguro para minhas contas?
@@ -509,15 +517,15 @@ pages:
       - instagram-dm-translator
   pricing:
     title: Preços do GlotChat – Planos a partir de $9/mês, teste grátis
-    description: "Planos do GlotChat: Starter $9, Pro $15, Business $29/mês — ou $69, $129, $249/ano (até 36% de economia). Todos os recursos, 7 dias grátis."
+    description: "Planos do GlotChat: Starter $9, Pro $15, Business $29/mês — ou $69, $129, $249/ano (até 36% de economia). Tradução com IA, 50 mil caracteres grátis."
     short: Preços
     icon: 💳
-    og_heading: Planos mensais ou anuais. Todos os recursos. 7 dias grátis.
+    og_heading: Planos mensais ou anuais. Claude e ChatGPT em todo plano. 50 mil caracteres grátis.
     blocks:
     - type: hero
       k: Preços
-      h1: Mensal ou anual. <span class="grad">Teste tudo grátis primeiro.</span>
-      lead: Pague por mês a partir de $9, ou por ano e economize até 36%. Todos os recursos, todos os apps, todas as atualizações. Comece com 7 dias grátis — sem pagamento, sem cartão, nada para cancelar.
+      h1: Mensal ou anual. <span class="grad">Teste grátis primeiro.</span>
+      lead: Pague por mês a partir de $9, ou por ano e economize até 36%. Claude, ChatGPT e Qwen em todo plano, todos os apps e atualizações. Comece com 50 mil caracteres grátis — sem cartão, sem limite de tempo, nada para cancelar.
       cta2:
       - '#pricing'
       - Ver os planos
@@ -525,7 +533,7 @@ pages:
       soft: false
       k: Planos
       h: Escolha pela quantidade de contas que você usa
-      p: "As contas são contadas por app: com o Starter você tem 5 de WhatsApp, 5 de Telegram, 5 de Instagram etc. Na dúvida? Responda uma pergunta e indicamos o plano certo."
+      p: "As contas são contadas por app: com o Starter você tem 10 de WhatsApp, 10 de Telegram, 10 de Instagram etc. Na dúvida? Responda uma pergunta e indicamos o plano certo."
     - type: buying
       soft: true
       k: Como comprar
@@ -550,9 +558,17 @@ pages:
       - Business
       rows:
       - - Contas por app
-        - Até 5
-        - Até 15
+        - Até 10
+        - Até 30
         - Ilimitadas
+      - - Tradução com IA (por mês)
+        - 2 milhões de caracteres
+        - 4,5 milhões de caracteres
+        - 10 milhões de caracteres
+      - - DeepL + IA no seu PC (offline)
+        - '—'
+        - ✓
+        - ✓
       - - Computadores
         - '1'
         - '1'
@@ -627,11 +643,11 @@ pages:
       h: Pagar, renovar e fazer upgrade
       items:
       - - Como funciona o teste grátis?
-        - Baixe e instale o GlotChat e clique em “Iniciar meu teste grátis de 7 dias” no app. O teste começa na hora com tudo liberado. Não precisa de dados de pagamento, e há um teste grátis por computador.
+        - "Baixe e instale o GlotChat e clique em “Iniciar meu teste grátis” no app. O teste começa na hora: 50 mil caracteres de tradução com IA (cerca de 500 mensagens) e contas ilimitadas, sem limite de tempo. Não precisa de dados de pagamento, e há um teste grátis por computador."
       - - Como pago?
         - Em USDT na rede TRC20, BEP20 ou ERC20, por mês ou por ano. Enviamos o endereço de pagamento pelo Telegram e sua chave assim que o pagamento chega.
       - - As contas de Telegram contam separado?
-        - 'Sim. Cada app tem o seu próprio limite: com o Pro você tem até 15 números de WhatsApp e 15 contas de Telegram — além de 15 de Messenger, 15 de Instagram, 15 de Discord, 15 de BAND e 15 de Threads.'
+        - 'Sim. Cada app tem o seu próprio limite: com o Pro você tem até 30 números de WhatsApp e 30 contas de Telegram — além de 30 de Messenger, 30 de Instagram, 30 de Discord, 30 de BAND e 30 de Threads.'
       - - O que acontece quando meu mês ou ano termina?
         - Você renova pelo mesmo preço — o tempo novo é somado ao seu plano, então você não perde nenhum dia. Suas contas, conversas e configurações ficam no seu PC o tempo todo.
       - - Posso fazer upgrade ou adicionar computadores?
@@ -869,7 +885,7 @@ pages:
       - pricing
   band-translator:
     title: "Tradutor do BAND e várias contas do BAND no PC"
-    description: "Traduza os chats do BAND no Windows e mantenha várias contas do BAND abertas lado a lado, junto ao WhatsApp e Telegram. Todos os idiomas. Teste grátis 7 dias."
+    description: "Traduza os chats do BAND no Windows e mantenha várias contas do BAND abertas lado a lado, junto ao WhatsApp e Telegram. Todos os idiomas. Teste grátis."
     keywords: "tradutor band, traduzir chat band, band app pc, várias contas band, band multicontas"
     short: "Tradutor do BAND"
     icon: "👥"
@@ -913,7 +929,7 @@ pages:
         h: "Tradutor do BAND — perguntas"
         items:
           - ["Posso traduzir os chats do BAND automaticamente?", "Sim. No GlotChat cada mensagem do chat do BAND que você abre é traduzida sozinha e aparece embaixo do original. Suas respostas são traduzidas antes do envio."]
-          - ["Posso usar várias contas do BAND ao mesmo tempo?", "Sim. Cada conta do BAND roda na sua própria sessão isolada, lado a lado — até 5 contas do BAND no Starter, 15 no Pro e ilimitadas no Business."]
+          - ["Posso usar várias contas do BAND ao mesmo tempo?", "Sim. Cada conta do BAND roda na sua própria sessão isolada, lado a lado — até 10 contas do BAND no Starter, 30 no Pro e ilimitadas no Business."]
           - ["Posso entrar com o Google?", "O BAND não aceita login com Google dentro de apps de desktop. Primeiro vincule um e-mail à sua conta do BAND (BAND → Configurações → Conta → Vincular e-mail) e depois entre no GlotChat com esse e-mail e sua senha."]
           - ["É o BAND oficial?", "Sim. O GlotChat abre o site oficial do BAND (band.us) para cada conta e nunca envia nada sozinho."]
       - type: related
@@ -923,7 +939,7 @@ pages:
 
   threads-translator:
     title: "Tradutor de Threads — Traduza mensagens do Threads no PC"
-    description: "Traduza as mensagens diretas do Threads no Windows e mantenha vários perfis do Threads abertos ao lado do WhatsApp e Telegram. IA ou offline. 7 dias grátis."
+    description: "Traduza as mensagens diretas do Threads no Windows e mantenha vários perfis do Threads abertos ao lado do WhatsApp e Telegram. IA ou offline. Teste grátis."
     keywords: "tradutor de threads, traduzir mensagens do threads, threads no pc, várias contas do threads, traduzir dm do threads"
     short: "Tradutor de Threads"
     icon: "🧵"
@@ -968,7 +984,7 @@ pages:
         items:
           - ["Posso traduzir mensagens diretas do Threads?", "Sim. No GlotChat cada mensagem do chat do Threads que você abre é traduzida e aparece abaixo do original. Suas respostas são traduzidas antes do envio — nunca enviadas duas vezes."]
           - ["Como entro no Threads pelo GlotChat?", "O Threads entra com o Instagram. Clique em “Continuar com o Instagram” e use o usuário e a senha do Instagram desse perfil. Se o Instagram pedir um código, ele chega ao seu telefone ou e-mail."]
-          - ["Posso usar várias contas do Threads ao mesmo tempo?", "Sim. Cada perfil do Threads roda em sua própria sessão isolada, lado a lado — até 5 no Starter, 15 no Pro, ilimitadas no Business."]
+          - ["Posso usar várias contas do Threads ao mesmo tempo?", "Sim. Cada perfil do Threads roda em sua própria sessão isolada, lado a lado — até 10 no Starter, 30 no Pro, ilimitadas no Business."]
           - ["As publicações do Threads também são traduzidas?", "Selecione qualquer texto no Threads — uma publicação, uma resposta — e traduza com um clique. As mensagens diretas são traduzidas automaticamente."]
           - ["É o Threads oficial?", "Sim. O GlotChat abre o site oficial do Threads (threads.com) para cada conta e nunca envia nada sozinho."]
       - type: related
@@ -1140,7 +1156,7 @@ pages:
       - - Por que pagar se o WhatsApp Web e o Telegram Desktop são grátis?
         - Eles mostram uma conta por vez e não traduzem suas respostas. Quando você tem muitas contas e fala com clientes em outros idiomas, o tempo perdido trocando e copiando logo custa mais que um plano do GlotChat.
       - - Posso testar o GlotChat antes de decidir?
-        - Sim — 7 dias com todos os recursos, grátis. Compare com o que você usa hoje nas suas contas reais.
+        - Sim — 50 mil caracteres de tradução com IA grátis, sem limite de tempo. Compare com o que você usa hoje nas suas contas reais.
     - type: related
       k: Detalhes
       h: Veja de perto
@@ -1175,7 +1191,7 @@ pages:
           - ["Áudios e texto em fotos traduzidos", "✕", "✕", "✕", "✕", "✓ WhatsApp e Telegram"]
           - ["Centenas de outros apps (Slack, Gmail…)", "✓", "✓", "✓", "✓", "✕ só apps de chat"]
           - ["Windows / Mac / Linux", "✓ os três", "✓ os três", "✓ os três", "✓ os três", "Só Windows"]
-          - ["Preço", "Plano grátis; Pro cerca de US$ 7/mês", "Grátis, código aberto", "Grátis para 3 serviços; Pro US$ 60/ano", "Plano grátis; Pro cerca de US$ 8/mês", "7 dias grátis; a partir de $9 por mês"]
+          - ["Preço", "Plano grátis; Pro cerca de US$ 7/mês", "Grátis, código aberto", "Grátis para 3 serviços; Pro US$ 60/ano", "Plano grátis; Pro cerca de US$ 8/mês", "50 mil caracteres grátis; a partir de $9 por mês"]
         note: "Conferido em outubro de 2026 no site público de cada produto. «✕» em tradução significa que não há tradução de chats integrada nos dois sentidos (alguns apps permitem adicionar uma extensão de terceiros). Recursos e preços mudam: confira antes de comprar. Rambox, Ferdium, Franz e Wavebox são marcas dos seus donos; o GlotChat não tem ligação com eles."
       - type: cards
         soft: true
@@ -1194,7 +1210,7 @@ pages:
           - {icon: "🌐", h: "Traduzido embaixo do original", p: "Cada mensagem recebida mostra a tradução logo abaixo, em todos os principais idiomas."}
           - {icon: "↩", h: "Conferido antes do envio", p: "Escreva no seu idioma. Veja o que o cliente vai ler, traduzido de volta, antes de enviar."}
           - {icon: "🎙", h: "Áudios e fotos", p: "Áudios transformados em texto e texto em fotos traduzido, no WhatsApp e no Telegram."}
-          - {icon: "🗂", h: "Contas por app", p: "5, 15 ou ilimitadas contas de cada app: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads."}
+          - {icon: "🗂", h: "Contas por app", p: "10, 30 ou ilimitadas contas de cada app: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads."}
           - {icon: "🔒", h: "Tradução offline", p: "O tradutor roda no seu PC, então seus chats não vão para um tradutor na nuvem (a menos que você ative o DeepL)."}
           - {icon: "⚡", h: "Modelos", p: "Suas respostas do dia a dia salvas uma vez e inseridas com um clique, em todos os apps."}
       - type: faq
@@ -1202,7 +1218,7 @@ pages:
         h: "Mudando do Rambox, Ferdium ou Franz"
         items:
           - ["O Rambox traduz mensagens?", "Não sozinho. Em outubro de 2026, o Rambox não tem tradução de chats integrada nos dois sentidos; você precisaria de uma extensão de terceiros e não consegue ver o que o cliente vai ler. O GlotChat traduz cada chat nos dois sentidos por conta própria."]
-          - ["Existe alternativa grátis ao Rambox com tradução?", "O Ferdium é grátis, mas não traduz. O GlotChat é grátis por 7 dias com todos os recursos e depois a partir de $69 por ano — menos que o Rambox Pro pago mês a mês."]
+          - ["Existe alternativa grátis ao Rambox com tradução?", "O Ferdium é grátis, mas não traduz. O GlotChat dá 50 mil caracteres grátis e depois a partir de $69 por ano — menos que o Rambox Pro pago mês a mês."]
           - ["Como passo do Rambox ou Ferdium para o GlotChat?", "Não há nada para importar. Instale o GlotChat, clique em Adicionar conta, escolha o app e escaneie o QR code ou entre. Cerca de um minuto por conta."]
           - ["O GlotChat funciona no Mac ou Linux?", "Ainda não: o GlotChat roda no Windows 10 e 11."]
           - ["Quais apps o GlotChat suporta?", "WhatsApp e WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND e Threads — várias contas de cada um."]
@@ -1252,11 +1268,11 @@ pages:
       h: Perguntas de marketing
       items:
       - - Posso gerenciar Instagram e Messenger de vários clientes?
-        - Sim. Adicione as contas de cada cliente como contas separadas, cada uma com login, notificações e proxy opcional. O Pro inclui até 15 contas por app; o Business é ilimitado.
+        - Sim. Adicione as contas de cada cliente como contas separadas, cada uma com login, notificações e proxy opcional. O Pro inclui até 30 contas por app; o Business é ilimitado.
       - - O GlotChat envia mensagens em massa?
         - Não. O GlotChat é para conversas reais com seus leads e clientes, não para disparos em massa. Siga as regras de cada app de chat.
       - - Posso testar com minhas contas reais primeiro?
-        - Sim. O teste grátis de 7 dias libera todos os recursos, sem cartão e sem pagamento.
+        - Sim. O teste grátis dá 50 mil caracteres de tradução com IA e contas ilimitadas, sem cartão, sem pagamento e sem limite de tempo.
     - type: related
       k: Mais
       h: Relacionado
@@ -1442,7 +1458,7 @@ pages:
       - - Podemos escrever em português e o fornecedor receber em chinês?
         - 'Sim. Escreva em português; o fornecedor recebe o idioma dele. E o contrário também: as mensagens dele chegam traduzidas para o português.'
       - - Quantos números de vendas podemos usar?
-        - O Pro cobre até 15 contas de WhatsApp e o Business é ilimitado.
+        - O Pro cobre até 30 contas de WhatsApp e o Business é ilimitado.
       - - Podemos pagar em USDT?
         - Sim — todos os planos são pagos em USDT (TRC20, BEP20 ou ERC20).
     - type: related
@@ -1579,7 +1595,7 @@ pages:
           | Traduz sua resposta | À mão | Não | Sim (com conferência) |
           | Áudios e fotos | Não | Não | Sim (GlotChat) |
           | Fica no seu PC | Não | Não | Sim (GlotChat) |
-          | Preço | Grátis | Grátis | Pago (GlotChat, 7 dias grátis) |
+          | Preço | Grátis | Grátis | Pago (GlotChat, 50 mil caracteres grátis) |
 
           ## Sobre privacidade
 
@@ -1591,7 +1607,7 @@ pages:
           - **Responda no idioma do cliente.** É o jeito mais rápido de ganhar confiança, e com tradução embutida não leva tempo extra.
           - **Separe as contas.** Se você tem vários números de Telegram, dê um nome claro a cada um para sempre saber de qual está respondendo.
 
-          Quer testar a Forma 3 nas suas conversas do Telegram? [Baixe o GlotChat e teste grátis por 7 dias](/pt/download/).
+          Quer testar a Forma 3 nas suas conversas do Telegram? [Baixe o GlotChat e teste grátis](/pt/download/).
       - type: faq
         k: Perguntas
         h: Respostas rápidas
@@ -1670,7 +1686,7 @@ pages:
 
           Não — dispositivos conectados e contas duplas são recursos oficiais do WhatsApp. O que bane contas é **comportamento**: spam, mensagens em massa para quem não pediu e apps modificados como o "GB WhatsApp". Use seus números normalmente e está tudo certo.
 
-          Tem vários números para o trabalho? [Baixe o GlotChat e teste grátis por 7 dias](/pt/download/) e abra todos numa só janela.
+          Tem vários números para o trabalho? [Baixe o GlotChat e teste grátis](/pt/download/) e abra todos numa só janela.
       - type: faq
         k: Perguntas
         h: Respostas rápidas
@@ -1831,7 +1847,7 @@ pages:
         - **Coloque para dormir as contas pouco usadas** para o PC continuar rápido.
         - **Responda no idioma do cliente.** É o jeito mais rápido de fechar uma venda — e com a tradução embutida não leva tempo extra.
 
-        Quer ver o Método 3 nos seus próprios números? [Teste o GlotChat grátis por 7 dias](https://t.me/GlotChat).
+        Quer ver o Método 3 nos seus próprios números? [Teste o GlotChat grátis](https://t.me/GlotChat).
     - type: steps
       id: start
       k: "Comece em 10 minutos"
@@ -1842,8 +1858,8 @@ pages:
       - - "Adicione seus números"
         - "Clique em Adicionar conta e escaneie o QR code com cada celular (WhatsApp → Dispositivos conectados)."
       - - "Ative a tradução"
-        - "Escolha seu idioma: cada conversa é traduzida nos dois sentidos. Grátis por 7 dias, sem cartão."
-      cta: Baixe grátis — teste de 7 dias
+        - "Escolha seu idioma: cada conversa é traduzida nos dois sentidos. 50 mil caracteres grátis, sem cartão."
+      cta: Baixe grátis — 50 mil caracteres
     - type: faq
       k: Perguntas frequentes
       h: Respostas rápidas
@@ -1941,7 +1957,7 @@ pages:
         - **Guarde o original.** Para algo importante, volte também à mensagem original do cliente.
         - **Peça para uma pessoa revisar contratos.** A tradução automática é ótima para conversar; textos jurídicos ou médicos merecem revisão humana.
 
-        Pronto para parar de copiar e colar? [Ganhe um teste grátis de 7 dias do GlotChat](https://t.me/GlotChat).
+        Pronto para parar de copiar e colar? [Teste o GlotChat grátis](https://t.me/GlotChat).
     - type: faq
       k: Perguntas frequentes
       h: Respostas rápidas
@@ -1961,20 +1977,20 @@ pages:
       - pricing
   download:
     title: Baixar GlotChat para Windows – Tradutor de WhatsApp e Telegram
-    description: 'Baixe o GlotChat grátis para Windows 10 e 11: contas de WhatsApp e Telegram numa janela com tradução offline. 7 dias de teste, sem cartão.'
+    description: 'Baixe o GlotChat grátis para Windows 10 e 11: contas de WhatsApp e Telegram numa janela com tradução offline. 50 mil caracteres grátis, sem cartão.'
     short: Baixar
     icon: ⬇️
-    og_heading: Baixe o GlotChat para Windows — 7 dias de teste grátis
+    og_heading: Baixe o GlotChat para Windows — 50 mil caracteres grátis
     blocks:
     - type: dl_hero
       k: Download grátis · Windows 10 e 11
       h1: Baixe o GlotChat <span class="grad">para Windows</span>
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela, cada mensagem traduzida no seu PC. Instala em cerca de um minuto — e todos os recursos ficam grátis por 7 dias."
+      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela, cada mensagem traduzida no seu PC. Instala em cerca de um minuto — e você ganha 50 mil caracteres de tradução com IA grátis."
       card:
       - "7 apps de chat, várias contas"
       - Tradução de texto, áudio e fotos
       - Conferência “Ele vai ler” antes de enviar
-      - 7 dias de teste grátis, sem pagamento
+      - 50 mil caracteres grátis, sem limite de tempo
     - type: dl_steps
       k: Guia de instalação
       h: Pronto em 4 passos fáceis
@@ -1988,8 +2004,8 @@ pages:
         p: Dê dois cliques no arquivo e siga o instalador (cerca de 1 minuto, sem administrador). Se aparecer uma janela azul <b>“O Windows protegeu o computador”</b>, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.
         tip: 'É normal com programas novos: o Windows SmartScreen ainda não viu o GlotChat muitas vezes. O arquivo é seguro — você pode conferir o SHA-256 abaixo.'
         mock: smartscreen
-      - h: Inicie seu teste grátis de 7 dias — um clique
-        p: Abra o GlotChat e clique em <b>Iniciar meu teste grátis de 7 dias</b>. Tudo é liberado na hora, e o GlotChat se atualiza sozinho para a versão mais nova em um minuto.
+      - h: Inicie seu teste grátis — um clique
+        p: Abra o GlotChat e clique em <b>Iniciar meu teste grátis</b>. Você recebe 50 mil caracteres de tradução com IA na hora, e o GlotChat se atualiza sozinho para a versão mais nova em um minuto.
         tip: Um teste grátis por computador. Sem cartão, sem pagamento, nada para cancelar.
         mock: activate
       - h: Adicione suas contas de WhatsApp e Telegram
@@ -2026,13 +2042,13 @@ pages:
       open_first: true
       items:
       - - O GlotChat é grátis para baixar?
-        - Sim. O download é grátis e o teste de 7 dias libera todos os recursos sem pagamento. Depois do teste, os planos começam em $9 por mês.
+        - Sim. O download é grátis e o teste dá 50 mil caracteres de tradução com IA sem pagamento. Depois disso, os planos começam em $9 por mês.
       - - Por que o Windows diz “O Windows protegeu o computador”?
         - O Windows SmartScreen mostra esse aviso para apps novos que ainda não viu muitas vezes. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Baixe o GlotChat sempre desta página — você pode comparar o SHA-256 para ter certeza de que é o arquivo original.
       - - Por que a versão do instalador é mais antiga que a do GlotChat mais novo?
         - O instalador fica numa versão que o Windows já reconhece, para instalar sem problemas em qualquer PC. Um minuto depois de abrir o GlotChat, ele se atualiza sozinho para a versão mais nova (com Telegram e todas as novidades).
       - - Preciso de chave de licença?
-        - 'Para o teste não: clique em <b>Iniciar meu teste grátis de 7 dias</b> no app e ele começa na hora. Quando comprar um plano, enviamos uma chave anual pelo Telegram — cole em <b>Já tenho uma chave de licença</b>.'
+        - 'Para o teste não: clique em <b>Iniciar meu teste grátis</b> no app e ele começa na hora. Quando comprar um plano, enviamos uma chave anual pelo Telegram — cole em <b>Já tenho uma chave de licença</b>.'
       - - Tem versão para Mac, Android ou iPhone?
         - Por enquanto não. O GlotChat é um app de desktop para Windows 10 e 11. Suas contas continuam nos celulares — o GlotChat as conecta ao PC como o WhatsApp Web faz.
       - - Como desinstalo o GlotChat?
@@ -2048,7 +2064,7 @@ pages:
       - whatsapp-translator
   telegram-translator:
     title: Tradutor de Telegram para PC – Traduza cada conversa sozinho
-    description: 'Traduza conversas do Telegram nos dois sentidos no Windows: mensagens embaixo do original e suas respostas antes de enviar. Todos os idiomas. 7 dias grátis.'
+    description: 'Traduza conversas do Telegram nos dois sentidos no Windows: mensagens embaixo do original e suas respostas antes de enviar. Todos os idiomas. Teste grátis.'
     keywords: tradutor telegram, traduzir mensagens do telegram, telegram tradução automática, tradutor telegram pc
     short: Tradutor de Telegram
     icon: ✈️
@@ -2226,7 +2242,7 @@ pages:
       h: Várias contas de Telegram — dúvidas
       items:
       - - Quantas contas de Telegram posso usar num PC?
-        - 'No GlotChat, quantas o seu plano incluir — Starter 5, Pro 15, Business ilimitadas (por app, então seus números de WhatsApp não as consomem). O limite prático é a memória: cerca de 300–450 MB por conta.'
+        - 'No GlotChat, quantas o seu plano incluir — Starter 10, Pro 30, Business ilimitadas (por app, então seus números de WhatsApp não as consomem). O limite prático é a memória: cerca de 300–450 MB por conta.'
       - - Como adiciono uma conta de Telegram?
         - Clique em Adicionar conta, escolha Telegram e leia o QR code com o celular (Telegram → Configurações → Dispositivos → Conectar dispositivo), ou entre com seu número de telefone.
       - - O Telegram permite isso?
@@ -2397,7 +2413,7 @@ pages:
       - - Posso adicionar várias contas do mesmo app?
         - Sim. Adicione quantas contas seu plano permitir — por exemplo 3 números de WhatsApp, 2 contas de Telegram e 2 de Instagram. Cada uma fica isolada.
       - - Como as contas são contadas nos planos?
-        - 'Por app: o Starter inclui 5 contas de cada app, o Pro 15 de cada um e o Business ilimitadas — por exemplo 5 WhatsApp + 5 Telegram + 5 Instagram no Starter.'
+        - 'Por app: o Starter inclui 10 contas de cada app, o Pro 30 de cada um e o Business ilimitadas — por exemplo 10 WhatsApp + 10 Telegram + 10 Instagram no Starter.'
       - - Áudios e fotos são traduzidos em todos os apps?
         - Áudios e texto de fotos são traduzidos no WhatsApp e no Telegram. No Messenger, Instagram, Discord, BAND e Threads, as mensagens de texto são traduzidas nos dois sentidos.
       - - É o WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads oficial?
@@ -2583,7 +2599,7 @@ pages:
       - whatsapp-translator
   discord-translator:
     title: Tradutor do Discord e várias contas do Discord no PC
-    description: Traduza mensagens do Discord em servidores e DMs no Windows e mantenha várias contas do Discord abertas lado a lado. Todos os idiomas. 7 dias grátis.
+    description: Traduza mensagens do Discord em servidores e DMs no Windows e mantenha várias contas do Discord abertas lado a lado. Todos os idiomas. 50 mil caracteres grátis.
     keywords: tradutor discord, traduzir mensagens do discord, discord tradução automática, várias contas do discord, discord multicontas pc
     short: Tradutor do Discord
     icon: 🎮
@@ -2701,7 +2717,7 @@ pages:
 
           - **Ideal para:** vendedores, exportadores, agências e equipes de suporte com clientes internacionais.
           - **Não é para:** quem usa Mac, nem quem precisa de Slack, e-mail e outros apps de trabalho.
-          - **Preço:** grátis por 7 dias, depois $9, $15 ou $29 por mês — ou $69, $129, $249 por ano (5, 15 ou ilimitadas contas por app).
+          - **Preço:** 50 mil caracteres grátis, depois $9, $15 ou $29 por mês — ou $69, $129, $249 por ano (10, 30 ou ilimitadas contas por app; 2, 4,5 ou 10 milhões de caracteres de tradução com IA por mês).
 
           ## 2. Rambox — o melhor para muitos apps de trabalho
 
@@ -2754,7 +2770,7 @@ pages:
 
           Os bons abrem a **versão web oficial** de cada app (como o WhatsApp Web) numa sessão isolada — o mesmo que seu navegador faz, só que organizado. Evite apps modificados (como o «GB WhatsApp») e ferramentas de envio em massa: é isso que faz contas serem banidas.
 
-          Quer ver a tradução nos seus próprios chats? [Teste o GlotChat grátis por 7 dias](/pt/download/) — sem cartão e sem pagar.
+          Quer ver a tradução nos seus próprios chats? [Teste o GlotChat grátis](/pt/download/) — sem cartão e sem pagar.
       - type: faq
         k: "Perguntas"
         h: "Respostas rápidas"
@@ -2762,7 +2778,7 @@ pages:
           - ["Qual é o melhor mensageiro tudo em um?", "Depende do que você precisa. Para clientes de outros idiomas, o GlotChat: é o único da lista que traduz os chats nos dois sentidos. Para muitos apps de trabalho, Rambox ou Wavebox. Grátis e de código aberto, Ferdium."]
           - ["Qual mensageiro tudo em um traduz mensagens?", "O GlotChat traduz cada chat do WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads, nos dois sentidos, em todos os principais idiomas — offline no seu PC."]
           - ["Posso usar várias contas do WhatsApp num só app?", "Sim. Os cinco apps desta lista abrem várias contas do WhatsApp lado a lado."]
-          - ["Existe mensageiro tudo em um grátis?", "O Ferdium é grátis. Rambox, Franz e Wavebox têm planos grátis limitados. O GlotChat é grátis por 7 dias com todos os recursos."]
+          - ["Existe mensageiro tudo em um grátis?", "O Ferdium é grátis. Rambox, Franz e Wavebox têm planos grátis limitados. O GlotChat dá 50 mil caracteres grátis, com contas ilimitadas."]
       - type: related
         k: "Próximo"
         h: "Continue lendo"
@@ -2783,20 +2799,20 @@ pages:
       - type: prose
         toc: true
         md: |
-          > **Resumindo:** teste o GlotChat grátis por 7 dias → fale com a gente no Telegram com seu plano e seu Machine ID → envie USDT para o endereço que passamos → cole a chave que você receber. Pronto.
+          > **Resumindo:** teste o GlotChat grátis (50 mil caracteres) → fale com a gente no Telegram com seu plano e seu Machine ID → envie USDT para o endereço que passamos → cole a chave que você receber. Pronto.
 
           ## 1. Teste grátis primeiro
 
-          [Baixe o GlotChat](/pt/download/) e clique em **“Iniciar meu teste grátis de 7 dias”**. Todos os recursos liberados, sem pagar. Adicione suas contas e veja se o GlotChat serve para você antes de pagar qualquer coisa.
+          [Baixe o GlotChat](/pt/download/) e clique em **“Iniciar meu teste grátis”**. Você recebe 50 mil caracteres de tradução com IA, sem pagar. Adicione suas contas e veja se o GlotChat serve para você antes de pagar qualquer coisa.
 
           ## 2. Escolha seu plano
 
-          As contas são contadas **por app**: o Starter dá 5 WhatsApp + 5 Telegram + 5 Instagram e assim por diante.
+          As contas são contadas **por app**: o Starter dá 10 WhatsApp + 10 Telegram + 10 Instagram e assim por diante.
 
           | Plano | Contas por app | Computadores | Preço |
           |---|---|---|---|
-          | Starter | até 5 | 1 | $9 por mês · $69 por ano |
-          | Pro | até 15 | 1 | $15 por mês · $129 por ano |
+          | Starter | até 10 | 1 | $9 por mês · $69 por ano |
+          | Pro | até 30 | 1 | $15 por mês · $129 por ano |
           | Business | ilimitadas | até 3 | $29 por mês · $249 por ano |
 
           ## 3. Copie seu Machine ID
@@ -2954,7 +2970,7 @@ pages:
         k: "Perguntas"
         h: "Perguntas sobre o WhatsApp Business"
         items:
-          - ["Posso usar várias contas do WhatsApp Business num PC?", "Sim. No GlotChat cada número do WhatsApp Business roda na sua própria sessão isolada, lado a lado numa janela: até 5 no Starter, 15 no Pro e ilimitadas no Business."]
+          - ["Posso usar várias contas do WhatsApp Business num PC?", "Sim. No GlotChat cada número do WhatsApp Business roda na sua própria sessão isolada, lado a lado numa janela: até 10 no Starter, 30 no Pro e ilimitadas no Business."]
           - ["Preciso da API do WhatsApp Business?", "Não. O GlotChat usa o app normal do WhatsApp Business do seu celular, conectado como o WhatsApp Web. Sem aprovação da Meta e sem cobrança por mensagem."]
           - ["Etiquetas e catálogo continuam funcionando?", "Sim. O GlotChat mostra o WhatsApp Web oficial, então os recursos Business disponíveis lá funcionam normalmente."]
           - ["Posso misturar WhatsApp normal e WhatsApp Business?", "Sim. Os dois contam como contas de WhatsApp no seu plano e rodam lado a lado."]
@@ -2964,7 +2980,7 @@ pages:
         items: ["multiple-whatsapp-accounts", "whatsapp-translator", "is-it-safe"]
   translate/portuguese-english:
     title: "Tradutor de WhatsApp português-inglês para PC | GlotChat"
-    description: "Traduza conversas de WhatsApp e Telegram entre português e inglês no seu PC: automático, nos dois sentidos e offline. Áudios e fotos também. 7 dias grátis."
+    description: "Traduza conversas de WhatsApp e Telegram entre português e inglês no seu PC: automático, nos dois sentidos e offline. Áudios e fotos também. Teste grátis."
     keywords: "tradutor whatsapp português inglês, traduzir whatsapp do inglês para português, tradutor de conversa inglês português, tradutor telegram inglês"
     short: "Português ↔ inglês"
     icon: "🌐"

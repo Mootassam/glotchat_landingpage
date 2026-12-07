@@ -30,14 +30,16 @@ CLARITY_ID = "z9p6jpbig0"
 # The USDT price is also published as USD in the structured data (USDT is pegged to the dollar).
 # "month" = the monthly price (31 days). Keep both in step with the license admin → Settings → Prices.
 PLANS = [
-    {"id": "Starter", "price": 69, "month": 9, "accounts": 5, "pcs": 1},
-    {"id": "Pro", "price": 129, "month": 15, "accounts": 15, "pcs": 1, "popular": True},
-    {"id": "Business", "price": 249, "month": 29, "accounts": None, "pcs": 3},   # None = unlimited
+    # chars = AI translation (Claude, ChatGPT, Qwen) per month; extras = DeepL + the AI on the customer's PC (2026-12)
+    {"id": "Starter", "price": 69, "month": 9, "accounts": 10, "pcs": 1, "chars": 2_000_000, "extras": False},
+    {"id": "Pro", "price": 129, "month": 15, "accounts": 30, "pcs": 1, "chars": 4_500_000, "extras": True, "popular": True},
+    {"id": "Business", "price": 249, "month": 29, "accounts": None, "pcs": 3, "chars": 10_000_000, "extras": True},   # None = unlimited
 ]
+TRIAL_CHARS = 50_000            # the free trial: these characters, unlimited accounts, no end date (GlotChat 1.7.0+)
+CHARS_PER_MSG = 100             # "≈ N messages" (a long chat message)
 # True once online payments are switched on in the license admin (NOWPayments): "How buying works" then shows
 # "Buy in GlotChat → pay in crypto → unlocks by itself" instead of the Telegram steps. Rebuild after changing it.
 PAY_IN_APP = False
-TRIAL_DAYS = 7
 
 # ---------------------------------------------------------------- download (Cloudflare R2 bucket glotchat-download)
 # The installer stays on a version Windows Smart App Control already trusts (a new unsigned installer is

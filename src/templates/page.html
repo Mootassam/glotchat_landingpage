@@ -332,14 +332,14 @@
       <div class="finder-q">
         <b>{{ ui.finder.q }}</b>
         <div class="chips" role="radiogroup" aria-label="{{ ui.finder.q }}">
-          <button type="button" role="radio" aria-checked="false" data-n="1–5" data-plan="Starter">1–5</button>
-          <button type="button" role="radio" aria-checked="false" data-n="6–15" data-plan="Pro">6–15</button>
-          <button type="button" role="radio" aria-checked="false" data-n="16+" data-plan="Business">16+</button>
+          <button type="button" role="radio" aria-checked="false" data-n="1–10" data-plan="Starter">1–10</button>
+          <button type="button" role="radio" aria-checked="false" data-n="11–30" data-plan="Pro">11–30</button>
+          <button type="button" role="radio" aria-checked="false" data-n="31+" data-plan="Business">31+</button>
         </div>
       </div>
       <div class="finder-a" id="finderA" hidden>
         <span>{{ ui.finder.a }}</span> <b id="finderPlan">Pro</b>
-        {{ tgbtn('finder', 'finder', ui.finder.btn, 'btn dl', 'Pro', None, '6–15', 'finderBtn') }}
+        {{ tgbtn('finder', 'finder', ui.finder.btn, 'btn dl', 'Pro', None, '11–30', 'finderBtn') }}
       </div>
     </div>
     {%- set ns = namespace(save=0) %}
@@ -362,7 +362,10 @@
         <div class="price p-y"><span class="cur">$</span><b class="amt">{{ p.price }}</b><em>{{ ui.per_year }}</em></div>
         <p class="once p-y">{{ ui.eq_month|replace('{p}', '%.2f'|format(p.price / 12)) }}</p>
         <ul class="ticks">
+          <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>{{ ui.plan_msgs|replace('{m}', fmt_chars(p.chars // cfg.CHARS_PER_MSG)) }}</small></li>
           <li>{{ (ui.unlimited_accounts if p.accounts is none else ui.up_to_accounts|replace('{n}', p.accounts|string))|safe }}</li>
+          <li>{{ ui.plan_f.engines }}</li>
+          <li{% if not p.extras %} class="no"{% endif %}>{{ ui.plan_f.extras if p.extras else ui.plan_f.no_extras }}</li>
           <li>{{ ui.plan_f.apps }}</li>
           <li>{{ ui.plan_f.translate }}</li>
           <li>{{ ui.plan_f.templates }}</li>
@@ -373,6 +376,8 @@
       </article>
       {%- endfor %}
     </div>
+    <p class="trialstrip"><span aria-hidden="true">🎁</span> {{ ui.trial_strip|replace('{n}', fmt_chars(cfg.TRIAL_CHARS))|replace('{m}', fmt_chars(cfg.TRIAL_CHARS // cfg.CHARS_PER_MSG))|safe }}</p>
+    <p class="promise">{{ ui.value_line|safe }} · {{ ui.price_promise }}</p>
     <p class="guarantee"><span aria-hidden="true">🛡️</span> <a href="/refund/">{{ ui.guarantee }}</a></p>
     <div class="custom">
       <p>{{ ui.custom_html|safe }}</p>

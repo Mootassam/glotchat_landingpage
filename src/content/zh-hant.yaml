@@ -7,7 +7,7 @@ ui:
   lang_label: 語言
   close: 關閉
   contact: 聯絡我們
-  promo_html: "<b>免費試用 GlotChat 7 天</b> —— 全部應用、全部功能，無需信用卡。"
+  promo_html: "<b>免費試用 GlotChat：送 5 萬字元 AI 翻譯</b> —— 帳號不限，無需信用卡，不限時間。"
   promo_go: "免費下載 →"
   nav:
     product: 產品
@@ -44,13 +44,13 @@ ui:
     safe: "安全嗎？"
     wab: "WhatsApp Business 多開"
     pairs: "熱門語言組合"
-  cta_trial: 免費下載 · 試用 7 天
+  cta_trial: 免費下載 · 送 5 萬字元
   cta_demo: 觀看演示
   cta_live: 預約線上演示
   expand: 全屏觀看
   demo_label: GlotChat 演示
   micro:
-  - 免費試用 7 天，無需付款
+  - 免費送 5 萬字元，無需付款
   - Telegram 真人客服回覆
   - 每月 $9 起
   trust:
@@ -76,7 +76,7 @@ ui:
   finder:
     q: 你在一個應用裡最多使用多少個帳號？
     a: 最適合你：
-    btn: 免費試用 7 天
+    btn: 免費送 5 萬字元
   plans:
     Starter:
       name: 入門版
@@ -103,15 +103,23 @@ ui:
   buy_app_p: "在 GlotChat 內付款，大約一分鐘搞定。想找真人？在 Telegram 下單 —— 幾分鐘內回覆。"
   buy_app: [["在 GlotChat 中點選「購買」", "選擇套餐，按月或按年。軟體裡會顯示價格，並標出適合你帳號數的套餐。"], ["用 USDT 或其他加密貨幣付款", "會開啟安全的加密貨幣付款頁面：TRC20、BEP20 或 ERC20 的 USDT，或 300 多種其他幣。"], ["GlotChat 自動解鎖", "付款約一分鐘後自動解鎖 —— 不用複製授權碼。帳號、登入狀態和設定全部保留。"]]
   up_to_accounts: 每個應用最多 <b>{n}</b> 個帳號
+  plan_chars: "每月 <b>{n}</b> 字元 AI 翻譯"
+  plan_msgs: "≈ {m} 條訊息"
+  trial_strip: "<b>免費試用：</b>{n} 字元 AI 翻譯（約 {m} 條訊息），帳號不限，無需信用卡，不限時間。"
+  value_line: "$15 每月 450 萬字元 —— 其他聊天翻譯軟體同樣的量要 $80 以上"
+  price_promise: "價格承諾：只要持續續費，你的價格永不上漲"
   unlimited_accounts: <b>不限</b>帳號數量
   plan_f:
     translate: 文字、語音和圖片翻譯
+    engines: "Claude、ChatGPT 和 Qwen 翻譯"
+    extras: "+ DeepL 和本機 AI（離線）"
+    no_extras: "不含 DeepL / 本機 AI"
     templates: 快捷回覆 · 簡體中文、英文、俄文介面
     updates: 包含所有更新
     apps: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads
   buy: 在 Telegram 購買{plan}
-  try: 或先免費試用 7 天
-  start_free: "免費試用 7 天"
+  try: 或先免費送 5 萬字元
+  start_free: "免費送 5 萬字元"
   buy_now: "或立即透過 Telegram 購買"
   custom_html: <b>需要更多電腦、團隊部署或終身授權？</b>告訴我們你的需求，我們為你定製報價。
   custom_btn: 獲取定製報價
@@ -119,11 +127,11 @@ ui:
   guarantee: "14 天退款保證 —— 放心購買，無需任何理由。"
   final:
     h: 你的下一位海外客戶，正在輸入訊息。
-    p: 下載 GlotChat，點選「開始 7 天免費試用」，新增你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
-    k: 免費試用 7 天
+    p: 下載 GlotChat，點選「開始免費試用」，新增你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
+    k: 免費送 5 萬字元
     tg: 在 Telegram 上聯絡我們
     points:
-    - 全部功能可用
+    - 免費送 5 萬字元
     - 無需信用卡，無需付款
     - 10 分鐘完成設定
     - 聊天記錄只在你的電腦上
@@ -136,7 +144,7 @@ ui:
   mbar: 諮詢
   leave:
     h: 先別走——免費試用一下
-    p: 下載 GlotChat，在軟體裡一鍵開始 7 天免費試用，全部功能開放 — 無需付款，無需承諾。
+    p: 下載 GlotChat，在軟體裡一鍵開始免費試用：送 5 萬字元 AI 翻譯，帳號不限 — 無需付款，不限時間。
     btn: 下載並免費試用
     'no': 不用了，謝謝
     tg: 或者問我們一個問題
@@ -153,7 +161,7 @@ ui:
   og_chips:
   - 7 個應用一個視窗
   - 全球主流語言
-  - 免費試用 7 天
+  - 免費送 5 萬字元
   app_description: "多合一聚合聊天軟體（Windows 桌面版）：在一個視窗中執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 帳號（每個帳號獨立隔離，可單獨設定通知和代理），在電腦上離線翻譯聊天，支援全球主流語言（WhatsApp 和 Telegram 還可翻譯語音和圖片文字），傳送前可核對譯文。"
   feature_list:
   - 一個視窗執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 帳號
@@ -193,7 +201,7 @@ ui:
     phone_p: GlotChat 是 Windows 電腦軟體。把這個連結發給自己（WhatsApp、微信或郵件），在電腦上開啟下載。
     phone_send: 傳送連結到電腦
     free_h: "免費試用 GlotChat —— 零風險"
-    free: ["無需信用卡", "全部功能免費用 7 天", "無需取消任何東西"]
+    free: ["無需信用卡", "免費送 5 萬字元翻譯", "無需取消任何東西"]
     mock:
       downloads: 下載
       done: 已完成
@@ -207,9 +215,9 @@ ui:
       ss_run: 仍要執行
       ss_dont: 不執行
       act_title: 歡迎使用 GlotChat
-      act_sub: 所有功能免費試用 7 天 — 無需付款，無需信用卡。或輸入您購買的啟用碼。
-      act_trial: 開始 7 天免費試用
-      act_mid: 立即開始 · 全部功能 · 每台電腦可試用一次
+      act_sub: 免費試用 GlotChat：5 萬字元 AI 翻譯（約 500 條訊息），帳號不限。無需信用卡，不限時間。
+      act_trial: 開始免費試用
+      act_mid: 立即開始 · Claude、ChatGPT 和 Qwen · 帳號不限 · 每台電腦可試用一次
       act_btn: 我已經有啟用碼
     autoupdate: 會自動更新到最新版本
   apps_label: 支援的應用
@@ -219,7 +227,7 @@ ui:
 pages:
   home:
     title: "GlotChat – 多合一聚合聊天軟體 | WhatsApp、Telegram 多開自動翻譯（電腦版）"
-    description: "GlotChat 是電腦版多合一聚合聊天軟體：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多個帳號在一個視窗，所有聊天自動翻譯，支援全球主流語言，傳送前可核對譯文。免費試用 7 天。"
+    description: "GlotChat 是電腦版多合一聚合聊天軟體：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多個帳號在一個視窗，所有聊天自動翻譯，支援全球主流語言，傳送前可核對譯文。免費送 5 萬字元。"
     keywords: "多合一聊天軟體,聚合聊天軟體,All-in-one messenger,GlotChat,WhatsApp翻譯,Telegram翻譯,WhatsApp多開,Telegram多開,Messenger翻譯,Instagram私信翻譯,Discord翻譯,外貿WhatsApp翻譯軟體"
     og_title: "GlotChat – 多合一聚合聊天軟體：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 一個視窗，每個聊天自動翻譯"
     og_heading: "多合一聚合聊天軟體。所有應用，所有帳號，所有語言。"
@@ -231,7 +239,7 @@ pages:
       h1: "GlotChat 多合一聚合聊天軟體。<span class=\"grad\">所有應用，任何語言。</span>"
       lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads —— 每個應用想開多少帳號都行 —— 全部在電腦上的一個視窗裡。客戶的訊息用中文閱讀，回覆用客戶的語言發出，傳送前就知道對方會讀到什麼。"
       micro:
-      - 免費試用 7 天，無需付款
+      - 免費送 5 萬字元，無需付款
       - Telegram 真人客服回覆
       - "每月 $9 起"
       media_alt: "GlotChat 聚合聊天軟體：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 帳號在一個視窗，聊天自動翻譯"
@@ -291,7 +299,7 @@ pages:
       - "離線也能用"
       - "不限字元"
       note: "可選的 DeepL 只有在你開啟時才會聯網。"
-      cta: "免費試用 7 天"
+      cta: "免費送 5 萬字元"
     - type: facts
       label: "關鍵資料"
       items:
@@ -299,7 +307,7 @@ pages:
       - ["∞", "多帳號互相隔離，並排使用"]
       - ["AI", "全球主流語言，在你的電腦上翻譯"]
       - ["$0", "無需信用卡"]
-      - ["7 天", "免費開始，之後再升級"]
+      - ["5 萬", "免費字元起步，不限時間"]
     - type: apps
       id: apps
       k: 一個軟體，管理所有聊天
@@ -466,19 +474,19 @@ pages:
       - 全部在你自己的電腦上離線翻譯
     - type: steps
       k: 先試用，再付款
-      h: 免費 7 天，10 分鐘就能用起來
+      h: 免費送 5 萬字元，10 分鐘就能用起來
       items:
       - - 下載 GlotChat
         - 從本網站下載 Windows 安裝包，大約 1 分鐘裝好 —— 不需要管理員許可權。
       - - 一鍵開始免費試用
-        - 開啟 GlotChat，點選「開始 7 天免費試用」。全部功能立即可用 —— 無需付款，也不用發訊息。
+        - 開啟 GlotChat，點選「開始免費試用」。立即獲得 5 萬字元 AI 翻譯 —— 無需付款，也不用發訊息。
       - - 滿意再購買
         - 用 USDT 付款，獲得一年的授權碼。帳號和設定全部保留 —— 不需要重新設定。
       cta: 下載並開始免費試用
     - type: plans
       k: 價格
       h: 簡單的年度套餐，先免費試用
-      p: 每個套餐都包含全部功能、全部應用和全部更新。先免費試用 7 天 —— 滿意再付款。
+      p: 每個套餐都包含全部 7 個應用、Claude 和 ChatGPT 翻譯以及全部更新。先免費用 5 萬字元 —— 滿意再付款。
       more: 檢視套餐詳細對比
       soft: false
     - type: faq
@@ -486,7 +494,7 @@ pages:
       h: 常見問題解答
       items:
       - - 有免費試用嗎？
-        - 有。下載 GlotChat，開啟後點選「開始 7 天免費試用」，全部功能立即可用，無需付款。滿意的話購買套餐，所有帳號和設定都會保留。
+        - 有。下載 GlotChat，開啟後點選「開始免費試用」，立即獲得 5 萬字元 AI 翻譯和不限數量的帳號，無需付款，不限時間。滿意的話購買套餐，所有帳號和設定都會保留。
       - - 支援哪些應用？
         - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads —— 每個應用都可以新增多個帳號，全部在一個視窗裡。所有應用的聊天都雙向翻譯；語音和圖片翻譯在 WhatsApp 和 Telegram 中可用。
       - - 我的帳號安全嗎？
@@ -510,16 +518,16 @@ pages:
       - instagram-dm-translator
   pricing:
     title: GlotChat 價格 —— 每月 $9 起，免費試用
-    description: GlotChat 套餐：Starter $9、Pro $15、Business $29/月，或按年 $69、$129、$249（最多省 36%）。包含全部功能，免費試用 7 天，USDT 付款。
+    description: GlotChat 套餐：Starter $9、Pro $15、Business $29/月，或按年 $69、$129、$249（最多省 36%）。含 AI 翻譯，免費送 5 萬字元，USDT 付款。
     keywords: GlotChat價格,WhatsApp多開軟體價格,WhatsApp翻譯軟體價格,Telegram多開軟體
     short: 價格
     icon: 💳
-    og_heading: 按月或按年付費，全部功能，免費試用 7 天
+    og_heading: 按月或按年付費，每個套餐都有 Claude 和 ChatGPT，免費送 5 萬字元
     blocks:
     - type: hero
       k: 價格
-      h1: 按月或按年付費，<span class="grad">先免費試用全部功能</span>
-      lead: 按月付費 $9 起，按年付費最多省 36%。包含全部功能、全部應用、全部更新。先免費試用 7 天 —— 無需付款，無需信用卡，也不用取消。
+      h1: 按月或按年付費，<span class="grad">先免費試用</span>
+      lead: 按月付費 $9 起，按年付費最多省 36%。每個套餐都有 Claude、ChatGPT、Qwen 翻譯，全部應用、全部更新。先免費用 5 萬字元 —— 無需信用卡，不限時間，也不用取消。
       cta2:
       - '#pricing'
       - 檢視套餐
@@ -527,7 +535,7 @@ pages:
       soft: false
       k: 套餐
       h: 按你使用的帳號數量選擇
-      p: 帳號按應用分別計算：入門版可用 5 個 WhatsApp、5 個 Telegram、5 個 Instagram 等。不確定？回答一個問題，我們幫你推薦合適的套餐。
+      p: 帳號按應用分別計算：入門版可用 10 個 WhatsApp、10 個 Telegram、10 個 Instagram 等。不確定？回答一個問題，我們幫你推薦合適的套餐。
     - type: buying
       soft: true
       k: 購買流程
@@ -552,9 +560,17 @@ pages:
       - Business
       rows:
       - - 每個應用的帳號數量
-        - 最多 5 個
-        - 最多 15 個
+        - 最多 10 個
+        - 最多 30 個
         - 不限
+      - - AI 翻譯（每月）
+        - 200 萬字元
+        - 450 萬字元
+        - 1000 萬字元
+      - - DeepL + 本機 AI（離線）
+        - '—'
+        - ✓
+        - ✓
       - - 電腦數量
         - '1'
         - '1'
@@ -629,11 +645,11 @@ pages:
       h: 付款、續費和升級
       items:
       - - 免費試用怎麼用？
-        - 下載並安裝 GlotChat，然後在軟體裡點選「開始 7 天免費試用」。試用立即開始，全部功能可用。不需要任何付款資訊，每台電腦可以免費試用一次。
+        - 下載並安裝 GlotChat，然後在軟體裡點選「開始免費試用」。試用立即開始：5 萬字元 AI 翻譯（約 500 條訊息），帳號不限，不限時間。不需要任何付款資訊，每台電腦可以免費試用一次。
       - - 怎麼付款？
         - 使用 USDT（TRC20、BEP20 或 ERC20），可按月或按年付費。我們在 Telegram 上發給你付款地址，收到付款後立即傳送授權碼。
       - - Telegram 帳號單獨計算嗎？
-        - 單獨計算。每個應用都有自己的數量：例如 Pro 套餐可用 15 個 WhatsApp 號碼和 15 個 Telegram 帳號，另外還有 15 個 Messenger、15 個 Instagram、15 個 Discord、15 個 BAND 和 15 個 Threads 帳號。
+        - 單獨計算。每個應用都有自己的數量：例如 Pro 套餐可用 30 個 WhatsApp 號碼和 30 個 Telegram 帳號，另外還有 30 個 Messenger、30 個 Instagram、30 個 Discord、30 個 BAND 和 30 個 Threads 帳號。
       - - 一個月或一年到期後怎麼辦？
         - 按同樣的價格續費 —— 新的時間會加在當前套餐之後，一天也不會少。你的帳號、聊天和設定一直儲存在你的電腦上。
       - - 可以升級或增加電腦嗎？
@@ -646,7 +662,7 @@ pages:
       items: ["how-to-buy", "is-it-safe", "compare"]
   whatsapp-translator:
     title: "WhatsApp 翻譯器電腦版 —— 聊天、語音、圖片自動雙向翻譯"
-    description: "在電腦上雙向翻譯 WhatsApp：客戶的訊息自動翻成中文，你用中文回覆、客戶收到他的語言。語音訊息和圖片文字也能翻譯，支援全球主流語言，AI 翻譯在你的電腦上執行，傳送前可核對譯文。免費試用 7 天。"
+    description: "在電腦上雙向翻譯 WhatsApp：客戶的訊息自動翻成中文，你用中文回覆、客戶收到他的語言。語音訊息和圖片文字也能翻譯，支援全球主流語言，AI 翻譯在你的電腦上執行，傳送前可核對譯文。免費送 5 萬字元。"
     keywords: WhatsApp翻譯,WhatsApp翻譯軟體,WhatsApp自動翻譯,WhatsApp語音翻譯,WhatsApp電腦版翻譯,外貿WhatsApp翻譯
     short: WhatsApp 翻譯器
     icon: 🌐
@@ -871,7 +887,7 @@ pages:
       - pricing
   band-translator:
     title: "BAND 翻譯器 + BAND 多開（電腦版）| GlotChat"
-    description: "在 Windows 上翻譯 BAND 聊天，多個 BAND 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。全球主流語言，離線翻譯，免費試用 7 天。"
+    description: "在 Windows 上翻譯 BAND 聊天，多個 BAND 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。全球主流語言，離線翻譯，免費送 5 萬字元。"
     keywords: "BAND 翻譯, BAND 多開, BAND 電腦版, BAND 聊天翻譯, band.us 翻譯, BAND 多帳號"
     short: "BAND 翻譯"
     icon: "👥"
@@ -915,7 +931,7 @@ pages:
         h: "BAND 翻譯 —— 常見問題"
         items:
           - ["BAND 聊天可以自動翻譯嗎？", "可以。在 GlotChat 中，你開啟的 BAND 聊天裡每條訊息都會自動翻譯並顯示在原文下方。你的回覆在傳送前翻譯。"]
-          - ["可以同時登入多個 BAND 帳號嗎？", "可以。每個 BAND 帳號在獨立會話中並排執行 —— 入門版 5 個，專業版 15 個，商業版不限。"]
+          - ["可以同時登入多個 BAND 帳號嗎？", "可以。每個 BAND 帳號在獨立會話中並排執行 —— 入門版 10 個，專業版 30 個，商業版不限。"]
           - ["可以用 Google 登入嗎？", "BAND 不允許在桌面應用裡使用 Google 登入。請先在 BAND 中繫結郵箱（設定 → 帳號 → 繫結郵箱），然後在 GlotChat 中用這個郵箱和密碼登入。"]
           - ["是官方的 BAND 嗎？", "是的。GlotChat 為每個帳號開啟官方 BAND 網站（band.us），不會自己傳送任何訊息。"]
       - type: related
@@ -925,7 +941,7 @@ pages:
 
   threads-translator:
     title: "Threads 翻譯 — 電腦上翻譯 Threads 私信"
-    description: "在 Windows 上翻譯 Threads 私信，多個 Threads 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。AI 或離線翻譯，免費試用 7 天。"
+    description: "在 Windows 上翻譯 Threads 私信，多個 Threads 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。AI 或離線翻譯，免費送 5 萬字元。"
     keywords: "threads 翻譯, threads 私信翻譯, threads 電腦版, threads 多開, threads 多帳號, threads 外貿, threads 自動翻譯, threads 聊天翻譯"
     short: "Threads 翻譯"
     icon: "🧵"
@@ -970,7 +986,7 @@ pages:
         items:
           - ["可以翻譯 Threads 私信嗎？", "可以。在 GlotChat 裡開啟 Threads 聊天，每條訊息都會翻譯並顯示在原文下方。你的回覆在傳送前翻譯 —— 不會重複傳送。"]
           - ["在 GlotChat 裡怎麼登入 Threads？", "Threads 用 Instagram 登入。點選「使用 Instagram 繼續」，輸入這個 Threads 帳號對應的 Instagram 使用者名稱和密碼。如果 Instagram 要求驗證碼，會發到你的手機或郵箱。"]
-          - ["可以同時使用多個 Threads 帳號嗎？", "可以。每個 Threads 帳號在獨立的會話中並排執行 —— 入門版每個應用 5 個，專業版 15 個，企業版不限。"]
+          - ["可以同時使用多個 Threads 帳號嗎？", "可以。每個 Threads 帳號在獨立的會話中並排執行 —— 入門版每個應用 10 個，專業版 30 個，企業版不限。"]
           - ["Threads 的帖子也能翻譯嗎？", "選中 Threads 上的任何文字 —— 帖子、回覆 —— 一鍵翻譯。私信會自動翻譯。"]
           - ["是官方的 Threads 嗎？", "是的。GlotChat 為每個帳號開啟 Threads 官方網站（threads.com），從不自動傳送任何內容。"]
       - type: related
@@ -1142,7 +1158,7 @@ pages:
       - - WhatsApp 網頁版和 Telegram 桌面版都免費，為什麼要付費？
         - 它們一次只顯示一個帳號，也不翻譯你的回覆。號碼多、客戶說外語時，來回切換和複製貼上浪費的時間，很快就超過 GlotChat 的價格。
       - - 可以先試用再決定嗎？
-        - 可以 —— 免費試用 7 天，全部功能可用。在你真實的帳號上和現在的方法比一比。
+        - 可以 —— 免費送 5 萬字元 AI 翻譯，不限時間。在你真實的帳號上和現在的方法比一比。
     - type: related
       k: 詳細瞭解
       h: 仔細看看
@@ -1177,7 +1193,7 @@ pages:
           - ["語音和圖片文字翻譯", "✕", "✕", "✕", "✕", "✓ WhatsApp 和 Telegram"]
           - ["上百種其他應用（Slack、Gmail…）", "✓", "✓", "✓", "✓", "✕ 只做聊天應用"]
           - ["Windows / Mac / Linux", "✓ 三個都支援", "✓ 三個都支援", "✓ 三個都支援", "✓ 三個都支援", "僅 Windows"]
-          - ["價格", "有免費版；Pro 約 7 美元/月", "免費開源", "3 個服務免費；Pro 60 美元/年", "有免費版；Pro 約 8 美元/月", "免費 7 天；每月 $9 起"]
+          - ["價格", "有免費版；Pro 約 7 美元/月", "免費開源", "3 個服務免費；Pro 60 美元/年", "有免費版；Pro 約 8 美元/月", "免費 5 萬字元；每月 $9 起"]
         note: "2026 年 10 月根據各產品官網核對。翻譯一欄的「✕」表示沒有內建的雙向聊天翻譯（部分應用可以加裝第三方外掛）。功能和價格可能變化，購買前請再確認。Rambox、Ferdium、Franz 和 Wavebox 是其所有者的商標，GlotChat 與它們無關。"
       - type: cards
         soft: true
@@ -1196,7 +1212,7 @@ pages:
           - {icon: "🌐", h: "翻譯顯示在原文下方", p: "每條收到的訊息下方都顯示翻譯，支援全球主流語言。"}
           - {icon: "↩", h: "傳送前檢查", p: "用中文輸入，傳送前先看客戶將讀到的回譯。"}
           - {icon: "🎙", h: "語音和圖片", p: "WhatsApp 和 Telegram 的語音轉文字並翻譯，圖片中的文字也能翻譯。"}
-          - {icon: "🗂", h: "按應用計算帳號", p: "每個應用 5 個、15 個或不限 —— WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads。"}
+          - {icon: "🗂", h: "按應用計算帳號", p: "每個應用 10 個、30 個或不限 —— WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads。"}
           - {icon: "🔒", h: "離線翻譯", p: "翻譯在你的電腦上完成，聊天內容不會發到雲端翻譯（除非你開啟 DeepL）。"}
           - {icon: "⚡", h: "快捷模板", p: "常用回覆儲存一次，在每個應用裡一鍵插入。"}
       - type: faq
@@ -1204,7 +1220,7 @@ pages:
         h: "從 Rambox、Ferdium 或 Franz 換過來"
         items:
           - ["Rambox 能翻譯訊息嗎？", "不能直接翻譯。截至 2026 年 10 月，Rambox 沒有內建的雙向聊天翻譯，需要另裝第三方外掛，而且看不到客戶將讀到什麼。GlotChat 自帶雙向翻譯。"]
-          - ["有免費又帶翻譯的 Rambox 替代軟體嗎？", "Ferdium 免費但不翻譯。GlotChat 可以免費試用 7 天全部功能，之後每年 $69 起 —— 比按月付費的 Rambox Pro 還便宜。"]
+          - ["有免費又帶翻譯的 Rambox 替代軟體嗎？", "Ferdium 免費但不翻譯。GlotChat 免費送 5 萬字元翻譯，之後每年 $69 起 —— 比按月付費的 Rambox Pro 還便宜。"]
           - ["怎麼從 Rambox 或 Ferdium 換到 GlotChat？", "不需要匯入任何東西。安裝 GlotChat，點選「新增帳號」，選擇應用，掃碼或登入即可。每個帳號大約一分鐘。"]
           - ["GlotChat 支援 Mac 或 Linux 嗎？", "暫時不支援 —— GlotChat 執行在 Windows 10 和 11 上。"]
           - ["GlotChat 支援哪些應用？", "WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads —— 每個應用都可以多開。"]
@@ -1254,11 +1270,11 @@ pages:
       h: 營銷相關問題
       items:
       - - 可以為多個客戶管理 Instagram 和 Messenger 嗎？
-        - 可以。把每個客戶的帳號作為獨立帳號新增，每個都有自己的登入、通知和可選代理。專業版每個應用最多 15 個帳號，商業版不限。
+        - 可以。把每個客戶的帳號作為獨立帳號新增，每個都有自己的登入、通知和可選代理。專業版每個應用最多 30 個帳號，商業版不限。
       - - GlotChat 會群發訊息嗎？
         - 不會。GlotChat 用於和潛在客戶、客戶的真實對話，不用於群發。請遵守各聊天應用的規則。
       - - 可以先用我的真實帳號試用嗎？
-        - 可以。7 天免費試用開放全部功能，無需信用卡，無需付款。
+        - 可以。免費試用送 5 萬字元 AI 翻譯，帳號不限，無需信用卡，無需付款，不限時間。
     - type: related
       k: 更多
       h: 相關頁面
@@ -1269,7 +1285,7 @@ pages:
 
   for/real-estate:
     title: "房產中介 WhatsApp 多開 + 翻譯 – 用買家的語言回覆"
-    description: "所有經紀人的 WhatsApp 號碼集中在一個視窗，用外國買家的語言回覆：聊天、語音和證件照片都能翻譯，每個號碼獨立通知，不錯過任何詢盤。免費試用 7 天。"
+    description: "所有經紀人的 WhatsApp 號碼集中在一個視窗，用外國買家的語言回覆：聊天、語音和證件照片都能翻譯，每個號碼獨立通知，不錯過任何詢盤。免費送 5 萬字元。"
     keywords: 房產中介WhatsApp,海外房產客戶溝通,WhatsApp多開,WhatsApp翻譯
     short: 房產中介
     nav_sub: 外國買家，每位經紀人的號碼
@@ -1337,7 +1353,7 @@ pages:
       - pricing
   for/clinics:
     title: "診所和醫療旅遊 WhatsApp 翻譯 – 用患者的語言回覆"
-    description: "在 WhatsApp 上用國際患者的語言回覆：每位顧問的號碼集中在一個視窗，訊息、語音和圖片在你的電腦上翻譯，患者資料不上傳第三方翻譯網站。免費試用 7 天。"
+    description: "在 WhatsApp 上用國際患者的語言回覆：每位顧問的號碼集中在一個視窗，訊息、語音和圖片在你的電腦上翻譯，患者資料不上傳第三方翻譯網站。免費送 5 萬字元。"
     keywords: 醫療旅遊WhatsApp,診所WhatsApp翻譯,國際患者溝通,WhatsApp多開
     short: 診所和醫療旅遊
     nav_sub: 國際患者，每位顧問
@@ -1405,7 +1421,7 @@ pages:
       - pricing
   for/exporters:
     title: "外貿 WhatsApp 多開 + 翻譯 – 用中文和海外買家溝通"
-    description: "外貿人用中文寫，海外買家收到阿拉伯語、西班牙語、俄語、葡萄牙語或英語。多個外貿 WhatsApp 號碼一個視窗，訂單照片和語音也能翻譯，傳送前核對價格和數字。免費試用 7 天。"
+    description: "外貿人用中文寫，海外買家收到阿拉伯語、西班牙語、俄語、葡萄牙語或英語。多個外貿 WhatsApp 號碼一個視窗，訂單照片和語音也能翻譯，傳送前核對價格和數字。免費送 5 萬字元。"
     keywords: 外貿WhatsApp,外貿翻譯軟體,外貿WhatsApp多開,WhatsApp開發客戶,海外買家溝通,用中文回覆外國客戶,跨境電商WhatsApp
     short: 外貿和批發商
     nav_sub: 海外買家和供應商
@@ -1447,7 +1463,7 @@ pages:
       - - 我們用中文寫，買家能收到阿拉伯語或西班牙語嗎？
         - 能。你用中文寫，買家收到他的語言。GlotChat 介面也有簡體中文版。
       - - 能執行多少個銷售號碼？
-        - 專業版最多 15 個 WhatsApp 帳號，企業版不限。
+        - 專業版最多 30 個 WhatsApp 帳號，企業版不限。
       - - 可以用 USDT 付款嗎？
         - 可以——所有套餐都用 USDT 付款（TRC20、BEP20 或 ERC20）。
     - type: related
@@ -1459,7 +1475,7 @@ pages:
       - pricing
   for/travel:
     title: "旅行社 WhatsApp 翻譯 – 用每位遊客的語言回覆"
-    description: "在 WhatsApp 上處理來自世界各地遊客的預訂和諮詢：所有預訂號碼集中在一個視窗，聊天、語音和圖片自動翻譯，用每位遊客的語言快速回復。免費試用 7 天。"
+    description: "在 WhatsApp 上處理來自世界各地遊客的預訂和諮詢：所有預訂號碼集中在一個視窗，聊天、語音和圖片自動翻譯，用每位遊客的語言快速回復。免費送 5 萬字元。"
     keywords: 旅行社WhatsApp,遊客溝通翻譯,WhatsApp多開,WhatsApp翻譯
     short: 旅遊和旅行社
     nav_sub: 來自各國的遊客
@@ -1586,7 +1602,7 @@ pages:
           | 翻譯你的回覆 | 手動 | 否 | 是（先核對） |
           | 語音和圖片 | 否 | 否 | 是（GlotChat） |
           | 留在你電腦上 | 否 | 否 | 是（GlotChat） |
-          | 價格 | 免費 | 免費 | 付費（GlotChat，免費試用 7 天） |
+          | 價格 | 免費 | 免費 | 付費（GlotChat，免費送 5 萬字元） |
 
           ## 關於隱私
 
@@ -1598,7 +1614,7 @@ pages:
           - **用對方的語言回覆。** 這是贏得信任最快的方式，而且內建翻譯後不費額外時間。
           - **帳號分清楚。** 如果你有多個 Telegram 號，給每個起個清楚的名字，隨時知道自己在用哪個回覆。
 
-          想在你自己的 Telegram 聊天裡試試方法三？[下載 GlotChat，免費試用 7 天](/zh-hant/download/)。
+          想在你自己的 Telegram 聊天裡試試方法三？[下載 GlotChat，免費送 5 萬字元翻譯](/zh-hant/download/)。
       - type: faq
         k: 常見問題
         h: 快速解答
@@ -1677,7 +1693,7 @@ pages:
 
           不會——連結裝置和雙帳號都是 WhatsApp 的官方功能。被封號的是**行為**：群發、給沒打招呼的人發垃圾訊息，以及「GB WhatsApp」這類改版應用。像平時一樣正常使用就沒問題。
 
-          要為工作管理多個號碼？[下載 GlotChat，免費試用 7 天](/zh-hant/download/)，把所有 WhatsApp 帳號放在一個視窗裡。
+          要為工作管理多個號碼？[下載 GlotChat，免費送 5 萬字元翻譯](/zh-hant/download/)，把所有 WhatsApp 帳號放在一個視窗裡。
       - type: faq
         k: 常見問題
         h: 快速解答
@@ -1849,7 +1865,7 @@ pages:
         - **讓不常用的帳號休眠**，保持電腦流暢。
         - **用客戶的語言回覆。**這是贏得買家最快的方法——有了內建翻譯，不會多花一點時間。
 
-        想在你自己的號碼上試試方法三？[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        想在你自己的號碼上試試方法三？[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: steps
       id: start
       k: "10 分鐘上手"
@@ -1860,8 +1876,8 @@ pages:
       - - "新增你的號碼"
         - "點選「新增帳號」，用每部手機掃碼（WhatsApp → 已連結的裝置）。"
       - - "開啟翻譯"
-        - "選擇你的語言，每個聊天自動雙向翻譯。免費試用 7 天，無需綁卡。"
-      cta: 免費下載 · 試用 7 天
+        - "選擇你的語言，每個聊天自動雙向翻譯。免費送 5 萬字元，無需綁卡。"
+      cta: 免費下載 · 送 5 萬字元
     - type: faq
       k: 常見問題
       h: 快速解答
@@ -1969,7 +1985,7 @@ pages:
         - **保留原文。**重要內容，也要回看客戶的原始訊息。
         - **合同請人工核對。**機器翻譯非常適合日常溝通；法律或醫療措辭值得人工檢查。
 
-        不想再複製貼上了？[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        不想再複製貼上了？[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 快速解答
@@ -1993,21 +2009,21 @@ pages:
       - pricing
   download:
     title: 下載 GlotChat Windows 版 —— WhatsApp 和 Telegram 翻譯軟體
-    description: 免費下載 GlotChat（Windows 10 和 11）：WhatsApp 和 Telegram 帳號一個視窗，離線翻譯。免費試用 7 天，無需付款。
+    description: 免費下載 GlotChat（Windows 10 和 11）：WhatsApp 和 Telegram 帳號一個視窗，離線翻譯。免費送 5 萬字元，無需付款。
     keywords: GlotChat下載,WhatsApp翻譯軟體下載,WhatsApp多開軟體下載,Telegram翻譯軟體下載
     short: 下載
     icon: ⬇️
-    og_heading: 下載 GlotChat Windows 版 —— 免費試用 7 天
+    og_heading: 下載 GlotChat Windows 版 —— 免費送 5 萬字元
     blocks:
     - type: dl_hero
       k: 免費下載 · Windows 10 和 11
       h1: 下載 GlotChat <span class="grad">Windows 版</span>
-      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 一個視窗搞定，每條訊息在你的電腦上翻譯。大約 1 分鐘裝好，全部功能免費用 7 天。"
+      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 一個視窗搞定，每條訊息在你的電腦上翻譯。大約 1 分鐘裝好，5 萬字元 AI 翻譯免費用。"
       card:
       - "7 個聊天應用，多個帳號"
       - 文字、語音、圖片翻譯
       - 傳送前「對方將讀到」核對
-      - 免費試用 7 天，無需付款
+      - 免費送 5 萬字元，無需付款
     - type: dl_steps
       k: 安裝指南
       h: 4 個簡單步驟就能用起來
@@ -2021,8 +2037,8 @@ pages:
         p: 雙擊檔案，按提示安裝（約 1 分鐘，不需要管理員許可權）。如果出現藍色視窗「<b>Windows 已保護你的電腦</b>」，點選<b>其他資訊</b>，再點選<b>仍要執行</b>。
         tip: 新軟體都會這樣：Windows SmartScreen 只是還沒見過 GlotChat 很多次。檔案是安全的 —— 你可以在下方核對 SHA-256 校驗值。
         mock: smartscreen
-      - h: 一鍵開始 7 天免費試用
-        p: 開啟 GlotChat，點選<b>開始 7 天免費試用</b>。全部功能立即可用，一分鐘內 GlotChat 會自動更新到最新版本。
+      - h: 一鍵開始免費試用
+        p: 開啟 GlotChat，點選<b>開始免費試用</b>。立即獲得 5 萬字元 AI 翻譯，一分鐘內 GlotChat 會自動更新到最新版本。
         tip: 每台電腦可免費試用一次。無需信用卡，無需付款，也不用取消。
         mock: activate
       - h: 新增 WhatsApp 和 Telegram 帳號
@@ -2059,13 +2075,13 @@ pages:
       open_first: true
       items:
       - - GlotChat 可以免費下載嗎？
-        - 可以。下載免費，7 天試用期內全部功能可用，無需付款。試用結束後，套餐每月 $9 起。
+        - 可以。下載免費，試用送 5 萬字元 AI 翻譯，無需付款。用完後，套餐每月 $9 起。
       - - 為什麼 Windows 提示「Windows 已保護你的電腦」？
         - Windows SmartScreen 對還不常見的新軟體都會顯示這個提示。點選<b>其他資訊</b>，再點選<b>仍要執行</b>。請只從本頁面下載 GlotChat —— 可以對比 SHA-256 校驗值，確認是原始檔案。
       - - 為什麼安裝包的版本比最新版舊？
         - 安裝包保持在 Windows 已經信任的版本，這樣在任何電腦上都能順利安裝。開啟 GlotChat 一分鐘後，它會自動更新到最新版本（包括 Telegram 和所有新功能）。
       - - 需要授權碼嗎？
-        - 試用不需要：在軟體中點選<b>開始 7 天免費試用</b>即可。購買套餐後，我們會在 Telegram 上發給你一年的授權碼 —— 貼上到<b>我已有授權碼</b>中。
+        - 試用不需要：在軟體中點選<b>開始免費試用</b>即可。購買套餐後，我們會在 Telegram 上發給你一年的授權碼 —— 貼上到<b>我已有授權碼</b>中。
       - - 有 Mac、Android 或 iPhone 版嗎？
         - 目前沒有。GlotChat 是 Windows 10 和 11 電腦軟體。你的帳號仍在手機上 —— GlotChat 像 WhatsApp 網頁版一樣把它們連結到電腦。
       - - 怎麼解除安裝 GlotChat？
@@ -2107,7 +2123,7 @@ pages:
 
           ## 第 1 步：安裝 GlotChat，開始免費試用
 
-        [下載 GlotChat Windows 版](/zh-hant/download/)（支援 Windows 10 / 11），安裝後開啟，點選 **「開始 7 天免費試用」**。試用包含全部功能，無需付款、無需信用卡。
+        [下載 GlotChat Windows 版](/zh-hant/download/)（支援 Windows 10 / 11），安裝後開啟，點選 **「開始免費試用」**。試用送 5 萬字元 AI 翻譯，無需付款、無需信用卡，不限時間。
 
         ## 第 2 步：新增 WhatsApp 帳號
 
@@ -2163,7 +2179,7 @@ pages:
         - **給客戶固定語言**：如果自動識別不準（比如很短的訊息），點選聊天上方的語言按鈕，給這個客戶固定一種語言。
         - **多個號碼一個視窗**：所有號碼在左側列表，Ctrl+1…9 快速切換，每個號碼的通知都標明是哪個帳號。
 
-        想馬上試試？[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        想馬上試試？[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: WhatsApp 自動翻譯常見問題
@@ -2177,7 +2193,7 @@ pages:
       - - 不知道客戶說什麼語言怎麼辦？
         - 把「客戶使用的語言」設為「自動檢測（推薦）」，GlotChat 會識別每個聊天的語言，並用這個語言傳送你的回覆。
       - - 收費嗎？
-        - 可以免費試用 7 天，包含全部功能。之後可按月或按年付費：入門版 $9/月或 $69/年（5 個帳號）、專業版 $15/月或 $129/年（15 個帳號）、企業版 $29/月或 $249/年（不限帳號）。
+        - 可以免費試用，送 5 萬字元 AI 翻譯。之後可按月或按年付費：入門版 $9/月或 $69/年（每個應用 10 個帳號，每月 200 萬字元）、專業版 $15/月或 $129/年（每個應用 30 個帳號，每月 450 萬字元）、企業版 $29/月或 $249/年（不限帳號）。
     - type: related
       k: 繼續閱讀
       h: 相關教學
@@ -2263,11 +2279,11 @@ pages:
         | 語音 / 圖片 | 語音轉文字、圖片識字 | ✓ 都能翻譯 |
         | 電腦配置 | 分批啟動、休眠、自動恢復 | ✓ 多帳號穩定執行 |
         | 中文 | 簡體中文介面 | ✓ |
-        | 價格 | 透明、可試用 | 每月 $9 起，免費試用 7 天 |
+        | 價格 | 透明、可試用 | 每月 $9 起，免費送 5 萬字元 |
 
         說明：GlotChat 是 **Windows 電腦軟體**，不支援 Mac；它**不提供群發功能**，專注於安全地聊天和翻譯。
 
-        想用自己的號碼測一測？[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        想用自己的號碼測一測？[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: WhatsApp 多開常見問題
@@ -2354,7 +2370,7 @@ pages:
 
         ## 讓工具替你省時間
 
-        [GlotChat](/zh-hant/download/) 把這些技巧裡最費時的部分自動化：多個號碼一個視窗，收到的訊息、語音和圖片自動翻成中文，你用中文回覆、客戶收到他的語言，快捷回覆同樣自動翻譯。可以免費試用 7 天。
+        [GlotChat](/zh-hant/download/) 把這些技巧裡最費時的部分自動化：多個號碼一個視窗，收到的訊息、語音和圖片自動翻成中文，你用中文回覆、客戶收到他的語言，快捷回覆同樣自動翻譯。可以免費送 5 萬字元。
     - type: faq
       k: 常見問題
       h: 外貿 WhatsApp 常見問題
@@ -2374,7 +2390,7 @@ pages:
       - guides/best-whatsapp-multi-account-software
   telegram-translator:
     title: Telegram 翻譯器電腦版 —— 每個聊天自動翻譯
-    description: 在 Windows 上雙向翻譯 Telegram：收到的訊息在原文下方顯示翻譯，回覆在傳送前翻譯。全球主流語言，離線翻譯。免費試用 7 天。
+    description: 在 Windows 上雙向翻譯 Telegram：收到的訊息在原文下方顯示翻譯，回覆在傳送前翻譯。全球主流語言，離線翻譯。免費送 5 萬字元。
     keywords: Telegram翻譯,TG翻譯,Telegram翻譯軟體,Telegram自動翻譯,電報翻譯,Telegram電腦版翻譯
     short: Telegram 翻譯器
     icon: ✈️
@@ -2552,7 +2568,7 @@ pages:
       h: Telegram 多開常見問題
       items:
       - - 一台電腦能用多少個 Telegram 帳號？
-        - 在 GlotChat 中，按套餐數量 —— Starter 5 個、Pro 15 個、Business 不限（按應用分別計算，不佔用 WhatsApp 的數量）。實際限制是記憶體：每個帳號約 300–450 MB。
+        - 在 GlotChat 中，按套餐數量 —— Starter 10 個、Pro 30 個、Business 不限（按應用分別計算，不佔用 WhatsApp 的數量）。實際限制是記憶體：每個帳號約 300–450 MB。
       - - 怎麼新增 Telegram 帳號？
         - 點選「新增帳號」，選擇 Telegram，然後用手機掃碼（Telegram → 設定 → 裝置 → 新增裝置）或用手機號登入。
       - - Telegram 允許這樣用嗎？
@@ -2723,7 +2739,7 @@ pages:
       - - 同一個應用可以新增多個帳號嗎？
         - 可以。在套餐允許的範圍內隨意新增 —— 比如 3 個 WhatsApp 號碼、2 個 Telegram 帳號和 2 個 Instagram 帳號。每個帳號彼此隔離。
       - - 套餐裡的帳號數量怎麼計算？
-        - 按應用分別計算：入門版每個應用 5 個帳號，專業版每個應用 15 個，商業版不限 —— 例如入門版可以同時使用 5 個 WhatsApp、5 個 Telegram 和 5 個 Instagram。
+        - 按應用分別計算：入門版每個應用 10 個帳號，專業版每個應用 30 個，商業版不限 —— 例如入門版可以同時使用 10 個 WhatsApp、10 個 Telegram 和 10 個 Instagram。
       - - 每個應用都能翻譯語音和圖片嗎？
         - 語音和圖片文字翻譯在 WhatsApp 和 Telegram 中可用。在 Messenger、Instagram、Discord、BAND 和 Threads 中，文字訊息雙向翻譯。
       - - 是官方的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 嗎？
@@ -2739,7 +2755,7 @@ pages:
       - discord-translator
   messenger-translator:
     title: Facebook Messenger 翻譯器 + Messenger 多開（電腦版）
-    description: 在 Windows 上雙向翻譯 Facebook Messenger 聊天，多個 Messenger 帳號並排執行。全球主流語言，離線翻譯。免費試用 7 天。
+    description: 在 Windows 上雙向翻譯 Facebook Messenger 聊天，多個 Messenger 帳號並排執行。全球主流語言，離線翻譯。免費送 5 萬字元。
     keywords: Messenger翻譯,Facebook Messenger翻譯,Messenger多開,Facebook多開,Messenger自動翻譯,Facebook外貿翻譯
     short: Messenger 翻譯器
     icon: 💬
@@ -2824,7 +2840,7 @@ pages:
       - whatsapp-translator
   instagram-dm-translator:
     title: Instagram 私信翻譯器 + Instagram 多開（電腦版）
-    description: 在 Windows 上雙向翻譯 Instagram 私信，多個 Instagram 帳號並排執行。全球主流語言，離線翻譯。免費試用 7 天。
+    description: 在 Windows 上雙向翻譯 Instagram 私信，多個 Instagram 帳號並排執行。全球主流語言，離線翻譯。免費送 5 萬字元。
     keywords: Instagram私信翻譯,Instagram翻譯,Instagram多開,Instagram電腦版,ins私信翻譯,Instagram外貿
     short: Instagram 私信翻譯
     icon: 📸
@@ -2909,7 +2925,7 @@ pages:
       - whatsapp-translator
   discord-translator:
     title: Discord 翻譯器 + Discord 多開（電腦版）
-    description: 在 Windows 上翻譯 Discord 伺服器和私信中的訊息，多個 Discord 帳號並排執行。全球主流語言，離線翻譯。免費試用 7 天。
+    description: 在 Windows 上翻譯 Discord 伺服器和私信中的訊息，多個 Discord 帳號並排執行。全球主流語言，離線翻譯。免費送 5 萬字元。
     keywords: Discord翻譯,Discord翻譯器,Discord自動翻譯,Discord多開,Discord電腦版多帳號
     short: Discord 翻譯器
     icon: 🎮
@@ -3027,7 +3043,7 @@ pages:
 
           - **適合：** 外貿、跨境電商、代理公司和麵向海外客戶的客服團隊。
           - **不適合：** Mac 使用者，或者需要 Slack、郵箱等辦公應用的人。
-          - **價格：** 免費試用 7 天，之後每月 $9、$15 或 $29（或每年 $69、$129、$249）（每個應用 5 個、15 個或不限帳號）。
+          - **價格：** 免費送 5 萬字元，之後每月 $9、$15 或 $29（或每年 $69、$129、$249）（每個應用 10 個、30 個或不限帳號；每月 200 萬、450 萬或 1000 萬字元 AI 翻譯）。
 
           ## 2. Rambox —— 最適合大量辦公應用
 
@@ -3080,7 +3096,7 @@ pages:
 
           好的聚合聊天軟體會為每個應用開啟**官方網頁版**（比如 WhatsApp Web），每個帳號在獨立會話中執行 —— 和瀏覽器做的事一樣，只是更有條理。不要用修改版應用（比如「GB WhatsApp」）和群發工具：這些才是封號的原因。
 
-          想在自己的聊天裡試試翻譯？[免費試用 GlotChat 7 天](/zh-hant/download/) —— 不用綁卡，不用付款。
+          想在自己的聊天裡試試翻譯？[免費試用 GlotChat（送 5 萬字元）](/zh-hant/download/) —— 不用綁卡，不用付款。
       - type: faq
         k: "常見問題"
         h: "快速回答"
@@ -3088,7 +3104,7 @@ pages:
           - ["聚合聊天軟體哪個好？", "看你的需要。客戶說外語，選 GlotChat —— 這裡只有它能雙向翻譯聊天。需要大量辦公應用，選 Rambox 或 Wavebox。想要免費開源，選 Ferdium。"]
           - ["哪款聚合聊天軟體能翻譯訊息？", "GlotChat 能翻譯 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 的每個聊天，雙向翻譯，全球主流語言，在電腦上離線完成。"]
           - ["一個軟體能登入多個 WhatsApp 嗎？", "可以。名單裡的五款都能並排開啟多個 WhatsApp 帳號。"]
-          - ["有免費的聚合聊天軟體嗎？", "Ferdium 免費。Rambox、Franz 和 Wavebox 有功能有限的免費版。GlotChat 可以免費試用 7 天全部功能。"]
+          - ["有免費的聚合聊天軟體嗎？", "Ferdium 免費。Rambox、Franz 和 Wavebox 有功能有限的免費版。GlotChat 免費送 5 萬字元翻譯，帳號不限。"]
       - type: related
         k: "下一步"
         h: "繼續閱讀"
@@ -3144,7 +3160,7 @@ pages:
           | 語音訊息翻譯 | 一般不支援 | 支援（WhatsApp、Telegram） |
           | 圖片文字翻譯 | 一般不支援 | 支援 |
           | 訊息去哪裡翻譯 | 通常是雲端 | 你的電腦上（離線） |
-          | 價格 | 免費額度 / 按月付費 | 免費 7 天，每月 $9 起 |
+          | 價格 | 免費額度 / 按月付費 | 免費 5 萬字元，每月 $9 起 |
 
           ## 什麼時候該從外掛換到聚合聊天軟體
 
@@ -3158,7 +3174,7 @@ pages:
 
           WhatsApp Web 連結裝置是官方功能，外掛和 GlotChat 都用它。真正導致封號的是**行為**：群發、騷擾陌生人、使用修改版 WhatsApp（比如「GB WhatsApp」）。正常聊天就沒問題。
 
-          想在自己的號碼上試試？[免費試用 GlotChat 7 天](/zh-hant/download/) —— 全部功能，不用付款。
+          想在自己的號碼上試試？[免費試用 GlotChat（送 5 萬字元）](/zh-hant/download/) —— 不用付款，不限時間。
       - type: faq
         k: "常見問題"
         h: "快速回答"
@@ -3186,20 +3202,20 @@ pages:
       - type: prose
         toc: true
         md: |
-          > **簡單說：** 先免費試用 7 天 → 在 Telegram 上告訴我們套餐和機器碼 → 把 USDT 轉到我們給的地址 → 貼上收到的授權碼。完成。
+          > **簡單說：** 先免費試用（送 5 萬字元）→ 在 Telegram 上告訴我們套餐和機器碼 → 把 USDT 轉到我們給的地址 → 貼上收到的授權碼。完成。
 
           ## 1. 先免費試用
 
-          [下載 GlotChat](/zh-hant/download/)，點選 **「開始 7 天免費試用」**。全部功能解鎖，不用付款。先新增你的帳號，確認 GlotChat 適合你再付款。
+          [下載 GlotChat](/zh-hant/download/)，點選 **「開始免費試用」**。立即送 5 萬字元 AI 翻譯，不用付款。先新增你的帳號，確認 GlotChat 適合你再付款。
 
           ## 2. 選擇套餐
 
-          帳號數量**按應用分別計算**：入門版可用 5 個 WhatsApp + 5 個 Telegram + 5 個 Instagram，以此類推。
+          帳號數量**按應用分別計算**：入門版可用 10 個 WhatsApp + 10 個 Telegram + 10 個 Instagram，以此類推。
 
           | 套餐 | 每個應用帳號數 | 電腦數 | 價格 |
           |---|---|---|---|
-          | 入門版 | 最多 5 個 | 1 台 | $9/月 · $69/年 |
-          | 專業版 | 最多 15 個 | 1 台 | $15/月 · $129/年 |
+          | 入門版 | 最多 10 個 | 1 台 | $9/月 · $69/年 |
+          | 專業版 | 最多 30 個 | 1 台 | $15/月 · $129/年 |
           | 商業版 | 不限 | 最多 3 台 | $29/月 · $249/年 |
 
           ## 3. 複製機器碼
@@ -3357,7 +3373,7 @@ pages:
         k: "常見問題"
         h: "WhatsApp Business 問題"
         items:
-          - ["一台電腦可以登入多個 WhatsApp Business 嗎？", "可以。在 GlotChat 中，每個 WhatsApp Business 號碼在獨立會話中並排執行 —— 入門版 5 個，專業版 15 個，商業版不限。"]
+          - ["一台電腦可以登入多個 WhatsApp Business 嗎？", "可以。在 GlotChat 中，每個 WhatsApp Business 號碼在獨立會話中並排執行 —— 入門版 10 個，專業版 30 個，商業版不限。"]
           - ["需要 WhatsApp Business API 嗎？", "不需要。GlotChat 用的是你手機上普通的 WhatsApp Business 應用，像 WhatsApp Web 一樣連結。不需要 Meta 稽核，不按訊息收費。"]
           - ["標籤和商品目錄還能用嗎？", "能。GlotChat 顯示的是官方 WhatsApp Web，所以那裡有的商業功能都照常可用。"]
           - ["普通 WhatsApp 和 WhatsApp Business 可以混用嗎？", "可以。兩者在套餐中都算 WhatsApp 帳號，並排執行。"]
@@ -3367,7 +3383,7 @@ pages:
         items: ["multiple-whatsapp-accounts", "whatsapp-translator", "is-it-safe"]
   translate/chinese-english:
     title: "WhatsApp 中英互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和英語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費試用 7 天。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和英語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中英翻譯, WhatsApp 英語翻譯, 外貿 英語 聊天翻譯, Telegram 英語翻譯, 中文英語互譯"
     short: "中文 ↔ 英語"
     icon: "🌐"
@@ -3411,7 +3427,7 @@ pages:
   translate/chinese-spanish:
     single: true
     title: "WhatsApp 中西互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和西班牙語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費試用 7 天。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和西班牙語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中西翻譯, WhatsApp 西班牙語翻譯, 外貿 西班牙語 聊天翻譯, Telegram 西班牙語翻譯, 中文西班牙語互譯"
     short: "中文 ↔ 西班牙語"
     icon: "🌐"
@@ -3455,7 +3471,7 @@ pages:
   translate/chinese-arabic:
     single: true
     title: "WhatsApp 中阿互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和阿拉伯語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費試用 7 天。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和阿拉伯語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中阿翻譯, WhatsApp 阿拉伯語翻譯, 外貿 阿拉伯語 聊天翻譯, Telegram 阿拉伯語翻譯, 中文阿拉伯語互譯"
     short: "中文 ↔ 阿拉伯語"
     icon: "🌐"
@@ -3499,7 +3515,7 @@ pages:
   translate/chinese-russian:
     single: true
     title: "WhatsApp 中俄互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和俄語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費試用 7 天。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和俄語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中俄翻譯, WhatsApp 俄語翻譯, 外貿 俄語 聊天翻譯, Telegram 俄語翻譯, 中文俄語互譯"
     short: "中文 ↔ 俄語"
     icon: "🌐"
@@ -3543,7 +3559,7 @@ pages:
   translate/chinese-portuguese:
     single: true
     title: "WhatsApp 中葡互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和葡萄牙語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費試用 7 天。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和葡萄牙語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中葡翻譯, WhatsApp 葡萄牙語翻譯, 外貿 葡萄牙語 聊天翻譯, Telegram 葡萄牙語翻譯, 中文葡萄牙語互譯"
     short: "中文 ↔ 葡萄牙語"
     icon: "🌐"
@@ -3653,7 +3669,7 @@ pages:
 
         防封的核心只有一句話：**像真人一樣，和真正需要你的客戶聊天。**用客戶的語言、發有價值的內容、讓客戶先聯絡你，多個號碼也能長期穩定使用。
 
-        想在一個視窗裡安全地管理多個號碼？[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        想在一個視窗裡安全地管理多個號碼？[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: WhatsApp 防封常見問題
@@ -3730,7 +3746,7 @@ pages:
 
         | | 手機相機翻譯 | Windows 截圖工具 | GlotChat |
         |---|---|---|---|
-        | 費用 | 免費 | 免費 | 免費試用 7 天，之後 $9/月起 |
+        | 費用 | 免費 | 免費 | 免費 5 萬字元，之後 $9/月起 |
         | 步驟 | 4–5 步 | 3–4 步 | 1 次點選 |
         | 在聊天裡顯示譯文 | 否 | 否 | 是 |
         | 語音訊息 | 否 | 否 | 是 |
@@ -3742,7 +3758,7 @@ pages:
         - **請客戶儘量發清晰的原圖**，不要發截圖的截圖。
         - **重要合同和單據**：機器翻譯適合日常溝通，正式檔案建議人工複核。
 
-        客戶每天都發圖片和語音？[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        客戶每天都發圖片和語音？[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 圖片和截圖翻譯常見問題
@@ -3816,7 +3832,7 @@ pages:
 
         **要問：**一個套餐能登入幾個 WhatsApp？號碼之間的會話是否隔離？能否為每個號碼單獨設定代理？
 
-        **GlotChat：**入門版每個應用 5 個帳號，專業版 15 個，企業版不限。每個帳號獨立會話、獨立通知，可單獨設定代理。
+        **GlotChat：**入門版每個應用 10 個帳號，專業版 30 個，企業版不限。每個帳號獨立會話、獨立通知，可單獨設定代理。
 
         ## 6. 支援哪些聊天應用？
 
@@ -3830,7 +3846,7 @@ pages:
 
         ## 8. 能先免費試用嗎？不滿意能退款嗎？
 
-        **GlotChat：**免費試用 7 天，全部功能可用，無需付款；購買後 14 天內不滿意可退款。
+        **GlotChat：**免費送 5 萬字元 AI 翻譯，無需付款，不限時間；購買後 14 天內不滿意可退款。
 
         ## 快速對照表
 
@@ -3840,16 +3856,16 @@ pages:
         | 翻譯位置 | 雲端還是本機 | 本機執行，不上傳 |
         | 雙向翻譯 | 回覆是否自動翻譯、能否預覽 | 是，傳送前可核對 |
         | 語音和圖片 | 是否支援 | 是 |
-        | 多開數量 | 每個套餐幾個號 | 5 / 15 / 不限 |
+        | 多開數量 | 每個套餐幾個號 | 10 / 30 / 不限 |
         | 應用 | 只支援 WhatsApp 嗎 | 7 個聊天應用 |
         | 價格 | 月付/年付 | $9/月 或 $69/年 起 |
-        | 試用 | 是否免費試用 | 7 天免費，14 天退款保證 |
+        | 試用 | 是否免費試用 | 免費 5 萬字元，14 天退款保證 |
 
         ## 怎麼做決定？
 
         把你最常用的兩三款軟體，都裝上試一週：用真實客戶的聊天測試翻譯質量、速度和穩定性，再算一算一年的總費用（包括翻譯額度）。最適合你的，就是客戶回覆最多、你最省時間的那一款。
 
-        想把 GlotChat 也放進對比？[免費下載，試用 7 天](/zh-hant/download/)。
+        想把 GlotChat 也放進對比？[免費下載，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 翻譯軟體選購常見問題
@@ -3859,7 +3875,7 @@ pages:
       - - 本機翻譯的質量比線上翻譯差嗎？
         - GlotChat 的 AI 翻譯在你的電腦上執行，日常商務聊天措辭自然。對質量要求特別高時，也可以填入自己的 DeepL 金鑰。
       - - GlotChat 和其他翻譯軟體可以同時用嗎？
-        - 可以。建議先用 7 天免費試用，在真實聊天裡和你正在用的軟體對比。
+        - 可以。建議先用免費試用（5 萬字元），在真實聊天裡和你正在用的軟體對比。
     - type: related
       k: 繼續閱讀
       h: 相關
@@ -3934,7 +3950,7 @@ pages:
 
         法語、義大利語、德語、泰語、越南語、印尼語、馬來語、土耳其語等主流語言同樣支援，任意兩種語言都能互譯。
 
-        在海外做生意，不用再為語言頭疼。[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        在海外做生意，不用再為語言頭疼。[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 海外華人常見問題
@@ -3944,7 +3960,7 @@ pages:
       - - 客戶說的語言我不確定怎麼辦？
         - 把客戶語言設為「自動檢測」，GlotChat 會識別每個聊天的語言，並用這個語言傳送你的回覆。
       - - 店裡幾個員工可以一起用嗎？
-        - 可以。專業版每個應用 15 個帳號（1 台電腦），企業版不限帳號、最多 3 台電腦同時使用。
+        - 可以。專業版每個應用 30 個帳號（1 台電腦），企業版不限帳號、最多 3 台電腦同時使用。
     - type: related
       k: 繼續閱讀
       h: 按地區閱讀
@@ -4017,7 +4033,7 @@ pages:
 
         迪拜店、批發、每個業務員各一個號碼？在 GlotChat 裡所有號碼集中在一個視窗，每個號碼獨立執行、獨立通知，還可以為每個號碼設定代理。
 
-        更多語言細節見 [中阿互譯](/zh-hant/translate/chinese-arabic/)。在中東做生意，[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        更多語言細節見 [中阿互譯](/zh-hant/translate/chinese-arabic/)。在中東做生意，[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 中東做生意常見問題
@@ -4088,7 +4104,7 @@ pages:
         4. 你用中文回覆，傳送前核對價格、數量和日期。
         5. 常用回覆（報價、付款方式、發貨時間）儲存為 **快捷回覆**，輸入「/」調出，自動翻譯成客戶的語言。
 
-        更多語言細節：[中西互譯](/zh-hant/translate/chinese-spanish/) · [中葡互譯](/zh-hant/translate/chinese-portuguese/)。在拉美做生意，[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        更多語言細節：[中西互譯](/zh-hant/translate/chinese-spanish/) · [中葡互譯](/zh-hant/translate/chinese-portuguese/)。在拉美做生意，[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 拉美做生意常見問題
@@ -4159,7 +4175,7 @@ pages:
         3. 客戶的訊息、語音（點 **轉文字**）、圖片（點 **識別文字**）都翻成中文。
         4. 你用中文回覆，傳送前核對價格和數量。
 
-        相關語言：[中英互譯](/zh-hant/translate/chinese-english/) · [中葡互譯](/zh-hant/translate/chinese-portuguese/) · [中阿互譯](/zh-hant/translate/chinese-arabic/)。在非洲做生意，[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        相關語言：[中英互譯](/zh-hant/translate/chinese-english/) · [中葡互譯](/zh-hant/translate/chinese-portuguese/) · [中阿互譯](/zh-hant/translate/chinese-arabic/)。在非洲做生意，[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 非洲做生意常見問題
@@ -4232,7 +4248,7 @@ pages:
 
         WhatsApp、Telegram、Messenger、Instagram 的多個帳號都在電腦上的一個視窗裡，每個帳號獨立通知，不用再切換手機和瀏覽器。
 
-        在東南亞做生意，[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        在東南亞做生意，[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 東南亞做生意常見問題
@@ -4303,7 +4319,7 @@ pages:
         3. 你用中文回覆，傳送前檢視「對方將讀到」的回譯，核對價格和日期。
         4. 常用回覆儲存為快捷回覆，自動翻譯成每位客戶的語言。
 
-        相關語言：[中西互譯](/zh-hant/translate/chinese-spanish/) · [中葡互譯](/zh-hant/translate/chinese-portuguese/)。在歐洲做生意，[免費下載 GlotChat，試用 7 天](/zh-hant/download/)。
+        相關語言：[中西互譯](/zh-hant/translate/chinese-spanish/) · [中葡互譯](/zh-hant/translate/chinese-portuguese/)。在歐洲做生意，[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
       k: 常見問題
       h: 歐洲做生意常見問題
