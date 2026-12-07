@@ -550,7 +550,7 @@ pages:
       soft: false
       k: Planes
       h: Elige según cuántas cuentas usas
-      p: "Las cuentas se cuentan por app: con Starter tienes 10 de WhatsApp, 10 de Telegram, 10 de Instagram, etc. ¿No estás seguro? Responde una pregunta y te indicamos el plan adecuado."
+      p: "Las cuentas se cuentan por app: con Starter tienes 10 de WhatsApp, 10 de Telegram, 10 de Instagram, etc."
     - type: buying
       soft: true
       k: Cómo se compra

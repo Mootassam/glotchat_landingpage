@@ -550,7 +550,7 @@ pages:
       soft: false
       k: Paketler
       h: Kullandığınız hesap sayısına göre seçin
-      p: "Hesaplar uygulama başına sayılır: Starter ile 10 WhatsApp, 10 Telegram, 10 Instagram vb. kullanırsınız. Emin değil misiniz? Bir soruyu yanıtlayın, size doğru paketi gösterelim."
+      p: "Hesaplar uygulama başına sayılır: Starter ile 10 WhatsApp, 10 Telegram, 10 Instagram vb. kullanırsınız."
     - type: buying
       soft: true
       k: Satın alma nasıl işler

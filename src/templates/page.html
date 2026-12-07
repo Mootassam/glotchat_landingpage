@@ -329,20 +329,6 @@
   <div class="wrap">
     {{ head(b) }}
     <div class="cheaper"><span class="cheaper-x" aria-hidden="true">5×</span><div><b>{{ ui.cheaper.h }}</b><p>{{ ui.cheaper.p }}</p></div></div>
-    <div class="finder" id="finder">
-      <div class="finder-q">
-        <b>{{ ui.finder.q }}</b>
-        <div class="chips" role="radiogroup" aria-label="{{ ui.finder.q }}">
-          <button type="button" role="radio" aria-checked="false" data-n="1–10" data-plan="Starter">1–10</button>
-          <button type="button" role="radio" aria-checked="false" data-n="11–30" data-plan="Pro">11–30</button>
-          <button type="button" role="radio" aria-checked="false" data-n="31+" data-plan="Business">31+</button>
-        </div>
-      </div>
-      <div class="finder-a" id="finderA" hidden>
-        <span>{{ ui.finder.a }}</span> <b id="finderPlan">Pro</b>
-        {{ tgbtn('finder', 'finder', ui.finder.btn, 'btn dl', 'Pro', None, '11–30', 'finderBtn') }}
-      </div>
-    </div>
     {%- set ns = namespace(save=0) %}
     {%- for p in cfg.PLANS %}{% set sv = ((1 - p.price / (p.month * 12)) * 100)|round|int %}{% if sv > ns.save %}{% set ns.save = sv %}{% endif %}{% endfor %}
     <div class="period" role="group" aria-label="{{ ui.period_m }} / {{ ui.period_y }}">

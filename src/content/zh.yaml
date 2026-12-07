@@ -551,7 +551,7 @@ pages:
       soft: false
       k: 套餐
       h: 按你使用的账号数量选择
-      p: 账号按应用分别计算：入门版可用 10 个 WhatsApp、10 个 Telegram、10 个 Instagram 等。不确定？回答一个问题，我们帮你推荐合适的套餐。
+      p: 账号按应用分别计算：入门版可用 10 个 WhatsApp、10 个 Telegram、10 个 Instagram 等。
     - type: buying
       soft: true
       k: 购买流程
