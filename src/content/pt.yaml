@@ -121,7 +121,11 @@ ui:
     all: "Grátis em todos os planos — e no teste grátis"
     extra: "Pro e Business"
     ai_pc: "IA no seu PC"
+  cheaper:
+    h: "Cerca de 5 vezes mais barato que outros tradutores de chat"
+    p: "4,5 milhões de caracteres de tradução com IA por $15 — outros tradutores de chat cobram $80+ pela mesma quantidade."
   plan_f:
+    apps_all: "Todos os apps incluídos"
     translate: Tradução de texto, áudio e fotos
     engines: "Tradução com Claude, ChatGPT e Qwen"
     extras: "+ DeepL e IA no seu próprio PC (offline)"

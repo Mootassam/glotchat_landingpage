@@ -121,7 +121,11 @@ ui:
     all: "Her planda ücretsiz — ücretsiz denemede de"
     extra: "Pro ve Business"
     ai_pc: "Bilgisayarınızda yapay zekâ"
+  cheaper:
+    h: "Diğer sohbet çevirmenlerinden yaklaşık 5 kat daha ucuz"
+    p: "15 $'a 4,5 milyon karakter yapay zekâ çevirisi — diğerleri aynı miktar için 80 $+ istiyor."
   plan_f:
+    apps_all: "Tüm uygulamalar dahil"
     translate: Metin, ses ve fotoğraf çevirisi
     engines: "Claude, ChatGPT ve Qwen çevirisi"
     extras: "+ DeepL ve kendi bilgisayarında yapay zekâ (çevrimdışı)"

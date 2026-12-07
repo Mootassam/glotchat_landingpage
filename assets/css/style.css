@@ -780,3 +780,15 @@ html[lang="ar"] body { line-height: 1.75; }
 .eng small { display: block; color: var(--muted); font-size: 12.5px; }
 .eng-row.extra .eng { background: var(--soft); }
 .eng-note { margin-top: 10px; color: #1f8a63; font-weight: 700; font-size: 14.5px; }
+
+/* 2026-12: "about 5x cheaper" banner above the plans; one short "all apps" line in the cards */
+.cheaper { display: flex; align-items: center; gap: 16px; max-width: 760px; margin: 0 auto 26px; padding: 16px 22px; border-radius: 18px;
+  background: linear-gradient(135deg, #ecfdf5, #f0fdfa); border: 1px solid #a7f3d0; text-align: start; }
+.cheaper-x { flex: none; width: 64px; height: 64px; border-radius: 16px; display: grid; place-items: center; font: 800 26px var(--font);
+  color: #fff; background: linear-gradient(135deg, #10b981, #0d9488); box-shadow: 0 6px 16px rgba(16, 185, 129, .3); direction: ltr; }
+.cheaper b { display: block; font-size: 20px; color: var(--ink); line-height: 1.25; }
+.cheaper p { margin: 4px 0 0; color: var(--text2); font-size: 15px; }
+@media (max-width: 560px) { .cheaper { flex-direction: column; text-align: center; } }
+.apps-all .mini { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; color: var(--muted); }
+.apps-all .mini .ai { width: 16px; height: 16px; }
+.apps-all .mini img.ai { filter: grayscale(1); opacity: .55; }

@@ -122,7 +122,11 @@ ui:
     all: "所有套餐都免費使用——免費試用也包含"
     extra: "專業版和企業版"
     ai_pc: "電腦本機 AI"
+  cheaper:
+    h: "比其他聊天翻譯軟體便宜約 5 倍"
+    p: "$15 就有 450 萬字元 AI 翻譯 —— 其他聊天翻譯軟體同樣的量要 $80 以上。"
   plan_f:
+    apps_all: "包含所有應用"
     translate: 文字、語音和圖片翻譯
     engines: "Claude、ChatGPT 和 Qwen 翻譯"
     extras: "+ DeepL 和本機 AI（離線）"

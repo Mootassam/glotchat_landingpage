@@ -328,6 +328,7 @@
 <section class="sec{% if b.soft is not defined or b.soft %} soft{% endif %}" id="pricing">
   <div class="wrap">
     {{ head(b) }}
+    <div class="cheaper"><span class="cheaper-x" aria-hidden="true">5×</span><div><b>{{ ui.cheaper.h }}</b><p>{{ ui.cheaper.p }}</p></div></div>
     <div class="finder" id="finder">
       <div class="finder-q">
         <b>{{ ui.finder.q }}</b>
@@ -357,9 +358,8 @@
         <ul class="ticks">
           <li class="chars">{{ ui.free_plan.chars|safe }}<small>Claude · ChatGPT · Qwen</small></li>
           <li>{{ ui.free_plan.acc|safe }}</li>
-          <li>{{ ui.plan_f.engines }}</li>
           <li class="no">{{ ui.plan_f.no_extras }}</li>
-          <li>{{ ui.plan_f.apps }}</li>
+          <li class="apps-all">{{ ui.plan_f.apps_all }}<span class="mini" aria-label="{{ ui.plan_f.apps }}">{{ icons.wa|safe }}{{ icons.tg|safe }}{{ icons.ms|safe }}{{ icons.ig|safe }}{{ icons.dc|safe }}{{ icons.bd|safe }}{{ icons.th|safe }}</span></li>
           <li>{{ ui.plan_f.translate }}</li>
           <li>{{ ui.plan_f.templates }}</li>
           <li>{{ ui.free_plan.pcs }}</li>
@@ -381,9 +381,8 @@
         <ul class="ticks">
           <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>Claude · ChatGPT · Qwen</small></li>
           <li>{{ (ui.unlimited_accounts if p.accounts is none else ui.up_to_accounts|replace('{n}', p.accounts|string))|safe }}</li>
-          <li>{{ ui.plan_f.engines }}</li>
           <li{% if not p.extras %} class="no"{% endif %}>{{ ui.plan_f.extras if p.extras else ui.plan_f.no_extras }}</li>
-          <li>{{ ui.plan_f.apps }}</li>
+          <li class="apps-all">{{ ui.plan_f.apps_all }}<span class="mini" aria-label="{{ ui.plan_f.apps }}">{{ icons.wa|safe }}{{ icons.tg|safe }}{{ icons.ms|safe }}{{ icons.ig|safe }}{{ icons.dc|safe }}{{ icons.bd|safe }}{{ icons.th|safe }}</span></li>
           <li>{{ ui.plan_f.translate }}</li>
           <li>{{ ui.plan_f.templates }}</li>
           <li>{{ ui.plan_f.updates }}</li>
@@ -407,7 +406,7 @@
       </ul>
     </div>
     <p class="trialstrip"><span aria-hidden="true">🎁</span> {{ ui.trial_strip|replace('{n}', fmt_chars(cfg.TRIAL_CHARS))|replace('{m}', fmt_chars(cfg.TRIAL_CHARS // cfg.CHARS_PER_MSG))|safe }}</p>
-    <p class="promise">{{ ui.value_line|safe }} · {{ ui.price_promise }}</p>
+    <p class="promise">{{ ui.price_promise }}</p>
     <p class="guarantee"><span aria-hidden="true">🛡️</span> <a href="/refund/">{{ ui.guarantee }}</a></p>
     <div class="custom">
       <p>{{ ui.custom_html|safe }}</p>

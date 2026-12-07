@@ -108,7 +108,11 @@ ui:
     all: "Free in every plan — and in the free trial"
     extra: "Pro & Business"
     ai_pc: "AI on your PC"
+  cheaper:
+    h: "About 5× cheaper than other chat translators"
+    p: "4.5 million characters of AI translation for $15 — other chat translators charge $80+ for the same."
   plan_f:
+    apps_all: "All apps included"
     apps: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads"
     translate: "Text, voice & photo translation"
     engines: "Claude, ChatGPT & Qwen translation"
