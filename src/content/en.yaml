@@ -95,6 +95,19 @@ ui:
   value_line: "4.5 million characters for $15 — other chat translators charge $80+ for that much"
   price_promise: "Price promise: your price never goes up while you renew"
   unlimited_accounts: "<b>Unlimited</b> accounts"
+  free_plan:
+    name: "Free"
+    who: "Try everything — no card"
+    chars: "<b>50,000</b> characters of AI translation"
+    note: "No card · no time limit"
+    acc: "<b>Unlimited</b> accounts"
+    pcs: "1 computer"
+    cta: "Download free"
+  engines:
+    h: "Translation by the best AI"
+    all: "Free in every plan — and in the free trial"
+    extra: "Pro & Business"
+    ai_pc: "AI on your PC"
   plan_f:
     apps: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads"
     translate: "Text, voice & photo translation"

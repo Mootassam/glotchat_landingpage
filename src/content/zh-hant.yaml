@@ -109,6 +109,19 @@ ui:
   value_line: "$15 每月 450 萬字元 —— 其他聊天翻譯軟體同樣的量要 $80 以上"
   price_promise: "價格承諾：只要持續續費，你的價格永不上漲"
   unlimited_accounts: <b>不限</b>帳號數量
+  free_plan:
+    name: "免費版"
+    who: "免費體驗全部功能，無需信用卡"
+    chars: "<b>5 萬</b>字元 AI 翻譯"
+    note: "無需信用卡 · 不限時間"
+    acc: "<b>不限</b>帳號數量"
+    pcs: "1 台電腦"
+    cta: "免費下載"
+  engines:
+    h: "由頂級 AI 翻譯"
+    all: "所有套餐都免費使用——免費試用也包含"
+    extra: "專業版和企業版"
+    ai_pc: "電腦本機 AI"
   plan_f:
     translate: 文字、語音和圖片翻譯
     engines: "Claude、ChatGPT 和 Qwen 翻譯"

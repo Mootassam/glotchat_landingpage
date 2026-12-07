@@ -108,6 +108,19 @@ ui:
   value_line: "$15 每月 450 万字符 —— 其他聊天翻译软件同样的量要 $80 以上"
   price_promise: "价格承诺：只要持续续费，你的价格永不上涨"
   unlimited_accounts: <b>不限</b>账号数量
+  free_plan:
+    name: "免费版"
+    who: "免费体验全部功能，无需银行卡"
+    chars: "<b>5 万</b>字符 AI 翻译"
+    note: "无需银行卡 · 不限时间"
+    acc: "<b>不限</b>账号数量"
+    pcs: "1 台电脑"
+    cta: "免费下载"
+  engines:
+    h: "由顶级 AI 翻译"
+    all: "所有套餐都免费使用——免费试用也包含"
+    extra: "专业版和企业版"
+    ai_pc: "电脑本机 AI"
   plan_f:
     translate: 文字、语音和图片翻译
     engines: "Claude、ChatGPT 和 Qwen 翻译"

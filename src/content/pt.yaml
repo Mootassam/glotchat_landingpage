@@ -108,6 +108,19 @@ ui:
   value_line: "4,5 milhões de caracteres por $15 — outros tradutores de chat cobram $80+ pela mesma quantidade"
   price_promise: "Promessa de preço: seu preço nunca sobe enquanto você renovar"
   unlimited_accounts: Contas <b>ilimitadas</b>
+  free_plan:
+    name: "Grátis"
+    who: "Experimente tudo — sem cartão"
+    chars: "<b>50 mil</b> caracteres de tradução com IA"
+    note: "Sem cartão · sem limite de tempo"
+    acc: "Contas <b>ilimitadas</b>"
+    pcs: "1 computador"
+    cta: "Baixar grátis"
+  engines:
+    h: "Tradução com a melhor IA"
+    all: "Grátis em todos os planos — e no teste grátis"
+    extra: "Pro e Business"
+    ai_pc: "IA no seu PC"
   plan_f:
     translate: Tradução de texto, áudio e fotos
     engines: "Tradução com Claude, ChatGPT e Qwen"

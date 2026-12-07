@@ -108,6 +108,19 @@ ui:
   value_line: "15 $'a 4,5 milyon karakter — diğer sohbet çevirmenleri aynı miktar için 80 $+ istiyor"
   price_promise: "Fiyat sözü: yeniledikçe fiyatın asla artmaz"
   unlimited_accounts: <b>Sınırsız</b> hesap
+  free_plan:
+    name: "Ücretsiz"
+    who: "Her şeyi deneyin — kart yok"
+    chars: "<b>50.000</b> karakter yapay zekâ çevirisi"
+    note: "Kart yok · süre sınırı yok"
+    acc: "<b>Sınırsız</b> hesap"
+    pcs: "1 bilgisayar"
+    cta: "Ücretsiz indir"
+  engines:
+    h: "En iyi yapay zekâ ile çeviri"
+    all: "Her planda ücretsiz — ücretsiz denemede de"
+    extra: "Pro ve Business"
+    ai_pc: "Bilgisayarınızda yapay zekâ"
   plan_f:
     translate: Metin, ses ve fotoğraf çevirisi
     engines: "Claude, ChatGPT ve Qwen çevirisi"

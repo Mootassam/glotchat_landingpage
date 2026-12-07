@@ -349,6 +349,23 @@
       <button type="button" data-period="year" aria-pressed="false">{{ ui.period_y }} <em>{{ ui.save|replace('{n}', ns.save|string) }}</em></button>
     </div>
     <div class="plans" data-period="month">
+      <article class="plan free">
+        <h3>{{ ui.free_plan.name }}</h3>
+        <p class="who">{{ ui.free_plan.who }}</p>
+        <div class="price"><span class="cur">$</span><b class="amt">0</b></div>
+        <p class="once">{{ ui.free_plan.note }}</p>
+        <ul class="ticks">
+          <li class="chars">{{ ui.free_plan.chars|safe }}<small>Claude · ChatGPT · Qwen</small></li>
+          <li>{{ ui.free_plan.acc|safe }}</li>
+          <li>{{ ui.plan_f.engines }}</li>
+          <li class="no">{{ ui.plan_f.no_extras }}</li>
+          <li>{{ ui.plan_f.apps }}</li>
+          <li>{{ ui.plan_f.translate }}</li>
+          <li>{{ ui.plan_f.templates }}</li>
+          <li>{{ ui.free_plan.pcs }}</li>
+        </ul>
+        {{ dlbtn('planFree', 'btn dlo block', ui.free_plan.cta) }}
+      </article>
       {%- for p in cfg.PLANS %}
       {%- set pt = ui.plans[p.id] %}
       {%- set sv = ((1 - p.price / (p.month * 12)) * 100)|round|int %}
@@ -372,9 +389,22 @@
           <li>{{ ui.plan_f.updates }}</li>
           <li>{{ pt.pcs }}</li>
         </ul>
-        {{ tgbtn('planTrial', 'trial-' ~ p.id|lower, ui.start_free, 'btn tg block' if p.popular else 'btn dlo block', p.id) }}
+        {{ tgbtn('planMonth', 'buy-' ~ p.id|lower, ui.buy|replace('{plan}', pt.name), 'btn tg block' if p.popular else 'btn tgo block', p.id, p.month) }}
       </article>
       {%- endfor %}
+    </div>
+    <div class="engines" aria-label="{{ ui.engines.h }}">
+      <p class="engines-h">{{ ui.engines.h }}</p>
+      <ul class="eng-row">
+        <li class="eng"><span class="eng-dot" style="background:#d97757">✳</span><b>Claude</b><small>Anthropic</small></li>
+        <li class="eng"><span class="eng-dot" style="background:#10a37f">◎</span><b>ChatGPT</b><small>OpenAI</small></li>
+        <li class="eng"><span class="eng-dot" style="background:#615ced">◆</span><b>Qwen</b><small>Alibaba Cloud</small></li>
+      </ul>
+      <p class="eng-note">✓ {{ ui.engines.all }}</p>
+      <ul class="eng-row extra">
+        <li class="eng"><span class="eng-dot" style="background:#0f2b46">D</span><b>DeepL</b><small>{{ ui.engines.extra }}</small></li>
+        <li class="eng"><span class="eng-dot" style="background:#334155">💻</span><b>{{ ui.engines.ai_pc }}</b><small>{{ ui.engines.extra }}</small></li>
+      </ul>
     </div>
     <p class="trialstrip"><span aria-hidden="true">🎁</span> {{ ui.trial_strip|replace('{n}', fmt_chars(cfg.TRIAL_CHARS))|replace('{m}', fmt_chars(cfg.TRIAL_CHARS // cfg.CHARS_PER_MSG))|safe }}</p>
     <p class="promise">{{ ui.value_line|safe }} · {{ ui.price_promise }}</p>
