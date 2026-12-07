@@ -28,6 +28,7 @@ SR = 44100
 PAGE = "promo"            # template _tools/ad/<PAGE>.html, timeline <PAGE>-<lang>.json
 PREFIX = "glotchat-30s"   # output file names
 DRUMS_AT = 4.4           # full beat starts here (seconds)
+COVER = "brand"          # scene whose frame (at 90 %) becomes the cover image
 
 # fixed timeline: 30.0 s in total. "ev" = moments inside a scene (seconds from the scene start), shared with promo.html
 SECTIONS = [
@@ -275,7 +276,7 @@ def render(lang, fmt, port, audio, preview=False):
         for i in range(n):
             pg.evaluate(f"seekAd({i / FPS})"); pg.screenshot(path=os.path.join(tmp, f"{i:05d}.png"))
         b.close()
-    brand = next(s for s in data["sections"] if s["id"] == "brand")
+    brand = next((s for s in data["sections"] if s["id"] == COVER), data["sections"][-1])
     shutil.copy(os.path.join(tmp, f"{int((brand['start'] + brand['dur'] * 0.9) * FPS):05d}.png"), os.path.join(OUT, name + "-cover.png"))
     mp4 = os.path.join(OUT, name + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "%05d.png"), "-i", audio,

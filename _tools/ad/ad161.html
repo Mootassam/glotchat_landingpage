@@ -1,0 +1,439 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>GlotChat ad: all apps, accounts, AI translation</title>
+<!-- GlotChat 1.6 Reel / Short (9:16, ~42 s): AI translation + accounts, languages, voice, photos. Chinese sellers:
+     every translation goes INTO Chinese. Real GlotChat 1.6.1 screenshots (ai161-cap/<lang>-*.png) + drawn chats.
+     Rendered frame by frame by ai161_build.py.  ?lang=en|zh &record=1   |  ?thumb=1 = the cover image
+     Built from _ai161_src.html + _ai161_base.css by ai161_build.py (assemble). Safe zone: y 140 .. 760. -->
+<style>
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; overflow: hidden;
+    font-family: "Segoe UI Variable Display", "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif; }
+  #ad { position: relative; width: 540px; height: 960px; overflow: hidden; color: #0f172a; background: #f4f6fb; }
+  .g { position: absolute; inset: 0; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(46px); }
+  .dotgrid { position: absolute; inset: 0; background-image: radial-gradient(rgba(15,23,42,.075) 1.2px, transparent 1.3px); background-size: 22px 22px; }
+  .grad { background: linear-gradient(92deg, #0fb985, #0ea5e9 52%, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #mark { position: absolute; left: 22px; top: 36px; display: flex; align-items: center; gap: 9px; font-weight: 850; font-size: 19px; z-index: 9; }
+  #mark img { width: 30px; height: 30px; border-radius: 9px; }
+  .step { position: absolute; left: 0; right: 0; top: 92px; text-align: center; }
+  .step span { display: inline-block; padding: 4px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-weight: 850; font-size: 14px; letter-spacing: .6px; }
+  .ttl { position: absolute; left: 18px; right: 18px; top: 124px; text-align: center; font-weight: 850; font-size: 33px; line-height: 1.12; letter-spacing: -.5px; }
+  .ttl.big { top: 112px; font-size: 41px; }
+  /* a window around real screenshots */
+  .win { position: absolute; border-radius: 20px; overflow: hidden; background: #0f161e;
+         box-shadow: 0 30px 64px rgba(15,23,42,.32), 0 0 0 5px #fff, 0 0 0 6px rgba(15,23,42,.08); }
+  .win img { position: absolute; display: block; }
+  .tb { position: absolute; left: 0; right: 0; top: 0; height: 26px; background: #0b1117; display: flex; align-items: center; gap: 6px; padding: 0 11px; z-index: 2; }
+  .tb i { width: 9px; height: 9px; border-radius: 50%; display: block; }
+  .tb b { margin-left: 6px; color: #94a3b8; font-size: 11.5px; font-weight: 700; }
+  .cover { position: absolute; left: 0; right: 0; bottom: 0; background: #141c25; }
+  .ring { position: absolute; border: 3px solid #22c55e; border-radius: 14px; box-shadow: 0 0 0 4px rgba(34,197,94,.25), 0 0 26px rgba(34,197,94,.55); pointer-events: none; }
+  .tap { position: absolute; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; border: 3px solid #fff; background: rgba(34,197,94,.35); pointer-events: none; z-index: 8; }
+  .cur { position: absolute; width: 30px; height: 30px; z-index: 9; pointer-events: none; filter: drop-shadow(0 3px 5px rgba(0,0,0,.45)); }
+  .chip { position: absolute; display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; background: #fff; font-weight: 800; font-size: 16px;
+          box-shadow: 0 12px 26px rgba(15,23,42,.16); white-space: nowrap; }
+  .chip .ai { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; }
+  .chip .ai svg { width: 60%; height: 60%; }
+  .ai img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; display: block; }
+  .ipbig { position: absolute; left: 0; right: 0; text-align: center; }
+  .ipbig span { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 16px; background: #0f172a; color: #fff; font-weight: 850; font-size: 21px;
+                box-shadow: 0 14px 30px rgba(15,23,42,.28); }
+  .ipbig em { font-style: normal; color: #4ade80; font-family: "Cascadia Mono", Consolas, monospace; }
+  .okb { position: absolute; left: 0; right: 0; text-align: center; }
+  .okb span { display: inline-block; padding: 8px 16px; border-radius: 99px; background: #dcfce7; color: #15803d; font-weight: 850; font-size: 17px; }
+  /* WhatsApp chat (dark) with GlotChat's own additions (inject/polychat.js styles) */
+  .chat { position: absolute; left: 0; right: 0; bottom: 0; background: #0b141a; overflow: hidden;
+          background-image: radial-gradient(rgba(255,255,255,.035) 1px, transparent 1.2px); background-size: 16px 16px; }
+  .msgs { position: absolute; left: 12px; right: 12px; top: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .b { max-width: 82%; padding: 8px 10px 6px; border-radius: 10px; color: #e9edef; font-size: 15.5px; line-height: 1.38; position: relative; overflow: hidden;
+       font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .b.in { align-self: flex-start; background: #202c33; border-top-left-radius: 3px; }
+  .b.out { align-self: flex-end; background: #005c4b; border-top-right-radius: 3px; }
+  .b .tm { display: block; text-align: right; font-size: 10.5px; color: rgba(233,237,239,.55); margin-top: 2px; }
+  .pc-tr { display: block; margin-top: 5px; padding-top: 5px; border-top: 1px dashed rgba(127,127,127,.45); font-size: .93em; line-height: 1.38; opacity: .9; }
+  .pc-b { display: inline-flex; align-items: center; gap: 3px; font-size: 10.5px; font-weight: 700; letter-spacing: .02em; padding: 0 6px; border-radius: 9px;
+          margin-right: 6px; vertical-align: 1px; color: #fff; background: var(--acc, #10b981); }
+  .pc-b.orig { background: rgba(127,127,127,.5); }
+  .pc-b.v { background: #0ea5e9; } .pc-b.p { background: #f59e0b; }
+  .trbtn { display: inline-block; margin-top: 6px; font-size: 12.5px; font-weight: 650; padding: 2px 11px; border-radius: 10px; background: rgba(127,127,127,.22); color: #e9edef; }
+  .trbtn.hot { background: var(--acc, #10b981); color: #fff; }
+  .pg { height: 4px; border-radius: 2px; background: rgba(127,127,127,.3); overflow: hidden; margin: 7px 0 2px; width: 220px; }
+  .pg i { display: block; height: 100%; width: 0; background: var(--acc, #10b981); }
+  .voice { display: flex; align-items: center; gap: 10px; width: 270px; }
+  .voice .pl { width: 34px; height: 34px; border-radius: 50%; background: #0b141a33; display: grid; place-items: center; color: #aebac1; font-size: 15px; flex: none; }
+  .voice .wv { flex: 1; height: 26px; display: flex; align-items: center; gap: 2px; }
+  .voice .wv s { display: block; width: 3px; border-radius: 2px; background: #8696a0; text-decoration: none; }
+  .voice .av { width: 34px; height: 34px; border-radius: 50%; background: #e11d48; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; flex: none; }
+  .photo { width: 250px; height: 168px; border-radius: 6px; overflow: hidden; position: relative; background: linear-gradient(160deg, #e7dcc5, #d6c7a8);
+           display: flex; align-items: center; justify-content: center; }
+  .paper { width: 196px; padding: 12px 16px; background: #fffdf6; color: #1f2933; transform: rotate(-3deg); box-shadow: 0 6px 14px rgba(0,0,0,.25);
+           font-family: "Segoe Print", "Microsoft YaHei UI", cursive; font-size: 15px; line-height: 1.5; }
+  .paper b { display: block; font-size: 17px; margin-bottom: 2px; }
+  .comp { position: absolute; left: 0; right: 0; bottom: 0; height: 50px; background: #202c33; display: flex; align-items: center; gap: 10px; padding: 0 12px; }
+  .comp .in { flex: 1; height: 34px; border-radius: 9px; background: #2a3942; color: #e9edef; font-size: 15px; display: flex; align-items: center; padding: 0 12px; white-space: nowrap; overflow: hidden; }
+  .comp .in.ph { color: #8696a0; }
+  .comp .snd { width: 34px; height: 34px; border-radius: 50%; background: #00a884; display: grid; place-items: center; }
+  .comp .snd svg { width: 17px; height: 17px; fill: #fff; }
+  .caret { display: inline-block; width: 2px; height: 18px; background: #00a884; margin-left: 1px; }
+  .panel { position: absolute; left: 10px; right: 10px; bottom: 58px; background: #233138; color: #e9edef; border-radius: 16px; padding: 11px 13px;
+           border-top: 3px solid var(--acc, #10b981); box-shadow: 0 18px 50px rgba(0,0,0,.5); font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .panel .ph { display: flex; align-items: center; font-size: 13px; margin-bottom: 7px; gap: 8px; }
+  .panel .ph .grow { flex: 1; } .panel .lk { color: var(--acc, #10b981); font-weight: 650; font-size: 12.5px; }
+  .panel .ta { border: 1px solid #3b4a54; border-radius: 12px; background: #1b262c; padding: 9px 11px; font-size: 14.5px; line-height: 1.45; }
+  .panel .bk { font-size: 12.5px; margin: 7px 2px 0; color: #86efac; } .panel .mu { color: #8696a0; }
+  .panel .og { font-size: 12.5px; margin: 5px 2px 0; color: #c2cbd1; }
+  .panel .row { display: flex; gap: 7px; margin-top: 9px; justify-content: flex-end; }
+  .panel .bt { height: 30px; padding: 0 12px; border-radius: 10px; border: 1px solid #3b4a54; font-weight: 650; font-size: 12.5px; display: grid; place-items: center; }
+  .panel .bt.gh { border-color: transparent; color: #aebac1; }
+  .panel .bt.pr { background: var(--acc, #10b981); border-color: transparent; color: #fff; box-shadow: 0 6px 16px -6px var(--acc, #10b981); }
+  /* captions */
+  #cap { position: absolute; left: 22px; right: 22px; top: 702px; text-align: center; z-index: 9; }
+  #cap span { display: inline-block; padding: 9px 16px; border-radius: 14px; background: rgba(15,23,42,.9); color: #fff; font-weight: 750; font-size: 20px; line-height: 1.3;
+              box-shadow: 0 12px 28px rgba(15,23,42,.25); }
+  /* end */
+  .logo { position: absolute; left: 50%; width: 120px; height: 120px; margin-left: -60px; border-radius: 33px; box-shadow: 0 22px 50px rgba(16,185,129,.42); }
+  .bname { position: absolute; left: 0; right: 0; text-align: center; font-size: 58px; font-weight: 850; letter-spacing: -1.2px; }
+  .bline { position: absolute; left: 24px; right: 24px; text-align: center; font-size: 27px; font-weight: 800; line-height: 1.25; color: #1e293b; }
+  .cta { position: absolute; left: 0; right: 0; text-align: center; }
+  .cta span { display: inline-block; padding: 15px 30px; border-radius: 18px; background: linear-gradient(92deg, #10b981, #0ea5e9); color: #fff; font-weight: 850; font-size: 28px;
+              box-shadow: 0 18px 40px rgba(14,165,233,.38); }
+  .sub { position: absolute; left: 0; right: 0; text-align: center; font-size: 18px; font-weight: 700; color: #475569; }
+  .legal { position: absolute; left: 30px; right: 30px; text-align: center; font-size: 12px; color: #94a3b8; }
+  .brow { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 12px; }
+  .brow .ai { width: 50px; height: 50px; border-radius: 15px; display: grid; place-items: center; color: #fff; box-shadow: 0 10px 22px rgba(15,23,42,.18); }
+  .brow .ai svg { width: 60%; height: 60%; }
+
+  /* a crop of a real screenshot */
+  .crop { position: absolute; overflow: hidden; border-radius: 16px; background: #fff;
+          box-shadow: 0 26px 60px rgba(15,23,42,.30), 0 0 0 5px #fff, 0 0 0 6px rgba(15,23,42,.08); }
+  .crop img { position: absolute; display: block; max-width: none; }
+  .crop.flat { box-shadow: 0 18px 40px rgba(15,23,42,.22); border-radius: 12px; }
+  .patch { position: absolute; color: #8b95a3; font-size: 13px; white-space: nowrap; font-family: "Segoe UI", system-ui, sans-serif; }
+  .badge { position: absolute; left: 0; right: 0; top: 96px; text-align: center; }
+  .badge span { display: inline-block; padding: 6px 16px; border-radius: 99px; background: linear-gradient(92deg, #10b981, #7c3aed); color: #fff; font-weight: 850; font-size: 15px; letter-spacing: .6px;
+                box-shadow: 0 10px 24px rgba(124,58,237,.35); }
+  .bub { position: absolute; left: 40px; right: 40px; padding: 14px 18px; border-radius: 18px; font-size: 19px; line-height: 1.38; font-weight: 600;
+         box-shadow: 0 18px 40px rgba(15,23,42,.18); font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .bub.en { background: #fff; color: #0f172a; border-top-left-radius: 4px; }
+  .bub.zh { background: linear-gradient(135deg, #10b981, #0ea5e9); color: #fff; border-top-right-radius: 4px; font-size: 22px; font-weight: 750; }
+  .bub small { display: block; font-size: 12px; font-weight: 800; letter-spacing: .5px; opacity: .65; margin-bottom: 4px; }
+  .spark { position: absolute; left: 0; right: 0; text-align: center; font-size: 15px; font-weight: 850; color: #7c3aed; }
+  .spark span { display: inline-block; padding: 5px 14px; border-radius: 99px; background: #fff; box-shadow: 0 8px 20px rgba(124,58,237,.25); }
+  .dd { position: absolute; width: 230px; background: #fff; border-radius: 12px; box-shadow: 0 22px 50px rgba(15,23,42,.30); padding: 6px; border: 1px solid #e2e8f0; }
+  .dd div { padding: 8px 12px; border-radius: 8px; font-size: 16px; color: #0f172a; font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .dd div.on { background: #10b981; color: #fff; font-weight: 700; }
+  .note { position: absolute; left: 0; right: 0; text-align: center; }
+  .note span { display: inline-block; padding: 7px 15px; border-radius: 99px; background: #ede9fe; color: #6d28d9; font-weight: 800; font-size: 15px; }
+  .bt-ai { font-size: 10.5px; font-weight: 800; padding: 0 6px; border-radius: 9px; margin-right: 6px; color: #fff; background: linear-gradient(92deg, #10b981, #7c3aed); vertical-align: 1px; }
+  /* bigger chat text for phones */
+  .b { font-size: 17.5px; } .pc-tr { font-size: .95em; } .bt-ai, .pc-b { font-size: 11.5px; }
+  .comp .in { font-size: 16px; } .panel .ta { font-size: 16px; } .panel .og { font-size: 13.5px; }
+  .trbtn { font-size: 14px; padding: 3px 13px; }
+  /* bigger captions for phones */
+  #cap { top: 690px; }
+  #cap span { font-size: 22px; padding: 10px 18px; border-radius: 16px; background: rgba(15,23,42,.92); }
+  /* thumbnail */
+  .th1 { position: absolute; left: 0; right: 0; text-align: center; font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; }
+  .appic { position: absolute; width: 74px; height: 74px; border-radius: 22px; display: grid; place-items: center; box-shadow: 0 16px 34px rgba(15,23,42,.25); }
+  .appic svg { width: 58%; height: 58%; }
+  .pill { position: absolute; left: 0; right: 0; text-align: center; }
+  .pill span { display: inline-block; padding: 10px 18px; border-radius: 14px; background: #fff; font-weight: 800; font-size: 19px; color: #0f172a; box-shadow: 0 12px 28px rgba(15,23,42,.14); }
+  .iprow { position: absolute; left: 40px; right: 40px; height: 64px; border-radius: 16px; background: #fff; display: flex; align-items: center; gap: 12px; padding: 0 16px;
+           box-shadow: 0 14px 30px rgba(15,23,42,.14); font-weight: 800; font-size: 18px; }
+  .iprow .ai { width: 38px; height: 38px; border-radius: 50%; background: #25d366; display: grid; place-items: center; }
+  .iprow .ai svg { width: 60%; height: 60%; }
+  .iprow .grow { flex: 1; }
+  .iprow em { font-style: normal; padding: 6px 12px; border-radius: 10px; background: #0f172a; color: #4ade80; font-family: "Cascadia Mono", Consolas, monospace; font-size: 16px; }
+  .tplpop { position: absolute; left: 40px; right: 40px; padding: 14px 18px; border-radius: 16px; background: #005c4b; color: #e9edef; font-size: 17px; line-height: 1.4;
+            box-shadow: 0 18px 40px rgba(0,0,0,.3); font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .tplpop small { display: block; margin-top: 6px; padding-top: 6px; border-top: 1px dashed rgba(255,255,255,.35); font-size: 14px; opacity: .85; }
+  .tlabel2 { position: absolute; left: 0; right: 0; text-align: center; }
+  .tlabel2 span { display: inline-block; padding: 7px 15px; border-radius: 99px; background: #fef3c7; color: #92400e; font-weight: 850; font-size: 16px; }
+</style></head>
+<body>
+<div id="ad"><div class="blob"></div><div class="blob"></div><div class="blob"></div><div class="dotgrid"></div></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const LANG = Q.get('lang') || 'en';
+const THUMB = !!Q.get('thumb');
+const W = 540, H = 960;
+const CAP = (n) => `ad161-cap/${LANG}-${n}.png`;
+const IMW = 1600, IMH = 1000;
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const io = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const pr = (t, a, b) => eo((t - a) / (b - a));
+const back = (x) => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const ad = document.getElementById('ad');
+const el = (html, parent = ad) => { const d = document.createElement('div'); d.innerHTML = html.trim(); const n = d.firstChild; parent.append(n); return n; };
+const set = (n, o, x = 0, y = 0, s = 1) => { n.style.opacity = o.toFixed(3); n.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)})`; n.style.visibility = o < 0.002 ? 'hidden' : 'visible'; };
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const LOGO = '../../assets/img/icon-512.png';
+const SEND = '<svg viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>';
+const CURSOR = '<svg class="cur" viewBox="0 0 24 24"><path d="M4 2.5 4 20l4.6-4.4 3 6.6 3-1.4-3-6.4 6.4-.4z" fill="#fff" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+
+let D, SEC, T, G = {}, R = {};
+// a crop [x0,y0,x1,y1] of a real screenshot, shown w px wide at (x, y)
+function crop(parent, src, r, x, y, w, cls = '') {
+  const s = w / (r[2] - r[0]), h = (r[3] - r[1]) * s;
+  const n = el(`<div class="crop ${cls}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><img src="${src}" style="left:${-r[0] * s}px;top:${-r[1] * s}px;width:${IMW * s}px;height:${IMH * s}px"></div>`, parent);
+  n._s = s; n._r = r; n._x = x; n._y = y; n._h = h;
+  return n;
+}
+// screenshot pixel -> ad pixel inside a crop
+const at = (c, px, py) => [c._x + (px - c._r[0]) * c._s, c._y + (py - c._r[1]) * c._s];
+function tapRing(parent) { return el('<div class="tap"></div>', parent); }
+function showTap(n, lt, t0, xy) { const p = clamp((lt - t0) / 0.5); n.style.left = xy[0] + 'px'; n.style.top = xy[1] + 'px'; set(n, p > 0 && p < 1 ? 1 - p : 0, 0, 0, 0.4 + p * 1.1); }
+function moveCursor(n, lt, path) {
+  let p = path[0][1];
+  for (let i = 0; i < path.length; i++) {
+    if (lt >= path[i][0]) p = path[i][1];
+    if (i + 1 < path.length && lt >= path[i][0] && lt < path[i + 1][0]) { const k = io((lt - path[i][0]) / (path[i + 1][0] - path[i][0])); const a = path[i][1], b = path[i + 1][1]; p = [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]; break; }
+  }
+  n.style.left = (p[0] - 4) + 'px'; n.style.top = (p[1] - 2) + 'px';
+}
+const center = (n) => { const b = n.getBoundingClientRect(), a = ad.getBoundingClientRect(); return [b.left - a.left + b.width / 2, b.top - a.top + b.height / 2]; };
+// chat window: the real GlotChat top bar + a WhatsApp chat (drawn)
+function chatWin(parent, y, h) {
+  const w = 470, r = T.rect.tb, tbh = Math.round((r[3] - r[1]) * w / (r[2] - r[0]));
+  const n = el(`<div class="win" style="left:35px;top:${y}px;width:${w}px;height:${h}px;--acc:${T.acc}"><div class="tb"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><b>GlotChat</b></div>
+    <div style="position:absolute;left:0;top:26px;width:${w}px;height:${tbh}px;overflow:hidden;background:#fff"><img src="${CAP('list')}" style="position:absolute;left:${-r[0] * w / (r[2] - r[0])}px;top:${-r[1] * w / (r[2] - r[0])}px;width:${IMW * w / (r[2] - r[0])}px"></div>
+    <div class="chat" style="top:${26 + tbh}px"><div class="msgs"></div></div></div>`, parent);
+  n.msgs = n.querySelector('.msgs'); n.chat = n.querySelector('.chat');
+  return n;
+}
+const grow = [];
+const head = (g, k) => { const S = T.steps[k]; if (S.n) el(`<div class="step"><span>${esc(S.n)}</span></div>`, g); return el(`<div class="ttl">${S.t}</div>`, g); };
+function blobs() {
+  const [b1, b2, b3] = ad.querySelectorAll('.blob');
+  Object.assign(b1.style, { width: '380px', height: '380px', left: '-120px', top: '-90px', background: 'rgba(16,185,129,.30)' });
+  Object.assign(b2.style, { width: '420px', height: '420px', right: '-160px', top: H * 0.35 + 'px', background: 'rgba(124,58,237,.22)' });
+  Object.assign(b3.style, { width: '400px', height: '400px', left: '-60px', bottom: '-170px', background: 'rgba(14,165,233,.24)' });
+  R.blobs = [b1, b2, b3];
+}
+
+function build() {
+  T = D.text; SEC = D.sections; window.DURATION = D.duration;
+  blobs();
+  SEC.forEach((s) => { G[s.id] = el('<div class="g"></div>'); });
+  R.mark = el(`<div id="mark"><img src="${LOGO}">GlotChat</div>`);
+  const ico = (k, col, x, y, sz = 74, parent = G.hook) => el(`<div class="appic" style="left:${x}px;top:${y}px;width:${sz}px;height:${sz}px;border-radius:${sz * 0.3}px;background:${col}">${T.icons[k]}</div>`, parent);
+
+  // ---------- hook: 7 apps all over the place -> one GlotChat window
+  R.h1 = el(`<div class="ttl big" style="top:120px">${T.hook.t1}</div>`, G.hook);
+  R.h2 = el(`<div class="ttl big" style="top:120px">${T.hook.t2}</div>`, G.hook);
+  const spots = [[60, 300], [380, 290], [210, 360], [70, 500], [400, 470], [120, 630], [350, 620]];
+  R.hIcons = T.apps7.map(([k, , col], i) => ico(k, col, spots[i][0], spots[i][1]));
+  R.hWin = crop(G.hook, CAP('ad-apps'), [0, 0, 400, 640], 160, 290, 220);
+  R.hLogo = el(`<img class="logo" src="${LOGO}" style="top:260px;width:84px;height:84px;margin-left:-42px;border-radius:24px">`, G.hook);
+
+  // ---------- apps: the real "All apps" page, panned
+  head(G.apps, 'apps');
+  const r0 = T.rect.apps0, w = 490, s = w / (r0[2] - r0[0]);
+  R.apWin = el(`<div class="crop" style="left:25px;top:232px;width:${w}px;height:${(r0[3] - r0[1]) * s}px"><img src="${CAP('ad-apps')}" style="width:${1600 * s}px;height:${1000 * s}px"></div>`, G.apps);
+  R.apImg = R.apWin.querySelector('img'); R.apS = s;
+  R.apRow = el(`<div class="brow" style="top:${232 + (r0[3] - r0[1]) * s + 30}px;gap:10px">${T.apps7.map(([k, , col]) => `<div class="ai" style="background:${col};width:48px;height:48px;border-radius:14px">${T.icons[k]}</div>`).join('')}</div>`, G.apps);
+  R.apRowI = [...R.apRow.children];
+
+  // ---------- accounts: Add account (real) -> the list of accounts (real)
+  head(G.accounts, 'accounts');
+  R.aAdd = crop(G.accounts, CAP('add'), T.rect.add, 35, 232, 470);
+  R.aList = crop(G.accounts, CAP('ad-apps'), T.rect.list, 95, 222, 350);
+  R.aOk = el(`<div class="okb" style="top:${222 + R.aList._h + 22}px"><span>${esc(T.accounts.ok)}</span></div>`, G.accounts);
+  R.aTap = tapRing(G.accounts); R.aCur = el(CURSOR, G.accounts);
+
+  // ---------- AI: the real engine card (AI translation · Recommended · Ready) + what it gives
+  head(G.ai, 'ai');
+  R.xCard = crop(G.ai, CAP('ai-ready'), T.rect.ai, 25, 236, 490);
+  R.xPills = T.ai.pills.map((p, i) => el(`<div class="pill" style="top:${236 + R.xCard._h + 26 + i * 58}px"><span>${esc(p)}</span></div>`, G.ai));
+
+  // ---------- chat (the AI's real answers)
+  head(G.chat, 'chat');
+  R.cWin = chatWin(G.chat, 236, 450);
+  const C = T.chat, m = R.cWin.msgs;
+  R.cIn = el(`<div class="b in">${esc(C.in1)}<div class="pc-tr"><span class="bt-ai">${esc(C.code1)}</span>${esc(C.tr1)}</div><span class="tm">10:42</span></div>`, m);
+  R.cInTr = R.cIn.querySelector('.pc-tr'); grow.push(R.cInTr);
+  R.cOut = el(`<div class="b out">${esc(C.out)}<div class="pc-tr"><span class="pc-b orig">🌐 ${esc(C.code2)}</span>${esc(C.mine)}</div><span class="tm">10:43 ✓✓</span></div>`, m);
+  R.comp = el(`<div class="comp"><div class="in ph"></div><div class="snd">${SEND}</div></div>`, R.cWin.chat);
+  R.compIn = R.comp.querySelector('.in');
+  R.panel = el(`<div class="panel"><div class="ph"><span>${C.sendIn}</span><span class="grow"></span><span class="lk">${esc(C.change)}</span></div>
+     <div class="ta">${esc(C.out)}</div><div class="og"><span class="mu">${esc(C.wrote)}</span> ${esc(C.mine)}</div>
+     <div class="row"><span class="bt gh">${esc(C.edit)}</span><span class="bt">${esc(C.orig)}</span><span class="bt pr">${esc(C.send)}</span></div></div>`, R.cWin.chat);
+  R.cTap = tapRing(G.chat); R.cCur = el(CURSOR, G.chat);
+
+  // ---------- voice + photo in one chat
+  head(G.media, 'media');
+  R.mChat = chatWin(G.media, 236, 470);
+  const V = T.voice, P = T.photo;
+  const bars = Array.from({ length: 30 }, (_, i) => `<s style="height:${(6 + Math.abs(Math.sin(i * 1.7) * 18 + Math.sin(i * 0.6) * 6)).toFixed(0)}px"></s>`).join('');
+  R.vIn = el(`<div class="b in"><div class="voice"><div class="av">${esc(V.av)}</div><div class="pl">▶</div><div class="wv">${bars}</div></div><span class="tm">0:07 · 10:51</span>
+     <div><span class="trbtn">${esc(V.btn)}</span></div><div class="pg"><i></i></div>
+     <div class="pc-tr vres"><span class="bt-ai">✨ AI · ${esc(V.code)}</span>${esc(V.tr)}</div></div>`, R.mChat.msgs);
+  R.vBtn = R.vIn.querySelector('.trbtn'); R.vPg = R.vIn.querySelector('.pg'); R.vRes = R.vIn.querySelector('.vres'); grow.push(R.vRes, R.vPg);
+  R.pIn = el(`<div class="b in"><div class="photo" style="height:120px"><div class="paper" style="font-size:13px;padding:8px 14px"><b>${esc(P.paper[0])}</b>${P.paper.slice(1).map(esc).join('<br>')}</div></div><span class="tm">10:55</span>
+     <div><span class="trbtn">${esc(P.btn)}</span></div><div class="pg"><i></i></div>
+     <div class="pc-tr pres"><span class="bt-ai">✨ AI · ${esc(P.code)}</span>${esc(P.tr)}</div></div>`, R.mChat.msgs);
+  R.pBtn = R.pIn.querySelector('.trbtn'); R.pPg = R.pIn.querySelector('.pg'); R.pRes = R.pIn.querySelector('.pres'); grow.push(R.pRes, R.pPg);
+  R.mTap = tapRing(G.media); R.mCur = el(CURSOR, G.media);
+
+  // ---------- proxy: the real account setting (saved + checked) and an IP per account
+  head(G.proxy, 'proxy');
+  R.pxCard = crop(G.proxy, CAP('ad-proxy'), T.rect.proxy, 25, 250, 490);
+  R.pxRows = T.proxy.rows.map(([n, ip], i) => el(`<div class="iprow" style="top:${250 + R.pxCard._h + 40 + i * 80}px"><div class="ai">${T.icons.wa}</div><span>${esc(n)}</span><span class="grow"></span><em>🌍 ${esc(ip)}</em></div>`, G.proxy));
+
+  // ---------- quick replies: the real Templates page -> one click -> sent translated
+  head(G.tpl, 'tpl');
+  R.tCard = crop(G.tpl, CAP('ad-templates'), T.rect.tpl, 35, 236, 470);
+  R.tLab = el(`<div class="tlabel2" style="top:${236 + R.tCard._h + 12}px"><span>${esc(T.tpl.label)}</span></div>`, G.tpl);
+  R.tPop = el(`<div class="tplpop" style="top:${236 + R.tCard._h + 52}px">${esc(T.tpl.out)}${LANG === 'zh' ? `<small>🌐 ZH · ${esc(T.tpl.msg)}</small>` : ''}</div>`, G.tpl);
+  R.tTap = tapRing(G.tpl); R.tCur = el(CURSOR, G.tpl);
+
+  // ---------- end
+  const E = T.end;
+  R.logo = el(`<img class="logo" src="${LOGO}" style="top:140px">`, G.end);
+  R.bname = el(`<div class="bname" style="top:276px">GlotChat</div>`, G.end);
+  R.bline = el(`<div class="bline" style="top:360px">${E.line}</div>`, G.end);
+  R.brow = el(`<div class="brow" style="top:458px;gap:9px">${T.apps7.map(([k, , col]) => `<div class="ai" style="background:${col};width:46px;height:46px;border-radius:14px">${T.icons[k]}</div>`).join('')}</div>`, G.end);
+  R.cta = el(`<div class="cta" style="top:546px"><span>${esc(E.cta)}</span></div>`, G.end);
+  R.sub = el(`<div class="sub" style="top:628px">${esc(E.sub)}</div>`, G.end);
+  R.legal = el(`<div class="legal" style="top:744px">${esc(E.legal)}</div>`, G.end);
+
+  R.cap = el('<div id="cap"><span></span></div>'); R.capSpan = R.cap.querySelector('span');
+}
+
+function measure() { for (const n of grow) { n.style.height = 'auto'; n._h = n.offsetHeight; n.style.overflow = 'hidden'; } }
+const growTo = (n, p) => { n.style.height = (n._h * p).toFixed(1) + 'px'; n.style.opacity = p.toFixed(3); n.style.marginTop = p < 0.01 ? '0px' : ''; n.style.paddingTop = p < 0.01 ? '0px' : ''; n.style.borderTopWidth = p < 0.01 ? '0px' : ''; };
+
+const F = {
+  hook(lt, dur, s) {
+    const wn = s.ev.win;
+    set(R.h1, Math.min(pr(lt, 0, 0.3), 1 - pr(lt, wn - 0.3, wn)), 0, (1 - pr(lt, 0, 0.3)) * 14);
+    set(R.h2, pr(lt, wn, wn + 0.3), 0, (1 - pr(lt, wn, wn + 0.3)) * 14);
+    // the apps pop in, wobble, then fly into the window
+    const target = [270 - 37, 420];
+    R.hIcons.forEach((n, i) => {
+      const a = 0.45 + i * 0.18, fly = clamp((lt - wn + 0.35) / 0.5);
+      const k = io(fly), x0 = parseFloat(n.style.left), y0 = parseFloat(n.style.top);
+      const dx = (target[0] - x0) * k, dy = (target[1] - y0) * k;
+      set(n, pr(lt, a, a + 0.25) * (1 - pr(lt, wn + 0.05, wn + 0.2)), dx + Math.sin(lt * 5 + i) * 4 * (1 - k), dy + Math.cos(lt * 4 + i * 2) * 4 * (1 - k), (0.5 + 0.5 * back((lt - a) / 0.35)) * (1 - 0.6 * k));
+    });
+    set(R.hWin, pr(lt, wn, wn + 0.35), 0, (1 - pr(lt, wn, wn + 0.35)) * 30, 0.9 + 0.1 * back((lt - wn) / 0.45));
+    set(R.hLogo, 0);
+  },
+  apps(lt, dur, s) {
+    const [p0, p1] = s.ev.pan, k = io((lt - p0) / (p1 - p0));
+    const r0 = T.rect.apps0, r1 = T.rect.apps1, x = r0[0] + (r1[0] - r0[0]) * k, y = r0[1] + (r1[1] - r0[1]) * k;
+    R.apImg.style.left = (-x * R.apS) + 'px'; R.apImg.style.top = (-y * R.apS) + 'px';
+    set(R.apWin, pr(lt, 0, 0.3), 0, (1 - pr(lt, 0, 0.3)) * 16);
+    R.apRowI.forEach((n, i) => { const a = 0.5 + i * 0.22; set(n, pr(lt, a, a + 0.25), 0, (1 - pr(lt, a, a + 0.3)) * 14, 0.6 + 0.4 * back((lt - a) / 0.35)); });
+  },
+  accounts(lt, dur, s) {
+    const e = s.ev;
+    set(R.aAdd, lt < e.list ? Math.min(pr(lt, 0, 0.3), 1 - pr(lt, e.list - 0.25, e.list)) : 0, 0, 0, 0.95 + 0.05 * back(lt / 0.4));
+    set(R.aList, pr(lt, e.list - 0.1, e.list + 0.25));
+    set(R.aOk, pr(lt, e.list + 1.3, e.list + 1.6), 0, (1 - pr(lt, e.list + 1.3, e.list + 1.6)) * 10);
+    const btn = at(R.aAdd, 995, T.rect.add[3] - 62);
+    moveCursor(R.aCur, lt, [[0, [470, 640]], [0.4, [470, 640]], [1.4, btn], [dur, btn]]);
+    set(R.aCur, pr(lt, 0.2, 0.5) * (1 - pr(lt, e.list - 0.3, e.list)));
+    showTap(R.aTap, lt, 1.5, btn);
+  },
+  ai(lt, dur, s) {
+    set(R.xCard, pr(lt, 0, 0.3), 0, 0, 0.96 + 0.04 * back(lt / 0.4));
+    R.xPills.forEach((n, i) => { const a = s.ev.pills + i * 0.35; set(n, pr(lt, a, a + 0.25), (1 - pr(lt, a, a + 0.3)) * (i % 2 ? 30 : -30), 0); });
+  },
+  chat(lt, dur, s) {
+    const e = s.ev, C = T.chat;
+    set(R.cWin, pr(lt, 0, 0.25));
+    set(R.cIn, pr(lt, e.in1, e.in1 + 0.25), 0, (1 - pr(lt, e.in1, e.in1 + 0.25)) * 14);
+    growTo(R.cInTr, pr(lt, e.tr1, e.tr1 + 0.35));
+    const typed = C.mine, k = Math.round(typed.length * clamp((lt - e.type) / (e.typeEnd - e.type)));
+    const typing = lt >= e.type && lt < e.panel;
+    R.compIn.className = 'in' + (lt >= e.type && lt < e.sent ? '' : ' ph');
+    R.compIn.innerHTML = lt < e.type || lt >= e.sent ? esc(C.ph) : esc(typed.slice(0, k)) + (typing ? '<span class="caret"></span>' : '');
+    set(R.panel, lt >= e.panel && lt < e.sent ? pr(lt, e.panel, e.panel + 0.3) : 0, 0, (1 - pr(lt, e.panel, e.panel + 0.3)) * 20);
+    set(R.cOut, pr(lt, e.sent, e.sent + 0.3), 0, (1 - pr(lt, e.sent, e.sent + 0.3)) * 14);
+    const sendBtn = center(R.panel.querySelector('.bt.pr'));
+    moveCursor(R.cCur, lt, [[0, [470, 660]], [e.panel + 0.4, [470, 660]], [e.sent - 0.4, sendBtn], [dur, sendBtn]]);
+    set(R.cCur, pr(lt, e.panel, e.panel + 0.3) * (1 - pr(lt, e.sent + 0.3, e.sent + 0.6)));
+    showTap(R.cTap, lt, e.sent - 0.3, sendBtn);
+  },
+  media(lt, dur, s) {
+    const e = s.ev;
+    set(R.mChat, pr(lt, 0, 0.25));
+    const one = (bub, btn, pg, res, tin, tclick, tdone) => {
+      set(bub, pr(lt, tin, tin + 0.3), 0, (1 - pr(lt, tin, tin + 0.3)) * 14);
+      btn.className = 'trbtn' + (lt >= tclick - 0.25 && lt < tdone ? ' hot' : '');
+      btn.parentNode.style.display = lt < tdone ? '' : 'none';
+      growTo(pg, lt >= tclick && lt < tdone ? 1 : 0); pg.firstChild.style.width = (clamp((lt - tclick) / (tdone - tclick)) * 100).toFixed(1) + '%';
+      growTo(res, pr(lt, tdone, tdone + 0.35));
+    };
+    one(R.vIn, R.vBtn, R.vPg, R.vRes, e.vin, e.vclick, e.vdone);
+    one(R.pIn, R.pBtn, R.pPg, R.pRes, e.pin, e.pclick, e.pdone);
+    const vb = lt < e.vdone ? center(R.vBtn) : (R.mCur._v || [430, 650]); if (lt < e.vdone) R.mCur._v = vb;
+    const pb = lt >= e.pin && lt < e.pdone ? center(R.pBtn) : (R.mCur._p || vb); if (lt >= e.pin && lt < e.pdone) R.mCur._p = pb;
+    moveCursor(R.mCur, lt, [[0, [470, 660]], [0.2, [470, 660]], [e.vclick - 0.3, vb], [e.pclick - 0.5, vb], [e.pclick - 0.1, pb], [dur, pb]]);
+    set(R.mCur, pr(lt, 0.1, 0.4) * (1 - pr(lt, e.pdone + 0.2, e.pdone + 0.5)));
+    if (lt < e.pin) showTap(R.mTap, lt, e.vclick - 0.05, vb); else showTap(R.mTap, lt, e.pclick - 0.05, pb);
+  },
+  proxy(lt, dur, s) {
+    const e = s.ev;
+    set(R.pxCard, pr(lt, 0, 0.3), 0, (1 - pr(lt, 0, 0.3)) * 14);
+    R.pxRows.forEach((n, i) => { const a = i ? e.ip2 : e.ip1; set(n, pr(lt, a, a + 0.3), (1 - pr(lt, a, a + 0.3)) * 40, 0); });
+  },
+  tpl(lt, dur, s) {
+    const c = s.ev.click;
+    set(R.tCard, pr(lt, 0, 0.3), 0, (1 - pr(lt, 0, 0.3)) * 14);
+    set(R.tLab, pr(lt, c + 0.2, c + 0.5));
+    set(R.tPop, pr(lt, c + 0.5, c + 0.8), 0, (1 - pr(lt, c + 0.5, c + 0.8)) * 16);
+    const card = at(R.tCard, 720, 405);
+    moveCursor(R.tCur, lt, [[0, [470, 680]], [0.4, [470, 680]], [c - 0.2, card], [dur, card]]);
+    set(R.tCur, pr(lt, 0.2, 0.5) * (1 - pr(lt, c + 0.6, c + 0.9)));
+    showTap(R.tTap, lt, c, card);
+  },
+  end(lt) {
+    set(R.logo, pr(lt, 0, 0.4), 0, 0, 0.6 + 0.4 * back(lt / 0.5));
+    set(R.bname, pr(lt, 0.25, 0.6), 0, (1 - pr(lt, 0.25, 0.6)) * 14);
+    set(R.bline, pr(lt, 0.5, 0.85), 0, (1 - pr(lt, 0.5, 0.85)) * 14);
+    set(R.brow, pr(lt, 0.8, 1.1));
+    set(R.cta, pr(lt, 1.1, 1.45), 0, 0, 0.85 + 0.15 * back((lt - 1.1) / 0.5) + Math.sin(Math.max(0, lt - 2) * 4) * 0.015);
+    set(R.sub, pr(lt, 1.4, 1.7)); set(R.legal, pr(lt, 1.6, 2.0));
+  },
+};
+
+function seekAd(t) {
+  t = Math.min(t, D.duration - 0.001);
+  R.blobs.forEach((b, i) => { b.style.transform = `translate(${(Math.sin(t * 0.5 + i * 2) * 30).toFixed(1)}px, ${(Math.cos(t * 0.4 + i) * 24).toFixed(1)}px)`; });
+  const cur = SEC.find((x) => t < x.start + x.dur) || SEC[SEC.length - 1];
+  SEC.forEach((s) => {
+    const on = s === cur, lt = t - s.start;
+    const a = on ? Math.min(pr(lt, 0, 0.22), s.id === 'end' ? 1 : 1 - pr(lt, s.dur - 0.2, s.dur)) : 0;
+    set(G[s.id], a);
+    if (on) F[s.id](lt, s.dur, s);
+  });
+  set(R.mark, cur.id === 'end' ? 0 : 1);
+  const cap = cur.showCaps && cur.id !== 'end' ? cur.caps.find((c) => t >= c.t0 - 0.05 && t < c.t1 + 0.3) : null;
+  if (cap && R.capSpan.textContent !== cap.show) R.capSpan.textContent = cap.show;
+  set(R.cap, cap ? Math.min(pr(t, cap.t0 - 0.05, cap.t0 + 0.12), 1 - pr(t, cap.t1 + 0.15, cap.t1 + 0.3)) : 0, 0, cap ? (1 - pr(t, cap.t0 - 0.05, cap.t0 + 0.12)) * 8 : 0);
+}
+
+// ---------- the cover image: the promise, the 7 apps, the real app
+function thumb() {
+  T = D.text; blobs();
+  const K = T.thumb;
+  el(`<div id="mark" style="top:40px;left:0;right:0;justify-content:center;font-size:24px"><img src="${LOGO}" style="width:40px;height:40px;border-radius:12px">GlotChat</div>`);
+  el(`<div class="th1" style="top:118px;font-size:${K.zh ? 82 : 60}px">${esc(K.t1)}</div>`);
+  el(`<div class="th1" style="top:${K.zh ? 214 : 190}px;font-size:${K.zh ? 82 : 66}px">${K.t2}</div>`);
+  el(`<div class="brow" style="top:${K.zh ? 330 : 296}px;gap:10px">${T.apps7.map(([k, , col]) => `<div class="ai" style="background:${col};width:56px;height:56px;border-radius:16px">${T.icons[k]}</div>`).join('')}</div>`);
+  crop(ad, CAP('ad-apps'), [0, 0, 400, 470], 70, K.zh ? 418 : 384, 400);
+  el(`<div class="sub" style="top:${K.zh ? 900 : 866}px;font-size:19px;color:#334155">${esc(K.sub)}</div>`);
+}
+
+window.seekAd = seekAd; window.READY = false;
+fetch(`ad161-${LANG}.json?ts=${Date.now()}`).then((r) => r.json()).then((d) => { D = d; if (THUMB) thumb(); else build(); })
+  .then(() => Promise.all([...document.images].map((im) => (im.complete ? 1 : new Promise((ok) => { im.onload = im.onerror = ok; })))))
+  .then(() => document.fonts.ready)
+  .then(() => { if (THUMB) { window.READY = true; return; } measure(); window.READY = true; seekAd(0);
+    if (!Q.get('record')) { const t0 = performance.now(); (function loop() { seekAd(((performance.now() - t0) / 1000) % D.duration); requestAnimationFrame(loop); })(); } });
+</script>
+</body></html>

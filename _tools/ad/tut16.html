@@ -1,0 +1,701 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>GlotChat 1.6 tutorial video</title>
+<!-- GlotChat full tutorial (16:9). Every GlotChat screen is a REAL screenshot (tut16-cap/<lang>-*.png, 1280x720 CSS @2x)
+     with the real position of every button (tut16-cap/<lang>-rects.json). Times come from the voice (tut-<lang>.json):
+     every click lands while the voice says it. Rendered frame by frame by tut_build.py.  ?lang=en|zh &record=1 -->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #0b0f14; overflow: hidden; font-family: "Segoe UI Variable Display", "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif; }
+  #ad { position: relative; width: 960px; height: 540px; overflow: hidden; background: #0b0f14; }
+  #app { position: absolute; inset: 0; overflow: hidden; }
+  #cam { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; transform-origin: 0 0; }
+  #cam > img.shot { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; }
+  .ov { position: absolute; }
+  .ring { position: absolute; border: 2.5px solid #22c55e; border-radius: 10px; box-shadow: 0 0 0 4px rgba(34,197,94,.22), 0 0 18px rgba(34,197,94,.6); pointer-events: none; }
+  .tap { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 2.5px solid #fff; background: rgba(34,197,94,.45); z-index: 30; }
+  .cur { position: absolute; width: 26px; height: 26px; z-index: 31; filter: drop-shadow(0 2px 4px rgba(0,0,0,.55)); transform-origin: 4px 2px; }
+  /* dropdown (the select's list) */
+  .dd { position: absolute; background: #1e2732; border: 1px solid #3a4655; border-radius: 9px; padding: 5px; box-shadow: 0 18px 40px rgba(0,0,0,.55); font-size: 14.5px; color: #e5e7eb; z-index: 5; }
+  .dd div { height: 31px; display: flex; align-items: center; padding: 0 12px; border-radius: 6px; }
+  .dd div.hl { background: #10b981; color: #fff; font-weight: 600; }
+  .dd div.sel::after { content: "✓"; margin-left: auto; opacity: .8; }
+  /* WhatsApp-like pane drawn in the stage (the real chat apps are separate windows) */
+  .wa { position: absolute; left: 320px; top: 56px; width: 960px; height: 664px; background: #0b141a; color: #e9edef; overflow: hidden; font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .wa .ls { position: absolute; left: 0; top: 0; bottom: 0; width: 300px; background: #111b21; border-right: 1px solid #222d34; }
+  .wa .ls h3 { margin: 0; padding: 16px 16px 10px; font-size: 19px; font-weight: 700; }
+  .wa .ls .sr { margin: 0 12px 8px; height: 34px; border-radius: 8px; background: #202c33; color: #8696a0; font-size: 13px; display: flex; align-items: center; padding: 0 12px; }
+  .wa .it { display: flex; align-items: center; gap: 11px; padding: 9px 14px; height: 66px; }
+  .wa .it.on { background: #2a3942; }
+  .wa .it .av, .wa .hd .av { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 16px; flex: none; }
+  .wa .it .tx { flex: 1; min-width: 0; border-bottom: 1px solid #222d34; padding-bottom: 9px; }
+  .wa .it b { display: flex; font-weight: 600; font-size: 15px; } .wa .it b span { margin-left: auto; font-weight: 400; font-size: 11.5px; color: #8696a0; }
+  .wa .it small { display: flex; font-size: 13px; color: #8696a0; white-space: nowrap; overflow: hidden; }
+  .wa .it small em { margin-left: auto; font-style: normal; min-width: 19px; height: 19px; border-radius: 10px; background: #25d366; color: #111b21; font-size: 11px; font-weight: 700; display: grid; place-items: center; padding: 0 5px; }
+  .wa .cv { position: absolute; left: 300px; right: 0; top: 0; bottom: 0; }
+  .wa .hd { position: absolute; left: 0; right: 0; top: 0; height: 58px; background: #202c33; display: flex; align-items: center; gap: 12px; padding: 0 16px; font-weight: 600; font-size: 15.5px; }
+  .wa .hd .av { width: 38px; height: 38px; font-size: 15px; } .wa .hd small { display: block; font-weight: 400; font-size: 12.5px; color: #8696a0; }
+  .wa .empty { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: #8696a0; font-size: 14px; background: #222e35; }
+  .wa .empty b { display: block; color: #e9edef; font-size: 22px; font-weight: 300; margin-bottom: 8px; }
+  .msgs { position: absolute; left: 40px; right: 40px; bottom: 74px; display: flex; flex-direction: column; gap: 9px; }
+  .b { max-width: 72%; padding: 7px 10px 5px; border-radius: 9px; font-size: 14.5px; line-height: 1.42; position: relative; white-space: pre-wrap; overflow: hidden; }
+  .b.in { align-self: flex-start; border-top-left-radius: 2px; background: #202c33; } .b.out { align-self: flex-end; border-top-right-radius: 2px; background: #005c4b; }
+  .b .tm { display: block; text-align: right; font-size: 11px; color: rgba(233,237,239,.6); margin-top: 1px; }
+  .pc-tr { display: block; margin-top: 5px; padding-top: 5px; border-top: 1px dashed rgba(170,180,190,.45); font-size: .94em; line-height: 1.42; white-space: pre-wrap; overflow: hidden; }
+  .pc-b { display: inline-flex; align-items: center; font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 8px; margin-right: 5px; vertical-align: 1px; color: #fff; background: #10b981; }
+  .pc-b.orig { background: rgba(140,150,160,.55); } .pc-b.v { background: #0ea5e9; } .pc-b.p { background: #f59e0b; }
+  .trbtn { display: inline-block; margin-top: 5px; font-size: 12.5px; font-weight: 650; padding: 2px 11px; border-radius: 10px; background: rgba(140,150,160,.25); }
+  .trbtn.hot { background: #10b981; color: #fff; }
+  .pg { height: 4px; border-radius: 2px; background: rgba(140,150,160,.3); overflow: hidden; margin: 6px 0 2px; width: 220px; }
+  .pg i { display: block; height: 100%; width: 0; background: #10b981; }
+  .voice { display: flex; align-items: center; gap: 9px; width: 270px; }
+  .voice .pl { width: 26px; text-align: center; color: #aebac1; font-size: 13px; }
+  .voice .wv { flex: 1; height: 24px; display: flex; align-items: center; gap: 2px; }
+  .voice .wv s { display: block; width: 3px; border-radius: 2px; background: #8696a0; }
+  .voice .av2 { width: 34px; height: 34px; border-radius: 50%; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 13px; }
+  .photo { width: 240px; height: 158px; border-radius: 6px; overflow: hidden; background: linear-gradient(160deg, #e7dcc5, #d6c7a8); display: flex; align-items: center; justify-content: center; }
+  .paper { width: 180px; padding: 10px 14px; background: #fffdf6; color: #1f2933; transform: rotate(-3deg); box-shadow: 0 5px 12px rgba(0,0,0,.25); font-family: "Segoe Print", "Microsoft YaHei UI", cursive; font-size: 14px; line-height: 1.45; white-space: normal; }
+  .paper b { display: block; font-size: 16px; }
+  .comp { position: absolute; left: 0; right: 0; bottom: 0; height: 62px; background: #202c33; display: flex; align-items: center; gap: 10px; padding: 0 14px; }
+  .comp .in { flex: 1; height: 42px; border-radius: 9px; background: #2a3942; color: #8696a0; font-size: 14.5px; display: flex; align-items: center; padding: 0 14px; white-space: nowrap; overflow: hidden; }
+  .comp .in.typing { color: #e9edef; }
+  .comp .snd { width: 40px; height: 40px; border-radius: 50%; background: #00a884; display: grid; place-items: center; }
+  .comp .snd svg { width: 18px; height: 18px; fill: #fff; }
+  .caret { display: inline-block; width: 2px; height: 18px; background: #00a884; margin-left: 1px; }
+  .panel { position: absolute; left: 14px; right: 14px; bottom: 70px; background: #233138; color: #e9edef; border-radius: 13px; padding: 12px 14px; border-top: 3px solid #10b981; box-shadow: 0 14px 38px rgba(0,0,0,.55); font-size: 14px; }
+  .panel .ph { display: flex; align-items: center; margin-bottom: 7px; } .panel .ph .grow { flex: 1; } .panel .lk { color: #10b981; font-weight: 650; }
+  .panel .ta { border: 1px solid #3b4a54; border-radius: 9px; background: #1b262c; padding: 8px 11px; font-size: 14.5px; line-height: 1.42; }
+  .panel .bk { margin: 7px 1px 0; color: #86efac; } .panel .mu { color: #8696a0; } .panel .og { margin: 4px 1px 0; color: #c2cbd1; }
+  .panel .row { display: flex; gap: 7px; margin-top: 9px; justify-content: flex-end; }
+  .panel .bt { height: 31px; padding: 0 13px; border-radius: 8px; border: 1px solid #3b4a54; font-weight: 650; display: grid; place-items: center; }
+  .panel .bt.gh { border-color: transparent; color: #aebac1; } .panel .bt.pr { background: #10b981; border-color: transparent; color: #fff; }
+  /* QR login page drawn in the stage */
+  .qrp { position: absolute; left: 320px; top: 56px; width: 960px; height: 664px; background: #0b141a; }
+  .qrc { position: absolute; left: 40px; top: 70px; width: 560px; height: 470px; background: #1f2c33; border-radius: 18px; padding: 34px 36px; color: #e9edef; }
+  .qrc h2 { margin: 0 0 14px; font-size: 24px; font-weight: 400; }
+  .qrc ol { margin: 0; padding-left: 20px; font-size: 14.5px; line-height: 2.0; color: #d1d7db; width: 260px; }
+  .qrc .code { position: absolute; right: 34px; top: 96px; width: 220px; height: 220px; background: #fff; border-radius: 10px; padding: 12px; }
+  .qrc .code img { width: 100%; height: 100%; image-rendering: pixelated; display: block; }
+  /* phone */
+  .phone { position: absolute; left: 708px; top: 58px; width: 222px; height: 452px; border-radius: 34px; background: #0f1418; border: 7px solid #2b323a; box-shadow: 0 30px 60px rgba(0,0,0,.6), 0 0 0 1.5px #59636e; overflow: hidden; z-index: 20; }
+  .phone .notch { position: absolute; left: 50%; top: 7px; width: 62px; height: 16px; margin-left: -31px; border-radius: 10px; background: #000; z-index: 3; }
+  .phone .ps { position: absolute; inset: 0; background: #111b21; color: #e9edef; font-family: "Segoe UI", "Microsoft YaHei UI", sans-serif; font-size: 11px; }
+  .ps .bar { height: 64px; padding: 30px 12px 0; display: flex; align-items: center; font-weight: 700; font-size: 15px; background: #1f2c33; }
+  .ps .bar .grow { flex: 1; } .ps .bar .dots { font-size: 18px; letter-spacing: -2px; padding: 0 4px; }
+  .ps .row { display: flex; gap: 8px; align-items: center; padding: 8px 12px; }
+  .ps .row i { width: 30px; height: 30px; border-radius: 50%; flex: none; }
+  .ps .row b { display: block; font-size: 11.5px; } .ps .row small { color: #8696a0; font-size: 10px; }
+  .ps .menu { position: absolute; right: 8px; top: 40px; width: 150px; background: #233138; border-radius: 8px; padding: 5px 0; box-shadow: 0 8px 20px rgba(0,0,0,.5); font-size: 11.5px; }
+  .ps .menu div { padding: 8px 12px; } .ps .menu div.hl { background: rgba(16,185,129,.28); }
+  .ps .big { margin: 18px 14px; height: 34px; border-radius: 17px; background: #00a884; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 12px; }
+  .ps .note { margin: 0 16px; color: #8696a0; text-align: center; line-height: 1.5; }
+  .ps.cam { background: #000; }
+  .ps.cam .frame { position: absolute; left: 34px; top: 120px; width: 140px; height: 140px; border: 3px solid #10b981; border-radius: 10px; overflow: hidden; }
+  .ps.cam .frame img { width: 100%; height: 100%; image-rendering: pixelated; opacity: .9; }
+  .ps.cam .scan { position: absolute; left: 0; right: 0; height: 3px; background: #22c55e; box-shadow: 0 0 10px #22c55e; }
+  .ps.cam .lbl { position: absolute; left: 0; right: 0; top: 290px; text-align: center; color: #fff; font-size: 12.5px; font-weight: 600; }
+  .ps.ok { display: grid; place-items: center; text-align: center; }
+  .ps.ok .ck { width: 70px; height: 70px; border-radius: 50%; background: #10b981; color: #fff; font-size: 40px; display: grid; place-items: center; margin: 0 auto 12px; }
+  .ftap { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: rgba(255,255,255,.55); border: 2px solid #fff; z-index: 4; }
+  .tagIos { position: absolute; left: 708px; top: 520px; width: 222px; text-align: center; z-index: 20; }
+  .tagIos span { display: inline-block; padding: 5px 11px; border-radius: 10px; background: #fff; color: #0f172a; font-weight: 700; font-size: 12px; box-shadow: 0 8px 20px rgba(0,0,0,.35); }
+  /* chapter chip + subtitles + keycap */
+  #chip { position: absolute; left: 14px; top: 12px; z-index: 40; }
+  #chip span { display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px 6px 9px; border-radius: 99px; background: rgba(255,255,255,.96); color: #0f172a; font-weight: 800; font-size: 13.5px; box-shadow: 0 8px 22px rgba(0,0,0,.35); }
+  #chip img { width: 20px; height: 20px; border-radius: 6px; }
+  #cap { position: absolute; left: 40px; right: 40px; bottom: 14px; text-align: center; z-index: 40; }
+  #cap span { display: inline-block; max-width: 860px; padding: 7px 16px; border-radius: 12px; background: rgba(11,15,20,.88); color: #fff; font-weight: 650; font-size: 17px; line-height: 1.35; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+  .key { position: absolute; left: 50%; top: 210px; transform: translateX(-50%); z-index: 35; display: flex; gap: 10px; align-items: center; color: #fff; font-weight: 800; font-size: 22px; }
+  .key b { display: grid; place-items: center; min-width: 64px; height: 54px; padding: 0 14px; border-radius: 12px; background: #f8fafc; color: #0f172a; box-shadow: 0 6px 0 #94a3b8, 0 14px 30px rgba(0,0,0,.45); }
+  /* intro + end cards */
+  .card { position: absolute; inset: 0; z-index: 50; background: #f4f6fb; color: #0f172a; overflow: hidden; }
+  .card .blob { position: absolute; border-radius: 50%; filter: blur(50px); }
+  .card .dotgrid { position: absolute; inset: 0; background-image: radial-gradient(rgba(15,23,42,.07) 1.2px, transparent 1.3px); background-size: 22px 22px; }
+  .grad { background: linear-gradient(92deg, #0fb985, #0ea5e9 52%, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .i-logo { position: absolute; left: 70px; top: 92px; width: 74px; height: 74px; border-radius: 21px; box-shadow: 0 16px 34px rgba(16,185,129,.4); }
+  .i-t { position: absolute; left: 70px; top: 186px; width: 430px; font-weight: 850; font-size: 46px; line-height: 1.08; letter-spacing: -1px; }
+  .i-s { position: absolute; left: 72px; top: 312px; width: 420px; font-weight: 700; font-size: 18px; color: #475569; }
+  .i-l { position: absolute; left: 530px; top: 100px; width: 380px; display: flex; flex-direction: column; gap: 11px; }
+  .i-l div { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; background: #fff; box-shadow: 0 10px 24px rgba(15,23,42,.08); font-weight: 750; font-size: 15.5px; }
+  .i-l div i { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; font-style: normal; color: #fff; font-weight: 850; font-size: 14px; flex: none; }
+  .e-logo { position: absolute; left: 50%; top: 56px; width: 88px; height: 88px; margin-left: -44px; border-radius: 25px; box-shadow: 0 18px 40px rgba(16,185,129,.42); }
+  .e-name { position: absolute; left: 0; right: 0; top: 152px; text-align: center; font-size: 44px; font-weight: 850; letter-spacing: -1px; }
+  .e-line { position: absolute; left: 0; right: 0; top: 214px; text-align: center; font-size: 21px; font-weight: 800; color: #1e293b; }
+  .tiles { position: absolute; left: 0; right: 0; top: 262px; display: flex; justify-content: center; gap: 10px; }
+  .tile { width: 150px; padding: 10px; border-radius: 14px; background: #fff; box-shadow: 0 10px 24px rgba(15,23,42,.1); text-align: center; font-weight: 750; font-size: 12.5px; line-height: 1.25; }
+  .tile i { display: block; font-style: normal; font-size: 22px; margin-bottom: 4px; }
+  .cta { position: absolute; left: 0; right: 0; top: 370px; text-align: center; }
+  .cta span { display: inline-block; padding: 11px 26px; border-radius: 15px; background: linear-gradient(92deg, #10b981, #0ea5e9); color: #fff; font-weight: 850; font-size: 24px; box-shadow: 0 14px 32px rgba(14,165,233,.38); }
+  .e-sub { position: absolute; left: 0; right: 0; top: 430px; text-align: center; font-size: 14px; font-weight: 700; color: #475569; }
+  .e-legal { position: absolute; left: 0; right: 0; top: 462px; text-align: center; font-size: 10.5px; color: #94a3b8; }
+</style></head>
+<body>
+<div id="ad"><div id="app"><div id="cam"><img class="shot"></div></div></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const LANG = Q.get('lang') || 'en', EN = LANG === 'en';
+const K = 0.75;                                       // 1280x720 app px -> 960x540 canvas px
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const io = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const pr = (t, a, b) => eo((t - a) / (b - a));
+const back = (x) => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const ad = document.getElementById('ad'), appL = document.getElementById('app'), cam = document.getElementById('cam'), shotImg = cam.querySelector('img');
+const el = (html, parent = ad) => { const d = document.createElement('div'); d.innerHTML = html.trim(); const n = d.firstChild; parent.append(n); return n; };
+const OV = [];                                         // overlays: hidden every frame unless a scene shows them
+const ov = (html, parent = cam) => { const n = el(html, parent); OV.push(n); return n; };
+const show = (n, o = 1, x = 0, y = 0, s = 1) => { n.style.display = ''; n.style.opacity = o.toFixed(3); n.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)})`; n.style.visibility = o < 0.003 ? 'hidden' : 'visible'; };
+const grow = (n, p) => { n.style.display = ''; n.style.maxHeight = (p * 260).toFixed(1) + 'px'; n.style.opacity = p.toFixed(3); const z = p < 0.01; n.style.marginTop = z ? '0px' : ''; n.style.paddingTop = z ? '0px' : ''; n.style.borderTopWidth = z ? '0px' : ''; };
+const LOGO = '../../assets/img/icon-512.png';
+const SEND = '<svg viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>';
+const CURSOR = '<svg class="cur" viewBox="0 0 24 24"><path d="M4 2.5 4 20l4.6-4.4 3 6.6 3-1.4-3-6.4 6.4-.4z" fill="#fff" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+const ERR = [];
+let D, RECT, PL = {}, TX;
+
+// ------------------------------------------------------------------ texts
+const t2 = (a, b) => (EN ? a : b);
+const HI = {   // my earlier reply, sent in the customer's language (my own Chinese shown under it)
+  en: { hi: 'Hello! How can I help you?', hiCode: 'ZH', hiMine: '你好！有什么可以帮您？' },
+  ko: { hi: '안녕하세요! 무엇을 도와드릴까요?', hiCode: 'ZH', hiMine: '你好！有什么可以帮您？' },
+  es: { hi: '¡Hola! ¿En qué puedo ayudarte?', hiCode: 'ZH', hiMine: '你好！有什么可以帮您？' },
+};
+TX = {
+  a1: t2('USA Customers', '美国客户'), a2: t2('Russia Sales', '俄罗斯客户'),
+  ph: t2('Type a message', '输入消息'),
+  intro: { t: t2('How to use<br><span class="grad">GlotChat</span>', 'GlotChat<br><span class="grad">使用教程</span>'), s: t2('Full setup, step by step · version 1.6', '完整设置 · 一步一步教你 · 1.6 版'),
+    ch: [['1', '#10b981', t2('Turn on AI translation (one download)', '开启 AI 翻译（只需下载一次）')], ['2', '#0ea5e9', t2('Add WhatsApp accounts + QR code', '添加 WhatsApp 账号 + 扫码')],
+      ['💬', '#7c3aed', t2('Translate text, voice & photos', '翻译文字、语音和图片')], ['3', '#f59e0b', t2('More apps: Telegram, Messenger, Instagram, BAND…', '更多应用：Telegram、Messenger、Instagram、BAND…')],
+      ['4', '#ef4444', t2('A proxy IP per account', '每个账号独立代理 IP')], ['💳', '#64748b', t2('Plans & payment', '套餐与付款')]] },
+  qr: { h: t2('Log in with your phone', '用手机登录'), steps: t2(['Open WhatsApp on your phone', 'Tap Menu ⋮ or Settings', 'Tap Linked devices', 'Tap Link a device', 'Point your phone at this screen'], ['在手机上打开 WhatsApp', '点菜单 ⋮ 或“设置”', '点“已关联的设备”', '点“关联新设备”', '用手机对准这个屏幕']) },
+  ph1: { chats: t2('Chats', '对话'), menu: t2(['New group', 'New broadcast', 'Linked devices', 'Starred messages', 'Settings'], ['新建群组', '新建广播', '已关联的设备', '已加星标的消息', '设置']),
+    ld: t2('Linked devices', '已关联的设备'), link: t2('Link a device', '关联新设备'), note: t2('Use WhatsApp on your computer, with GlotChat.', '在电脑上使用 WhatsApp。'),
+    scan: t2('Scan the QR code', '扫描二维码'), ok: t2('Linked', '已关联'), ios: t2('iPhone: Settings → Linked devices', '苹果手机：设置 → 已关联的设备') },
+  list1: [['James Carter', 'Hi! How much for 500 pieces?', '10:42', 1, '#e11d48'], ['Emma Wilson', 'Thanks, received!', '09:15', 0, '#8b5cf6'], ['Michael Brown', 'Do you sell wholesale?', t2('Yesterday', '昨天'), 0, '#f59e0b'], ['Sarah Lee', 'OK', t2('Yesterday', '昨天'), 0, '#0ea5e9']],
+  list2: [['Ivan Petrov', 'Здравствуйте! Есть ли эта куртка в размере M?', '11:08', 1, '#0ea5e9'], ['Olga Smirnova', 'Спасибо!', '10:20', 0, '#ec4899'], ['Dmitry Ivanov', 'До завтра.', t2('Yesterday', '昨天'), 0, '#10b981'], ['Anna Kuznetsova', 'Отлично, спасибо.', t2('Yesterday', '昨天'), 0, '#f97316']],
+  online: t2('online', '在线'),
+  emptyT: 'WhatsApp', emptyS: t2('Choose a chat to start', '选择一个对话开始聊天'),
+  // the AI's real answers (GlotChat 1.6.1)
+  c1: { in: 'Hi! How much for 500 pieces? Can you ship to Los Angeles next week?', code: '✨ AI · EN→ZH', tr: '你好！500件多少钱？能下周把货送到洛杉矶吗？',
+        mine: '您好！500 件每件 3.5 美元，下周可以发货到洛杉矶。', out: 'Hello! 500 pieces, $3.5 each, will ship to Los Angeles next week.',
+        backT: '您好！500 件，每件 3.5 美元，下周发货到洛杉矶。', code2: 'ZH', sendIn: t2('Send in <b>English</b>', '以<b>英语</b>发送') },
+  c2: { in: 'Здравствуйте! Есть ли эта куртка в размере M?', code: '✨ AI · RU→ZH', tr: '您好！这件夹克有 M 码吗？',
+        mine: '有的，M 码有现货，明天发货。', out: 'Да, размер M есть в наличии. Отправим завтра.',
+        backT: '是的，M 码有货。我们明天发货。', code2: 'ZH', sendIn: t2('Send in <b>Russian</b>', '以<b>俄语</b>发送'), vl: 'RU', pl: 'RU',
+        vbtn: t2('🎤 Transcribe', '🎤 转文字'), vtext: 'Можете прислать каталог с ценами?', vtr: '你能把带价格的目录发给我吗？',
+        pbtn: t2('🔤 Read text', '🔤 识别文字'), paper: ['Прайс-лист', 'Футболка 5 $', 'Худи 12 $', 'Куртка 25 $'], ptext: 'Прайс-лист Футболка 5 $ Худи 12 $ Куртка 25 $',
+        ptr: '价格表：T恤 5 美元，连帽衫 12 美元，夹克 25 美元' },
+  change: t2('Change language', '更改语言'), back: t2('↩ They will read:', '↩ 对方将读到：'), wrote: t2('You wrote:', '你写的是：'), edit: t2('Edit', '编辑'), orig: t2('Send original', '发送原文'), send: t2('Send ➤', '发送 ➤'),
+  apps: {
+    telegram: { who: 'Emma Wilson', in: 'Hi, can you ship tomorrow?', code: 'EN→ZH', tr: '你好，明天可以发货吗？', ...HI.en },
+    band: { who: 'Kim Min-jun', in: '회의는 내일 오후 3시입니다.', code: 'KO→ZH', tr: '会议在明天下午 3 点。', ...HI.ko },
+    messenger: { who: 'Michael Brown', in: 'Can you give me a wholesale price?', code: 'EN→ZH', tr: '可以给我批发价吗？', ...HI.en },
+    instagram: { who: 'Lucía García', in: '¿Lo tienen también en negro?', code: 'ES→ZH', tr: '这个也有黑色的吗？', ...HI.es },
+  },
+  end: { line: t2('All your accounts. Every language. One window.', '所有账号，各种语言，一个窗口。'),
+    tiles: [['✨', t2('AI translation', 'AI 翻译')], ['👥', t2('Multiple accounts', '多账号')], ['💬', t2('Translation both ways', '双向翻译')], ['🎤', t2('Voice & photo → text', '语音和图片转文字')], ['🌍', t2('Proxy IP per account', '每账号独立 IP')]],
+    sub: t2('For Windows 10 & 11 · AI translation on your PC: no per-message fees · Free 7-day trial', '支持 Windows 10 和 11 · AI 翻译在你的电脑上运行，不按条收费 · 免费试用 7 天'),
+    legal: t2('GlotChat is not affiliated with WhatsApp, Meta, Telegram, Discord or BAND.', 'GlotChat 与 WhatsApp、Meta、Telegram、Discord 或 BAND 无关联。') },
+};
+// Русский: a Russian seller (writes Russian); customers in the USA (English) and China (Chinese)
+const HI_RU = { hiCode: 'RU', hiMine: 'Здравствуйте! Чем могу помочь?' };
+if (LANG === 'ru') TX = {
+  a1: 'Клиенты США', a2: 'Клиенты Китай',
+  ph: 'Введите сообщение', search: 'Поиск', mom: 'Мама',
+  intro: { t: 'Как пользоваться<br><span class="grad">GlotChat</span>', s: 'Полная настройка, шаг за шагом · версия 1.6',
+    ch: [['1', '#10b981', 'Включите ИИ-перевод (одна загрузка)'], ['2', '#0ea5e9', 'Добавьте аккаунты WhatsApp + QR-код'],
+      ['💬', '#7c3aed', 'Перевод текста, голосовых и фото'], ['3', '#f59e0b', 'Больше приложений: Telegram, Messenger, Instagram, BAND…'],
+      ['4', '#ef4444', 'Свой прокси IP для каждого аккаунта'], ['💳', '#64748b', 'Тарифы и оплата']] },
+  qr: { h: 'Войдите с телефона', steps: ['Откройте WhatsApp на телефоне', 'Нажмите Меню ⋮ или Настройки', 'Нажмите «Связанные устройства»', 'Нажмите «Привязка устройства»', 'Наведите телефон на этот экран'] },
+  ph1: { chats: 'Чаты', menu: ['Новая группа', 'Новая рассылка', 'Связанные устройства', 'Избранные', 'Настройки'],
+    ld: 'Связанные устройства', link: 'Привязка устройства', note: 'Используйте WhatsApp на компьютере, с GlotChat.',
+    scan: 'Сканировать QR-код', ok: 'Привязано', ios: 'iPhone: Настройки → Связанные устройства' },
+  list1: [['James Carter', 'Hello! How much for 500 pieces?', '10:42', 1, '#e11d48'], ['Emma Wilson', 'Thanks, received!', '09:15', 0, '#8b5cf6'], ['Michael Brown', 'Do you sell wholesale?', 'Вчера', 0, '#f59e0b'], ['Sarah Lee', 'OK', 'Вчера', 0, '#0ea5e9']],
+  list2: [['Wang Lei', '你好！这件夹克有 M 码吗？', '11:08', 1, '#0ea5e9'], ['Li Na', '谢谢！', '10:20', 0, '#ec4899'], ['Zhang Wei', '明天见。', 'Вчера', 0, '#10b981'], ['Liu Fang', '好的，谢谢。', 'Вчера', 0, '#f97316']],
+  online: 'в сети',
+  emptyT: 'WhatsApp', emptyS: 'Выберите чат, чтобы начать',
+  // the first message and its translation are the AI's real answer (GlotChat 1.6.1, "Попробуйте перевод")
+  c1: { in: 'Hello! How much for 500 pieces? Can you send them to Los Angeles?', code: '✨ ИИ · EN→RU', tr: 'Здравствуй! Сколько стоит 500 штук? Можешь отправить их в Лос-Анджелес?',
+        mine: 'Здравствуйте! 500 штук — по 3,5 доллара. Отправим в Лос-Анджелес на следующей неделе.', out: 'Hello! 500 pieces at $3.50 each. We will ship to Los Angeles next week.',
+        backT: 'Здравствуйте! 500 штук по 3,5 доллара за штуку. Отправим в Лос-Анджелес на следующей неделе.', code2: 'RU', sendIn: 'Отправить на языке «<b>Английский</b>»' },
+  c2: { in: '你好！这件夹克有 M 码吗？', code: '✨ ИИ · ZH→RU', tr: 'Здравствуйте! Эта куртка есть в размере M?',
+        mine: 'Да, размер M в наличии, отправим завтра.', out: '有的，M 码有现货，明天发货。',
+        backT: 'Да, размер M есть в наличии, отправим завтра.', code2: 'RU', sendIn: 'Отправить на языке «<b>Китайский</b>»', vl: 'ZH', pl: 'ZH',
+        vbtn: '🎤 Расшифровать', vtext: '你能把带价格的目录发给我吗？', vtr: 'Можете прислать каталог с ценами?',
+        pbtn: '🔤 Прочитать текст', paper: ['价格表', 'T恤 5 美元', '连帽衫 12 美元', '夹克 25 美元'], ptext: '价格表 T恤 5 美元 连帽衫 12 美元 夹克 25 美元',
+        ptr: 'Прайс-лист: футболка 5 $, худи 12 $, куртка 25 $' },
+  change: 'Сменить язык', back: '↩ Клиент прочитает:', wrote: 'Вы написали:', edit: 'Изменить', orig: 'Отправить оригинал', send: 'Отправить ➤',
+  apps: {
+    telegram: { who: 'Emma Wilson', in: 'Hi, can you ship tomorrow?', code: 'EN→RU', tr: 'Здравствуйте, можете отправить завтра?', hi: 'Hello! How can I help you?', ...HI_RU },
+    band: { who: 'Kim Min-jun', in: '회의는 내일 오후 3시입니다.', code: 'KO→RU', tr: 'Встреча завтра в 15:00.', hi: '안녕하세요! 무엇을 도와드릴까요?', ...HI_RU },
+    messenger: { who: 'Michael Brown', in: 'Can you give me a wholesale price?', code: 'EN→RU', tr: 'Можете дать оптовую цену?', hi: 'Hello! How can I help you?', ...HI_RU },
+    instagram: { who: 'Lucía García', in: '¿Lo tienen también en negro?', code: 'ES→RU', tr: 'А такой же есть в чёрном?', hi: '¡Hola! ¿En qué puedo ayudarte?', ...HI_RU },
+  },
+  end: { line: 'Все аккаунты. Все языки. Одно окно.',
+    tiles: [['✨', 'ИИ-перевод'], ['👥', 'Много аккаунтов'], ['💬', 'Перевод в обе стороны'], ['🎤', 'Голос и фото → текст'], ['🌍', 'Свой IP для аккаунта']],
+    sub: 'Для Windows 10 и 11 · ИИ-перевод на вашем ПК: без оплаты за сообщения · Бесплатно 7 дней',
+    legal: 'GlotChat не связан с WhatsApp, Meta, Telegram, Discord или BAND.' },
+};
+const MY = LANG === 'ru' ? 'ru' : 'zh', CUST2 = LANG === 'ru' ? 'zh' : 'ru';
+const THEME = {
+  telegram: { bg: '#0e1621', hd: '#17212b', fg: '#f5f5f5', in: '#182533', comp: '#17212b', inp: '#242f3d', av: '#3b82f6' },
+  band: { bg: '#eef1f4', hd: '#ffffff', fg: '#1f2933', in: '#ffffff', comp: '#ffffff', inp: '#f1f3f6', av: '#10b981' },
+  messenger: { bg: '#000000', hd: '#1c1c1e', fg: '#f5f5f5', in: '#303030', comp: '#1c1c1e', inp: '#2c2c2e', av: '#8b5cf6' },
+  instagram: { bg: '#000000', hd: '#000000', fg: '#f5f5f5', in: '#262626', comp: '#000000', inp: '#262626', av: '#ec4899' },
+};
+
+// ------------------------------------------------------------------ positions (app px) of the real buttons
+const Rr = (shot, key) => { const r = RECT[shot] && RECT[shot][key]; if (!r) { ERR.push(`missing ${shot}:${key}`); return [600, 340, 80, 40]; } return r; };
+const Cc = (shot, key) => { const r = Rr(shot, key); return [r[0] + r[2] / 2, r[1] + r[3] / 2]; };
+const union = (...rs) => { const x = Math.min(...rs.map((r) => r[0])), y = Math.min(...rs.map((r) => r[1])); return [x, y, Math.max(...rs.map((r) => r[0] + r[2])) - x, Math.max(...rs.map((r) => r[1] + r[3])) - y]; };
+const pad = (r, p = 4) => [r[0] - p, r[1] - p, r[2] + 2 * p, r[3] + 2 * p];
+
+// a scene plan: screenshots, camera, cursor, clicks, rings, sounds over the scene's own time
+class Plan {
+  constructor(prev) { this.shots = []; this.cam = []; this.cur = []; this.curA = []; this.clicks = []; this.rings = []; this.sfx = [];
+    this.cz = prev ? prev.cz : [1, 640, 360]; this.pos = prev ? prev.pos : [700, 420]; this.a = prev ? prev.a : 0;
+    this.cam.push([0, ...this.cz]); this.cur.push([0, ...this.pos]); this.curA.push([0, this.a]); }
+  shot(t, n) { if (!RECT[n]) ERR.push('no shot ' + n); this.shots.push([t, n]); return this; }
+  typing(t0, step, names) { names.forEach((n, i) => this.shot(t0 + i * step, n)); return t0 + names.length * step; }
+  camTo(t0, t1, z, fx, fy) { this.cam.push([t0, ...this.cz], [t1, z, fx, fy]); this.cz = [z, fx, fy]; return this; }
+  focus(t0, t1, r, z) { return this.camTo(t0, t1, z, r[0] + r[2] / 2, r[1] + r[3] / 2); }
+  moveTo(t0, t1, p) { this.cur.push([t0, ...this.pos], [t1, ...p]); this.pos = p; return this; }
+  alpha(t0, t1, a) { this.curA.push([t0, this.a], [t1, a]); this.a = a; return this; }
+  click(t, p, travel = 0.6) { if (p) this.moveTo(Math.max(0, t - travel), t - 0.05, p); this.clicks.push([t, ...this.pos]); this.sfx.push(['tick', t]); return this; }
+  ring(t0, t1, r) { this.rings.push([t0, t1, pad(r, 5)]); return this; }
+  snd(k, t) { this.sfx.push([k, t]); return this; }
+}
+function keyAt(keys, t) {        // eased between keys, held after the last
+  let k = keys[0];
+  for (let i = 0; i < keys.length; i++) {
+    if (t >= keys[i][0]) k = keys[i];
+    if (i + 1 < keys.length && t >= keys[i][0] && t < keys[i + 1][0]) {
+      const a = keys[i], b = keys[i + 1], f = io((t - a[0]) / Math.max(1e-6, b[0] - a[0]));
+      return a.slice(1).map((v, j) => v + (b[j + 1] - v) * f);
+    }
+  }
+  return k.slice(1);
+}
+function sortPlan(p) { for (const k of ['shots', 'cam', 'cur', 'curA']) p[k].sort((a, b) => a[0] - b[0]); }
+
+// ------------------------------------------------------------------ fake QR code (not a real login)
+function qrData() {
+  const n = 29, c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d');
+  g.fillStyle = '#fff'; g.fillRect(0, 0, n, n); g.fillStyle = '#111';
+  let s = 1234567; const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (rnd() < 0.48) g.fillRect(x, y, 1, 1);
+  const finder = (x, y) => { g.fillStyle = '#111'; g.fillRect(x, y, 7, 7); g.fillStyle = '#fff'; g.fillRect(x + 1, y + 1, 5, 5); g.fillStyle = '#111'; g.fillRect(x + 2, y + 2, 3, 3); g.fillStyle = '#fff'; g.fillRect(x - 1 < 0 ? x + 7 : x - 1, y, 1, 8); };
+  g.fillStyle = '#fff'; g.fillRect(0, 0, 8, 8); g.fillRect(n - 8, 0, 8, 8); g.fillRect(0, n - 8, 8, 8);
+  finder(0, 0); finder(n - 7, 0); finder(0, n - 7);
+  return c.toDataURL();
+}
+
+// ------------------------------------------------------------------ drawn parts
+const O = {};
+function waPane(list, openIdx, title) {
+  const n = ov(`<div class="wa"><div class="ls"><h3>${esc(TX.ph1.chats)}</h3><div class="sr">🔍 ${esc(TX.search || t2('Search', '搜索'))}</div>${list.map(([nm, msg, tm, un, col], i) =>
+    `<div class="it${i === openIdx ? ' on' : ''}"><div class="av" style="background:${col}">${esc(nm[0])}</div><div class="tx"><b>${esc(nm)}<span>${esc(tm)}</span></b><small>${esc(msg)}${un ? `<em>${un}</em>` : ''}</small></div></div>`).join('')}</div>
+    <div class="cv">${openIdx < 0 ? `<div class="empty"><div><b>${esc(TX.emptyT)}</b>${esc(TX.emptyS)}</div></div>` :
+    `<div class="hd"><div class="av" style="background:${list[openIdx][4]}">${esc(list[openIdx][0][0])}</div><div>${esc(list[openIdx][0])}<small>${esc(TX.online)}</small></div></div>
+     <div class="msgs"></div><div class="comp"><div class="in">${esc(TX.ph)}</div><div class="snd">${SEND}</div></div>`}</div></div>`);
+  n.msgs = n.querySelector('.msgs'); n.inp = n.querySelector('.comp .in'); n.cv = n.querySelector('.cv');
+  return n;
+}
+const bub = (pane, dir, html) => el(`<div class="b ${dir}">${html}</div>`, pane.msgs);
+const trLine = (code, text, cls = '') => `<div class="pc-tr"><span class="pc-b ${cls}">${code.startsWith('✨') ? '' : '🌐 '}${esc(code)}</span>${esc(text)}</div>`;
+function sendPanel(pane, C) {
+  return el(`<div class="panel"><div class="ph"><span>${C.sendIn}</span><span class="grow"></span><span class="lk">${esc(TX.change)}</span></div>
+    <div class="ta">${esc(C.out)}</div><div class="bk"><span class="mu">${esc(TX.back)}</span> ${esc(C.backT)}</div><div class="og"><span class="mu">${esc(TX.wrote)}</span> ${esc(C.mine)}</div>
+    <div class="row"><span class="bt gh">${esc(TX.edit)}</span><span class="bt">${esc(TX.orig)}</span><span class="bt pr">${esc(TX.send)}</span></div></div>`, pane.cv);
+}
+function appChat(app) {
+  const th = THEME[app], c = TX.apps[app];
+  const n = ov(`<div class="wa" style="background:${th.bg};color:${th.fg}"><div class="cv" style="left:0"><div class="hd" style="background:${th.hd};color:${th.fg}"><div class="av" style="background:${th.av}">${esc(c.who[0])}</div><div>${esc(c.who)}<small>${esc(TX.online)}</small></div></div>
+    <div class="msgs" style="left:60px;right:60px"></div><div class="comp" style="background:${th.comp}"><div class="in" style="background:${th.inp}">${esc(TX.ph)}</div></div></div></div>`);
+  n.msgs = n.querySelector('.msgs');
+  n.o = el(`<div class="b out" style="background:${app === 'band' ? '#dcfce7' : app === 'telegram' ? '#2b5278' : app === 'whatsapp' ? '#005c4b' : 'linear-gradient(135deg,#7c3aed,#c13584)'};color:${app === 'band' ? '#1f2933' : '#fff'}">${esc(c.hi)}${trLine(c.hiCode, c.hiMine, 'orig')}<span class="tm" style="color:inherit;opacity:.55">13:58</span></div>`, n.msgs);
+  n.b = el(`<div class="b in" style="background:${th.in};color:${th.fg};${app === 'band' ? 'box-shadow:0 1px 3px rgba(0,0,0,.15);' : ''}">${esc(c.in)}${trLine(c.code, c.tr)}<span class="tm" style="color:inherit;opacity:.55">14:02</span></div>`, n.msgs);
+  n.tr = n.b.querySelector('.pc-tr');
+  return n;
+}
+function build() {
+  const QR = qrData();
+  // QR page in the stage
+  O.qr = ov(`<div class="qrp"><div class="qrc"><h2>${esc(TX.qr.h)}</h2><ol>${TX.qr.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol><div class="code"><img src="${QR}"></div></div></div>`);
+  O.qrCode = O.qr.querySelector('.code');
+  // WhatsApp panes
+  O.wa1list = waPane(TX.list1, -1); O.wa2list = waPane(TX.list2, -1);
+  // chat 1
+  const c1 = TX.c1, p1 = O.chat1 = waPane(TX.list1, 0);
+  p1.inB = bub(p1, 'in', `${esc(c1.in)}${trLine(c1.code, c1.tr)}<span class="tm">10:42</span>`); p1.tr = p1.inB.querySelector('.pc-tr');
+  p1.outB = bub(p1, 'out', `${esc(c1.out)}${trLine(c1.code2, c1.mine, 'orig')}<span class="tm">10:43 ✓✓</span>`);
+  p1.panel = sendPanel(p1, c1); p1.send = p1.panel.querySelector('.bt.pr');
+  // chat 2: text, voice, photo
+  const c2 = TX.c2, p2 = O.chat2 = waPane(TX.list2, 0);
+  p2.inB = bub(p2, 'in', `${esc(c2.in)}${trLine(c2.code, c2.tr)}<span class="tm">11:08</span>`); p2.tr = p2.inB.querySelector('.pc-tr');
+  p2.outB = bub(p2, 'out', `${esc(c2.out)}${trLine(c2.code2, c2.mine, 'orig')}<span class="tm">11:09 ✓✓</span>`);
+  const bars = Array.from({ length: 30 }, (_, i) => `<s style="height:${(5 + Math.abs(Math.sin(i * 1.7) * 14 + Math.sin(i * 0.6) * 5)).toFixed(0)}px"></s>`).join('');
+  p2.vB = bub(p2, 'in', `<div class="voice"><div class="av2" style="background:#0ea5e9">L</div><div class="pl">▶</div><div class="wv">${bars}</div></div><span class="tm">0:06 · 11:10</span><div><span class="trbtn">${esc(c2.vbtn)}</span></div><div class="pg"><i></i></div><div class="pc-tr vres"><div><span class="pc-b v">🎤 ${esc(c2.vl)}</span>${esc(c2.vtext)}</div><div style="margin-top:5px;padding-top:5px;border-top:1px dashed rgba(170,180,190,.45)"><span class="pc-b">${esc(c2.code)}</span>${esc(c2.vtr)}</div></div>`);
+  p2.vBtn = p2.vB.querySelector('.trbtn'); p2.vPg = p2.vB.querySelector('.pg'); p2.vRes = p2.vB.querySelector('.vres');
+  p2.pB = bub(p2, 'in', `<div class="photo"><div class="paper"><b>${esc(c2.paper[0])}</b>${c2.paper.slice(1).map(esc).join('<br>')}</div></div><span class="tm">11:12</span><div><span class="trbtn">${esc(c2.pbtn)}</span></div><div class="pg"><i></i></div><div class="pc-tr pres"><div><span class="pc-b p">🔤 ${esc(c2.pl)}</span>${esc(c2.ptext)}</div><div style="margin-top:5px;padding-top:5px;border-top:1px dashed rgba(170,180,190,.45)"><span class="pc-b">${esc(c2.code)}</span>${esc(c2.ptr)}</div></div>`);
+  p2.pBtn = p2.pB.querySelector('.trbtn'); p2.pPg = p2.pB.querySelector('.pg'); p2.pRes = p2.pB.querySelector('.pres');
+  p2.panel = sendPanel(p2, c2); p2.send = p2.panel.querySelector('.bt.pr');
+  // the other apps
+  O.apps = {}; for (const a of Object.keys(THEME)) O.apps[a] = appChat(a);
+  // dropdown
+  O.dd = ov('<div class="dd"></div>');
+  // rings, tap, cursor
+  O.rings = [0, 1, 2].map(() => ov('<div class="ring"></div>'));
+  O.tap = el('<div class="tap"></div>'); O.cur = el(CURSOR);
+  // phone (canvas px)
+  const P = TX.ph1, contacts = ['James Carter', 'Emma Wilson', 'Michael Brown', 'Sarah Lee', TX.mom || (EN ? 'Mom' : '妈妈')];
+  const rows = contacts.map((c, i) => `<div class="row"><i style="background:${['#e11d48', '#8b5cf6', '#f59e0b', '#0ea5e9', '#10b981'][i]}"></i><div><b>${esc(c)}</b><small>…</small></div></div>`).join('');
+  O.phone = ov(`<div class="phone"><div class="notch"></div>
+     <div class="ps s0"><div class="bar">WhatsApp<span class="grow"></span><span class="dots">⋮</span></div>${rows}<div class="menu">${P.menu.map((m, i) => `<div class="${i === 2 ? 'mi' : ''}">${esc(m)}</div>`).join('')}</div></div>
+     <div class="ps s1"><div class="bar">← ${esc(P.ld)}</div><div class="big">${esc(P.link)}</div><div class="note">${esc(P.note)}</div></div>
+     <div class="ps s2 cam"><div class="frame"><img src="${QR}"><div class="scan"></div></div><div class="lbl">${esc(P.scan)}</div></div>
+     <div class="ps s3 ok"><div><div class="ck">✓</div><b style="font-size:15px">${esc(P.ok)}</b></div></div>
+     <div class="ftap"></div></div>`, ad);
+  O.ps = [...O.phone.querySelectorAll('.ps')]; O.menu = O.phone.querySelector('.menu'); O.mi = O.phone.querySelector('.menu .mi'); O.ftap = O.phone.querySelector('.ftap'); O.scan = O.phone.querySelector('.scan');
+  O.ios = ov(`<div class="tagIos"><span>${esc(P.ios)}</span></div>`, ad);
+  O.key = ov('<div class="key"><b>Ctrl</b>+<b>K</b></div>', ad);
+  // chip + subtitles
+  O.chip = el(`<div id="chip"><span><img src="${LOGO}"><em style="font-style:normal"></em></span></div>`); O.chipT = O.chip.querySelector('em');
+  O.cap = el('<div id="cap"><span></span></div>'); O.capT = O.cap.querySelector('span');
+  // intro card
+  const I = TX.intro;
+  O.intro = ov(`<div class="card"><div class="blob" style="width:420px;height:420px;left:-140px;top:-160px;background:rgba(16,185,129,.28)"></div><div class="blob" style="width:460px;height:460px;right:-160px;top:120px;background:rgba(124,58,237,.18)"></div><div class="blob" style="width:440px;height:440px;left:160px;bottom:-260px;background:rgba(14,165,233,.22)"></div><div class="dotgrid"></div>
+     <img class="i-logo" src="${LOGO}"><div class="i-t">${I.t}</div><div class="i-s">${esc(I.s)}</div>
+     <div class="i-l">${I.ch.map(([n, c, t]) => `<div><i style="background:${c}">${n}</i><span>${esc(t)}</span></div>`).join('')}</div></div>`, ad);
+  O.iParts = [O.intro.querySelector('.i-logo'), O.intro.querySelector('.i-t'), O.intro.querySelector('.i-s')]; O.iList = [...O.intro.querySelectorAll('.i-l div')]; O.blobs = [...O.intro.querySelectorAll('.blob')];
+  const E = TX.end;
+  O.end = ov(`<div class="card"><div class="blob" style="width:420px;height:420px;left:-140px;top:-160px;background:rgba(16,185,129,.28)"></div><div class="blob" style="width:460px;height:460px;right:-160px;top:120px;background:rgba(124,58,237,.18)"></div><div class="blob" style="width:440px;height:440px;left:160px;bottom:-260px;background:rgba(14,165,233,.22)"></div><div class="dotgrid"></div>
+     <img class="e-logo" src="${LOGO}"><div class="e-name">GlotChat</div><div class="e-line">${esc(E.line)}</div>
+     <div class="tiles">${E.tiles.map(([i, t]) => `<div class="tile"><i>${i}</i>${esc(t)}</div>`).join('')}</div>
+     <div class="cta"><span>glotchat.com</span></div><div class="e-sub">${esc(E.sub)}</div><div class="e-legal">${esc(E.legal)}</div></div>`, ad);
+  O.eParts = [O.end.querySelector('.e-logo'), O.end.querySelector('.e-name'), O.end.querySelector('.e-line'), ...O.end.querySelectorAll('.tile'), O.end.querySelector('.cta'), O.end.querySelector('.e-sub'), O.end.querySelector('.e-legal')];
+  O.eBlobs = [...O.end.querySelectorAll('.blob')];
+}
+
+// ------------------------------------------------------------------ the scenes: plan (built once from the voice times) + draw (every frame)
+const at = (L, i, f) => L[i].t0 + (L[i].t1 - L[i].t0) * f;
+const SC = {};
+SC.intro = {
+  plan(L, p) { p.shot(0, 'home'); return p; },
+  draw(lt, s) {
+    show(O.intro, 1 - pr(lt, s.dur - 0.45, s.dur));
+    O.iParts.forEach((n, i) => show(n, pr(lt, 0.2 + i * 0.25, 0.6 + i * 0.25), 0, (1 - pr(lt, 0.2 + i * 0.25, 0.6 + i * 0.25)) * 18));
+    const L = s.lines; O.iList.forEach((n, i) => { const t = at(L, 1, 0.05 + i * 0.17); show(n, pr(lt, t, t + 0.35), (1 - pr(lt, t, t + 0.35)) * 24); });
+    O.blobs.forEach((b, i) => { b.style.transform = `translate(${(Math.sin(lt * 0.5 + i * 2) * 30).toFixed(1)}px, ${(Math.cos(lt * 0.4 + i) * 24).toFixed(1)}px)`; });
+  },
+};
+SC.ai = {
+  plan(L, p) {
+    p.shot(0, 'home').alpha(0.2, 0.6, 1).moveTo(0.2, 0.25, [700, 420]);
+    const c0 = at(L, 0, 0.62); p.click(c0, Cc('home', 'nav-languages'), 0.9).shot(c0 + 0.05, 'lang-ai').snd('woosh', c0 + 0.05);
+    // AI translation is already chosen: best quality, offline
+    p.ring(L[1].t0 + 0.1, L[1].end - 0.1, Rr('lang-ai', 'engAi')).focus(L[1].t0, L[1].t0 + 0.8, pad(Rr('lang-ai', 'engAi'), 40), 1.55);
+    p.moveTo(L[1].t0 + 0.2, L[1].t0 + 0.9, Cc('lang-ai', 'engAi'));
+    // Download AI (one time)
+    p.focus(L[2].t0, L[2].t0 + 0.7, pad(union(Rr('lang-ai', 'engCard'), Rr('lang-ai', 'aiDl')), 30), 1.3);
+    const d = at(L, 2, 0.55); p.click(d, Cc('lang-ai', 'aiDlBtn'), 0.9).shot(d + 0.05, 'ai-dl1').snd('pop', d + 0.1);
+    p.ring(L[3].t0, L[3].end - 0.1, Rr('ai-dl1', 'aiDl')).shot(at(L, 3, 0.35), 'ai-dl2').shot(at(L, 3, 0.8), 'ai-dl3').alpha(L[3].t0 + 0.3, L[3].t0 + 0.6, 0);
+    // ready: every major language
+    const r = L[4].t0; p.shot(r, 'ai-ready').snd('chime', r).camTo(r, r + 0.6, 1, 640, 360).ring(r + 0.2, L[4].end, pad(Rr('ai-ready', 'readyT'), 6)).alpha(r + 0.1, r + 0.4, 1);
+    // test it in "Try a translation" (the AI's real answer)
+    const t = L[5].t0; p.shot(t, 'ai-try').snd('woosh', t).ring(t + 0.4, L[5].end, Rr('ai-try', 'tryBox')).focus(t + 0.2, t + 0.9, Rr('ai-try', 'tryBox'), 1.3);
+    p.camTo(L[5].end - 0.4, L[5].end + 0.2, 1, 640, 360);
+    return p;
+  },
+};
+function addPlan(k, L, p, name, chooseMy) {
+  const N = [...(k === 1 ? TX.a1 : TX.a2)].length, sh = `add${k}-0`;
+  const c0 = at(L, 0, k === 1 ? 0.75 : 0.85); p.click(c0, Cc(`wa-${k}`, 'sbAdd'), 0.8).shot(c0 + 0.05, sh).snd('pop', c0 + 0.1);
+  { const m = Rr(sh, 'modal'); p.focus(c0 + 0.1, c0 + 0.7, [m[0], m[1], m[2], m[3] + 110], 1.12); }
+  p.moveTo(c0 + 0.3, L[1].t0, Cc(sh, 'm-input0')).ring(L[1].t0, L[1].end - 0.2, Rr(sh, 'm-input0'));
+  p.typing(L[1].t0 + 0.4, 0.15, Array.from({ length: N }, (_, i) => `add${k}-t${i + 1}`));
+  const dds = [];
+  const pick = (li, sel, shotAfter, f0, f1) => {
+    const o = at(L, li, f0), c = at(L, li, f1);
+    p.click(o, Cc(sh, sel), 0.7);
+    const opts = Rr(sh, sel === 'm-input1' ? 'opts0' : 'opts1'), want = sel === 'm-input1' ? MY : (k === 1 ? 'en' : CUST2);
+    const r = Rr(sh, sel), i = Math.max(0, opts.findIndex((x) => x[0] === want));
+    const oy = r[1] + r[3] + 3 + 5 + i * 31 + 15.5;
+    p.moveTo(o + 0.2, c - 0.1, [r[0] + 70, oy]); p.click(c, null); p.shot(c + 0.03, shotAfter);
+    dds.push({ t0: o + 0.03, t1: c + 0.03, r, opts, want, cur: sel === 'm-input1' ? Rr(sh, 'val0') : null });
+  };
+  if (chooseMy && k === 1) { pick(2, 'm-input1', `add${k}-my`, 0.45, 0.85); pick(3, 'm-input2', `add${k}-cust`, 0.5, 0.88); }
+  else if (chooseMy) { pick(2, 'm-input1', `add${k}-my`, 0.05, 0.4); pick(2, 'm-input2', `add${k}-cust`, 0.55, 0.92); }
+  else { p.ring(L[2].t0, at(L, 2, 0.4), Rr(sh, 'm-input1')).moveTo(L[2].t0, at(L, 2, 0.25), Cc(sh, 'm-input1')); p.shot(L[2].t0, `add${k}-my`); pick(2, 'm-input2', `add${k}-cust`, 0.6, 0.92); }
+  p.dds = dds;
+}
+SC.acc1 = {
+  plan(L, p) {
+    p.shot(0, 'wa-1'); addPlan(1, L, p, TX.a1, true);
+    const c = at(L, 4, 0.8); p.click(c, Cc('add1-cust', 'createBtn'), 0.8).shot(c + 0.05, 'acc1-qr').camTo(c + 0.1, c + 0.6, 1, 640, 360);
+    p.qrAt = c + 0.1; return p;
+  },
+  draw(lt, s) { drawDD(lt, s.plan); if (lt >= s.plan.qrAt) show(O.qr, pr(lt, s.plan.qrAt, s.plan.qrAt + 0.3)); },
+};
+function drawDD(lt, p) {
+  for (const d of p.dds || []) {
+    if (lt < d.t0 || lt >= d.t1) continue;
+    const want = d.opts.findIndex((x) => x[0] === d.want);
+    const hl = lt > d.t1 - 0.45 ? want : -1;
+    const cur = d.r === null ? -1 : -1;
+    O.dd.innerHTML = d.opts.map((x, i) => `<div class="${i === hl ? 'hl' : ''}">${esc(x[1])}</div>`).join('');
+    Object.assign(O.dd.style, { left: d.r[0] + 'px', top: (d.r[1] + d.r[3] + 3) + 'px', width: d.r[2] + 'px' });
+    show(O.dd, pr(lt, d.t0, d.t0 + 0.12));
+  }
+}
+SC.connect1 = {
+  plan(L, p) {
+    p.shot(0, 'acc1-qr').ring(at(L, 0, 0.1), L[0].end - 0.1, [360, 126, 560, 470]);
+    const h = at(L, 1, 0.45); p.click(h, Cc('acc1-qr', 'tbState'), 0.9).shot(h + 0.05, 'acc1-help').snd('pop', h + 0.1).ring(h + 0.2, L[1].end - 0.1, Rr('acc1-help', 'qrSteps'));
+    const g = L[2].t0 + 0.2; p.click(g, Cc('acc1-help', 'gotIt'), 0.5).shot(g + 0.05, 'acc1-qr').alpha(g + 0.2, g + 0.5, 0);
+    p.ph = { in: g + 0.3, menu: at(L, 2, 0.3), mi: at(L, 2, 0.42), ld: at(L, 2, 0.5), ios: at(L, 2, 0.7), link: at(L, 3, 0.3), scan: at(L, 3, 0.38), ok: L[4].t0, out: at(L, 4, 0.55) };
+    p.snd('tick', p.ph.menu).snd('tick', p.ph.mi).snd('tick', p.ph.link).snd('chime', p.ph.ok);
+    p.shot(L[4].t0, 'acc1-on').alpha(L[4].t0, L[4].t0 + 0.3, 1).moveTo(L[4].t0, L[4].t0 + 0.6, [600, 330]).ring(L[4].t0 + 0.2, L[4].end, Rr('acc1-on', 'acc:' + TX.a1));
+    return p;
+  },
+  draw(lt, s) {
+    const p = s.plan.ph, on = lt >= s.lines[4].t0;
+    if (!on) { show(O.qr, 1); show(O.qrCode, 1, 0, 0, 1 + (lt > p.scan ? Math.sin((lt - p.scan) * 6) * 0.01 : 0)); }
+    else { show(O.wa1list, pr(lt, s.lines[4].t0, s.lines[4].t0 + 0.3)); }
+    phone(lt, p);
+  },
+};
+function phone(lt, p) {
+  if (lt < p.in || lt > p.out + 0.5) return;
+  const a = Math.min(pr(lt, p.in, p.in + 0.4), 1 - pr(lt, p.out, p.out + 0.4));
+  show(O.phone, a, (1 - pr(lt, p.in, p.in + 0.45)) * 60 + pr(lt, p.out, p.out + 0.4) * 60);
+  const scr = lt < p.ld ? 0 : lt < p.scan ? 1 : lt < p.ok ? 2 : 3;
+  O.ps.forEach((n, i) => { n.style.display = i === scr ? '' : 'none'; });
+  O.menu.style.display = lt >= p.menu && lt < p.ld ? '' : 'none';
+  O.mi.className = lt >= p.mi ? 'hl' : '';
+  O.scan.style.top = (((lt - p.scan) * 90) % 140).toFixed(1) + 'px';
+  const tapAt = (t, x, y) => { if (lt >= t - 0.02 && lt < t + 0.4) { Object.assign(O.ftap.style, { left: x + 'px', top: y + 'px' }); show(O.ftap, 1 - pr(lt, t, t + 0.4), 0, 0, 0.6 + pr(lt, t, t + 0.4) * 0.8); return true; } return false; };
+  if (!(tapAt(p.menu, 192, 48) || tapAt(p.mi, 90, 116) || tapAt(p.link, 104, 99))) O.ftap.style.display = 'none';
+  if (p.ios && lt >= p.ios && lt < p.link) show(O.ios, pr(lt, p.ios, p.ios + 0.3));
+}
+SC.acc2 = {
+  plan(L, p) {
+    p.shot(0, 'wa-2').alpha(0, 0.3, 1); addPlan(2, L, p, TX.a2, EN);
+    const c = at(L, 3, 0.3); p.click(c, Cc('add2-cust', 'createBtn'), 0.7).shot(c + 0.05, 'acc2-qr').camTo(c + 0.1, c + 0.6, 1, 640, 360).alpha(c + 0.4, c + 0.7, 0);
+    p.qrAt = c + 0.1; p.ph = { in: c + 0.5, menu: 1e9, mi: 1e9, ld: c + 0.5, link: c + 0.5, scan: c + 0.9, ok: L[3].t1 - 0.2, out: L[4].t0 + 0.4 };
+    p.snd('chime', p.ph.ok);
+    p.shot(L[4].t0, 'acc2-on').alpha(L[4].t0, L[4].t0 + 0.3, 1).moveTo(L[4].t0, L[4].t0 + 0.6, [600, 330]);
+    p.ring(L[4].t0 + 0.3, L[4].end, union(Rr('acc2-on', 'acc:' + TX.a1), Rr('acc2-on', 'acc:' + TX.a2)));
+    return p;
+  },
+  draw(lt, s) {
+    const P = s.plan, on = lt >= s.lines[4].t0;
+    if (!(lt >= P.qrAt)) show(O.wa1list, 1);
+    if (lt < P.qrAt) drawDD(lt, P);
+    if (lt >= P.qrAt && !on) show(O.qr, pr(lt, P.qrAt, P.qrAt + 0.3));
+    if (on) show(O.wa2list, pr(lt, s.lines[4].t0, s.lines[4].t0 + 0.3));
+    phone(lt, P.ph);
+  },
+};
+SC.chat1 = {
+  plan(L, p) {
+    p.shot(0, 'acc2-on'); const c = at(L, 0, 0.35); p.click(c, Cc('acc2-on', 'acc:' + TX.a1), 0.7).shot(c + 0.05, 'acc1-sel');
+    p.focus(c + 0.2, c + 0.9, [620, 300, 660, 420], 1.3);
+    p.ev = { open: c + 0.05, in: at(L, 0, 0.8), tr: L[1].t0 + 0.1, type: L[2].t0 + 0.1, typeEnd: L[2].t1, panel: L[3].t0, sent: at(L, 4, 0.3) };
+    p.snd('pop', p.ev.in).snd('pop', p.ev.panel).snd('woosh', p.ev.sent);
+    p.moveTo(c + 0.2, c + 0.9, [960, 690]);
+    p.sendAt = p.ev.sent; p.sendFrom = p.ev.panel + 0.3;
+    p.clicks.push([p.ev.sent, 0, 0, 'send']); p.sfx.push(['tick', p.ev.sent]);
+    p.alpha(L[4].end - 0.5, L[4].end - 0.1, 0);
+    return p;
+  },
+  draw(lt, s) { const P = s.plan; if (lt < P.ev.open) show(O.wa2list, 1); else chatDraw(lt, O.chat1, P.ev, TX.c1, s); },
+};
+function chatDraw(lt, c, e, C, s) {
+  show(c, 1);
+  show(c.inB, pr(lt, e.in, e.in + 0.25), 0, (1 - pr(lt, e.in, e.in + 0.25)) * 10); grow(c.tr, pr(lt, e.tr, e.tr + 0.5));
+  const k = Math.round([...C.mine].length * clamp((lt - e.type) / (e.typeEnd - e.type)));
+  const typing = lt >= e.type && lt < e.sent;
+  c.inp.className = 'in' + (typing ? ' typing' : '');
+  c.inp.innerHTML = !typing ? esc(TX.ph) : esc([...C.mine].slice(0, k).join('')) + (lt < e.panel ? '<span class="caret"></span>' : '');
+  if (lt >= e.panel && lt < e.sent) show(c.panel, pr(lt, e.panel, e.panel + 0.3), 0, (1 - pr(lt, e.panel, e.panel + 0.3)) * 14); else c.panel.style.display = 'none';
+  show(c.outB, pr(lt, e.sent, e.sent + 0.3), 0, (1 - pr(lt, e.sent, e.sent + 0.3)) * 10);
+  if (lt < e.in) c.inB.style.display = 'none';
+  if (lt < e.sent) c.outB.style.display = 'none';
+}
+SC.chat2 = {
+  plan(L, p) {
+    p.shot(0, 'acc1-sel').camTo(0, 0.5, 1, 640, 360).moveTo(0, 0.05, [700, 400]).alpha(0.1, 0.4, 1); const c = at(L, 0, 0.25); p.click(c, Cc('acc1-sel', 'acc:' + TX.a2), 0.7).shot(c + 0.05, 'acc2-sel');
+    p.focus(c + 0.2, c + 0.9, [620, 300, 660, 420], 1.3).moveTo(c + 0.2, c + 0.9, [960, 690]);
+    p.ev = { open: c + 0.05, in: at(L, 0, 0.45), tr: at(L, 0, 0.8), type: L[1].t0, typeEnd: L[1].t0 + 1.6, panel: L[1].t0 + 1.8, sent: L[1].end - 0.6 };
+    p.clicks.push([p.ev.sent, 0, 0, 'send']); p.sfx.push(['tick', p.ev.sent]);
+    p.v = { in: L[2].t0 - 0.1, click: at(L, 2, 0.35), done: at(L, 2, 0.6) }; p.ph = { in: L[3].t0 - 0.1, click: at(L, 3, 0.4), done: at(L, 3, 0.65) };
+    p.clicks.push([p.v.click, 0, 0, 'vbtn'], [p.ph.click, 0, 0, 'pbtn']);
+    p.alpha(L[3].end - 0.5, L[3].end - 0.1, 0);
+    p.snd('pop', p.ev.in).snd('pop', p.ev.panel).snd('woosh', p.ev.sent).snd('pop', p.v.in).snd('tick', p.v.click).snd('chime', p.v.done).snd('pop', p.ph.in).snd('tick', p.ph.click).snd('chime', p.ph.done);
+    return p;
+  },
+  draw(lt, s) {
+    const P = s.plan; if (lt < P.ev.open) { show(O.chat1, 1); show(O.chat1.inB, 1); grow(O.chat1.tr, 1); show(O.chat1.outB, 1); O.chat1.panel.style.display = 'none'; return; }
+    chat2State(lt, P);
+  },
+};
+function chat2State(lt, P) {
+  const c = O.chat2; chatDraw(lt, c, P.ev, TX.c2);
+  media(lt, c.vB, c.vBtn, c.vPg, c.vRes, P.v); media(lt, c.pB, c.pBtn, c.pPg, c.pRes, P.ph);
+}
+function media(lt, b, btn, pg, res, e) {
+  if (lt < e.in) { b.style.display = 'none'; return; }
+  show(b, pr(lt, e.in, e.in + 0.3), 0, (1 - pr(lt, e.in, e.in + 0.3)) * 10);
+  btn.className = 'trbtn' + (lt >= e.click - 0.25 && lt < e.done ? ' hot' : ''); btn.parentNode.style.display = lt < e.done ? '' : 'none';
+  grow(pg, lt >= e.click && lt < e.done ? 1 : 0); pg.firstChild.style.width = (clamp((lt - e.click) / (e.done - e.click)) * 100).toFixed(1) + '%';
+  grow(res, pr(lt, e.done, e.done + 0.45));
+}
+SC.header = {
+  plan(L, p) {
+    p.shot(0, 'acc2-sel').camTo(0.1, 0.9, 1.85, 1030, 60).moveTo(0, 0.05, [900, 120]).alpha(at(L, 0, 0.55) - 0.6, at(L, 0, 0.55) - 0.3, 1);
+    const sh = 'acc2-sel', h = (li, f0, f1, key) => { p.moveTo(at(L, li, f0) - 0.5, at(L, li, f0), Cc(sh, key)); p.ring(at(L, li, f0), at(L, li, f1), Rr(sh, key)); };
+    h(0, 0.55, 1.0, 'trSwitch'); h(1, 0.1, 1.0, 'tbMy'); h(2, 0.15, 0.9, 'tbCust'); h(3, 0.2, 1.0, 'tbSwap'); h(4, 0.1, 0.5, 'tbSettings'); h(4, 0.6, 1.0, 'tbMore');
+    p.camTo(L[4].end - 0.6, L[4].end, 1, 640, 360);
+    return p;
+  },
+  draw(lt, s) { chat2State(1e9, PL.chat2); },
+};
+SC.apps = {
+  plan(L, p) {
+    p.shot(0, 'acc2-sel'); const a = at(L, 0, 0.75); p.click(a, Cc('acc2-sel', 'appAdd'), 0.9).shot(a + 0.05, 'apps-page').snd('woosh', a + 0.05);
+    p.ring(at(L, 1, 0.05), at(L, 1, 0.6), [345, 108, 910, 380]);
+    const sw = at(L, 1, 0.7); p.click(sw, Cc('apps-page', 'sw-band'), 0.7).shot(sw + 0.05, 'apps-page2');
+    p.ring(sw + 0.3, L[1].end, Rr('apps-page2', 'card-band'));
+    const order = ['telegram', 'band', 'messenger', 'instagram']; p.appT = {};
+    order.forEach((app, i) => {
+      const t = L[2 + i].t0 + (i === 0 ? 0.2 : 0.05); p.click(t, Cc('apps-page2', 'app-' + app), i ? 0.45 : 0.7).shot(t + 0.05, 'app-' + app).snd('pop', t + 0.4);
+      p.appT[app] = t + 0.05;
+      const names = Object.keys(RECT['app-' + app]).filter((k) => k.startsWith('acc:'));
+      if (names.length) p.ring(t + 0.25, L[2 + i].end - 0.05, union(...names.map((n) => Rr('app-' + app, n))));
+    });
+    return p;
+  },
+  draw(lt, s) {
+    const P = s.plan; let cur = null;
+    for (const [app, t] of Object.entries(P.appT)) if (lt >= t) cur = app;
+    if (lt < s.plan.shots[1][0]) chat2State(1e9, PL.chat2);
+    if (cur) { const c = O.apps[cur]; show(c, 1); show(c.b, pr(lt, P.appT[cur] + 0.35, P.appT[cur] + 0.6), 0, (1 - pr(lt, P.appT[cur] + 0.35, P.appT[cur] + 0.6)) * 10); grow(c.tr, pr(lt, P.appT[cur] + 0.7, P.appT[cur] + 1.1)); }
+  },
+};
+SC.proxy = {
+  plan(L, p) {
+    p.shot(0, 'acc2-all'); const c = at(L, 0, 0.8); p.click(c, Cc('acc2-all', 'tbSettings'), 1.0).shot(c + 0.05, 'drawer-0').snd('woosh', c + 0.05);
+    p.focus(c + 0.3, c + 1.0, pad(union(Rr('drawer-0', 'proxyIn'), Rr('drawer-0', 'proxyCheck')), 60), 1.7);
+    p.ring(L[1].t0, L[1].end - 0.1, Rr('drawer-0', 'proxyIn')).click(L[1].t0 + 0.3, Cc('drawer-0', 'proxyIn'), 0.6);
+    p.typing(L[1].t0 + 0.6, 0.38, [1, 2, 3, 4, 5, 6].map((i) => 'drawer-t' + i));
+    const k = at(L, 2, 0.2); p.click(k, Cc('drawer-t6', 'proxyCheck'), 0.6).shot(k + 0.05, 'drawer-checking').shot(k + 1.0, 'drawer-ok').snd('chime', k + 1.0).ring(k + 1.1, L[2].end, Rr('drawer-ok', 'proxyMsg'));
+    const s = at(L, 3, 0.2); p.click(s, Cc('drawer-ok', 'proxySave'), 0.6).shot(s + 0.05, 'drawer-saved').ring(s + 0.2, L[3].end, union(Rr('drawer-saved', 'proxyIn'), Rr('drawer-saved', 'proxyMsg')));
+    return p;
+  },
+  draw(lt, s) { chat2State(1e9, PL.chat2); },
+};
+SC.options = {
+  plan(L, p) {
+    p.shot(0, 'drawer-mode').focus(0, 0.7, pad(Rr('drawer-mode', 'd-seg0'), 80), 1.7).ring(at(L, 0, 0.35), L[0].end - 0.1, Rr('drawer-mode', 'd-seg0'));
+    [0.62, 0.74, 0.86].forEach((f, i) => p.moveTo(at(L, 0, f) - 0.3, at(L, 0, f), Cc('drawer-mode', 'd-segb' + i)));
+    const k = L[1].t0 + 0.1; p.shot(k, 'switcher').camTo(k, k + 0.5, 1, 640, 360).alpha(k, k + 0.2, 0).ring(k + 0.6, L[1].end - 0.1, Rr('switcher', 'sw')).snd('pop', k);
+    p.keyAt = [k, L[1].end - 0.3];
+    const t = L[2].t0 + 0.4; p.alpha(L[2].t0, L[2].t0 + 0.2, 1).click(t, Cc('switcher', 'nav-templates'), 0.6).shot(t + 0.05, 'templates').ring(t + 0.3, L[2].end, Rr('templates', 'tplList'));
+    const st = L[3].t0 + 0.4; p.click(st, Cc('templates', 'nav-settings'), 0.6).shot(st + 0.05, 'settings').ring(st + 0.3, L[3].end, Rr('settings', 'uiLang'));
+    p.moveTo(st + 0.3, at(L, 3, 0.8), Cc('settings', 'uiLang'));
+    return p;
+  },
+  draw(lt, s) { const P = s.plan; if (lt < P.keyAt[0]) chat2State(1e9, PL.chat2); if (lt >= P.keyAt[0] && lt < P.keyAt[1]) show(O.key, Math.min(pr(lt, P.keyAt[0], P.keyAt[0] + 0.2), 1 - pr(lt, P.keyAt[1] - 0.2, P.keyAt[1])), 0, 0, 0.9 + 0.1 * back((lt - P.keyAt[0]) / 0.3)); },
+};
+SC.buy = {
+  plan(L, p) {
+    p.shot(0, 'buy').snd('pop', 0.1).camTo(0, 0.4, 1, 640, 360).alpha(0, 0.3, 0);
+    p.ring(at(L, 0, 0.15), at(L, 0, 0.55), Rr('buy', 'ppSeg')).ring(at(L, 0, 0.55), L[0].end, Rr('buy', 'ppCards'));
+    p.focus(L[1].t0, L[1].t0 + 0.7, pad(Rr('buy', 'ppWays'), 40), 1.45);
+    p.ring(at(L, 1, 0.05), at(L, 1, 0.55), Rr('buy', 'ppCrypto')).ring(at(L, 1, 0.55), L[1].end, Rr('buy', 'ppTg'));
+    p.camTo(L[2].t0, L[2].t0 + 0.6, 1, 640, 360);
+    return p;
+  },
+};
+SC.end = {
+  plan(L, p) { p.shot(0, 'end-wa').alpha(0, 0.3, 0); return p; },
+  draw(lt, s) {
+    show(O.end, pr(lt, 0, 0.45));
+    O.eParts.forEach((n, i) => show(n, pr(lt, 0.25 + i * 0.12, 0.6 + i * 0.12), 0, (1 - pr(lt, 0.25 + i * 0.12, 0.6 + i * 0.12)) * 14));
+    O.eBlobs.forEach((b, i) => { b.style.transform = `translate(${(Math.sin(lt * 0.5 + i * 2) * 30).toFixed(1)}px, ${(Math.cos(lt * 0.4 + i) * 24).toFixed(1)}px)`; });
+  },
+};
+
+// ------------------------------------------------------------------ frames
+let SEC;
+function setup() {
+  SEC = D.sections; window.DURATION = D.duration;
+  let prev = null; const sfx = [];
+  for (const s of SEC) {
+    const sc = SC[s.id]; const p = sc.plan(s.lines, new Plan(prev)); sortPlan(p); s.plan = p; PL[s.id] = p; prev = p;
+    p.sfx.forEach(([k, t]) => sfx.push([k, +(s.start + t).toFixed(3)]));
+    p.clicks.forEach((c) => { if (c[3]) c.dyn = c[3]; });
+  }
+  sfx.push(['chime', SEC[SEC.length - 1].start + 0.1]);
+  window.SFX = sfx;
+}
+function camNow(p, lt) { const [z, fx, fy] = keyAt(p.cam, lt); let tx = 640 - fx * z, ty = 360 - fy * z; tx = Math.min(0, Math.max(1280 - 1280 * z, tx)); ty = Math.min(0, Math.max(720 - 720 * z, ty)); return { z, tx, ty }; }
+const toCanvas = (c, x, y) => [K * (c.tx + x * c.z), K * (c.ty + y * c.z)];
+const DYNC = {};
+function dynPos(kind) {        // drawn buttons (send in the panel, Transcribe, Read text): aim at where they really are
+  const n = kind === 'send' ? (O.chat1.style.display !== 'none' ? O.chat1.send : O.chat2.send) : kind === 'vbtn' ? O.chat2.vBtn : O.chat2.pBtn;
+  const r = n.getBoundingClientRect(), a = ad.getBoundingClientRect();
+  if (!r.width || n.offsetParent === null) return DYNC[kind] || null;
+  return (DYNC[kind] = [r.left - a.left + r.width / 2, r.top - a.top + r.height / 2]);
+}
+function paneMask(shot) {      // a window or the settings panel open in the screenshot: drawn chats stay behind it, blurred
+  const R0 = RECT[shot] || {}; let clip = '', filt = '';
+  if (R0.drawer) { clip = `inset(0 ${1280 - R0.drawer[0]}px 0 0)`; filt = 'blur(3px) brightness(.45)'; }
+  else if (R0.modal || R0.sw) { const m = R0.modal || R0.sw, x = m[0] - 320, y = m[1] - 56; clip = `path(evenodd, 'M0 0 H960 V664 H0 Z M${x} ${y} h${m[2]} v${m[3]} h${-m[2]} Z')`; filt = 'blur(3px) brightness(.45)'; }
+  OV.forEach((n) => { if (n.classList.contains('wa') || n.classList.contains('qrp')) { n.style.clipPath = clip; n.style.filter = filt; } });
+}
+function seekAd(t) {
+  t = Math.min(t, D.duration - 0.001);
+  const s = SEC.find((x) => t < x.start + x.dur) || SEC[SEC.length - 1], lt = t - s.start, p = s.plan;
+  OV.forEach((n) => { n.style.display = 'none'; });
+  // screenshot + camera
+  let shot = p.shots[0][1]; for (const [st, n] of p.shots) if (lt >= st) shot = n;
+  if (shotImg._n !== shot) { shotImg.src = PRE[shot].src; shotImg._n = shot; }
+  const c = camNow(p, lt);
+  cam.style.transform = `scale(${K}) translate(${c.tx.toFixed(2)}px, ${c.ty.toFixed(2)}px) scale(${c.z.toFixed(4)})`;
+  // rings
+  const act = p.rings.filter(([a, b]) => lt >= a - 0.01 && lt < b + 0.25).slice(-3);
+  act.forEach(([a, b, r], i) => { const n = O.rings[i]; Object.assign(n.style, { left: r[0] + 'px', top: r[1] + 'px', width: r[2] + 'px', height: r[3] + 'px' }); show(n, Math.min(pr(lt, a, a + 0.25), 1 - pr(lt, b, b + 0.25))); });
+  // the scene's drawn parts
+  if (SC[s.id].draw) SC[s.id].draw(lt, s);
+  paneMask(shot);
+  // cursor (canvas px) + clicks
+  let [x, y] = keyAt(p.cur, lt); let cp = toCanvas(c, x, y);
+  const dl = p.clicks.filter((k) => k.dyn).sort((u, v) => u[0] - v[0]); let di = -1; dl.forEach((k, i) => { if (lt >= k[0] - 0.9) di = i; });
+  if (di >= 0) { const k = dl[di], tgt = dynPos(k.dyn), from = di > 0 ? (dynPos(dl[di - 1].dyn) || cp) : cp, f = io((lt - (k[0] - 0.9)) / 0.85);
+    if (tgt) cp = [from[0] + (tgt[0] - from[0]) * f, from[1] + (tgt[1] - from[1]) * f]; }
+  const a = keyAt(p.curA, lt)[0], ck = p.clicks.find((k) => lt >= k[0] && lt < k[0] + 0.45);
+  O.cur.style.left = (cp[0] - 4) + 'px'; O.cur.style.top = (cp[1] - 2) + 'px';
+  O.cur.style.opacity = a.toFixed(3); O.cur.style.display = a < 0.01 ? 'none' : '';
+  O.cur.style.transform = `scale(${ck && lt < ck[0] + 0.12 ? 0.86 : 1})`;
+  if (ck && a > 0.05) { const f = (lt - ck[0]) / 0.45; Object.assign(O.tap.style, { left: cp[0] + 'px', top: cp[1] + 'px', display: '' }); O.tap.style.opacity = (1 - f).toFixed(3); O.tap.style.transform = `scale(${(0.5 + f * 1.1).toFixed(3)})`; }
+  else O.tap.style.display = 'none';
+  // chip + subtitles
+  if (O.chipT.textContent !== s.chip) O.chipT.textContent = s.chip;
+  O.chip.style.display = s.chip ? '' : 'none'; O.chip.style.opacity = Math.min(pr(lt, 0, 0.35), s.id === 'options' ? 1 : 1).toFixed(3);
+  const cap = s.caps.find((k) => t >= k.t0 - 0.05 && t < k.t1 + 0.3);
+  if (cap && O.capT.textContent !== cap.show) O.capT.textContent = cap.show;
+  O.cap.style.top = s.id === 'chat1' || s.id === 'chat2' ? '50px' : ''; O.cap.style.bottom = s.id === 'chat1' || s.id === 'chat2' ? 'auto' : '';
+  O.cap.style.opacity = cap ? Math.min(pr(t, cap.t0 - 0.05, cap.t0 + 0.15), 1 - pr(t, cap.t1 + 0.12, cap.t1 + 0.3)).toFixed(3) : '0';
+}
+window.seekAd = seekAd; window.READY = false;
+const PRE = {};
+Promise.all([fetch(`tut16-${LANG}.json?ts=${Date.now()}`).then((r) => r.json()), fetch(`tut16-cap/${LANG}-rects.json?ts=${Date.now()}`).then((r) => r.json())])
+  .then(([d, r]) => { D = d; RECT = r; for (const k of Object.keys(RECT)) { const im = new Image(); im.src = `tut16-cap/${LANG}-${k}.png`; PRE[k] = im; } build(); setup(); })
+  .then(() => Promise.all([...document.images, ...Object.values(PRE)].map((im) => (im.complete ? 1 : new Promise((ok) => { im.onload = im.onerror = ok; })))))
+  .then(() => document.fonts.ready)
+  .then(() => { window.READY = true; seekAd(0); if (ERR.length) console.error('TUT: ' + [...new Set(ERR)].join(' | '));
+    if (!Q.get('record')) { const t0 = performance.now() - (+(Q.get('t') || 0)) * 1000; (function loop() { seekAd(((performance.now() - t0) / 1000) % D.duration); requestAnimationFrame(loop); })(); } })
+  .catch((e) => console.error('TUT load: ' + e));
+</script>
+</body></html>

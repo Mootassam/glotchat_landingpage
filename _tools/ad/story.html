@@ -1,0 +1,376 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>GlotChat story: Sam's day</title>
+<!-- Story video (content, not an ad), rendered frame by frame by story_build.py. ?lang=en|zh &fmt=story &record=1
+     Dark desktop look, chapter labels, word-by-word captions. Shorts safe zone: content y 150-670, captions 690-770. -->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #070b16; overflow: hidden;
+    font-family: "Segoe UI Variable Display", "Segoe UI", "Segoe UI Emoji", "Microsoft YaHei UI", "Microsoft YaHei", "Malgun Gothic", system-ui, sans-serif; }
+  #ad { position: relative; width: 540px; height: 960px; overflow: hidden; color: #e2e8f0;
+        background: radial-gradient(120% 70% at 50% 35%, #15203b 0%, #0a1020 60%, #060912 100%); }
+  .g { position: absolute; inset: 0; }
+  .glow { position: absolute; border-radius: 50%; filter: blur(60px); }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(148,163,184,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,.05) 1px, transparent 1px);
+          background-size: 36px 36px; mask-image: radial-gradient(80% 60% at 50% 40%, #000 30%, transparent 100%); }
+  .chap { position: absolute; left: 0; right: 0; top: 112px; display: flex; justify-content: center; z-index: 8; }
+  .chap span { padding: 6px 15px; border-radius: 99px; background: rgba(148,163,184,.14); border: 1px solid rgba(148,163,184,.25); color: #cbd5e1;
+               font-size: 15px; font-weight: 750; letter-spacing: .3px; }
+  .ai { display: grid; place-items: center; border-radius: 12px; color: #fff; flex: none; overflow: hidden; }
+  .ai svg { width: 60%; height: 60%; } .ai img { width: 100%; height: 100%; object-fit: cover; }
+  .emo { font-family: "Segoe UI Emoji", "Apple Color Emoji", sans-serif; }
+  /* intro */
+  .avbig { position: absolute; left: 50%; top: 190px; width: 190px; height: 190px; margin-left: -95px; border-radius: 50%;
+           background: radial-gradient(circle at 35% 30%, #3b82f6, #1e3a8a); display: grid; place-items: center; font-size: 118px;
+           box-shadow: 0 0 0 6px rgba(255,255,255,.08), 0 30px 60px rgba(0,0,0,.5); }
+  .avbig .mood { position: absolute; right: -6px; bottom: 4px; width: 62px; height: 62px; border-radius: 50%; background: #0f172a; display: grid; place-items: center;
+                 font-size: 38px; border: 3px solid #1e293b; }
+  .nm { position: absolute; left: 0; right: 0; top: 400px; text-align: center; font-size: 60px; font-weight: 850; color: #fff; letter-spacing: -1px; }
+  .role { position: absolute; left: 0; right: 0; top: 476px; display: flex; justify-content: center; }
+  .role span { padding: 6px 16px; border-radius: 99px; background: #1e293b; color: #93c5fd; font-size: 18px; font-weight: 750; }
+  .cc { position: absolute; padding: 8px 15px; border-radius: 99px; background: #fff; color: #0f172a; font-size: 17px; font-weight: 800; box-shadow: 0 10px 24px rgba(0,0,0,.35); white-space: nowrap; }
+  .cc i { font-style: normal; color: #22c55e; margin-right: 6px; }
+  /* profiles */
+  .picker { position: absolute; left: 40px; top: 170px; width: 460px; border-radius: 22px; background: #f8fafc; color: #0f172a; padding: 20px 18px 22px; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+  .picker h4 { margin: 0 0 16px; text-align: center; font-size: 21px; font-weight: 800; }
+  .picker .row { display: flex; justify-content: space-between; }
+  .pf { width: 80px; text-align: center; font-size: 12px; font-weight: 750; color: #334155; }
+  .pf .c { width: 62px; height: 62px; margin: 0 auto 7px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 850; font-size: 22px; }
+  .bw { position: absolute; width: 300px; height: 186px; border-radius: 12px; background: #1f2937; overflow: hidden; box-shadow: 0 22px 44px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); }
+  .bw .tb { height: 30px; background: #111827; display: flex; align-items: center; gap: 6px; padding: 0 9px; }
+  .bw .tb i { width: 9px; height: 9px; border-radius: 50%; background: #475569; }
+  .bw .tab { margin-left: 6px; display: flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 7px 7px 0 0; background: #1f2937; font-size: 11.5px; font-weight: 700; color: #e2e8f0; white-space: nowrap; }
+  .bw .tab .ai { width: 16px; height: 16px; border-radius: 4px; }
+  .bw .bd2 { position: absolute; left: 0; right: 0; top: 30px; bottom: 0; padding: 12px; }
+  .bw .ln { height: 9px; border-radius: 5px; background: rgba(148,163,184,.22); margin-bottom: 9px; }
+  .bw .hdr { height: 26px; border-radius: 6px; margin-bottom: 12px; }
+  .task { position: absolute; left: 34px; width: 472px; top: 612px; height: 50px; border-radius: 14px; background: rgba(15,23,42,.92); border: 1px solid rgba(148,163,184,.2);
+          display: flex; align-items: center; gap: 6px; padding: 0 10px; }
+  .task .ti { width: 34px; height: 34px; border-radius: 9px; background: #334155; display: grid; place-items: center; position: relative; }
+  .task .ti .ai { width: 24px; height: 24px; border-radius: 6px; }
+  .task .ti::after { content: ""; position: absolute; bottom: -5px; left: 12px; width: 10px; height: 3px; border-radius: 2px; background: #60a5fa; }
+  .ram { margin-left: auto; padding: 6px 11px; border-radius: 10px; background: #7f1d1d; color: #fecaca; font-size: 14px; font-weight: 850; white-space: nowrap; }
+  /* translate */
+  .chatc { position: absolute; left: 34px; width: 472px; top: 166px; border-radius: 20px; background: #111b21; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.5); }
+  .chatc .h { height: 52px; display: flex; align-items: center; gap: 10px; padding: 0 14px; background: #1f2c33; font-weight: 750; font-size: 16px; color: #f1f5f9; }
+  .chatc .h .ai { width: 30px; height: 30px; border-radius: 9px; }
+  .chatc .b { padding: 14px; }
+  .bub { display: inline-block; max-width: 92%; padding: 10px 13px; border-radius: 14px; background: #202c33; color: #e9edef; font-size: 18px; line-height: 1.4; }
+  .bub small { display: block; color: #8696a0; font-size: 12.5px; font-weight: 700; margin-bottom: 2px; }
+  .sel { background: rgba(59,130,246,.55); border-radius: 3px; }
+  .key { position: absolute; padding: 9px 15px; border-radius: 12px; background: #f8fafc; color: #0f172a; font-weight: 900; font-size: 20px;
+         box-shadow: 0 6px 0 #94a3b8, 0 14px 30px rgba(0,0,0,.45); white-space: nowrap; z-index: 6; }
+  .trc { position: absolute; left: 34px; width: 472px; top: 352px; border-radius: 20px; background: #f8fafc; color: #0f172a; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.5); }
+  .trc .h { height: 44px; display: flex; align-items: center; gap: 9px; padding: 0 14px; border-bottom: 1px solid #e2e8f0; font-weight: 800; font-size: 15px; }
+  .trc .h b { width: 26px; height: 26px; border-radius: 7px; background: #3b82f6; color: #fff; display: grid; place-items: center; font-size: 15px; }
+  .trc .h span { margin-left: auto; font-size: 13px; color: #475569; }
+  .trc .p { display: grid; grid-template-columns: 1fr 1fr; }
+  .trc .p div { min-height: 104px; padding: 11px 13px; font-size: 15.5px; line-height: 1.4; font-weight: 600; }
+  .trc .p div + div { border-left: 1px solid #e2e8f0; background: #f1f5f9; font-weight: 750; }
+  .cnt { position: absolute; left: 34px; width: 472px; top: 594px; display: flex; gap: 10px; }
+  .cnt div { flex: 1; height: 64px; border-radius: 16px; background: rgba(15,23,42,.9); border: 1px solid rgba(148,163,184,.2); display: flex; align-items: center; justify-content: center; gap: 10px; }
+  .cnt b { font-size: 30px; font-weight: 900; color: #fbbf24; font-variant-numeric: tabular-nums; }
+  .cnt small { font-size: 13.5px; font-weight: 700; color: #94a3b8; line-height: 1.2; }
+  /* lost */
+  .lt { position: absolute; left: 60px; width: 420px; height: 58px; border-radius: 16px; background: #1e293b; border: 1px solid rgba(148,163,184,.2); display: flex; align-items: center; gap: 11px;
+        padding: 0 13px; box-shadow: 0 14px 30px rgba(0,0,0,.45); font-size: 16px; font-weight: 750; color: #e2e8f0; }
+  .lt .ai { width: 32px; height: 32px; border-radius: 9px; }
+  .lt b { margin-left: auto; min-width: 30px; height: 30px; padding: 0 8px; border-radius: 15px; background: #ef4444; color: #fff; display: grid; place-items: center; font-size: 15px; }
+  .left { position: absolute; left: 40px; width: 460px; top: 300px; border-radius: 22px; background: #fff; color: #0f172a; padding: 18px; box-shadow: 0 30px 70px rgba(0,0,0,.6); z-index: 4; }
+  .left .h { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800; color: #475569; }
+  .left .h .av { width: 40px; height: 40px; border-radius: 50%; background: #ef4444; color: #fff; display: grid; place-items: center; font-weight: 850; }
+  .left p { margin: 12px 0 0; font-size: 21px; font-weight: 750; line-height: 1.35; }
+  .left .tr2 { margin-top: 8px; font-size: 17px; font-weight: 700; color: #64748b; }
+  .loss { margin-top: 14px; display: inline-block; padding: 8px 14px; border-radius: 12px; background: #fee2e2; color: #b91c1c; font-size: 17px; font-weight: 850; }
+  /* found */
+  .sbar { position: absolute; left: 34px; width: 472px; top: 200px; height: 62px; border-radius: 31px; background: #fff; color: #0f172a; display: flex; align-items: center; gap: 12px;
+          padding: 0 20px; font-size: 17px; font-weight: 650; box-shadow: 0 20px 44px rgba(0,0,0,.5); white-space: nowrap; overflow: hidden; }
+  .sbar svg { width: 22px; height: 22px; flex: none; stroke: #64748b; fill: none; stroke-width: 2.4; }
+  .caret { display: inline-block; width: 2px; height: 22px; background: #3b82f6; margin-left: 1px; vertical-align: -4px; }
+  .res { position: absolute; left: 34px; width: 472px; top: 296px; border-radius: 20px; background: #fff; color: #0f172a; padding: 18px; box-shadow: 0 20px 44px rgba(0,0,0,.5); }
+  .res .u { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #475569; font-weight: 650; }
+  .res .u img { width: 30px; height: 30px; border-radius: 9px; }
+  .res h5 { margin: 10px 0 6px; font-size: 21px; font-weight: 800; color: #1d4ed8; line-height: 1.25; }
+  .res p { margin: 0; font-size: 15.5px; color: #475569; line-height: 1.4; }
+  .res .icons { display: flex; gap: 7px; margin-top: 12px; }
+  .res .icons .ai { width: 28px; height: 28px; border-radius: 8px; }
+  .ripple { position: absolute; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-radius: 50%; border: 3px solid #3b82f6; z-index: 5; }
+  .cursor { position: absolute; width: 26px; height: 26px; z-index: 6; }
+  /* inside */
+  .gw { position: absolute; left: 30px; width: 480px; top: 160px; height: 506px; border-radius: 22px; background: #0b141a; overflow: hidden;
+        box-shadow: 0 0 0 1px rgba(255,255,255,.1), 0 30px 70px rgba(0,0,0,.6), 0 0 80px rgba(16,185,129,.18); }
+  .gw .top { height: 36px; background: #111b21; display: flex; align-items: center; gap: 8px; padding: 0 12px; font-size: 13px; font-weight: 800; color: #cbd5e1; border-bottom: 1px solid rgba(255,255,255,.06); }
+  .gw .top img { width: 20px; height: 20px; border-radius: 6px; }
+  .gw .top i { width: 9px; height: 9px; border-radius: 50%; background: #475569; }
+  .rail { position: absolute; left: 0; top: 36px; bottom: 0; width: 78px; background: #0b141a; border-right: 1px solid rgba(255,255,255,.06); }
+  .ri { position: absolute; left: 0; right: 0; height: 64px; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10px; font-weight: 700; color: #cbd5e1; }
+  .ri .ai { width: 40px; height: 40px; border-radius: 50%; }
+  .rsel { position: absolute; left: 5px; right: 5px; height: 62px; border-radius: 14px; background: rgba(255,255,255,.09); }
+  .rbar { position: absolute; left: 0; width: 4px; height: 30px; border-radius: 0 4px 4px 0; background: #25d366; }
+  .pane { position: absolute; left: 78px; right: 0; top: 36px; bottom: 0; overflow: hidden; }
+  .accs { position: absolute; inset: 0; background: #111b21; padding: 12px; }
+  .accs .h { display: flex; align-items: center; gap: 9px; font-size: 17px; font-weight: 800; color: #f1f5f9; }
+  .accs .h .ai { width: 26px; height: 26px; border-radius: 50%; }
+  .accs .add { margin-top: 12px; height: 40px; border-radius: 11px; background: #22c55e; color: #fff; font-weight: 800; font-size: 15px; display: grid; place-items: center; }
+  .acc { margin-top: 8px; height: 52px; border-radius: 12px; display: flex; align-items: center; gap: 11px; padding: 0 9px; background: rgba(255,255,255,.03); }
+  .acc .ai { width: 36px; height: 36px; border-radius: 50%; position: relative; overflow: visible; }
+  .acc .ai svg { width: 58%; height: 58%; }
+  .acc .dot { position: absolute; right: -1px; bottom: -1px; width: 11px; height: 11px; border-radius: 50%; background: #22c55e; border: 2px solid #111b21; }
+  .acc b { display: block; font-size: 15px; color: #f1f5f9; } .acc small { color: #8696a0; font-size: 12px; }
+  .chp { position: absolute; inset: 0; background: #0b141a; }
+  .chp .h { height: 58px; display: flex; align-items: center; gap: 10px; padding: 0 12px; background: #202c33; color: #e9edef; }
+  .chp .h .av { width: 38px; height: 38px; border-radius: 50%; background: #1ec800; color: #fff; display: grid; place-items: center; font-weight: 850; }
+  .chp .h b { display: block; font-size: 15.5px; } .chp .h small { color: #8696a0; font-size: 12px; }
+  .chp .h .pair { margin-left: auto; padding: 5px 10px; border-radius: 99px; background: #fff; color: #0f172a; font-size: 12px; font-weight: 800; white-space: nowrap; }
+  .chp .bd3 { position: absolute; left: 0; right: 0; top: 58px; bottom: 58px; overflow: hidden; background-image: radial-gradient(rgba(255,255,255,.04) 1px, transparent 1px); background-size: 20px 20px; }
+  .stk { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-direction: column; }
+  .w { max-width: 90%; padding: 9px 12px; font-size: 16.5px; line-height: 1.4; color: #e9edef; border-radius: 13px; align-self: flex-start; background: #202c33; margin-top: 8px; }
+  .w .o { display: block; unicode-bidi: plaintext; }
+  .w .t { display: block; margin-top: 6px; padding-top: 6px; border-top: 1px dashed rgba(233,237,239,.3); font-weight: 700; color: #fff; }
+  .w.out { align-self: flex-end; background: #005c4b; }
+  .w.out .t { font-weight: 600; font-size: 13.5px; color: rgba(233,237,239,.8); }
+  .bd { display: inline-block; font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 9px; background: #7c5cff; color: #fff; margin-right: 7px; vertical-align: 2px; white-space: nowrap; }
+  .bd.g2 { background: rgba(140,150,160,.55); }
+  .cin { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; background: #202c33; display: flex; align-items: center; gap: 9px; padding: 0 10px; }
+  .cin .box { flex: 1; height: 40px; border-radius: 20px; background: #2a3942; padding: 0 14px; display: flex; align-items: center; color: #e9edef; font-size: 15px; white-space: nowrap; overflow: hidden; }
+  .cin .ph { color: #8696a0; }
+  .cin .send { width: 40px; height: 40px; border-radius: 50%; background: #00a884; display: grid; place-items: center; flex: none; }
+  .cin .send svg { width: 20px; height: 20px; fill: #fff; }
+  .cin .caret { background: #00a884; height: 19px; }
+  .sent { position: absolute; left: 50%; top: 208px; padding: 8px 15px; border-radius: 99px; background: #fff; color: #0f172a; font-size: 15px; font-weight: 800; white-space: nowrap; z-index: 7; }
+  /* after */
+  .ba { position: absolute; left: 34px; width: 472px; border-radius: 22px; padding: 16px 18px; }
+  .ba.b { top: 166px; background: rgba(127,29,29,.35); border: 1px solid rgba(248,113,113,.35); }
+  .ba.a { top: 420px; background: rgba(6,78,59,.55); border: 1px solid rgba(52,211,153,.45); box-shadow: 0 0 50px rgba(16,185,129,.2); }
+  .ba .hh { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 850; color: #fff; }
+  .ba .hh .emo { font-size: 34px; }
+  .ba ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; font-size: 18px; font-weight: 700; }
+  .ba.b li { color: #fecaca; } .ba.b li::before { content: "✗  "; color: #f87171; font-weight: 900; }
+  .ba.a li { color: #d1fae5; } .ba.a li::before { content: "✓  "; color: #34d399; font-weight: 900; }
+  /* end */
+  .ln2 { position: absolute; left: 30px; right: 30px; top: 410px; text-align: center; font-size: 34px; font-weight: 850; color: #fff; line-height: 1.2; }
+  .ecta { position: absolute; left: 0; right: 0; top: 500px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .ecta .s { font-size: 18px; font-weight: 700; color: #94a3b8; }
+  .ecta .u { display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 18px; background: #fff; color: #0f172a; font-size: 28px; font-weight: 850; box-shadow: 0 0 60px rgba(16,185,129,.35); }
+  .ecta .u img { width: 38px; height: 38px; border-radius: 11px; }
+  .legal { position: absolute; left: 20px; right: 20px; top: 784px; text-align: center; font-size: 10.5px; color: rgba(226,232,240,.35); }
+  /* word-by-word captions */
+  .kc { position: absolute; left: 22px; right: 58px; top: 690px; text-align: center; font-size: 27px; font-weight: 850; line-height: 1.28; z-index: 9;
+        text-shadow: 0 2px 0 rgba(0,0,0,.6), 0 0 18px rgba(0,0,0,.7); }
+  .kc span { color: rgba(255,255,255,.45); transition: none; }
+  .kc span.on { color: #fff; }
+  .kc span.now { color: #fbbf24; }
+</style></head>
+<body>
+<div id="ad"><div class="glow"></div><div class="glow"></div><div class="grid"></div></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const LANG = Q.get('lang') || 'en';
+const W = 540, H = 960;
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const pr = (t, a, b) => eo((t - a) / (b - a));
+const back = (x) => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const ad = document.getElementById('ad');
+const el = (html, parent = ad) => { const d = document.createElement('div'); d.innerHTML = html.trim(); const n = d.firstChild; parent.append(n); return n; };
+const set = (n, o, x = 0, y = 0, s = 1, r = 0) => { n.style.opacity = o.toFixed(3); n.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)}) rotate(${r.toFixed(2)}deg)`; n.style.visibility = o < 0.002 ? 'hidden' : 'visible'; };
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const LOGO = '../../assets/img/icon-512.png';
+const SEND = '<svg viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>';
+const SRCH = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>';
+const CUR = '<svg class="cursor" viewBox="0 0 24 24"><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#0f172a" stroke-width="1.5"/></svg>';
+
+let D, SEC, T, G = {}, R = {};
+const icon = (k, st = '') => { const [, , c, svg] = T.apps[k]; return `<div class="ai" style="background:${c};${st}">${svg}</div>`; };
+
+function build() {
+  T = D.text; SEC = D.sections; window.DURATION = D.duration;
+  const [g1, g2] = ad.querySelectorAll('.glow');
+  Object.assign(g1.style, { width: '420px', height: '420px', left: '-140px', top: '80px', background: 'rgba(59,130,246,.22)' });
+  Object.assign(g2.style, { width: '420px', height: '420px', right: '-160px', top: '480px', background: 'rgba(168,85,247,.18)' });
+  R.glows = [g1, g2];
+  SEC.forEach((s) => { G[s.id] = el('<div class="g"></div>'); });
+  R.chap = el('<div class="chap"><span></span></div>'); R.chapS = R.chap.firstChild;
+  // ---------- 1 intro
+  R.av = el(`<div class="avbig emo">🧑‍💼<div class="mood emo">🙂</div></div>`, G.intro); R.mood = R.av.querySelector('.mood');
+  R.nm = el(`<div class="nm">${esc(T.who)}</div>`, G.intro);
+  R.role = el(`<div class="role"><span>${esc(T.intro.role)}</span></div>`, G.intro);
+  const CP = [[36, 210], [392, 196], [20, 330], [404, 318], [70, 548], [330, 548]];
+  R.cc = T.intro.chips.map((c, i) => { const n = el(`<div class="cc"><i>●</i>${esc(c)}</div>`, G.intro); n.style.left = CP[i][0] + 'px'; n.style.top = CP[i][1] + 'px'; return n; });
+  // ---------- 2 profiles
+  const P = T.profiles;
+  R.pick = el(`<div class="picker"><h4>${esc(P.q)}</h4><div class="row">${P.profs.map(([n, c]) => `<div class="pf"><div class="c" style="background:${c}">${esc(n.split(' ').pop()[0])}</div>${esc(n)}</div>`).join('')}</div></div>`, G.profiles);
+  R.pfs = [...R.pick.querySelectorAll('.pf')];
+  const WP = [[30, 330], [90, 360], [150, 390], [60, 420], [120, 450], [190, 480]];
+  R.wins = P.wins.map(([k, ttl], i) => { const n = el(`<div class="bw"><div class="tb"><i></i><i></i><i></i><div class="tab">${icon(k)}${esc(ttl)}</div></div>
+      <div class="bd2"><div class="hdr" style="background:${T.apps[k][2]};opacity:.85"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:62%"></div><div class="ln" style="width:72%"></div><div class="ln" style="width:48%"></div></div></div>`, G.profiles);
+    n.style.left = WP[i][0] + 'px'; n.style.top = WP[i][1] + 'px'; return n; });
+  R.task = el(`<div class="task">${P.wins.map(([k]) => `<div class="ti">${icon(k)}</div>`).join('')}<div class="ti">${icon('wa')}</div><div class="ti">${icon('wa')}</div><div class="ram">⚠ ${esc(P.ram)}</div></div>`, G.profiles);
+  R.tis = [...R.task.querySelectorAll('.ti')]; R.ram = R.task.querySelector('.ram');
+  // ---------- 3 translate
+  const TR = T.translate;
+  R.chatc = el(`<div class="chatc"><div class="h">${icon('bd')}${esc(TR.band)}</div><div class="b"><div class="bub"><small>${esc(TR.from)}</small><span class="m">${esc(TR.in)}</span></div></div></div>`, G.translate);
+  R.msgSpan = R.chatc.querySelector('.m');
+  R.kC = el(`<div class="key">${TR.copy}</div>`, G.translate); R.kC.style.left = '330px'; R.kC.style.top = '300px';
+  R.trc = el(`<div class="trc"><div class="h"><b>文</b>${esc(TR.trT)}<span>${esc(TR.pair)}</span></div><div class="p"><div class="src"></div><div class="dst"></div></div></div>`, G.translate);
+  R.src = R.trc.querySelector('.src'); R.dst = R.trc.querySelector('.dst');
+  R.kV = el(`<div class="key">${TR.paste}</div>`, G.translate); R.kV.style.left = '60px'; R.kV.style.top = '476px';
+  R.cnt = el(`<div class="cnt"><div><b class="n1">0</b><small>${esc(TR.count)}</small></div><div><b class="n2 emo">🕘</b><b class="n3">${TR.clock[0]}</b></div></div>`, G.translate);
+  R.n1 = R.cnt.querySelector('.n1'); R.n3 = R.cnt.querySelector('.n3');
+  // ---------- 4 lost
+  const LO = T.lost;
+  R.lts = LO.toasts.map(([k, acc, n], i) => { const e = el(`<div class="lt">${icon(k)}${esc(T.apps[k][1])} · ${esc(acc)}<b>${n}</b></div>`, G.lost); e.style.top = (170 + i * 66) + 'px'; return e; });
+  R.left = el(`<div class="left"><div class="h"><div class="av">D</div>Daniel · ${LANG === 'zh' ? '大客户' : 'Big customer'}</div><p>“${esc(LO.msg)}”</p>${LO.tr ? `<div class="tr2">🌐 ${esc(LO.tr)}</div>` : ''}<div class="loss">💔 ${esc(LO.loss)}</div></div>`, G.lost);
+  // ---------- 5 found
+  const FO = T.found;
+  R.sbar = el(`<div class="sbar">${SRCH}<span class="q"></span></div>`, G.found); R.q = R.sbar.querySelector('.q');
+  R.res = el(`<div class="res"><div class="u"><img src="${LOGO}">glotchat.com</div><h5>${esc(FO.rt)}</h5><p>${esc(FO.rd)}</p>
+      <div class="icons">${['wa', 'tg', 'bd', 'ig', 'ms', 'dc'].map((k) => icon(k)).join('')}</div></div>`, G.found);
+  R.cur = el(CUR, G.found); R.rip = el('<div class="ripple"></div>', G.found);
+  // ---------- 6 inside
+  const IN = T.inside;
+  R.gw = el(`<div class="gw"><div class="top"><i></i><i></i><i></i><img src="${LOGO}">GlotChat</div><div class="rail"><div class="rsel"></div><div class="rbar"></div></div>
+      <div class="pane"><div class="accs"><div class="h">${icon('wa')}WhatsApp</div><div class="add">＋ ${esc(IN.add)}</div></div>
+      <div class="chp"><div class="h"><div class="av">M</div><div><b>${esc(IN.from)} · ${esc(IN.band)}</b><small>BAND · ${esc(IN.status)}</small></div><div class="pair">${esc(IN.pair)}</div></div>
+      <div class="bd3"><div class="stk"></div></div><div class="cin"><div class="box"></div><div class="send">${SEND}</div></div></div></div></div>`, G.inside);
+  const rail = R.gw.querySelector('.rail'); R.rsel = rail.querySelector('.rsel'); R.rbar = rail.querySelector('.rbar');
+  R.ris = T.rail.map((k, i) => { const n = el(`<div class="ri">${icon(k)}<span>${esc(T.apps[k][1])}</span></div>`, rail); n.style.top = (10 + i * 68) + 'px'; return n; });
+  const accs = R.gw.querySelector('.accs');
+  R.accs = IN.wa.map(([n, num]) => el(`<div class="acc"><div class="ai" style="background:#25d366">${T.apps.wa[3]}<span class="dot"></span></div><div><b>${esc(n)}</b><small>${esc(num)}</small></div></div>`, accs));
+  R.accsBox = accs; R.chp = R.gw.querySelector('.chp');
+  const stk = R.gw.querySelector('.stk'); R.stk = stk; R.box = R.gw.querySelector('.cin .box'); R.sendB = R.gw.querySelector('.cin .send');
+  R.w1 = el(`<div class="w"><span class="o">${esc(IN.in)}</span><span class="t"><span class="bd">🌐 ${IN.code}</span>${esc(IN.tr)}</span></div>`, stk);
+  R.w2 = el(`<div class="w out"><span class="o">${esc(IN.out)}</span><span class="t"><span class="bd g2">🌐 ${IN.code2}</span>${esc(IN.reply)}</span></div>`, stk);
+  R.sent = el(`<div class="sent">✓✓ ${esc(IN.sent)}</div>`, G.inside);
+  // ---------- 7 after
+  const AF = T.after;
+  R.bb = el(`<div class="ba b"><div class="hh"><span class="emo">😫</span>${esc(AF.b)}</div><ul>${AF.bl.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`, G.after);
+  R.aa = el(`<div class="ba a"><div class="hh"><span class="emo">😄</span>${esc(AF.a)}</div><ul>${AF.al.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`, G.after);
+  // ---------- 8 end
+  R.av2 = el(`<div class="avbig emo">🧑‍💼<div class="mood emo">😄</div></div>`, G.end);
+  R.ln2 = el(`<div class="ln2">${esc(T.end.line)}</div>`, G.end);
+  R.ecta = el(`<div class="ecta"><div class="s">${esc(T.end.cta)} 👇</div><div class="u"><img src="${LOGO}">glotchat.com</div></div>`, G.end);
+  R.legal = el(`<div class="legal">${esc(T.end.legal)}</div>`, G.end);
+  // ---------- captions
+  R.kc = el('<div class="kc"></div>'); R.kcKey = '';
+}
+
+const ev = (s, k) => s.ev[k];
+const typed = (str, p) => { const c = Array.from(str); return c.slice(0, Math.round(c.length * clamp(p))).join(''); };
+const F = {
+  intro(lt, d, s) {
+    set(R.av, pr(lt, 0.05, 0.5), 0, 0, 0.6 + 0.4 * back(lt / 0.55));
+    set(R.nm, pr(lt, 0.4, 0.8), 0, (1 - pr(lt, 0.4, 0.8)) * 16);
+    set(R.role, pr(lt, 0.8, 1.1), 0, (1 - pr(lt, 0.8, 1.1)) * 10);
+    R.cc.forEach((c, i) => { const a = ev(s, 'chips')[i]; set(c, pr(lt, a, a + 0.3), 0, Math.sin(lt * 1.6 + i) * 4, 0.6 + 0.4 * back((lt - a) / 0.35)); });
+  },
+  profiles(lt, d, s) {
+    const w0 = ev(s, 'wins')[0];
+    set(R.pick, pr(lt, 0.05, 0.4) * (1 - pr(lt, w0 - 0.2, w0 + 0.4) * 0.65), 0, -pr(lt, w0 - 0.2, w0 + 0.4) * 30, 1 - 0.08 * pr(lt, w0 - 0.2, w0 + 0.4));
+    R.pfs.forEach((p, i) => { const a = ev(s, 'prof')[i]; set(p, pr(lt, a, a + 0.3), 0, 0, 0.6 + 0.4 * back((lt - a) / 0.35)); });
+    R.wins.forEach((w, i) => { const a = ev(s, 'wins')[i]; set(w, pr(lt, a, a + 0.3), 0, (1 - pr(lt, a, a + 0.3)) * 40, 0.85 + 0.15 * back((lt - a) / 0.35), Math.sin(i * 1.7) * 2); });
+    set(R.task, pr(lt, w0, w0 + 0.4), 0, (1 - pr(lt, w0, w0 + 0.4)) * 20);
+    R.tis.forEach((t, i) => { const a = w0 + i * 0.25; set(t, pr(lt, a, a + 0.2), 0, 0, 0.5 + 0.5 * back((lt - a) / 0.3)); });
+    const r = ev(s, 'ram'); set(R.ram, pr(lt, r, r + 0.3), Math.sin(lt * 38) * 3 * pr(lt, r, r + 0.3) * (1 - pr(lt, r + 0.8, r + 1.4)), 0, 1 + 0.06 * Math.max(0, Math.sin((lt - r) * 6)));
+  },
+  translate(lt, d, s) {
+    const e = s.ev, TR = T.translate;
+    set(R.chatc, pr(lt, 0.05, 0.4), 0, (1 - pr(lt, 0.05, 0.4)) * 30);
+    const sel = pr(lt, e.copy - 0.6, e.copy - 0.1);
+    R.msgSpan.innerHTML = sel > 0 ? `<span class="sel">${esc(TR.in)}</span>` : esc(TR.in);
+    set(R.kC, Math.min(pr(lt, e.copy, e.copy + 0.2), 1 - pr(lt, e.copy + 0.7, e.copy + 0.9)), 0, 0, 0.7 + 0.3 * back((lt - e.copy) / 0.3));
+    set(R.trc, pr(lt, e.tr, e.tr + 0.35), 0, (1 - pr(lt, e.tr, e.tr + 0.35)) * 40);
+    set(R.kV, Math.min(pr(lt, e.paste, e.paste + 0.2), 1 - pr(lt, e.paste + 0.7, e.paste + 0.9)), 0, 0, 0.7 + 0.3 * back((lt - e.paste) / 0.3));
+    R.src.textContent = lt >= e.paste ? TR.in : '';
+    R.dst.textContent = typed(TR.res, (lt - e.res) / 0.9);
+    // copy-paste counter + clock fast-forward
+    const ff = pr(lt, e.ff, d - 0.6);
+    const n = lt < e.back ? (lt >= e.paste ? 1 : 0) : Math.round(2 + 35 * ff);
+    if (R.n1.textContent !== String(n)) R.n1.textContent = n;
+    const m0 = 9 * 60, m1 = 18 * 60 + 40, mm = Math.round(m0 + (m1 - m0) * ff), hh = String(Math.floor(mm / 60)).padStart(2, '0'), mi = String(mm % 60).padStart(2, '0');
+    R.n3.textContent = `${hh}:${mi}`;
+    set(R.cnt, pr(lt, e.back - 0.2, e.back + 0.2), 0, 0, 1 + (ff > 0 && ff < 1 ? Math.sin(lt * 20) * 0.01 : 0));
+  },
+  lost(lt, d, s) {
+    const fl = ev(s, 'flood'), lf = ev(s, 'left');
+    R.lts.forEach((n, i) => { const a = fl[i]; set(n, pr(lt, a, a + 0.25) * (1 - 0.6 * pr(lt, lf - 0.2, lf + 0.3)), Math.sin(lt * 30 + i) * 2 * pr(lt, 1.2, 1.6), (1 - pr(lt, a, a + 0.25)) * -30); });
+    set(R.left, pr(lt, lf, lf + 0.4), 0, (1 - pr(lt, lf, lf + 0.4)) * 50, 0.92 + 0.08 * back((lt - lf) / 0.45));
+  },
+  found(lt, d, s) {
+    const e = s.ev;
+    set(R.sbar, pr(lt, 0.05, 0.35), 0, (1 - pr(lt, 0.05, 0.35)) * 20);
+    const typing = lt < e.typeEnd + 0.3;
+    R.q.innerHTML = esc(typed(T.found.q, (lt - e.type) / (e.typeEnd - e.type))) + (typing ? '<span class="caret"></span>' : '');
+    set(R.res, pr(lt, e.result, e.result + 0.35), 0, (1 - pr(lt, e.result, e.result + 0.35)) * 30);
+    const cx = 300 + (230 - 300) * pr(lt, e.click - 0.8, e.click), cy = 560 + (348 - 560) * pr(lt, e.click - 0.8, e.click);
+    R.cur.style.left = cx + 'px'; R.cur.style.top = cy + 'px'; set(R.cur, pr(lt, e.click - 1.0, e.click - 0.7) * (1 - pr(lt, d - 0.6, d - 0.3)));
+    const rp = clamp((lt - e.click) / 0.6); R.rip.style.left = '230px'; R.rip.style.top = '348px'; set(R.rip, rp > 0 && rp < 1 ? 1 - rp : 0, 0, 0, 0.4 + rp * 1.4);
+    set(R.res, pr(lt, e.result, e.result + 0.35), 0, (1 - pr(lt, e.result, e.result + 0.35)) * 30, 1 + (rp > 0 && rp < 0.5 ? -Math.sin(rp / 0.5 * Math.PI) * 0.02 : 0));
+  },
+  inside(lt, d, s) {
+    const e = s.ev;
+    set(R.gw, pr(lt, 0, 0.45), 0, (1 - pr(lt, 0, 0.45)) * 50, 0.94 + 0.06 * pr(lt, 0, 0.45));
+    R.ris.forEach((n, i) => { const a = e.rail + i * 0.08; set(n, pr(lt, a, a + 0.3), 0, 0, 0.6 + 0.4 * back((lt - a) / 0.35)); });
+    // selection: WhatsApp, then glide to BAND (rail index 2)
+    const mv = pr(lt, e.band, e.band + 0.35), y = 10 + mv * 2 * 68;
+    R.rsel.style.top = (y - 2) + 'px'; R.rbar.style.top = (y + 14) + 'px'; R.rbar.style.background = mv > 0.5 ? '#1ec800' : '#25d366';
+    R.ris[2].style.filter = `drop-shadow(0 0 ${(14 * Math.max(0, Math.sin((lt - e.band) * 3)) * pr(lt, e.band, e.band + 0.3)).toFixed(1)}px rgba(30,200,0,.9))`;
+    R.accs.forEach((n, i) => { const a = e.list + i * 0.2; set(n, pr(lt, a, a + 0.28), (1 - pr(lt, a, a + 0.28)) * -24, 0); });
+    set(R.accsBox, 1, -pr(lt, e.band + 0.1, e.band + 0.5) * 60); R.accsBox.style.opacity = (1 - pr(lt, e.band + 0.1, e.band + 0.5)).toFixed(3);
+    set(R.chp, pr(lt, e.band + 0.1, e.band + 0.5), (1 - pr(lt, e.band + 0.1, e.band + 0.5)) * 80, 0);
+    set(R.w1, pr(lt, e.msg, e.msg + 0.3), 0, 0, 0.85 + 0.15 * back((lt - e.msg) / 0.35)); R.w1.style.transformOrigin = '0% 100%';
+    const t = R.w1.querySelector('.t'); set(t, lt >= e.tr ? 1 : 0); t.style.clipPath = `inset(0 ${(100 - 100 * pr(lt, e.tr, e.tr + 0.6)).toFixed(1)}% 0 0)`;
+    set(R.w2, pr(lt, e.out, e.out + 0.3), 0, 0, 0.85 + 0.15 * back((lt - e.out) / 0.35)); R.w2.style.transformOrigin = '100% 100%';
+    R.stk.style.transform = `translateY(${((1 - pr(lt, e.out, e.out + 0.3)) * (R.w2.offsetHeight + 8)).toFixed(1)}px)`;
+    if (lt >= e.type && lt < e.out) R.box.innerHTML = esc(typed(T.inside.reply, (lt - e.type) / (e.out - 0.35 - e.type))) + '<span class="caret"></span>';
+    else R.box.innerHTML = `<span class="ph">${esc(T.inside.ph)}</span>`;
+    const sp = lt - (e.out - 0.15); set(R.sendB, 1, 0, 0, sp > 0 && sp < 0.35 ? 1 - Math.sin(sp / 0.35 * Math.PI) * 0.18 : 1);
+    const sa = e.out + 0.3; set(R.sent, Math.min(pr(lt, sa, sa + 0.3), 1 - pr(lt, d - 0.4, d - 0.1)), 0, (1 - pr(lt, sa, sa + 0.3)) * 10);
+    R.sent.style.marginLeft = -R.sent.offsetWidth / 2 + 'px';
+  },
+  after(lt, d, s) {
+    const b = ev(s, 'before'), a = ev(s, 'after');
+    set(R.bb, pr(lt, b, b + 0.35) * (1 - 0.35 * pr(lt, a, a + 0.4)), (1 - pr(lt, b, b + 0.35)) * -40, 0, 1 - 0.03 * pr(lt, a, a + 0.4));
+    [...R.bb.querySelectorAll('li')].forEach((li, i) => set(li, pr(lt, b + 0.3 + i * 0.2, b + 0.5 + i * 0.2)));
+    set(R.aa, pr(lt, a, a + 0.35), (1 - pr(lt, a, a + 0.35)) * 40, 0, 0.95 + 0.05 * back((lt - a) / 0.4));
+    [...R.aa.querySelectorAll('li')].forEach((li, i) => set(li, pr(lt, a + 0.3 + i * 0.2, a + 0.5 + i * 0.2)));
+  },
+  end(lt, d, s) {
+    set(R.av2, pr(lt, 0.05, 0.5), 0, Math.sin(lt * 2.4) * 4, 0.6 + 0.4 * back(lt / 0.55));
+    set(R.ln2, pr(lt, 0.4, 0.8), 0, (1 - pr(lt, 0.4, 0.8)) * 16);
+    set(R.ecta, pr(lt, 1.4, 1.8), 0, (1 - pr(lt, 1.4, 1.8)) * 16, 1 + Math.max(0, Math.sin((lt - 2.2) * 4)) * 0.04 * pr(lt, 2.2, 2.5));
+    set(R.legal, pr(lt, 0.6, 1.0));
+  },
+};
+
+function captions(t, cur) {
+  const cap = cur.caps.find((c) => t >= c.t0 - 0.05 && t < c.t1 + 0.35);
+  if (!cap) { set(R.kc, 0); return; }
+  const zh = LANG === 'zh', parts = zh ? Array.from(cap.show) : cap.show.split(' ');
+  if (R.kcKey !== cap.show) { R.kcKey = cap.show; R.kc.innerHTML = parts.map((w) => `<span>${esc(w)}</span>`).join(zh ? '' : ' '); }
+  const k = Math.floor(parts.length * clamp((t - cap.t0) / (cap.t1 - cap.t0)));
+  [...R.kc.children].forEach((sp, i) => { sp.className = i < k ? 'on' : (i === k ? 'now' : ''); });
+  set(R.kc, Math.min(pr(t, cap.t0 - 0.05, cap.t0 + 0.12), 1 - pr(t, cap.t1 + 0.15, cap.t1 + 0.35)));
+}
+
+function seekAd(t) {
+  t = Math.min(t, D.duration - 0.001);
+  R.glows.forEach((g, i) => { g.style.transform = `translate(${(Math.sin(t * 0.4 + i * 2) * 40).toFixed(1)}px, ${(Math.cos(t * 0.3 + i) * 30).toFixed(1)}px)`; });
+  const ci = SEC.findIndex((x) => t < x.start + x.dur), idx = ci < 0 ? SEC.length - 1 : ci, cur = SEC[idx];
+  SEC.forEach((s) => {
+    const on = s === cur, lt = t - s.start;
+    set(G[s.id], on ? Math.min(pr(lt, 0, 0.3), s.id === 'end' ? 1 : 1 - pr(lt, s.dur - 0.25, s.dur)) : 0);
+    if (on) F[s.id](lt, s.dur, s);
+  });
+  const lbl = T.chap[idx]; if (R.chapS.textContent !== lbl) R.chapS.textContent = lbl;
+  const lt = t - cur.start; set(R.chap, lbl ? Math.min(pr(lt, 0, 0.3), 1 - pr(lt, cur.dur - 0.25, cur.dur)) : 0, 0, (1 - pr(lt, 0, 0.3)) * -8);
+  // the mood of Sam in the intro follows the story
+  captions(t, cur);
+}
+window.seekAd = seekAd; window.READY = false;
+fetch(`story-${LANG}.json?ts=${Date.now()}`).then((r) => r.json()).then((d) => { D = d; build(); })
+  .then(() => Promise.all([...document.images].map((im) => (im.complete ? 1 : new Promise((ok) => { im.onload = im.onerror = ok; })))))
+  .then(() => document.fonts.ready)
+  .then(() => { window.READY = true; seekAd(0);
+    if (!Q.get('record')) { const t0 = performance.now(); (function loop() { seekAd(((performance.now() - t0) / 1000) % D.duration); requestAnimationFrame(loop); })(); } });
+</script>
+</body></html>

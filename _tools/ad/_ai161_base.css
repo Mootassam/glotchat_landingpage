@@ -1,0 +1,98 @@
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; overflow: hidden;
+    font-family: "Segoe UI Variable Display", "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif; }
+  #ad { position: relative; width: 540px; height: 960px; overflow: hidden; color: #0f172a; background: #f4f6fb; }
+  .g { position: absolute; inset: 0; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(46px); }
+  .dotgrid { position: absolute; inset: 0; background-image: radial-gradient(rgba(15,23,42,.075) 1.2px, transparent 1.3px); background-size: 22px 22px; }
+  .grad { background: linear-gradient(92deg, #0fb985, #0ea5e9 52%, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #mark { position: absolute; left: 22px; top: 36px; display: flex; align-items: center; gap: 9px; font-weight: 850; font-size: 19px; z-index: 9; }
+  #mark img { width: 30px; height: 30px; border-radius: 9px; }
+  .step { position: absolute; left: 0; right: 0; top: 92px; text-align: center; }
+  .step span { display: inline-block; padding: 4px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-weight: 850; font-size: 14px; letter-spacing: .6px; }
+  .ttl { position: absolute; left: 18px; right: 18px; top: 124px; text-align: center; font-weight: 850; font-size: 33px; line-height: 1.12; letter-spacing: -.5px; }
+  .ttl.big { top: 112px; font-size: 41px; }
+  /* a window around real screenshots */
+  .win { position: absolute; border-radius: 20px; overflow: hidden; background: #0f161e;
+         box-shadow: 0 30px 64px rgba(15,23,42,.32), 0 0 0 5px #fff, 0 0 0 6px rgba(15,23,42,.08); }
+  .win img { position: absolute; display: block; }
+  .tb { position: absolute; left: 0; right: 0; top: 0; height: 26px; background: #0b1117; display: flex; align-items: center; gap: 6px; padding: 0 11px; z-index: 2; }
+  .tb i { width: 9px; height: 9px; border-radius: 50%; display: block; }
+  .tb b { margin-left: 6px; color: #94a3b8; font-size: 11.5px; font-weight: 700; }
+  .cover { position: absolute; left: 0; right: 0; bottom: 0; background: #141c25; }
+  .ring { position: absolute; border: 3px solid #22c55e; border-radius: 14px; box-shadow: 0 0 0 4px rgba(34,197,94,.25), 0 0 26px rgba(34,197,94,.55); pointer-events: none; }
+  .tap { position: absolute; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; border: 3px solid #fff; background: rgba(34,197,94,.35); pointer-events: none; z-index: 8; }
+  .cur { position: absolute; width: 30px; height: 30px; z-index: 9; pointer-events: none; filter: drop-shadow(0 3px 5px rgba(0,0,0,.45)); }
+  .chip { position: absolute; display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; background: #fff; font-weight: 800; font-size: 16px;
+          box-shadow: 0 12px 26px rgba(15,23,42,.16); white-space: nowrap; }
+  .chip .ai { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; }
+  .chip .ai svg { width: 60%; height: 60%; }
+  .ai img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; display: block; }
+  .ipbig { position: absolute; left: 0; right: 0; text-align: center; }
+  .ipbig span { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 16px; background: #0f172a; color: #fff; font-weight: 850; font-size: 21px;
+                box-shadow: 0 14px 30px rgba(15,23,42,.28); }
+  .ipbig em { font-style: normal; color: #4ade80; font-family: "Cascadia Mono", Consolas, monospace; }
+  .okb { position: absolute; left: 0; right: 0; text-align: center; }
+  .okb span { display: inline-block; padding: 8px 16px; border-radius: 99px; background: #dcfce7; color: #15803d; font-weight: 850; font-size: 17px; }
+  /* WhatsApp chat (dark) with GlotChat's own additions (inject/polychat.js styles) */
+  .chat { position: absolute; left: 0; right: 0; bottom: 0; background: #0b141a; overflow: hidden;
+          background-image: radial-gradient(rgba(255,255,255,.035) 1px, transparent 1.2px); background-size: 16px 16px; }
+  .msgs { position: absolute; left: 12px; right: 12px; top: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .b { max-width: 82%; padding: 8px 10px 6px; border-radius: 10px; color: #e9edef; font-size: 15.5px; line-height: 1.38; position: relative; overflow: hidden;
+       font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .b.in { align-self: flex-start; background: #202c33; border-top-left-radius: 3px; }
+  .b.out { align-self: flex-end; background: #005c4b; border-top-right-radius: 3px; }
+  .b .tm { display: block; text-align: right; font-size: 10.5px; color: rgba(233,237,239,.55); margin-top: 2px; }
+  .pc-tr { display: block; margin-top: 5px; padding-top: 5px; border-top: 1px dashed rgba(127,127,127,.45); font-size: .93em; line-height: 1.38; opacity: .9; }
+  .pc-b { display: inline-flex; align-items: center; gap: 3px; font-size: 10.5px; font-weight: 700; letter-spacing: .02em; padding: 0 6px; border-radius: 9px;
+          margin-right: 6px; vertical-align: 1px; color: #fff; background: var(--acc, #10b981); }
+  .pc-b.orig { background: rgba(127,127,127,.5); }
+  .pc-b.v { background: #0ea5e9; } .pc-b.p { background: #f59e0b; }
+  .trbtn { display: inline-block; margin-top: 6px; font-size: 12.5px; font-weight: 650; padding: 2px 11px; border-radius: 10px; background: rgba(127,127,127,.22); color: #e9edef; }
+  .trbtn.hot { background: var(--acc, #10b981); color: #fff; }
+  .pg { height: 4px; border-radius: 2px; background: rgba(127,127,127,.3); overflow: hidden; margin: 7px 0 2px; width: 220px; }
+  .pg i { display: block; height: 100%; width: 0; background: var(--acc, #10b981); }
+  .voice { display: flex; align-items: center; gap: 10px; width: 270px; }
+  .voice .pl { width: 34px; height: 34px; border-radius: 50%; background: #0b141a33; display: grid; place-items: center; color: #aebac1; font-size: 15px; flex: none; }
+  .voice .wv { flex: 1; height: 26px; display: flex; align-items: center; gap: 2px; }
+  .voice .wv s { display: block; width: 3px; border-radius: 2px; background: #8696a0; text-decoration: none; }
+  .voice .av { width: 34px; height: 34px; border-radius: 50%; background: #e11d48; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; flex: none; }
+  .photo { width: 250px; height: 168px; border-radius: 6px; overflow: hidden; position: relative; background: linear-gradient(160deg, #e7dcc5, #d6c7a8);
+           display: flex; align-items: center; justify-content: center; }
+  .paper { width: 196px; padding: 12px 16px; background: #fffdf6; color: #1f2933; transform: rotate(-3deg); box-shadow: 0 6px 14px rgba(0,0,0,.25);
+           font-family: "Segoe Print", "Microsoft YaHei UI", cursive; font-size: 15px; line-height: 1.5; }
+  .paper b { display: block; font-size: 17px; margin-bottom: 2px; }
+  .comp { position: absolute; left: 0; right: 0; bottom: 0; height: 50px; background: #202c33; display: flex; align-items: center; gap: 10px; padding: 0 12px; }
+  .comp .in { flex: 1; height: 34px; border-radius: 9px; background: #2a3942; color: #e9edef; font-size: 15px; display: flex; align-items: center; padding: 0 12px; white-space: nowrap; overflow: hidden; }
+  .comp .in.ph { color: #8696a0; }
+  .comp .snd { width: 34px; height: 34px; border-radius: 50%; background: #00a884; display: grid; place-items: center; }
+  .comp .snd svg { width: 17px; height: 17px; fill: #fff; }
+  .caret { display: inline-block; width: 2px; height: 18px; background: #00a884; margin-left: 1px; }
+  .panel { position: absolute; left: 10px; right: 10px; bottom: 58px; background: #233138; color: #e9edef; border-radius: 16px; padding: 11px 13px;
+           border-top: 3px solid var(--acc, #10b981); box-shadow: 0 18px 50px rgba(0,0,0,.5); font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .panel .ph { display: flex; align-items: center; font-size: 13px; margin-bottom: 7px; gap: 8px; }
+  .panel .ph .grow { flex: 1; } .panel .lk { color: var(--acc, #10b981); font-weight: 650; font-size: 12.5px; }
+  .panel .ta { border: 1px solid #3b4a54; border-radius: 12px; background: #1b262c; padding: 9px 11px; font-size: 14.5px; line-height: 1.45; }
+  .panel .bk { font-size: 12.5px; margin: 7px 2px 0; color: #86efac; } .panel .mu { color: #8696a0; }
+  .panel .og { font-size: 12.5px; margin: 5px 2px 0; color: #c2cbd1; }
+  .panel .row { display: flex; gap: 7px; margin-top: 9px; justify-content: flex-end; }
+  .panel .bt { height: 30px; padding: 0 12px; border-radius: 10px; border: 1px solid #3b4a54; font-weight: 650; font-size: 12.5px; display: grid; place-items: center; }
+  .panel .bt.gh { border-color: transparent; color: #aebac1; }
+  .panel .bt.pr { background: var(--acc, #10b981); border-color: transparent; color: #fff; box-shadow: 0 6px 16px -6px var(--acc, #10b981); }
+  /* captions */
+  #cap { position: absolute; left: 22px; right: 22px; top: 702px; text-align: center; z-index: 9; }
+  #cap span { display: inline-block; padding: 9px 16px; border-radius: 14px; background: rgba(15,23,42,.9); color: #fff; font-weight: 750; font-size: 20px; line-height: 1.3;
+              box-shadow: 0 12px 28px rgba(15,23,42,.25); }
+  /* end */
+  .logo { position: absolute; left: 50%; width: 120px; height: 120px; margin-left: -60px; border-radius: 33px; box-shadow: 0 22px 50px rgba(16,185,129,.42); }
+  .bname { position: absolute; left: 0; right: 0; text-align: center; font-size: 58px; font-weight: 850; letter-spacing: -1.2px; }
+  .bline { position: absolute; left: 24px; right: 24px; text-align: center; font-size: 27px; font-weight: 800; line-height: 1.25; color: #1e293b; }
+  .cta { position: absolute; left: 0; right: 0; text-align: center; }
+  .cta span { display: inline-block; padding: 15px 30px; border-radius: 18px; background: linear-gradient(92deg, #10b981, #0ea5e9); color: #fff; font-weight: 850; font-size: 28px;
+              box-shadow: 0 18px 40px rgba(14,165,233,.38); }
+  .sub { position: absolute; left: 0; right: 0; text-align: center; font-size: 18px; font-weight: 700; color: #475569; }
+  .legal { position: absolute; left: 30px; right: 30px; text-align: center; font-size: 12px; color: #94a3b8; }
+  .brow { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 12px; }
+  .brow .ai { width: 50px; height: 50px; border-radius: 15px; display: grid; place-items: center; color: #fff; box-shadow: 0 10px 22px rgba(15,23,42,.18); }
+  .brow .ai svg { width: 60%; height: 60%; }

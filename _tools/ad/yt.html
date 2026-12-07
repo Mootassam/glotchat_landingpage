@@ -1,0 +1,383 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>GlotChat YouTube video</title>
+<!-- GlotChat YouTube video (16:9, ~92 s): multiple accounts on WhatsApp, Telegram, Messenger, Instagram and BAND, switching,
+     translation both ways, no character limit, voice, photo, a proxy IP per account, offline translation.
+     Every GlotChat screen is a REAL screenshot of the app (yt-cap/<lang>-*.png, 2360x1520); chats are drawn with GlotChat's styles.
+     Rendered frame by frame by yt_build.py.  ?lang=en|zh &record=1   (canvas 960x540, rendered at 2x = 1920x1080) -->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; overflow: hidden;
+    font-family: "Segoe UI Variable Display", "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif; }
+  #ad { position: relative; width: 960px; height: 540px; overflow: hidden; color: #0f172a; background: #f4f6fb; }
+  .g { position: absolute; inset: 0; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(50px); }
+  .dotgrid { position: absolute; inset: 0; background-image: radial-gradient(rgba(15,23,42,.07) 1.2px, transparent 1.3px); background-size: 22px 22px; }
+  .grad { background: linear-gradient(92deg, #0fb985, #0ea5e9 52%, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #mark { position: absolute; left: 24px; top: 18px; display: flex; align-items: center; gap: 8px; font-weight: 850; font-size: 17px; z-index: 9; }
+  #mark img { width: 26px; height: 26px; border-radius: 8px; }
+  /* the GlotChat window (real screenshot) with a camera */
+  #win { position: absolute; left: 24px; top: 58px; width: 620px; height: 421px; border-radius: 14px; overflow: hidden; background: #0f161e; z-index: 3;
+         box-shadow: 0 26px 60px rgba(15,23,42,.32), 0 0 0 4px #fff, 0 0 0 5px rgba(15,23,42,.08); }
+  #win .tb { position: absolute; left: 0; right: 0; top: 0; height: 22px; background: #0b1117; display: flex; align-items: center; gap: 6px; padding: 0 10px; z-index: 5; }
+  #win .tb i { width: 8px; height: 8px; border-radius: 50%; display: block; }
+  #win .tb b { margin-left: 6px; color: #94a3b8; font-size: 10.5px; font-weight: 700; }
+  #view { position: absolute; left: 0; top: 22px; width: 620px; height: 399px; overflow: hidden; }
+  #cam { position: absolute; left: 0; top: 0; width: 620px; height: 399px; transform-origin: 0 0; }
+  #cam > img { position: absolute; left: 0; top: 0; width: 620px; height: 399px; }
+  .stage { position: absolute; left: 168.1px; top: 29.4px; width: 451.9px; height: 369.6px; overflow: hidden; }
+  .ring { position: absolute; border: 2px solid #22c55e; border-radius: 8px; box-shadow: 0 0 0 3px rgba(34,197,94,.25), 0 0 16px rgba(34,197,94,.55); pointer-events: none; }
+  .tap { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; border: 2px solid #fff; background: rgba(34,197,94,.4); pointer-events: none; z-index: 8; }
+  .cur { position: absolute; width: 22px; height: 22px; z-index: 9; pointer-events: none; filter: drop-shadow(0 2px 4px rgba(0,0,0,.5)); }
+  /* chats (per app look) + GlotChat's additions */
+  .chat { position: absolute; inset: 0; font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif; }
+  .chat .hd { position: absolute; left: 0; right: 0; top: 0; height: 30px; display: flex; align-items: center; gap: 7px; padding: 0 10px; font-size: 10.5px; font-weight: 700; }
+  .chat .hd .av { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 9px; font-weight: 800; }
+  .chat .hd small { display: block; font-weight: 500; font-size: 8.5px; opacity: .65; }
+  .msgs { position: absolute; left: 10px; right: 10px; top: 40px; display: flex; flex-direction: column; gap: 7px; }
+  .b { max-width: 80%; padding: 6px 8px 4px; border-radius: 8px; font-size: 10.5px; line-height: 1.38; position: relative; overflow: hidden; white-space: pre-wrap; }
+  .b.in { align-self: flex-start; border-top-left-radius: 2px; } .b.out { align-self: flex-end; border-top-right-radius: 2px; }
+  .b .tm { display: block; text-align: right; font-size: 7.5px; opacity: .6; margin-top: 1px; }
+  .pc-tr { display: block; margin-top: 4px; padding-top: 4px; border-top: 1px dashed rgba(127,127,127,.5); font-size: .93em; line-height: 1.38; opacity: .92; white-space: pre-wrap; }
+  .pc-b { display: inline-flex; align-items: center; gap: 2px; font-size: 7.5px; font-weight: 700; padding: 0 5px; border-radius: 7px; margin-right: 4px; vertical-align: 1px; color: #fff; background: var(--acc, #10b981); }
+  .pc-b.orig { background: rgba(127,127,127,.55); } .pc-b.v { background: #0ea5e9; } .pc-b.p { background: #f59e0b; }
+  .trbtn { display: inline-block; margin-top: 4px; font-size: 9px; font-weight: 650; padding: 1px 8px; border-radius: 8px; background: rgba(127,127,127,.25); }
+  .trbtn.hot { background: var(--acc, #10b981); color: #fff; }
+  .pg { height: 3px; border-radius: 2px; background: rgba(127,127,127,.3); overflow: hidden; margin: 5px 0 1px; width: 160px; }
+  .pg i { display: block; height: 100%; width: 0; background: var(--acc, #10b981); }
+  .voice { display: flex; align-items: center; gap: 7px; width: 190px; }
+  .voice .pl { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; color: #aebac1; font-size: 10px; }
+  .voice .wv { flex: 1; height: 18px; display: flex; align-items: center; gap: 1.5px; }
+  .voice .wv s { display: block; width: 2px; border-radius: 1px; background: #8696a0; text-decoration: none; }
+  .voice .av2 { width: 22px; height: 22px; border-radius: 50%; background: #e11d48; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 9px; }
+  .photo { width: 170px; height: 112px; border-radius: 5px; overflow: hidden; background: linear-gradient(160deg, #e7dcc5, #d6c7a8); display: flex; align-items: center; justify-content: center; }
+  .paper { width: 132px; padding: 7px 10px; background: #fffdf6; color: #1f2933; transform: rotate(-3deg); box-shadow: 0 4px 10px rgba(0,0,0,.25);
+           font-family: "Segoe Print", "Microsoft YaHei UI", cursive; font-size: 10px; line-height: 1.45; white-space: normal; }
+  .paper b { display: block; font-size: 11.5px; }
+  .comp { position: absolute; left: 0; right: 0; bottom: 0; height: 34px; display: flex; align-items: center; gap: 7px; padding: 0 9px; }
+  .comp .in { flex: 1; height: 23px; border-radius: 7px; font-size: 10.5px; display: flex; align-items: center; padding: 0 9px; white-space: nowrap; overflow: hidden; }
+  .comp .snd { width: 23px; height: 23px; border-radius: 50%; background: #00a884; display: grid; place-items: center; }
+  .comp .snd svg { width: 12px; height: 12px; fill: #fff; }
+  .caret { display: inline-block; width: 1.5px; height: 12px; background: #00a884; margin-left: 1px; }
+  .panel { position: absolute; left: 8px; right: 8px; bottom: 40px; background: #233138; color: #e9edef; border-radius: 11px; padding: 8px 10px;
+           border-top: 2px solid var(--acc, #10b981); box-shadow: 0 12px 34px rgba(0,0,0,.5); font-size: 10px; }
+  .panel .ph { display: flex; align-items: center; margin-bottom: 5px; } .panel .ph .grow { flex: 1; } .panel .lk { color: var(--acc, #10b981); font-weight: 650; }
+  .panel .ta { border: 1px solid #3b4a54; border-radius: 8px; background: #1b262c; padding: 6px 8px; font-size: 10.5px; line-height: 1.4; }
+  .panel .bk { margin: 5px 1px 0; color: #86efac; } .panel .mu { color: #8696a0; } .panel .og { margin: 3px 1px 0; color: #c2cbd1; }
+  .panel .row { display: flex; gap: 5px; margin-top: 6px; justify-content: flex-end; }
+  .panel .bt { height: 21px; padding: 0 9px; border-radius: 7px; border: 1px solid #3b4a54; font-weight: 650; display: grid; place-items: center; }
+  .panel .bt.gh { border-color: transparent; color: #aebac1; } .panel .bt.pr { background: var(--acc, #10b981); border-color: transparent; color: #fff; }
+  /* right column */
+  .side { position: absolute; left: 668px; width: 270px; }
+  .step span { display: inline-block; padding: 3px 11px; border-radius: 99px; background: #0f172a; color: #fff; font-weight: 850; font-size: 11.5px; letter-spacing: .6px; }
+  .ttl { font-weight: 850; font-size: 27px; line-height: 1.13; letter-spacing: -.4px; }
+  .pts { display: flex; flex-direction: column; gap: 9px; }
+  .pt { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 15px; color: #1e293b; line-height: 1.25; }
+  .pt .ic { width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center; flex: none; color: #fff; font-size: 14px; box-shadow: 0 6px 14px rgba(15,23,42,.14); }
+  .pt .ic svg { width: 62%; height: 62%; } .pt .ic img { width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+  .pt.on { color: #0f172a; } .pt.dim { opacity: .45; }
+  .ipbox { display: inline-flex; flex-direction: column; gap: 6px; }
+  .ipbox span { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 12px; background: #0f172a; color: #fff; font-weight: 800; font-size: 14px; }
+  .ipbox em { font-style: normal; color: #4ade80; font-family: "Cascadia Mono", Consolas, monospace; }
+  #cap { position: absolute; left: 24px; width: 620px; top: 494px; text-align: center; z-index: 9; }
+  #cap span { display: inline-block; padding: 6px 14px; border-radius: 11px; background: rgba(15,23,42,.9); color: #fff; font-weight: 700; font-size: 15px; line-height: 1.3; }
+  /* hook + end (full canvas) */
+  .big { position: absolute; left: 668px; width: 270px; font-weight: 850; font-size: 34px; line-height: 1.1; letter-spacing: -.6px; }
+  .logo { position: absolute; left: 50%; width: 92px; height: 92px; margin-left: -46px; border-radius: 26px; box-shadow: 0 18px 40px rgba(16,185,129,.42); }
+  .bname { position: absolute; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 850; letter-spacing: -1px; }
+  .bline { position: absolute; left: 0; right: 0; text-align: center; font-size: 22px; font-weight: 800; color: #1e293b; }
+  .tiles { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 10px; }
+  .tile { width: 148px; padding: 10px 10px; border-radius: 14px; background: #fff; box-shadow: 0 10px 24px rgba(15,23,42,.1); text-align: center; font-weight: 750; font-size: 12.5px; line-height: 1.25; }
+  .tile i { display: block; font-style: normal; font-size: 22px; margin-bottom: 4px; }
+  .cta { position: absolute; left: 0; right: 0; text-align: center; }
+  .cta span { display: inline-block; padding: 11px 26px; border-radius: 15px; background: linear-gradient(92deg, #10b981, #0ea5e9); color: #fff; font-weight: 850; font-size: 24px; box-shadow: 0 14px 32px rgba(14,165,233,.38); }
+  .sub { position: absolute; left: 0; right: 0; text-align: center; font-size: 14px; font-weight: 700; color: #475569; }
+  .legal { position: absolute; left: 0; right: 0; text-align: center; font-size: 10px; color: #94a3b8; }
+  .brow { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 10px; }
+  .brow .ai, .hchip .ai { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; box-shadow: 0 8px 18px rgba(15,23,42,.18); overflow: hidden; }
+  .ai svg { width: 60%; height: 60%; } .ai img { width: 100%; height: 100%; object-fit: cover; display: block; }
+</style></head>
+<body>
+<div id="ad"><div class="blob"></div><div class="blob"></div><div class="blob"></div><div class="dotgrid"></div></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const LANG = Q.get('lang') || 'en';
+const CAP = (n) => `yt-cap/${LANG}-${n}.png`;
+const SW = 620 / 2360;                              // screenshot px -> window px
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const io = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const pr = (t, a, b) => eo((t - a) / (b - a));
+const back = (x) => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const ad = document.getElementById('ad');
+const el = (html, parent = ad) => { const d = document.createElement('div'); d.innerHTML = html.trim(); const n = d.firstChild; parent.append(n); return n; };
+const set = (n, o, x = 0, y = 0, s = 1) => { n.style.opacity = o.toFixed(3); n.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)})`; n.style.visibility = o < 0.002 ? 'hidden' : 'visible'; };
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const LOGO = '../../assets/img/icon-512.png';
+const SEND = '<svg viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>';
+const CURSOR = '<svg class="cur" viewBox="0 0 24 24"><path d="M4 2.5 4 20l4.6-4.4 3 6.6 3-1.4-3-6.4 6.4-.4z" fill="#fff" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+const THEME = {   // each app's own chat look
+  wa: { bg: '#0b141a', hd: '#202c33', fg: '#e9edef', in: '#202c33', out: '#005c4b', comp: '#202c33', inp: '#2a3942' },
+  tg: { bg: '#0e1621', hd: '#17212b', fg: '#f5f5f5', in: '#182533', out: '#2b5278', comp: '#17212b', inp: '#242f3d' },
+  ms: { bg: '#000000', hd: '#1c1c1e', fg: '#f5f5f5', in: '#303030', out: 'linear-gradient(135deg,#0866ff,#a033ff)', comp: '#1c1c1e', inp: '#2c2c2e' },
+  ig: { bg: '#000000', hd: '#000000', fg: '#f5f5f5', in: '#262626', out: 'linear-gradient(135deg,#7c3aed,#c13584)', comp: '#000000', inp: '#262626' },
+  bd: { bg: '#eef1f4', hd: '#ffffff', fg: '#1f2933', in: '#ffffff', out: '#dcfce7', comp: '#ffffff', inp: '#f1f3f6' },
+};
+
+let D, SEC, T, G = {}, R = {};
+const grow = [];
+// window px of a screenshot point
+const wp = (px, py) => [px * SW, py * SW];
+// ad px of a screenshot point, given the camera
+function adp(px, py) { const [x, y] = wp(px, py); const c = R.camNow; return [24 + c.tx + x * c.z, 58 + 22 + c.ty + y * c.z]; }
+// screenshot point under an ad point (inverse of adp): aim the cursor at a real element on screen
+function shotOf(n) { const r = n.getBoundingClientRect(), a = ad.getBoundingClientRect(), c = R.camNow; return [((r.left - a.left + r.width / 2 - 24 - c.tx) / c.z) / SW, ((r.top - a.top + r.height / 2 - 80 - c.ty) / c.z) / SW]; }
+function camAt(z, fx, fy) {                         // zoom z on screenshot point (fx, fy), clamped to the window
+  const [x, y] = wp(fx, fy);
+  let tx = 310 - x * z, ty = 199.5 - y * z;
+  tx = Math.min(0, Math.max(620 - 620 * z, tx)); ty = Math.min(0, Math.max(399 - 399 * z, ty));
+  return { z, tx, ty };
+}
+function setCam(c) { R.camNow = c; R.cam.style.transform = `translate(${c.tx.toFixed(2)}px, ${c.ty.toFixed(2)}px) scale(${c.z.toFixed(4)})`; }
+function lerpCam(a, b, k) { k = io(k); return { z: a.z + (b.z - a.z) * k, tx: a.tx + (b.tx - a.tx) * k, ty: a.ty + (b.ty - a.ty) * k }; }
+// camera keys: [[t, z, fx, fy], ...]
+function camPath(lt, keys) {
+  let c = camAt(keys[0][1], keys[0][2], keys[0][3]);
+  for (let i = 0; i < keys.length; i++) {
+    if (lt >= keys[i][0]) c = camAt(keys[i][1], keys[i][2], keys[i][3]);
+    if (i + 1 < keys.length && lt >= keys[i][0] && lt < keys[i + 1][0]) { c = lerpCam(camAt(keys[i][1], keys[i][2], keys[i][3]), camAt(keys[i + 1][1], keys[i + 1][2], keys[i + 1][3]), (lt - keys[i][0]) / (keys[i + 1][0] - keys[i][0])); break; }
+  }
+  setCam(c);
+}
+function shotSet(name) { if (R.img._n !== name) { R.img.src = R.pre[name].src; R.img._n = name; } }
+function moveCursor(lt, path, alpha) {
+  let p = path[0][1];
+  for (let i = 0; i < path.length; i++) {
+    if (lt >= path[i][0]) p = path[i][1];
+    if (i + 1 < path.length && lt >= path[i][0] && lt < path[i + 1][0]) { const k = io((lt - path[i][0]) / (path[i + 1][0] - path[i][0])); const a = path[i][1], b = path[i + 1][1]; p = [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]; break; }
+  }
+  const q = adp(p[0], p[1]);
+  R.cur.style.left = (q[0] - 3) + 'px'; R.cur.style.top = (q[1] - 2) + 'px'; set(R.cur, alpha);
+}
+function tap(lt, t0, px, py) { const q = adp(px, py), p = clamp((lt - t0) / 0.45); R.tap.style.left = q[0] + 'px'; R.tap.style.top = q[1] + 'px'; set(R.tap, p > 0 && p < 1 ? 1 - p : 0, 0, 0, 0.4 + p * 1.2); }
+function ringAt(n, x0, y0, x1, y1, a) { const [ax, ay] = wp(x0, y0), [bx, by] = wp(x1, y1); Object.assign(n.style, { left: ax + 'px', top: ay + 'px', width: (bx - ax) + 'px', height: (by - ay) + 'px' }); set(n, a); }
+
+// a chat drawn in the stage, in one app's look
+function chat(app, who, sub, avc) {
+  const th = THEME[app];
+  const n = el(`<div class="chat" style="background:${th.bg};color:${th.fg};--acc:${T.acc}"><div class="hd" style="background:${th.hd};color:${th.fg}"><div class="av" style="background:${avc}">${esc(who[0])}</div><div>${esc(who)}<small>${esc(sub)}</small></div></div><div class="msgs"></div>
+     <div class="comp" style="background:${th.comp}"><div class="in" style="background:${th.inp};color:${app === 'bd' ? '#6b7280' : '#8696a0'}">${esc(T.ph)}</div><div class="snd">${SEND}</div></div></div>`, R.stage);
+  n.msgs = n.querySelector('.msgs'); n.inp = n.querySelector('.comp .in'); n.th = th; n.app = app;
+  return n;
+}
+function bubble(c, dir, html) { const th = c.th; return el(`<div class="b ${dir}" style="background:${dir === 'in' ? th.in : th.out};color:${dir === 'out' && c.app !== 'bd' ? '#fff' : th.fg};${c.app === 'bd' ? 'box-shadow:0 1px 3px rgba(0,0,0,.12);' : ''}">${html}</div>`, c.msgs); }
+const trLine = (code, text, cls = '') => `<div class="pc-tr"><span class="pc-b ${cls}">🌐 ${esc(code)}</span>${esc(text)}</div>`;
+
+function build() {
+  T = D.text; SEC = D.sections; window.DURATION = D.duration;
+  const [b1, b2, b3] = ad.querySelectorAll('.blob');
+  Object.assign(b1.style, { width: '420px', height: '420px', left: '-140px', top: '-160px', background: 'rgba(16,185,129,.28)' });
+  Object.assign(b2.style, { width: '460px', height: '460px', right: '-160px', top: '120px', background: 'rgba(124,58,237,.18)' });
+  Object.assign(b3.style, { width: '440px', height: '440px', left: '160px', bottom: '-260px', background: 'rgba(14,165,233,.22)' });
+  R.blobs = [b1, b2, b3];
+  SEC.forEach((s) => { G[s.id] = el('<div class="g"></div>'); });
+  R.mark = el(`<div id="mark"><img src="${LOGO}">GlotChat</div>`);
+  // the window
+  R.win = el(`<div id="win"><div class="tb"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><b>GlotChat</b></div><div id="view"><div id="cam"><img></div></div></div>`);
+  R.cam = R.win.querySelector('#cam'); R.img = R.cam.querySelector('img');
+  R.pre = {};
+  for (const k of ['wa', 'wa2', 'wa3', 'telegram', 'messenger', 'instagram', 'band', 'switcher', 'add', 'settings', 'proxy-a', 'proxy-b']) { const im = new Image(); im.src = CAP(k); R.pre[k] = im; }
+  R.stage = el('<div class="stage"></div>', R.cam);
+  R.ring = el('<div class="ring"></div>', R.cam); R.ring2 = el('<div class="ring"></div>', R.cam);
+  R.tap = el('<div class="tap"></div>'); R.cur = el(CURSOR);
+  setCam(camAt(1, 1180, 760));
+  // chats for the five apps
+  R.chats = {};
+  for (const [k, c] of Object.entries(T.apps)) {
+    const ch = chat(k, c.who, c.sub, c.col);
+    ch.inB = bubble(ch, 'in', `${esc(c.in)}${trLine(c.code, c.tr)}<span class="tm">${c.tm}</span>`);
+    ch.trEl = ch.inB.querySelector('.pc-tr'); grow.push(ch.trEl);
+    R.chats[k] = ch;
+  }
+  // translate scene: WhatsApp chat with the send preview
+  const C = T.translate;
+  const tc = chat('wa', C.who, C.sub, '#e11d48'); R.tc = tc;
+  tc.inB = bubble(tc, 'in', `${esc(C.in1)}${trLine(C.code1, C.tr1)}<span class="tm">10:42</span>`); tc.trEl = tc.inB.querySelector('.pc-tr'); grow.push(tc.trEl);
+  tc.outB = bubble(tc, 'out', `${esc(C.out)}${trLine(C.code2, C.mine, 'orig')}<span class="tm">10:43 ✓✓</span>`);
+  tc.panel = el(`<div class="panel"><div class="ph"><span>${C.sendIn}</span><span class="grow"></span><span class="lk">${esc(C.change)}</span></div>
+     <div class="ta">${esc(C.out)}</div><div class="bk"><span class="mu">${esc(C.back)}</span> ${esc(C.backT)}</div><div class="og"><span class="mu">${esc(C.wrote)}</span> ${esc(C.mine)}</div>
+     <div class="row"><span class="bt gh">${esc(C.edit)}</span><span class="bt">${esc(C.orig)}</span><span class="bt pr">${esc(C.send)}</span></div></div>`, tc);
+  // long message
+  const Lm = T.long; const lc = chat('wa', C.who, C.sub, '#e11d48'); R.lc = lc;
+  lc.inB = bubble(lc, 'in', `${esc(Lm.text)}${trLine(Lm.code, Lm.tr)}<span class="tm">10:47</span>`); lc.trEl = lc.inB.querySelector('.pc-tr'); grow.push(lc.trEl);
+  // voice + photo
+  const V = T.voice, P = T.photo;
+  const bars = Array.from({ length: 26 }, (_, i) => `<s style="height:${(4 + Math.abs(Math.sin(i * 1.7) * 12 + Math.sin(i * 0.6) * 4)).toFixed(0)}px"></s>`).join('');
+  const vc = chat('wa', C.who, C.sub, '#e11d48'); R.vc = vc;
+  vc.inB = bubble(vc, 'in', `<div class="voice"><div class="av2">M</div><div class="pl">▶</div><div class="wv">${bars}</div></div><span class="tm">0:07 · 10:51</span><div><span class="trbtn">${esc(V.btn)}</span></div><div class="pg"><i></i></div><div class="pc-tr vres"><div><span class="pc-b v">🎤 ${esc(V.l1)}</span>${esc(V.text)}</div><div style="margin-top:4px;padding-top:4px;border-top:1px dashed rgba(127,127,127,.5)"><span class="pc-b">🌐 ${esc(V.code)}</span>${esc(V.tr)}</div></div>`);
+  vc.btn = vc.inB.querySelector('.trbtn'); vc.pg = vc.inB.querySelector('.pg'); vc.res = vc.inB.querySelector('.vres'); grow.push(vc.res, vc.pg);
+  const pc = chat('wa', C.who, C.sub, '#e11d48'); R.pc = pc;
+  pc.inB = bubble(pc, 'in', `<div class="photo"><div class="paper"><b>${esc(P.paper[0])}</b>${P.paper.slice(1).map(esc).join('<br>')}</div></div><span class="tm">10:55</span><div><span class="trbtn">${esc(P.btn)}</span></div><div class="pg"><i></i></div><div class="pc-tr pres"><div><span class="pc-b p">🔤 ${esc(P.l1)}</span>${esc(P.text)}</div><div style="margin-top:4px;padding-top:4px;border-top:1px dashed rgba(127,127,127,.5)"><span class="pc-b">🌐 ${esc(P.code)}</span>${esc(P.tr)}</div></div>`);
+  pc.btn = pc.inB.querySelector('.trbtn'); pc.pg = pc.inB.querySelector('.pg'); pc.res = pc.inB.querySelector('.pres'); grow.push(pc.res, pc.pg);
+  R.allChats = [...Object.values(R.chats), tc, lc, vc, pc];
+
+  // right column per scene
+  const side = (g, k, extra = '') => { const S = T.side[k]; return el(`<div class="side" style="top:92px"><div class="step"><span>${esc(S.n)}</span></div><div class="ttl" style="margin-top:9px">${S.t}</div>
+     <div class="pts" style="margin-top:16px">${S.pts.map(([ic, bg, txt]) => `<div class="pt"><div class="ic" style="background:${bg}">${T.icons[ic] || ic}</div><span>${esc(txt)}</span></div>`).join('')}</div>${extra}</div>`, g); };
+  for (const k of ['apps', 'accounts', 'add', 'translate', 'long', 'voice', 'photo', 'proxy']) {
+    R['side_' + k] = side(G[k], k, k === 'proxy' ? `<div class="ipbox" style="margin-top:16px">${T.proxy.ips.map(([n, ip]) => `<span>🌍 ${esc(n)} <em>${esc(ip)}</em></span>`).join('')}</div>` : '');
+    R['side_' + k]._pts = [...R['side_' + k].querySelectorAll('.pt')];
+    R['side_' + k]._ip = [...R['side_' + k].querySelectorAll('.ipbox span')];
+  }
+  // hook
+  R.hookT = el(`<div class="big" style="top:108px">${T.hook.title}</div>`, G.hook);
+  R.hookChips = el(`<div class="brow hchip" style="left:668px;right:auto;justify-content:flex-start;top:330px">${T.hook.apps.map(([ic, col]) => `<div class="ai" style="background:${col}">${T.icons[ic]}</div>`).join('')}</div>`, G.hook);
+  R.hookSub = el(`<div style="position:absolute;left:668px;width:270px;top:388px;font-weight:750;font-size:16px;color:#334155">${esc(T.hook.sub)}</div>`, G.hook);
+  // end
+  const E = T.end;
+  R.logo = el(`<img class="logo" src="${LOGO}" style="top:52px">`, G.end);
+  R.bname = el(`<div class="bname" style="top:150px">GlotChat</div>`, G.end);
+  R.bline = el(`<div class="bline" style="top:214px">${E.line}</div>`, G.end);
+  R.tiles = el(`<div class="tiles" style="top:262px">${E.tiles.map(([i, t]) => `<div class="tile"><i>${i}</i>${esc(t)}</div>`).join('')}</div>`, G.end);
+  R.cta = el(`<div class="cta" style="top:372px"><span>${esc(E.cta)}</span></div>`, G.end);
+  R.sub = el(`<div class="sub" style="top:432px">${esc(E.sub)}</div>`, G.end);
+  R.legal = el(`<div class="legal" style="top:506px">${esc(E.legal)}</div>`, G.end);
+  R.cap = el('<div id="cap"><span></span></div>'); R.capSpan = R.cap.querySelector('span');
+}
+function measure() { for (const n of grow) { n.style.height = 'auto'; n._h = n.offsetHeight; n.style.overflow = 'hidden'; } }
+const growTo = (n, p) => { n.style.height = (n._h * p).toFixed(1) + 'px'; n.style.opacity = p.toFixed(3); const z = p < 0.01; n.style.marginTop = z ? '0px' : ''; n.style.paddingTop = z ? '0px' : ''; n.style.borderTopWidth = z ? '0px' : ''; };
+function showChat(c) { R.allChats.forEach((x) => { x.style.display = x === c ? '' : 'none'; }); }
+function sidePts(sd, lt, times) { sd._pts.forEach((p, i) => set(p, pr(lt, times[i], times[i] + 0.3), (1 - pr(lt, times[i], times[i] + 0.3)) * 14)); set(sd, pr(lt, 0, 0.3)); }
+const RAIL = { wa: 180, tg: 330, ms: 478, ig: 627, bd: 776 };   // rail icon y (screenshot px), x = 75
+const SHOT = { wa: 'wa', tg: 'telegram', ms: 'messenger', ig: 'instagram', bd: 'band' };
+
+const F = {
+  hook(lt) {
+    shotSet('wa'); showChat(R.chats.wa); growTo(R.chats.wa.trEl, 1); set(R.chats.wa.inB, 1);
+    camPath(lt, [[0, 1.5, 700, 700], [4.5, 1.0, 1180, 760]]);
+    set(R.hookT, pr(lt, 0.2, 0.6), (1 - pr(lt, 0.2, 0.6)) * 20);
+    R.hookChips.querySelectorAll('.ai').forEach((c, i) => set(c, pr(lt, 1.6 + i * 0.25, 1.9 + i * 0.25), 0, (1 - pr(lt, 1.6 + i * 0.25, 1.9 + i * 0.25)) * 14, 0.6 + 0.4 * back((lt - 1.6 - i * 0.25) / 0.35)));
+    set(R.hookSub, pr(lt, 3.0, 3.4));
+    set(R.cur, 0); set(R.tap, 0); set(R.ring, 0); set(R.ring2, 0);
+  },
+  apps(lt, dur, s) {
+    const order = ['wa', 'tg', 'ms', 'ig', 'bd'], seg = s.ev.seg, i = clamp(Math.floor(lt / seg), 0, 4), k = order[i], l2 = lt - i * seg;
+    shotSet(SHOT[k]); showChat(R.chats[k]);
+    set(R.chats[k].inB, pr(l2, 0.35, 0.6), 0, (1 - pr(l2, 0.35, 0.6)) * 8); growTo(R.chats[k].trEl, pr(l2, 0.9, 1.3));
+    camPath(lt, [[0, 1.0, 1180, 760], [dur, 1.0, 1180, 760]]);
+    const nxt = order[Math.min(4, i + 1)];
+    moveCursor(l2, [[0, [75, RAIL[k]]], [seg - 1.0, [75, RAIL[k]]], [seg - 0.35, [75, RAIL[nxt]]], [seg, [75, RAIL[nxt]]]], i < 4 ? pr(lt, 0.2, 0.5) : 1 - pr(l2, 1.0, 1.4));
+    if (i < 4) tap(l2, seg - 0.3, 75, RAIL[nxt]); else set(R.tap, 0);
+    ringAt(R.ring, 10, RAIL[k] - 64, 140, RAIL[k] + 72, pr(l2, 0.05, 0.3) * (1 - pr(l2, seg - 0.35, seg - 0.1)));
+    set(R.ring2, 0);
+    const sd = R.side_apps; set(sd, pr(lt, 0, 0.3)); sd._pts.forEach((p, j) => { set(p, pr(lt, 0.2 + j * 0.15, 0.5 + j * 0.15)); p.classList.toggle('dim', j !== i); p.classList.toggle('on', j === i); });
+  },
+  accounts(lt, dur, s) {
+    const e = s.ev;
+    const shot = lt < e.a2 ? 'wa' : lt < e.a3 ? 'wa2' : lt < e.sw ? 'wa3' : 'switcher';
+    shotSet(shot); showChat(null);
+    camPath(lt, [[0, 1.0, 1180, 760], [1.0, 1.55, 700, 700], [e.sw - 0.2, 1.55, 700, 700], [e.sw + 0.3, 1.22, 1180, 620], [dur, 1.22, 1180, 620]]);
+    moveCursor(lt, [[0, [500, 360]], [0.6, [500, 360]], [e.a2 - 0.3, [420, 572]], [e.a3 - 0.3, [420, 796]], [e.sw - 0.6, [420, 796]], [dur, [420, 796]]], pr(lt, 0.2, 0.5) * (1 - pr(lt, e.sw - 0.5, e.sw - 0.2)));
+    if (lt < e.a3) tap(lt, e.a2 - 0.25, 420, 572); else tap(lt, e.a3 - 0.25, 420, 796);
+    ringAt(R.ring, 172, 292, 618, 1018, pr(lt, 1.0, 1.4) * (1 - pr(lt, e.a2 - 0.4, e.a2)));
+    ringAt(R.ring2, 676, 130, 1690, 196, pr(lt, e.sw + 0.4, e.sw + 0.7));
+    sidePts(R.side_accounts, lt, [0.3, e.a2, e.sw]);
+  },
+  add(lt, dur, s) {
+    const e = s.ev; shotSet(lt < e.done ? 'add' : 'wa3'); showChat(null);
+    camPath(lt, [[0, 1.0, 1180, 760], [0.6, 1.45, 1180, 760], [e.done - 0.2, 1.45, 1180, 760], [e.done + 0.3, 1.0, 1180, 760], [dur, 1.0, 1180, 760]]);
+    moveCursor(lt, [[0, [1700, 1300]], [0.6, [1700, 1300]], [1.4, [1180, 630]], [2.6, [1180, 630]], [3.4, [1465, 1132]], [dur, [1465, 1132]]], pr(lt, 0.2, 0.5) * (1 - pr(lt, e.done - 0.3, e.done)));
+    if (lt < 2.8) tap(lt, 1.45, 1180, 630); else tap(lt, 3.45, 1465, 1132);
+    ringAt(R.ring, 668, 588, 1694, 672, pr(lt, 1.5, 1.8) * (1 - pr(lt, 3.0, 3.3)));
+    ringAt(R.ring2, 172, 740, 618, 852, pr(lt, e.done + 0.3, e.done + 0.6));
+    sidePts(R.side_add, lt, [0.3, 1.5, 3.5]);
+  },
+  translate(lt, dur, s) {
+    const e = s.ev, c = R.tc, C = T.translate;
+    shotSet(lt < e.chat ? 'settings' : 'wa'); showChat(lt < e.chat ? null : c);
+    camPath(lt, lt < e.chat ? [[0, 1.0, 1180, 760], [0.6, 1.8, 1860, 330], [e.chat, 1.8, 1860, 330]] : [[e.chat, 1.37, 1500, 820], [dur, 1.37, 1500, 820]]);
+    ringAt(R.ring, 1440, 240, 2330, 388, lt < e.chat ? pr(lt, 0.9, 1.2) * (1 - pr(lt, e.chat - 0.3, e.chat)) : 0); set(R.ring2, 0);
+    set(c.inB, pr(lt, e.in1, e.in1 + 0.25), 0, (1 - pr(lt, e.in1, e.in1 + 0.25)) * 10); growTo(c.trEl, pr(lt, e.tr1, e.tr1 + 0.35));
+    const k = Math.round(C.mine.length * clamp((lt - e.type) / (e.typeEnd - e.type)));
+    c.inp.style.color = lt >= e.type && lt < e.sent ? '#e9edef' : '#8696a0';
+    c.inp.innerHTML = lt < e.type || lt >= e.sent ? esc(T.ph) : esc(C.mine.slice(0, k)) + (lt < e.panel ? '<span class="caret"></span>' : '');
+    set(c.panel, lt >= e.panel && lt < e.sent ? pr(lt, e.panel, e.panel + 0.3) : 0, 0, (1 - pr(lt, e.panel, e.panel + 0.3)) * 14);
+    set(c.outB, pr(lt, e.sent, e.sent + 0.3), 0, (1 - pr(lt, e.sent, e.sent + 0.3)) * 10);
+    const send = lt >= e.panel && lt < e.sent ? (c._send = shotOf(c.panel.querySelector('.bt.pr'))) : (c._send || [2200, 1300]);
+    moveCursor(lt, lt < e.chat ? [[0, [2000, 1200]], [0.6, [2000, 1200]], [1.2, [1860, 330]], [e.chat, [1860, 330]]] : [[e.chat, [1900, 1300]], [e.panel + 0.4, [1900, 1300]], [e.sent - 0.4, send], [dur, send]], pr(lt, 0.2, 0.5) * (1 - pr(lt, dur - 0.4, dur)));
+    if (lt < e.chat) tap(lt, 1.25, 1860, 330); else tap(lt, e.sent - 0.3, send[0], send[1]);
+    sidePts(R.side_translate, lt, [0.3, e.in1 + 0.6, e.panel]);
+  },
+  long(lt, dur, s) {
+    const e = s.ev, c = R.lc; shotSet('wa'); showChat(c);
+    const h = c.inB.offsetHeight;
+    camPath(lt, [[0, 1.37, 1500, 560], [e.tr + 0.4, 1.37, 1500, 560], [dur - 0.5, 1.37, 1500, 1000], [dur, 1.37, 1500, 1000]]);
+    set(c.inB, pr(lt, e.in, e.in + 0.3), 0, (1 - pr(lt, e.in, e.in + 0.3)) * 10); growTo(c.trEl, pr(lt, e.tr, e.tr + 0.8));
+    set(R.cur, 0); set(R.tap, 0); set(R.ring, 0); set(R.ring2, 0);
+    sidePts(R.side_long, lt, [0.3, e.tr, e.tr + 1.2]);
+  },
+  voice(lt, dur, s) { media(lt, dur, s, R.vc, R.side_voice); },
+  photo(lt, dur, s) { media(lt, dur, s, R.pc, R.side_photo); },
+  proxy(lt, dur, s) {
+    const e = s.ev, off = T.proxy.off, b = lt >= e.b;
+    shotSet(b ? 'proxy-b' : 'proxy-a'); showChat(null);
+    const l2 = b ? lt - e.b : lt;
+    camPath(l2, [[0, 1.0, 1180, 760], [0.6, 2.0, 1860, 1080 + off], [dur, 2.0, 1860, 1080 + off]]);
+    const chk = [1400 + 822, 1075 + off];
+    moveCursor(l2, [[0, [2100, 1350]], [0.6, [2100, 1350]], [1.1, chk], [dur, chk]], pr(l2, 0.2, 0.5));
+    tap(l2, 1.15, chk[0], chk[1]);
+    ringAt(R.ring, 1420, 1110 + off, 2330, 1170 + off, pr(l2, 1.4, 1.7)); set(R.ring2, 0);
+    const sd = R.side_proxy; sidePts(sd, lt, [0.3, 2.0, 5.0]);
+    sd._ip.forEach((n, i) => set(n, pr(lt, (i ? e.b : 0) + 1.7, (i ? e.b : 0) + 2.0), (1 - pr(lt, (i ? e.b : 0) + 1.7, (i ? e.b : 0) + 2.0)) * 12));
+  },
+  end(lt) {
+    set(R.logo, pr(lt, 0, 0.4), 0, 0, 0.6 + 0.4 * back(lt / 0.5));
+    set(R.bname, pr(lt, 0.2, 0.55), 0, (1 - pr(lt, 0.2, 0.55)) * 12);
+    set(R.bline, pr(lt, 0.4, 0.75));
+    R.tiles.querySelectorAll('.tile').forEach((t, i) => set(t, pr(lt, 0.7 + i * 0.18, 1.0 + i * 0.18), 0, (1 - pr(lt, 0.7 + i * 0.18, 1.0 + i * 0.18)) * 14));
+    set(R.cta, pr(lt, 1.6, 1.9), 0, 0, 0.85 + 0.15 * back((lt - 1.6) / 0.5) + Math.sin(Math.max(0, lt - 2.4) * 4) * 0.012);
+    set(R.sub, pr(lt, 1.9, 2.2)); set(R.legal, pr(lt, 2.1, 2.5));
+  },
+};
+function media(lt, dur, s, c, sd) {
+  const e = s.ev; shotSet('wa'); showChat(c);
+  camPath(lt, [[0, 1.37, 1500, 640], [dur, 1.37, 1500, 700]]);
+  set(c.inB, pr(lt, e.in, e.in + 0.3), 0, (1 - pr(lt, e.in, e.in + 0.3)) * 10);
+  c.btn.className = 'trbtn' + (lt >= e.click - 0.25 && lt < e.done ? ' hot' : '');
+  c.btn.parentNode.style.display = lt < e.done ? '' : 'none';
+  growTo(c.pg, lt >= e.click && lt < e.done ? 1 : 0); c.pg.firstChild.style.width = (clamp((lt - e.click) / (e.done - e.click)) * 100).toFixed(1) + '%';
+  growTo(c.res, pr(lt, e.done, e.done + 0.4));
+  const bp = lt < e.done ? shotOf(c.btn) : null;
+  if (bp) c._bp = bp;
+  const p = c._bp || [1500, 700];
+  moveCursor(lt, [[0, [2000, 1300]], [0.4, [2000, 1300]], [e.click - 0.3, p], [dur, p]], pr(lt, 0.2, 0.5) * (1 - pr(lt, e.done + 0.2, e.done + 0.5)));
+  tap(lt, e.click - 0.05, p[0], p[1]); set(R.ring, 0); set(R.ring2, 0);
+  sidePts(sd, lt, [0.3, e.done, e.done + 0.8]);
+}
+
+function seekAd(t) {
+  t = Math.min(t, D.duration - 0.001);
+  R.blobs.forEach((b, i) => { b.style.transform = `translate(${(Math.sin(t * 0.5 + i * 2) * 30).toFixed(1)}px, ${(Math.cos(t * 0.4 + i) * 24).toFixed(1)}px)`; });
+  const cur = SEC.find((x) => t < x.start + x.dur) || SEC[SEC.length - 1];
+  SEC.forEach((s) => {
+    const on = s === cur, lt = t - s.start;
+    const a = on ? Math.min(pr(lt, 0, 0.25), s.id === 'end' ? 1 : 1 - pr(lt, s.dur - 0.22, s.dur)) : 0;
+    set(G[s.id], a);
+    if (on) F[s.id](lt, s.dur, s);
+  });
+  const lt = t - cur.start;
+  const winA = cur.id === 'end' ? 0 : cur.id === 'hook' ? pr(lt, 0, 0.5) : (cur === SEC[SEC.length - 2] ? 1 - pr(lt, cur.dur - 0.25, cur.dur) : 1);
+  set(R.win, winA, 0, cur.id === 'hook' ? (1 - pr(lt, 0, 0.6)) * 30 : 0);
+  if (cur.id === 'end') { set(R.cur, 0); set(R.tap, 0); }
+  set(R.mark, cur.id === 'end' ? 0 : 1);
+  const cap = cur.showCaps ? cur.caps.find((c) => t >= c.t0 - 0.05 && t < c.t1 + 0.25) : null;
+  if (cap && R.capSpan.textContent !== cap.show) R.capSpan.textContent = cap.show;
+  set(R.cap, cap ? Math.min(pr(t, cap.t0 - 0.05, cap.t0 + 0.15), 1 - pr(t, cap.t1 + 0.1, cap.t1 + 0.25)) : 0);
+}
+window.seekAd = seekAd; window.READY = false;
+fetch(`yt-${LANG}.json?ts=${Date.now()}`).then((r) => r.json()).then((d) => { D = d; build(); })
+  .then(() => Promise.all([...document.images, ...Object.values(R.pre)].map((im) => (im.complete ? 1 : new Promise((ok) => { im.onload = im.onerror = ok; })))))
+  .then(() => document.fonts.ready)
+  .then(() => { measure(); window.READY = true; seekAd(0);
+    if (!Q.get('record')) { const t0 = performance.now(); (function loop() { seekAd(((performance.now() - t0) / 1000) % D.duration); requestAnimationFrame(loop); })(); } });
+</script>
+</body></html>

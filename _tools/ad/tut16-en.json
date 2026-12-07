@@ -1,0 +1,696 @@
+{
+ "lang": "en",
+ "duration": 266.539,
+ "sections": [
+  {
+   "id": "intro",
+   "chip": "",
+   "start": 0.0,
+   "dur": 13.657,
+   "lines": [
+    {
+     "t0": 0.85,
+     "t1": 5.181,
+     "end": 5.531
+    },
+    {
+     "t0": 5.531,
+     "t1": 13.057,
+     "end": 13.407
+    }
+   ],
+   "caps": [
+    {
+     "t0": 0.85,
+     "t1": 5.181,
+     "show": "Welcome! In this video, I'll show you how to set up GlotChat, step by step."
+    },
+    {
+     "t0": 5.531,
+     "t1": 13.057,
+     "show": "We'll turn on AI translation, add your WhatsApp accounts, translate chats, add more apps, set a proxy, and see the plans."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "chip": "Step 1 · Turn on AI translation",
+   "start": 13.657,
+   "dur": 28.649,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 4.568,
+     "end": 4.918
+    },
+    {
+     "t0": 4.918,
+     "t1": 10.382,
+     "end": 10.732
+    },
+    {
+     "t0": 10.732,
+     "t1": 13.804,
+     "end": 14.532
+    },
+    {
+     "t0": 14.532,
+     "t1": 18.03,
+     "end": 19.132
+    },
+    {
+     "t0": 19.132,
+     "t1": 22.828,
+     "end": 23.178
+    },
+    {
+     "t0": 23.178,
+     "t1": 28.049,
+     "end": 28.399
+    }
+   ],
+   "caps": [
+    {
+     "t0": 13.907,
+     "t1": 18.225,
+     "show": "Step one: turn on AI translation. Click Languages, on the left."
+    },
+    {
+     "t0": 18.575,
+     "t1": 24.039,
+     "show": "AI translation is already selected. It gives the best quality, and it works offline."
+    },
+    {
+     "t0": 24.389,
+     "t1": 27.461,
+     "show": "Click Download AI. You only need to do this once."
+    },
+    {
+     "t0": 28.189,
+     "t1": 31.688,
+     "show": "Wait a few minutes for the download. You can keep chatting meanwhile."
+    },
+    {
+     "t0": 32.789,
+     "t1": 36.485,
+     "show": "Done! All major languages are ready. Nothing else to download."
+    },
+    {
+     "t0": 36.835,
+     "t1": 41.706,
+     "show": "Want to test it? In Try a translation, type any message, and read it in Chinese."
+    }
+   ]
+  },
+  {
+   "id": "acc1",
+   "chip": "Step 2 · Add a WhatsApp account",
+   "start": 42.306,
+   "dur": 19.139,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 3.741,
+     "end": 4.25
+    },
+    {
+     "t0": 4.25,
+     "t1": 7.064,
+     "end": 8.45
+    },
+    {
+     "t0": 8.45,
+     "t1": 11.23,
+     "end": 12.25
+    },
+    {
+     "t0": 12.25,
+     "t1": 15.939,
+     "end": 16.289
+    },
+    {
+     "t0": 16.289,
+     "t1": 18.136,
+     "end": 19.089
+    }
+   ],
+   "caps": [
+    {
+     "t0": 42.556,
+     "t1": 46.047,
+     "show": "Step two: add your first WhatsApp account. Click Add account."
+    },
+    {
+     "t0": 46.556,
+     "t1": 49.37,
+     "show": "Give it a name, for example: USA Customers."
+    },
+    {
+     "t0": 50.756,
+     "t1": 53.536,
+     "show": "Under I write in, choose your own language: Chinese."
+    },
+    {
+     "t0": 54.556,
+     "t1": 58.245,
+     "show": "Under Customers speak, choose your customer's language: English."
+    },
+    {
+     "t0": 58.595,
+     "t1": 60.442,
+     "show": "Then click Add and connect WhatsApp."
+    }
+   ]
+  },
+  {
+   "id": "connect1",
+   "chip": "Step 2 · Connect: scan the QR code",
+   "start": 61.445,
+   "dur": 25.821,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 3.943,
+     "end": 4.293
+    },
+    {
+     "t0": 4.293,
+     "t1": 7.97,
+     "end": 8.493
+    },
+    {
+     "t0": 8.493,
+     "t1": 16.692,
+     "end": 17.042
+    },
+    {
+     "t0": 17.042,
+     "t1": 20.15,
+     "end": 21.242
+    },
+    {
+     "t0": 21.242,
+     "t1": 25.221,
+     "end": 25.571
+    }
+   ],
+   "caps": [
+    {
+     "t0": 61.695,
+     "t1": 65.388,
+     "show": "A QR code appears. Now take the phone with this WhatsApp number."
+    },
+    {
+     "t0": 65.738,
+     "t1": 69.415,
+     "show": "Forgot the steps? Click here, at the top, and GlotChat shows them."
+    },
+    {
+     "t0": 69.938,
+     "t1": 78.137,
+     "show": "Open WhatsApp on the phone. On Android, tap the three dots, then Linked devices. On iPhone: Settings, then Linked devices."
+    },
+    {
+     "t0": 78.487,
+     "t1": 81.595,
+     "show": "Tap Link a device, and point the phone at the QR code."
+    },
+    {
+     "t0": 82.687,
+     "t1": 86.666,
+     "show": "Done! The account is connected, and it stays logged in on this PC."
+    }
+   ]
+  },
+  {
+   "id": "acc2",
+   "chip": "Step 2 · A second account",
+   "start": 87.266,
+   "dur": 25.076,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 5.346,
+     "end": 5.696
+    },
+    {
+     "t0": 5.696,
+     "t1": 7.074,
+     "end": 9.496
+    },
+    {
+     "t0": 9.496,
+     "t1": 12.567,
+     "end": 14.496
+    },
+    {
+     "t0": 14.496,
+     "t1": 18.177,
+     "end": 19.496
+    },
+    {
+     "t0": 19.496,
+     "t1": 24.476,
+     "end": 24.826
+    }
+   ],
+   "caps": [
+    {
+     "t0": 87.516,
+     "t1": 92.612,
+     "show": "Now let's add a second WhatsApp account, for Russian customers. Click Add account again."
+    },
+    {
+     "t0": 92.962,
+     "t1": 94.34,
+     "show": "Name it: Russia Sales."
+    },
+    {
+     "t0": 96.762,
+     "t1": 99.833,
+     "show": "I write in: Chinese. And Customers speak: Russian."
+    },
+    {
+     "t0": 101.762,
+     "t1": 105.443,
+     "show": "Click Add and connect, and scan the QR code with the second phone."
+    },
+    {
+     "t0": 106.762,
+     "t1": 111.742,
+     "show": "Now both accounts are on the left. Each one has its own login, completely separate."
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "chip": "Translate chats",
+   "start": 112.342,
+   "dur": 20.547,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 4.362,
+     "end": 4.712
+    },
+    {
+     "t0": 4.712,
+     "t1": 8.547,
+     "end": 8.897
+    },
+    {
+     "t0": 8.897,
+     "t1": 11.191,
+     "end": 12.697
+    },
+    {
+     "t0": 12.697,
+     "t1": 16.471,
+     "end": 16.897
+    },
+    {
+     "t0": 16.897,
+     "t1": 19.535,
+     "end": 20.297
+    }
+   ],
+   "caps": [
+    {
+     "t0": 112.592,
+     "t1": 116.704,
+     "show": "Let's chat. Open USA Customers. A customer writes in English."
+    },
+    {
+     "t0": 117.054,
+     "t1": 120.889,
+     "show": "The AI translates it into Chinese for you, right under the message."
+    },
+    {
+     "t0": 121.239,
+     "t1": 123.533,
+     "show": "Type your reply in Chinese, as usual."
+    },
+    {
+     "t0": 125.039,
+     "t1": 128.813,
+     "show": "Before it's sent, you see the English translation the customer will read."
+    },
+    {
+     "t0": 129.239,
+     "t1": 131.877,
+     "show": "Click Send. The customer receives it in English."
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "chip": "Text · voice · photos",
+   "start": 132.889,
+   "dur": 22.449,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 5.568,
+     "end": 5.918
+    },
+    {
+     "t0": 5.918,
+     "t1": 9.004,
+     "end": 11.518
+    },
+    {
+     "t0": 11.518,
+     "t1": 16.849,
+     "end": 17.199
+    },
+    {
+     "t0": 17.199,
+     "t1": 21.57,
+     "end": 21.999
+    }
+   ],
+   "caps": [
+    {
+     "t0": 133.139,
+     "t1": 138.457,
+     "show": "Now switch to Russia Sales. This customer writes in Russian, and you read it in Chinese."
+    },
+    {
+     "t0": 138.807,
+     "t1": 141.893,
+     "show": "You reply in Chinese, and the customer gets Russian."
+    },
+    {
+     "t0": 144.407,
+     "t1": 149.738,
+     "show": "Voice messages: click Transcribe. The voice becomes text, translated into Chinese."
+    },
+    {
+     "t0": 150.088,
+     "t1": 154.459,
+     "show": "Photos too: click Read text, and the text in the picture is translated."
+    }
+   ]
+  },
+  {
+   "id": "header",
+   "chip": "The top bar",
+   "start": 155.338,
+   "dur": 20.635,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 5.187,
+     "end": 5.537
+    },
+    {
+     "t0": 5.537,
+     "t1": 7.376,
+     "end": 7.737
+    },
+    {
+     "t0": 7.737,
+     "t1": 11.681,
+     "end": 12.031
+    },
+    {
+     "t0": 12.031,
+     "t1": 13.995,
+     "end": 14.631
+    },
+    {
+     "t0": 14.631,
+     "t1": 20.135,
+     "end": 20.485
+    }
+   ],
+   "caps": [
+    {
+     "t0": 155.588,
+     "t1": 160.525,
+     "show": "Now, the bar at the top. This switch turns translation on or off, for this account."
+    },
+    {
+     "t0": 160.875,
+     "t1": 162.714,
+     "show": "This is the language you write in,"
+    },
+    {
+     "t0": 163.075,
+     "t1": 167.019,
+     "show": "and this is your customer's language. You can change both at any time."
+    },
+    {
+     "t0": 167.369,
+     "t1": 169.333,
+     "show": "This arrow swaps the two languages."
+    },
+    {
+     "t0": 169.969,
+     "t1": 175.473,
+     "show": "This button opens the account's settings. And here, more options, like reload or full screen."
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "chip": "Step 3 · More apps",
+   "start": 175.973,
+   "dur": 23.944,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 3.108,
+     "end": 3.65
+    },
+    {
+     "t0": 3.65,
+     "t1": 11.728,
+     "end": 12.078
+    },
+    {
+     "t0": 12.078,
+     "t1": 16.25,
+     "end": 16.6
+    },
+    {
+     "t0": 16.6,
+     "t1": 17.201,
+     "end": 18.2
+    },
+    {
+     "t0": 18.2,
+     "t1": 18.957,
+     "end": 19.8
+    },
+    {
+     "t0": 19.8,
+     "t1": 23.344,
+     "end": 23.694
+    }
+   ],
+   "caps": [
+    {
+     "t0": 176.223,
+     "t1": 179.081,
+     "show": "Step three: more apps. Click Add app, on the left."
+    },
+    {
+     "t0": 179.623,
+     "t1": 187.701,
+     "show": "Here are all the apps: WhatsApp, Telegram, Messenger, Instagram, Threads, Discord and BAND. Turn one on, or click Add account."
+    },
+    {
+     "t0": 188.051,
+     "t1": 192.223,
+     "show": "Every app can have several accounts. Here's Telegram, with three accounts."
+    },
+    {
+     "t0": 192.573,
+     "t1": 193.174,
+     "show": "BAND,"
+    },
+    {
+     "t0": 194.173,
+     "t1": 194.93,
+     "show": "Messenger,"
+    },
+    {
+     "t0": 195.773,
+     "t1": 199.317,
+     "show": "and Instagram. Switch between apps and accounts in one click."
+    }
+   ]
+  },
+  {
+   "id": "proxy",
+   "chip": "Step 4 · Proxy IP",
+   "start": 199.917,
+   "dur": 21.702,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 6.862,
+     "end": 7.212
+    },
+    {
+     "t0": 7.212,
+     "t1": 10.085,
+     "end": 11.012
+    },
+    {
+     "t0": 11.012,
+     "t1": 15.677,
+     "end": 16.027
+    },
+    {
+     "t0": 16.027,
+     "t1": 21.102,
+     "end": 21.452
+    }
+   ],
+   "caps": [
+    {
+     "t0": 200.167,
+     "t1": 206.779,
+     "show": "Step four: a proxy, so each account can have its own IP address. Click the settings button, at the top."
+    },
+    {
+     "t0": 207.129,
+     "t1": 210.002,
+     "show": "Paste your proxy here, with the user name and password."
+    },
+    {
+     "t0": 210.929,
+     "t1": 215.594,
+     "show": "Click Check. GlotChat tests it, and shows the IP address the account will use."
+    },
+    {
+     "t0": 215.944,
+     "t1": 221.019,
+     "show": "Then click Save. And if you make a mistake, nothing freezes: just fix it and save again."
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "chip": "More options",
+   "start": 221.619,
+   "dur": 19.435,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 6.35,
+     "end": 6.7
+    },
+    {
+     "t0": 6.7,
+     "t1": 9.222,
+     "end": 10.1
+    },
+    {
+     "t0": 10.1,
+     "t1": 14.48,
+     "end": 14.83
+    },
+    {
+     "t0": 14.83,
+     "t1": 18.835,
+     "end": 19.185
+    }
+   ],
+   "caps": [
+    {
+     "t0": 221.869,
+     "t1": 227.969,
+     "show": "A few more options. In the same settings, choose how your replies are sent: Preview, Instant, or Off."
+    },
+    {
+     "t0": 228.319,
+     "t1": 230.841,
+     "show": "Press Control K to find any account, fast."
+    },
+    {
+     "t0": 231.719,
+     "t1": 236.099,
+     "show": "Quick replies are ready answers. They're translated like everything you write."
+    },
+    {
+     "t0": 236.449,
+     "t1": 240.454,
+     "show": "And in Settings, you can switch GlotChat between English and Chinese."
+    }
+   ]
+  },
+  {
+   "id": "buy",
+   "chip": "Plans & payment",
+   "start": 241.054,
+   "dur": 16.446,
+   "lines": [
+    {
+     "t0": 0.25,
+     "t1": 6.142,
+     "end": 6.492
+    },
+    {
+     "t0": 6.492,
+     "t1": 12.64,
+     "end": 12.99
+    },
+    {
+     "t0": 12.99,
+     "t1": 15.846,
+     "end": 16.196
+    }
+   ],
+   "caps": [
+    {
+     "t0": 241.304,
+     "t1": 247.196,
+     "show": "When your free trial ends, GlotChat shows the plans. Choose monthly or yearly, and the plan you need."
+    },
+    {
+     "t0": 247.546,
+     "t1": 253.694,
+     "show": "Then pay with USDT, and GlotChat unlocks by itself. Or pay via Telegram, and our team helps you."
+    },
+    {
+     "t0": 254.044,
+     "t1": 256.9,
+     "show": "Your accounts and settings stay exactly as they are."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "chip": "",
+   "start": 257.5,
+   "dur": 9.039,
+   "lines": [
+    {
+     "t0": 0.65,
+     "t1": 3.89,
+     "end": 4.24
+    },
+    {
+     "t0": 4.24,
+     "t1": 6.639,
+     "end": 6.989
+    }
+   ],
+   "caps": [
+    {
+     "t0": 258.15,
+     "t1": 261.39,
+     "show": "That's it! All your accounts, every language, in one window."
+    },
+    {
+     "t0": 261.74,
+     "t1": 264.139,
+     "show": "Download GlotChat at glotchat.com"
+    }
+   ]
+  }
+ ]
+}

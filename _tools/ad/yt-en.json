@@ -1,0 +1,564 @@
+{
+ "lang": "en",
+ "duration": 92.0,
+ "sections": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "dur": 6.0,
+   "ev": {},
+   "caps": [
+    {
+     "t0": 0.4,
+     "t1": 5.331,
+     "show": "Running many chat accounts? GlotChat puts them all in one window, in every language."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "apps",
+   "start": 6.0,
+   "dur": 17.0,
+   "ev": {
+    "seg": 3.4
+   },
+   "caps": [
+    {
+     "t0": 6.4,
+     "t1": 9.529,
+     "show": "WhatsApp, Telegram, Messenger, Instagram and BAND."
+    },
+    {
+     "t0": 11.6,
+     "t1": 13.301,
+     "show": "Switch between them with one click."
+    },
+    {
+     "t0": 16.4,
+     "t1": 19.25,
+     "show": "And every message is translated into your language."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "accounts",
+   "start": 23.0,
+   "dur": 11.0,
+   "ev": {
+    "a2": 3.0,
+    "a3": 5.0,
+    "sw": 7.2
+   },
+   "caps": [
+    {
+     "t0": 23.3,
+     "t1": 25.262,
+     "show": "Add multiple accounts for every app."
+    },
+    {
+     "t0": 26.4,
+     "t1": 28.438,
+     "show": "Each one stays logged in, separately."
+    },
+    {
+     "t0": 30.2,
+     "t1": 32.675,
+     "show": "Press Control K to jump to any account."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "add",
+   "start": 34.0,
+   "dur": 7.0,
+   "ev": {
+    "done": 4.6
+   },
+   "caps": [
+    {
+     "t0": 34.4,
+     "t1": 37.582,
+     "show": "To add one, click Add account, and scan the QR code."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "translate",
+   "start": 41.0,
+   "dur": 13.0,
+   "ev": {
+    "chat": 2.8,
+    "in1": 3.2,
+    "tr1": 3.9,
+    "type": 5.4,
+    "typeEnd": 7.2,
+    "panel": 7.5,
+    "sent": 10.2
+   },
+   "caps": [
+    {
+     "t0": 41.3,
+     "t1": 44.116,
+     "show": "Customers write in their language. You read yours."
+    },
+    {
+     "t0": 46.4,
+     "t1": 51.449,
+     "show": "You reply in English. GlotChat shows the translation, and sends it in Spanish."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "long",
+   "start": 54.0,
+   "dur": 8.0,
+   "ev": {
+    "in": 0.3,
+    "tr": 1.6
+   },
+   "caps": [
+    {
+     "t0": 54.4,
+     "t1": 58.474,
+     "show": "No character limits. Even long messages are translated in full."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "voice",
+   "start": 62.0,
+   "dur": 7.0,
+   "ev": {
+    "in": 0.3,
+    "click": 1.6,
+    "done": 2.7
+   },
+   "caps": [
+    {
+     "t0": 62.4,
+     "t1": 65.036,
+     "show": "Voice messages become text, translated."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "photo",
+   "start": 69.0,
+   "dur": 7.0,
+   "ev": {
+    "in": 0.3,
+    "click": 1.6,
+    "done": 2.7
+   },
+   "caps": [
+    {
+     "t0": 69.4,
+     "t1": 72.189,
+     "show": "Text in photos is read, and translated too."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "proxy",
+   "start": 76.0,
+   "dur": 9.0,
+   "ev": {
+    "b": 4.5
+   },
+   "caps": [
+    {
+     "t0": 76.3,
+     "t1": 79.718,
+     "show": "Give each account its own proxy, and its own IP address."
+    },
+    {
+     "t0": 80.8,
+     "t1": 82.84,
+     "show": "Click Check to see which IP it uses."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "end",
+   "start": 85.0,
+   "dur": 7.0,
+   "ev": {},
+   "caps": [
+    {
+     "t0": 85.3,
+     "t1": 88.426,
+     "show": "Translation runs on your PC. No per-message fees."
+    },
+    {
+     "t0": 88.626,
+     "t1": 91.025,
+     "show": "Download GlotChat at glotchat.com"
+    }
+   ],
+   "showCaps": false
+  }
+ ],
+ "text": {
+  "icons": {
+   "wa": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.3z\"/></svg>",
+   "tg": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.3l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.6 2.6c.9-.3 1.7.2 1.3 1.7z\"/></svg>",
+   "ms": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5C6.6 2.5 2.5 6.4 2.5 11.6c0 2.8 1.2 5.2 3.1 6.9v3.2l2.9-1.6c1.1.3 2.2.5 3.5.5 5.4 0 9.5-3.9 9.5-9S17.4 2.5 12 2.5zm1 12.2-2.4-2.6-4.7 2.6 5.2-5.5 2.5 2.6 4.6-2.6-5.2 5.5z\"/></svg>",
+   "ig": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3z\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"17.3\" cy=\"6.7\" r=\"1.2\" fill=\"currentColor\"/></svg>",
+   "dc": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M19.3 5.4A16.5 16.5 0 0 0 15.2 4l-.5 1a15 15 0 0 0-5.4 0l-.5-1a16.4 16.4 0 0 0-4.1 1.4C2.1 9.3 1.4 13.1 1.8 16.9a16.6 16.6 0 0 0 5 2.6l1.1-1.7a10.7 10.7 0 0 1-1.7-.8l.4-.3a11.8 11.8 0 0 0 10.2 0l.4.3-1.7.8 1.1 1.7a16.5 16.5 0 0 0 5-2.6c.5-4.4-.8-8.2-2.3-11.5zM8.5 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z\"/></svg>",
+   "bd": "<img src=\"../../assets/img/app-band.png\" alt=\"\">",
+   "ok": "✓",
+   "key": "⌘",
+   "plus": "+",
+   "eye": "👁",
+   "pen": "✍",
+   "long": "¶",
+   "mic": "🎤",
+   "img": "🔤",
+   "ip": "🌍",
+   "sh": "🔒"
+  },
+  "acc": "#10b981",
+  "ph": "Type a message",
+  "hook": {
+   "title": "All your chat accounts.<br><span class=\"grad\">One window.</span><br>Every language.",
+   "apps": [
+    [
+     "wa",
+     "#25d366"
+    ],
+    [
+     "tg",
+     "#229ed9"
+    ],
+    [
+     "ms",
+     "linear-gradient(135deg,#0099ff,#a033ff 70%,#ff5280)"
+    ],
+    [
+     "ig",
+     "linear-gradient(135deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5)"
+    ],
+    [
+     "bd",
+     "#00c73c"
+    ]
+   ],
+   "sub": "WhatsApp · Telegram · Messenger · Instagram · BAND"
+  },
+  "apps": {
+   "wa": {
+    "who": "María López",
+    "sub": "online",
+    "col": "#e11d48",
+    "tm": "10:42",
+    "in": "Hola, ¿tienen esta camisa en talla L?",
+    "code": "ES→EN",
+    "tr": "Hi, do you have this shirt in size L?"
+   },
+   "tg": {
+    "who": "Wang Lei",
+    "sub": "online",
+    "col": "#ef4444",
+    "tm": "09:30",
+    "in": "你好，明天可以发货吗？",
+    "code": "ZH→EN",
+    "tr": "Hi, can you ship tomorrow?"
+   },
+   "ms": {
+    "who": "Camille Martin",
+    "sub": "Active now",
+    "col": "#8b5cf6",
+    "tm": "11:05",
+    "in": "Bonjour, vous livrez en France ?",
+    "code": "FR→EN",
+    "tr": "Hello, do you deliver to France?"
+   },
+   "ig": {
+    "who": "Fatima Al Zahra",
+    "sub": "Active now",
+    "col": "#f97316",
+    "tm": "12:18",
+    "in": "مرحبا، هل هذا متوفر باللون الأسود؟",
+    "code": "AR→EN",
+    "tr": "Hi, is this available in black?"
+   },
+   "bd": {
+    "who": "Kim Min-jun",
+    "sub": "Team Seoul",
+    "col": "#10b981",
+    "tm": "14:02",
+    "in": "내일 회의는 오후 3시입니다.",
+    "code": "KO→EN",
+    "tr": "Tomorrow's meeting is at 3 PM."
+   }
+  },
+  "translate": {
+   "who": "María López",
+   "sub": "online",
+   "in1": "Hola, ¿tienen esta camisa en talla L?",
+   "code1": "ES→EN",
+   "tr1": "Hi, do you have this shirt in size L?",
+   "mine": "Yes! Size L is in stock, and shipping is free.",
+   "out": "¡Sí! La talla L está disponible y el envío es gratis.",
+   "backT": "Yes! Size L is available and shipping is free.",
+   "code2": "EN",
+   "sendIn": "Send in <b>Spanish</b>",
+   "change": "Change language",
+   "back": "↩ They will read:",
+   "wrote": "You wrote:",
+   "edit": "Edit",
+   "orig": "Send original",
+   "send": "Send ➤"
+  },
+  "long": {
+   "text": "Hola, quiero hacer un pedido grande:\n- 20 camisas talla M\n- 15 camisas talla L\n- 10 chaquetas negras\n- 30 gorras azules\nEnvío a Madrid, por favor.\n¿Pueden enviarlo antes del viernes?",
+   "code": "ES→EN",
+   "tr": "Hi, I want to place a big order:\n- 20 shirts size M\n- 15 shirts size L\n- 10 black jackets\n- 30 blue caps\nShipping to Madrid, please.\nCan you send it before Friday?"
+  },
+  "voice": {
+   "btn": "🎤 Transcribe",
+   "l1": "ES",
+   "text": "¿Me puedes enviar el catálogo con los precios?",
+   "code": "ES→EN",
+   "tr": "Can you send me the catalog with the prices?"
+  },
+  "photo": {
+   "btn": "🔤 Read text",
+   "l1": "ZH",
+   "paper": [
+    "价格表",
+    "T恤 ¥35",
+    "衬衫 ¥58",
+    "外套 ¥120"
+   ],
+   "text": "价格表 T恤 ¥35 衬衫 ¥58 外套 ¥120",
+   "code": "ZH→EN",
+   "tr": "Price list: T-shirt ¥35, shirt ¥58, jacket ¥120"
+  },
+  "proxy": {
+   "off": 0,
+   "ips": [
+    [
+     "Sales EU",
+     "140.238.32.108"
+    ],
+    [
+     "Shop UAE",
+     "46.101.21.9"
+    ]
+   ]
+  },
+  "side": {
+   "apps": {
+    "n": "5 APPS · 1 WINDOW",
+    "t": "Every chat app,<br><span class=\"grad\">one click away</span>",
+    "pts": [
+     [
+      "wa",
+      "#25d366",
+      "WhatsApp"
+     ],
+     [
+      "tg",
+      "#229ed9",
+      "Telegram"
+     ],
+     [
+      "ms",
+      "linear-gradient(135deg,#0099ff,#a033ff 70%,#ff5280)",
+      "Messenger"
+     ],
+     [
+      "ig",
+      "linear-gradient(135deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5)",
+      "Instagram"
+     ],
+     [
+      "bd",
+      "#00c73c",
+      "BAND"
+     ]
+    ]
+   },
+   "accounts": {
+    "n": "MULTIPLE ACCOUNTS",
+    "t": "Many accounts<br><span class=\"grad\">per app</span>",
+    "pts": [
+     [
+      "ok",
+      "#10b981",
+      "Each account logged in on its own"
+     ],
+     [
+      "ok",
+      "#0ea5e9",
+      "Switch in one click"
+     ],
+     [
+      "key",
+      "#7c3aed",
+      "Ctrl + K: find any account"
+     ]
+    ]
+   },
+   "add": {
+    "n": "ADD AN ACCOUNT",
+    "t": "Add one in<br><span class=\"grad\">seconds</span>",
+    "pts": [
+     [
+      "plus",
+      "#10b981",
+      "Click Add account"
+     ],
+     [
+      "pen",
+      "#0ea5e9",
+      "Name it, pick the languages"
+     ],
+     [
+      "ok",
+      "#7c3aed",
+      "Scan the QR code, done"
+     ]
+    ]
+   },
+   "translate": {
+    "n": "TRANSLATION",
+    "t": "Translated<br><span class=\"grad\">both ways</span>",
+    "pts": [
+     [
+      "eye",
+      "#0ea5e9",
+      "You read your language"
+     ],
+     [
+      "pen",
+      "#10b981",
+      "You reply in yours"
+     ],
+     [
+      "ok",
+      "#7c3aed",
+      "Check it before it's sent"
+     ]
+    ]
+   },
+   "long": {
+    "n": "NO LIMITS",
+    "t": "No character<br><span class=\"grad\">limits</span>",
+    "pts": [
+     [
+      "long",
+      "#0ea5e9",
+      "Long messages, in full"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "Every line translated"
+     ],
+     [
+      "sh",
+      "#7c3aed",
+      "Runs offline on your PC"
+     ]
+    ]
+   },
+   "voice": {
+    "n": "VOICE",
+    "t": "Voice messages<br><span class=\"grad\">→ text</span>",
+    "pts": [
+     [
+      "mic",
+      "#0ea5e9",
+      "Click Transcribe"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "Read it as text"
+     ],
+     [
+      "eye",
+      "#7c3aed",
+      "Translated for you"
+     ]
+    ]
+   },
+   "photo": {
+    "n": "PHOTOS",
+    "t": "Text in photos<br><span class=\"grad\">→ translated</span>",
+    "pts": [
+     [
+      "img",
+      "#f59e0b",
+      "Click Read text"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "Price lists, screenshots"
+     ],
+     [
+      "eye",
+      "#7c3aed",
+      "Translated for you"
+     ]
+    ]
+   },
+   "proxy": {
+    "n": "PROXY",
+    "t": "A different IP<br><span class=\"grad\">per account</span>",
+    "pts": [
+     [
+      "ip",
+      "#0ea5e9",
+      "Own proxy for each account"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "Check shows the real IP"
+     ]
+    ]
+   }
+  },
+  "end": {
+   "line": "All your accounts. Every language. One window.",
+   "tiles": [
+    [
+     "👥",
+     "Multiple accounts"
+    ],
+    [
+     "🌐",
+     "Translation both ways"
+    ],
+    [
+     "🎤",
+     "Voice → text"
+    ],
+    [
+     "🔤",
+     "Photo → text"
+    ],
+    [
+     "🌍",
+     "Proxy IP per account"
+    ]
+   ],
+   "cta": "glotchat.com",
+   "sub": "Download for Windows 10 & 11 · Translation runs offline: no per-message fees",
+   "legal": "GlotChat is not affiliated with WhatsApp, Meta, Telegram, Instagram or BAND."
+  }
+ }
+}

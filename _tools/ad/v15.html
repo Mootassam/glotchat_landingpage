@@ -1,0 +1,353 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>GlotChat 1.5 ad</title>
+<!-- GlotChat ad #4 (9:16, YouTube Shorts / Reels / TikTok), rendered frame by frame by v15_build.py.
+     ?lang=en|zh &fmt=story &record=1     Text + timing come from v15-<lang>.json (written by v15_build.py).
+     Safe zone for Shorts: important things stay between y 140 and 760, and left of x 480 in the lower half
+     (the like / comment buttons sit on the right). -->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; overflow: hidden;
+    font-family: "Segoe UI Variable Display", "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", "Malgun Gothic", system-ui, sans-serif; }
+  #ad { position: relative; width: 540px; height: 960px; overflow: hidden; color: #0f172a; background: #f4f6fb; }
+  .g { position: absolute; inset: 0; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(46px); }
+  .dotgrid { position: absolute; inset: 0; background-image: radial-gradient(rgba(15,23,42,.075) 1.2px, transparent 1.3px); background-size: 22px 22px; }
+  .grad { background: linear-gradient(92deg, #0fb985, #0ea5e9 52%, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .ttl { position: absolute; left: 22px; right: 22px; text-align: center; font-weight: 850; font-size: 36px; line-height: 1.12; letter-spacing: -.6px; }
+  .new { display: inline-block; vertical-align: 6px; margin-right: 8px; padding: 3px 11px 4px; border-radius: 10px; background: #ef4444; color: #fff; font-size: 19px;
+         font-weight: 850; letter-spacing: .5px; box-shadow: 0 8px 18px rgba(239,68,68,.35); }
+  /* app icon tile (the website's icons) */
+  .ai { display: grid; place-items: center; border-radius: 13px; color: #fff; flex: none; overflow: hidden; }
+  .ai svg { width: 62%; height: 62%; }
+  .ai img { width: 100%; height: 100%; object-fit: cover; }
+  .ai.bd { box-shadow: inset 0 0 0 1px rgba(15,23,42,.12); }
+  /* hook */
+  .tile { position: absolute; width: 222px; height: 108px; background: #fff; border-radius: 20px; padding: 12px 12px 10px; display: flex; gap: 11px;
+          box-shadow: 0 16px 34px rgba(15,23,42,.13), 0 0 0 1px rgba(15,23,42,.05); }
+  .tile .ai { width: 44px; height: 44px; }
+  .tile .bx { min-width: 0; flex: 1; }
+  .tile .an { font-size: 13px; font-weight: 800; color: #0f172a; }
+  .tile .an em { font-style: normal; font-weight: 700; color: #64748b; margin-left: 4px; }
+  .tile .m { margin-top: 4px; font-size: 16.5px; font-weight: 650; line-height: 1.25; color: #334155; unicode-bidi: plaintext;
+             display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .tile .u { position: absolute; right: -9px; top: -11px; min-width: 32px; height: 32px; padding: 0 7px; border-radius: 16px; background: #ef4444; color: #fff;
+             font-weight: 900; font-size: 16px; display: grid; place-items: center; box-shadow: 0 6px 14px rgba(239,68,68,.45); border: 3px solid #fff; }
+  .no { position: absolute; left: 20px; right: 20px; text-align: center; font-size: 28px; font-weight: 850; color: #dc2626; }
+  /* brand */
+  .logo { position: absolute; left: 50%; width: 128px; height: 128px; margin-left: -64px; border-radius: 35px; box-shadow: 0 22px 50px rgba(16,185,129,.42); }
+  .burst { position: absolute; left: 50%; width: 128px; height: 128px; margin-left: -64px; border-radius: 50%; border: 4px solid #10b981; }
+  .bname { position: absolute; left: 0; right: 0; text-align: center; font-size: 60px; font-weight: 850; letter-spacing: -1.2px; }
+  .bname .new { font-size: 20px; vertical-align: 22px; margin: 0 0 0 10px; }
+  .word { position: absolute; left: 0; right: 0; text-align: center; font-size: 44px; font-weight: 800; height: 60px; }
+  .word span { display: inline-block; }
+  .bline { position: absolute; left: 30px; right: 30px; text-align: center; font-size: 29px; font-weight: 750; line-height: 1.2; color: #334155; }
+  .brow { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 12px; }
+  .brow .ai { width: 50px; height: 50px; border-radius: 15px; box-shadow: 0 10px 22px rgba(15,23,42,.18); }
+  /* apps window */
+  .win { position: absolute; left: 44px; width: 448px; height: 452px; border-radius: 26px; background: #0b141a; overflow: hidden;
+         box-shadow: 0 34px 70px rgba(15,23,42,.32), 0 0 0 6px #fff, 0 0 0 7px rgba(15,23,42,.08); }
+  .sb { position: absolute; left: 0; top: 0; bottom: 0; width: 74px; background: #111b21; border-right: 1px solid rgba(255,255,255,.06); }
+  .sb .it { position: absolute; left: 14px; width: 46px; height: 46px; }
+  .sb .it .ai { width: 46px; height: 46px; border-radius: 14px; }
+  .sb .u { position: absolute; right: -7px; top: -7px; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px; background: #ef4444; color: #fff;
+           font-size: 12px; font-weight: 850; display: grid; place-items: center; border: 2px solid #111b21; }
+  .sel { position: absolute; left: 8px; width: 58px; height: 58px; border-radius: 18px; border: 3px solid #25d366; box-shadow: 0 0 18px rgba(37,211,102,.45); }
+  .selbar { position: absolute; left: 0; width: 4px; height: 34px; border-radius: 0 4px 4px 0; background: #fff; }
+  .pane { position: absolute; left: 74px; right: 0; top: 0; bottom: 0; }
+  .ch { position: absolute; left: 0; right: 0; top: 0; height: 64px; background: #202c33; display: flex; align-items: center; gap: 10px; padding: 0 12px; color: #e9edef; z-index: 2; }
+  .ch .av { width: 40px; height: 40px; border-radius: 50%; color: #fff; display: grid; place-items: center; font-weight: 800; flex: none; font-size: 17px; }
+  .ch b { display: block; font-size: 16px; font-weight: 700; white-space: nowrap; } .ch small { color: #8696a0; font-size: 12.5px; white-space: nowrap; }
+  .ch .chip { margin-left: auto; display: flex; align-items: center; gap: 6px; padding: 5px 10px 5px 5px; border-radius: 99px; background: #fff; color: #0f172a; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
+  .ch .chip .ai { width: 22px; height: 22px; border-radius: 7px; }
+  .cb { position: absolute; left: 0; right: 0; top: 64px; bottom: 60px; overflow: hidden;
+        background-image: radial-gradient(rgba(255,255,255,.04) 1px, transparent 1px); background-size: 20px 20px; }
+  .stk { position: absolute; left: 12px; right: 12px; bottom: 14px; display: flex; flex-direction: column; }
+  .w { max-width: 90%; padding: 9px 12px; font-size: 17px; line-height: 1.38; color: #e9edef; border-radius: 13px; align-self: flex-start; background: #202c33; }
+  .w.top { border-bottom-left-radius: 0; border-bottom-right-radius: 0; padding-bottom: 6px; }
+  .w.bot { border-top-left-radius: 0; border-top-right-radius: 0; border-top: 1px dashed rgba(233,237,239,.3); padding-top: 7px; font-weight: 650; color: #fff; }
+  .w .o { unicode-bidi: plaintext; display: block; }
+  .w.out { align-self: flex-end; background: #005c4b; margin-top: 10px; }
+  .w .sub { display: block; margin-top: 6px; padding-top: 6px; border-top: 1px dashed rgba(233,237,239,.3); font-size: 13.5px; color: rgba(233,237,239,.75); }
+  .bd.g2 { background: rgba(140,150,160,.55); }
+  .bd { display: inline-block; font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 9px; background: #7c5cff; color: #fff; margin-right: 7px; vertical-align: 2px; white-space: nowrap; }
+  .cp { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; background: #202c33; display: flex; align-items: center; gap: 9px; padding: 0 10px; z-index: 2; }
+  .cp .box { flex: 1; height: 40px; border-radius: 20px; background: #2a3942; padding: 0 14px; display: flex; align-items: center; color: #8696a0; font-size: 15px; white-space: nowrap; overflow: hidden; }
+  .cp .send { width: 40px; height: 40px; border-radius: 50%; background: #00a884; display: grid; place-items: center; flex: none; }
+  .cp .send svg { width: 20px; height: 20px; fill: #fff; }
+  /* check */
+  .ck { position: absolute; left: 36px; width: 456px; border-radius: 26px; background: #fff; padding: 16px; box-shadow: 0 30px 64px rgba(15,23,42,.18), 0 0 0 1px rgba(15,23,42,.05); }
+  .ck .hd { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid #eef1f6; }
+  .ck .hd .av { width: 38px; height: 38px; border-radius: 50%; background: #f59e0b; color: #fff; display: grid; place-items: center; font-weight: 800; }
+  .ck .hd b { font-size: 16px; } .ck .hd small { display: block; color: #64748b; font-size: 12.5px; font-weight: 600; }
+  .ck .hd .chip { margin-left: auto; display: flex; align-items: center; gap: 6px; padding: 5px 10px 5px 5px; border-radius: 99px; background: #f1f5f9; font-size: 12.5px; font-weight: 800; white-space: nowrap; }
+  .ck .hd .chip .ai { width: 22px; height: 22px; border-radius: 7px; }
+  .lab { font-size: 12.5px; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: .6px; margin: 12px 2px 6px; }
+  .inp { min-height: 64px; border-radius: 16px; border: 2px solid #e2e8f0; padding: 10px 14px; font-size: 19px; font-weight: 650; line-height: 1.35; }
+  .caret { display: inline-block; width: 2px; height: 22px; background: #10b981; margin-left: 1px; vertical-align: -4px; }
+  .tro { border-radius: 16px; background: #005c4b; color: #fff; padding: 11px 14px; font-size: 20px; font-weight: 650; line-height: 1.4; direction: rtl; text-align: right; }
+  .bk { position: relative; border-radius: 16px; background: #ecfdf5; border: 2px solid #34d399; padding: 10px 14px; font-size: 18px; font-weight: 700; line-height: 1.35; color: #065f46; }
+  .bk .okb { position: absolute; right: 10px; top: -14px; padding: 3px 10px; border-radius: 99px; background: #10b981; color: #fff; font-size: 12.5px; font-weight: 850; white-space: nowrap; }
+  .chks { display: flex; gap: 9px; margin-top: 11px; align-items: center; }
+  .chks span { padding: 7px 13px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 15.5px; font-weight: 800; }
+  .chks .send2 { margin-left: auto; width: 46px; height: 46px; border-radius: 50%; background: #00a884; display: grid; place-items: center; padding: 0; box-shadow: 0 8px 18px rgba(0,168,132,.4); }
+  .chks .send2 svg { width: 22px; height: 22px; fill: #fff; }
+  .sent { position: absolute; left: 50%; z-index: 3; padding: 9px 16px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 16px; font-weight: 750; white-space: nowrap;
+          box-shadow: 0 10px 24px rgba(15,23,42,.3); }
+  /* stats */
+  .num { position: absolute; left: 0; right: 0; text-align: center; font-size: 170px; font-weight: 900; line-height: 1; letter-spacing: -6px; }
+  .nlab { position: absolute; left: 0; right: 0; text-align: center; font-size: 36px; font-weight: 800; }
+  .chips { position: absolute; left: 30px; right: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .chips span { padding: 10px 16px; border-radius: 99px; background: #fff; font-size: 19px; font-weight: 750; box-shadow: 0 10px 24px rgba(15,23,42,.1), 0 0 0 1px rgba(15,23,42,.05); }
+  .fw { position: absolute; font-weight: 800; color: #0f172a; white-space: nowrap; }
+  /* end */
+  .card { position: absolute; left: 24px; right: 24px; text-align: center; }
+  .card .logo2 { width: 96px; height: 96px; border-radius: 28px; box-shadow: 0 18px 40px rgba(16,185,129,.42); }
+  .card h2 { margin: 16px 0 0; font-size: 50px; font-weight: 850; line-height: 1.06; letter-spacing: -1px; }
+  .card ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 7px; font-size: 22px; font-weight: 650; color: #334155; }
+  .card li::before { content: "✓ "; color: #0fb985; font-weight: 900; }
+  .card .brow { position: static; margin-top: 18px; }
+  .card .brow .ai { width: 40px; height: 40px; border-radius: 12px; }
+  .cta { display: inline-flex; align-items: center; gap: 12px; margin-top: 22px; padding: 17px 32px; border-radius: 20px; background: linear-gradient(180deg, #19d39a, #0b9d72); color: #fff;
+         font-size: 27px; font-weight: 850; box-shadow: 0 18px 40px rgba(16,185,129,.45); }
+  .cta svg { width: 28px; height: 28px; fill: #fff; }
+  .site { margin-top: 14px; font-size: 25px; font-weight: 800; color: #0f172a; }
+  .legal { position: absolute; left: 20px; right: 20px; text-align: center; font-size: 11px; color: rgba(15,23,42,.45); }
+  /* captions + corner mark */
+  .cap { position: absolute; left: 26px; right: 62px; display: flex; justify-content: center; z-index: 9; }
+  .cap span { display: inline-block; max-width: 100%; padding: 9px 16px; border-radius: 14px; background: rgba(15,23,42,.9); color: #fff; font-size: 20px; font-weight: 700;
+              line-height: 1.3; text-align: center; box-shadow: 0 8px 24px rgba(15,23,42,.25); }
+  .mark { position: absolute; left: 22px; display: flex; align-items: center; gap: 8px; font-weight: 850; font-size: 17px; z-index: 8; }
+  .mark img { width: 28px; height: 28px; border-radius: 8px; }
+</style></head>
+<body>
+<div id="ad"><div class="blob"></div><div class="blob"></div><div class="blob"></div><div class="dotgrid"></div></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const LANG = Q.get('lang') || 'en';
+const W = 540, H = 960;
+const L = { ttl: 150, tiles: [[30, 262], [266, 262], [30, 388], [266, 388], [30, 514], [266, 514]], no: 652,
+            logo: 210, bname: 356, word: 432, bline: 500, brow: 560, win: 236, ck: 226, num: 236, nlab: 418, chips: 486, card: 168, legal: 772, mark: 98, cap: 706 };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const pr = (t, a, b) => eo((t - a) / (b - a));
+const back = (x) => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const ad = document.getElementById('ad');
+const el = (html, parent = ad) => { const d = document.createElement('div'); d.innerHTML = html.trim(); const n = d.firstChild; parent.append(n); return n; };
+const set = (n, o, x = 0, y = 0, s = 1, r = 0) => { n.style.opacity = o.toFixed(3); n.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)}) rotate(${r.toFixed(2)}deg)`; n.style.visibility = o < 0.002 ? 'hidden' : 'visible'; };
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const pos = (n, y) => { n.style.top = y + 'px'; return n; };
+const LOGO = '../../assets/img/icon-512.png';
+const SEND = '<svg viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>';
+const DL = '<svg viewBox="0 0 24 24"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4L11 12.6zM4 18h16v2H4z"/></svg>';
+const WORDS = ['Hello', 'مرحبا', '你好', 'Hola', 'Merhaba', 'Привет', 'Olá', 'Bonjour', 'こんにちは', 'Ciao', '안녕하세요', 'Hallo', 'नमस्ते', 'Xin chào'];
+
+let D, SEC, T, G = {}, R = {};
+const icon = (i, cls = '') => { const [k, , c, svg] = T.apps[i]; return `<div class="ai ${k === 'bd' ? 'bd' : ''} ${cls}" style="background:${c}">${svg}</div>`; };
+
+function build() {
+  T = D.text; SEC = D.sections; window.DURATION = D.duration;
+  const [b1, b2, b3] = ad.querySelectorAll('.blob');
+  Object.assign(b1.style, { width: '380px', height: '380px', left: '-120px', top: '-90px', background: 'rgba(16,185,129,.30)' });
+  Object.assign(b2.style, { width: '420px', height: '420px', right: '-160px', top: H * 0.35 + 'px', background: 'rgba(124,58,237,.20)' });
+  Object.assign(b3.style, { width: '400px', height: '400px', left: '-60px', bottom: '-170px', background: 'rgba(14,165,233,.24)' });
+  R.blobs = [b1, b2, b3];
+  SEC.forEach((s) => { G[s.id] = el('<div class="g"></div>'); });
+  // ---------- hook: 6 app tiles with unread messages in 6 languages
+  R.hookT = pos(el(`<div class="ttl">${T.hook.title}</div>`, G.hook), L.ttl);
+  R.no = pos(el(`<div class="no">${esc(T.hook.no)}</div>`, G.hook), L.no);
+  R.tileG = el('<div class="g"></div>');
+  R.tiles = T.hook.msgs.map(([who, lang, m, u], i) => {
+    const n = el(`<div class="tile">${icon(i)}<div class="bx"><div class="an">${esc(T.apps[i][1])}<em>· ${esc(who)}</em></div>
+      <div class="m" dir="auto">${esc(m)}</div></div><div class="u">${u}</div></div>`, R.tileG);
+    n.style.left = L.tiles[i][0] + 'px'; n.style.top = L.tiles[i][1] + 'px'; return n;
+  });
+  // ---------- brand
+  R.burst = pos(el('<div class="burst"></div>', G.brand), L.logo);
+  R.logo = pos(el(`<img class="logo" src="${LOGO}">`, G.brand), L.logo);
+  R.bname = pos(el(`<div class="bname">GlotChat<span class="new">${esc(T.brand.new)}</span></div>`, G.brand), L.bname);
+  R.word = pos(el('<div class="word"><span class="grad"></span></div>', G.brand), L.word); R.wordS = R.word.firstChild;
+  R.bline = pos(el(`<div class="bline">${esc(T.brand.line)}</div>`, G.brand), L.bline);
+  R.brow = pos(el(`<div class="brow">${T.apps.map((_, i) => icon(i)).join('')}</div>`, G.brand), L.brow);
+  // ---------- apps: one window, sidebar with the 6 apps, 3 chats from 3 apps
+  const A = T.apps2;
+  R.appsT = pos(el(`<div class="ttl">${A.title}</div>`, G.apps), L.ttl);
+  R.win = pos(el(`<div class="win"><div class="sb"><div class="selbar"></div><div class="sel"></div></div><div class="pane">
+      <div class="ch"><div class="av"></div><div><b></b><small></small></div><div class="chip"></div></div><div class="cb"></div>
+      <div class="cp"><div class="box">${esc(A.placeholder)}</div><div class="send">${SEND}</div></div></div></div>`, G.apps), L.win);
+  const sb = R.win.querySelector('.sb'); R.sel = sb.querySelector('.sel'); R.selbar = sb.querySelector('.selbar');
+  const UNREAD = [3, 5, 2, 4, 7, 2];
+  R.sbi = T.apps.map((_, i) => { const n = el(`<div class="it">${icon(i)}<div class="u">${UNREAD[i]}</div></div>`, sb); n.style.top = 14 + i * 62 + 'px'; return n; });
+  R.chAv = R.win.querySelector('.ch .av'); R.chB = R.win.querySelector('.ch b'); R.chS = R.win.querySelector('.ch small'); R.chip = R.win.querySelector('.ch .chip');
+  const cb = R.win.querySelector('.cb');
+  R.stks = A.chats.map(([ai, who, acc, col, o, code, tr, rep, out, code2]) => {
+    const s = el('<div class="stk"></div>', cb);
+    const a = el(`<div class="w top"><span class="o" dir="auto">${esc(o)}</span></div>`, s);
+    const b = el(`<div class="w bot"><span class="bd">🌐 ${code}</span>${esc(tr)}</div>`, s);
+    const c = el(`<div class="w out"><span class="o" dir="auto">${esc(out)}</span><span class="sub"><span class="bd g2">🌐 ${code2}</span>${esc(rep)}</span></div>`, s);
+    return { s, a, b, c };
+  });
+  // ---------- check before you send
+  const C = T.check;
+  R.ckT = pos(el(`<div class="ttl">${C.title}</div>`, G.check), L.ttl);
+  R.ck = pos(el(`<div class="ck"><div class="hd"><div class="av">A</div><div><b>${esc(C.who)}</b><small>${esc(C.acc)}</small></div>
+      <div class="chip">${icon(0)}${esc(C.pair)}</div></div>
+      <div class="inp"></div>
+      <div class="trw"><div class="lab">🌐 ${esc(C.trL)}</div><div class="tro">${esc(C.out)}</div></div>
+      <div class="bkw"><div class="lab">↩ ${esc(C.backL)}</div><div class="bk">${esc(C.back)}<div class="okb">✓ ${esc(C.ok)}</div></div></div>
+      <div class="chks">${C.chks.map((c) => `<span>${esc(c)}</span>`).join('')}<span class="send2">${SEND}</span></div></div>`, G.check), L.ck);
+  R.inp = R.ck.querySelector('.inp'); R.trw = R.ck.querySelector('.trw'); R.bkw = R.ck.querySelector('.bkw'); R.okb = R.ck.querySelector('.okb');
+  R.chk = [...R.ck.querySelectorAll('.chks span:not(.send2)')]; R.send2 = R.ck.querySelector('.send2');
+  R.sent = el(`<div class="sent">✓✓ ${esc(C.sent)}</div>`, G.check);
+  // ---------- stats
+  const S = T.stats;
+  R.fws = WORDS.map((w, i) => { const n = el(`<div class="fw">${esc(w)}</div>`, G.stats); n.style.fontSize = (18 + (i * 7) % 16) + 'px'; return n; });
+  R.num = pos(el('<div class="num grad">0</div>', G.stats), L.num);
+  R.nlab = pos(el(`<div class="nlab">${esc(S.label)}</div>`, G.stats), L.nlab);
+  R.chips = pos(el(`<div class="chips">${S.chips.map((c) => `<span>${esc(c)}</span>`).join('')}</div>`, G.stats), L.chips);
+  // ---------- end
+  const E = T.end;
+  R.card = pos(el(`<div class="card"><img class="logo2" src="${LOGO}"><h2>${esc(E.h)}</h2><ul>${E.pts.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="brow">${T.apps.map((_, i) => icon(i)).join('')}</div>
+      <div class="cta">${DL}<span>${esc(E.cta)}</span></div><div class="site" dir="ltr">glotchat.com</div></div>`, G.end), L.card);
+  R.cta = R.card.querySelector('.cta'); R.endIcons = [...R.card.querySelectorAll('.brow .ai')];
+  R.legal = pos(el(`<div class="legal">${esc(E.legal)}</div>`, G.end), L.legal);
+  // ---------- corner mark + captions
+  R.mark = pos(el(`<div class="mark"><img src="${LOGO}">GlotChat</div>`), L.mark);
+  R.cap = pos(el('<div class="cap"><span></span></div>'), L.cap); R.capSpan = R.cap.firstChild;
+}
+
+function measure() {
+  R.tileC = R.tiles.map((b) => [b.offsetLeft + b.offsetWidth / 2, b.offsetTop + b.offsetHeight / 2]);
+  R.logoC = [W / 2, L.logo + 64];
+}
+
+const ev = (s, k) => s.ev[k];
+const F = {
+  hook(lt, d, s) {
+    set(R.hookT, pr(lt, 0.05, 0.45), 0, (1 - pr(lt, 0.05, 0.45)) * 22);
+    const a = pr(lt, ev(s, 'no'), ev(s, 'no') + 0.3), sh = Math.sin(lt * 40) * 5 * (1 - pr(lt, ev(s, 'no') + 0.2, ev(s, 'no') + 0.8));
+    set(R.no, a, a ? sh : 0, (1 - a) * 14);
+  },
+  brand(lt, d, s) {
+    const p = pr(lt, 0.25, 0.75);
+    set(R.logo, p, 0, 0, 0.3 + back((lt - 0.25) / 0.55) * 0.7, (1 - p) * -14);
+    const bp = clamp((lt - 0.35) / 0.7); set(R.burst, bp > 0 && bp < 1 ? (1 - bp) * 0.8 : 0, 0, 0, 1 + bp * 1.8);
+    set(R.bname, pr(lt, 0.55, 0.9), 0, (1 - pr(lt, 0.55, 0.9)) * 20);
+    const wi = Math.floor(Math.max(0, lt - 0.85) / 0.3) % WORDS.length, wl = (Math.max(0, lt - 0.85) % 0.3) / 0.3;
+    if (R.wordS.textContent !== WORDS[wi]) R.wordS.textContent = WORDS[wi];
+    set(R.word, pr(lt, 0.85, 1.05) * (1 - pr(lt, 1.6, 1.8)), 0, 0); set(R.wordS, 1, 0, (1 - eo(wl * 3)) * 16, 0.9 + 0.1 * eo(wl * 3));
+    const bl = s.caps[1] ? s.caps[1].t0 - s.start : 1.7;
+    set(R.bline, pr(lt, bl, bl + 0.4), 0, (1 - pr(lt, bl, bl + 0.4)) * 18 - pr(lt, bl, bl + 0.4) * 60);
+    set(R.brow, pr(lt, bl + 0.1, bl + 0.5), 0, (1 - pr(lt, bl + 0.1, bl + 0.5)) * 18 - pr(lt, bl, bl + 0.4) * 60);
+    [...R.brow.children].forEach((n, i) => { const a = bl + 0.15 + i * 0.08; set(n, pr(lt, a, a + 0.25), 0, 0, 0.5 + 0.5 * back((lt - a) / 0.35)); });
+  },
+  apps(lt, d, s) {
+    set(R.appsT, pr(lt, 0.05, 0.4), 0, (1 - pr(lt, 0.05, 0.4)) * 18);
+    set(R.win, pr(lt, 0, 0.5), 0, (1 - pr(lt, 0, 0.5)) * 60, 0.94 + 0.06 * pr(lt, 0, 0.5));
+    const sw = ev(s, 'sw'), chats = T.apps2.chats;
+    let k = 0; sw.forEach((w, j) => { if (lt >= w) k = j; });
+    R.sbi.forEach((n, i) => {
+      const a = 0.1 + i * 0.07; set(n, pr(lt, a, a + 0.3), 0, 0, 0.6 + 0.4 * back((lt - a) / 0.35));
+      const opened = chats.some(([ai], j) => ai === i && lt >= sw[j] + 0.2);
+      set(n.querySelector('.u'), opened ? 1 - pr(lt, sw[chats.findIndex(([ai]) => ai === i)] + 0.2, sw[chats.findIndex(([ai]) => ai === i)] + 0.4) : 1, 0, 0);
+    });
+    // selection ring glides to the active app
+    const yOf = (j) => 14 + chats[j][0] * 62;
+    const prevY = yOf(Math.max(0, k - 1)), mv = k === 0 ? 1 : pr(lt, sw[k], sw[k] + 0.3), y = prevY + (yOf(k) - prevY) * mv;
+    R.sel.style.top = (y - 6) + 'px'; R.selbar.style.top = (y + 6) + 'px';
+    const ac = T.apps[chats[k][0]][2]; R.sel.style.borderColor = ac.startsWith('#ffffff') ? '#1ec800' : (ac.match(/#[0-9a-f]{6}/i) || ['#25d366'])[0];
+    set(R.sel, pr(lt, sw[0] - 0.1, sw[0] + 0.2)); set(R.selbar, pr(lt, sw[0] - 0.1, sw[0] + 0.2));
+    // header for the active chat
+    const [ai, who, acc, col] = chats[k];
+    if (R.chB.textContent !== who) {
+      R.chB.textContent = who; R.chS.textContent = `${acc} · ${T.apps2.status}`; R.chAv.textContent = who[0]; R.chAv.style.background = col;
+      R.chip.innerHTML = icon(ai) + esc(T.apps[ai][1]);
+    }
+    const hp = pr(lt, sw[k], sw[k] + 0.25); set(R.chAv.parentNode, 1); set(R.chip, hp, (1 - hp) * 10);
+    R.stks.forEach((st, j) => {
+      set(st.s, j === k ? pr(lt, sw[j], sw[j] + 0.2) : 0);
+      const ia = sw[j] + 0.35, tb = sw[j] + 0.85;
+      set(st.a, pr(lt, ia, ia + 0.3), 0, 0, 0.85 + 0.15 * back((lt - ia) / 0.35)); st.a.style.transformOrigin = '0% 100%';
+      set(st.b, lt >= tb ? 1 : 0); st.b.style.clipPath = `inset(0 ${(100 - 100 * pr(lt, tb, tb + 0.6)).toFixed(1)}% 0 0)`;
+      const oc = sw[j] + 1.55;
+      set(st.c, pr(lt, oc, oc + 0.3), 0, 0, 0.85 + 0.15 * back((lt - oc) / 0.35)); st.c.style.transformOrigin = '100% 100%';
+      st.s.style.transform = `translateY(${((1 - pr(lt, oc, oc + 0.3)) * st.c.offsetHeight).toFixed(1)}px)`;
+    });
+  },
+  check(lt, d, s) {
+    set(R.ckT, pr(lt, 0.05, 0.4), 0, (1 - pr(lt, 0.05, 0.4)) * 18);
+    set(R.ck, pr(lt, 0, 0.45), 0, (1 - pr(lt, 0, 0.45)) * 50, 0.95 + 0.05 * pr(lt, 0, 0.45));
+    const t0 = ev(s, 'type'), t1 = ev(s, 'typeEnd'), chars = Array.from(T.check.reply);
+    const n = Math.round(chars.length * clamp((lt - t0) / (t1 - t0)));
+    const typing = lt < t1 + 0.4;
+    R.inp.innerHTML = esc(chars.slice(0, n).join('')) + (typing && (n < chars.length || Math.floor(lt * 3) % 2) ? '<span class="caret"></span>' : '');
+    R.inp.style.borderColor = typing ? '#10b981' : '#e2e8f0';
+    const tr = ev(s, 'tr'), bk = ev(s, 'back');
+    set(R.trw, pr(lt, tr, tr + 0.35), 0, (1 - pr(lt, tr, tr + 0.35)) * 16);
+    set(R.bkw, pr(lt, bk, bk + 0.35), 0, (1 - pr(lt, bk, bk + 0.35)) * 16);
+    set(R.okb, pr(lt, bk + 0.6, bk + 0.85), 0, 0, 0.5 + 0.5 * back((lt - bk - 0.6) / 0.3));
+    R.chk.forEach((c, i) => { const a = ev(s, 'chk')[i]; set(c, pr(lt, a, a + 0.25), 0, 0, 0.5 + 0.5 * back((lt - a) / 0.3)); });
+    const sd = ev(s, 'send'), sp = lt - sd;
+    set(R.send2, pr(lt, ev(s, 'chk')[1] + 0.3, ev(s, 'chk')[1] + 0.6), 0, 0, sp > 0 && sp < 0.35 ? 1 - Math.sin(sp / 0.35 * Math.PI) * 0.2 : 1);
+    const sa = sd + 0.25;
+    R.sent.style.top = (L.ck + R.ck.offsetHeight + 14) + 'px';
+    set(R.sent, Math.min(pr(lt, sa, sa + 0.3), 1 - pr(lt, d - 0.3, d)), 0, (1 - pr(lt, sa, sa + 0.3)) * 12);
+    R.sent.style.marginLeft = -R.sent.offsetWidth / 2 + 'px';
+  },
+  stats(lt, d, s) {
+    const n = Math.round(49 * pr(lt, 0.15, 1.4)); if (R.num.textContent !== String(n)) R.num.textContent = n;
+    set(R.num, pr(lt, 0, 0.3), 0, 0, 0.7 + 0.3 * back(lt / 0.5));
+    set(R.nlab, pr(lt, 0.45, 0.8), 0, (1 - pr(lt, 0.45, 0.8)) * 14);
+    [...R.chips.children].forEach((c, i) => { const a = 1.0 + i * 0.22; set(c, pr(lt, a, a + 0.3), 0, (1 - pr(lt, a, a + 0.3)) * 16, 0.8 + 0.2 * back((lt - a) / 0.35)); });
+    set(R.chips, 1);
+    const cy = L.num + 85;
+    R.fws.forEach((w, i) => {
+      const ang = i / R.fws.length * Math.PI * 2 + lt * 0.25, rx = 196, ry = 250;
+      const x = W / 2 + Math.cos(ang) * rx - w.offsetWidth / 2, y = cy + Math.sin(ang) * ry * (i % 2 ? 0.8 : 1) - 14;
+      w.style.left = x.toFixed(1) + 'px'; w.style.top = y.toFixed(1) + 'px';
+      set(w, pr(lt, 0.1 + i * 0.04, 0.5 + i * 0.04) * 0.16);
+    });
+  },
+  end(lt, d, s) {
+    set(R.card, pr(lt, 0, 0.5), 0, (1 - pr(lt, 0, 0.5)) * 30, 0.94 + 0.06 * pr(lt, 0, 0.5));
+    R.endIcons.forEach((n, i) => { const a = 0.35 + i * 0.07; set(n, pr(lt, a, a + 0.25), 0, 0, 0.5 + 0.5 * back((lt - a) / 0.35)); });
+    set(R.cta, 1, 0, 0, 1 + Math.max(0, Math.sin((lt - 1.0) * 4.2)) * 0.05 * pr(lt, 1.0, 1.3));
+    set(R.legal, pr(lt, 0.5, 0.9));
+  },
+};
+
+function seekAd(t) {
+  t = Math.min(t, D.duration - 0.001);
+  R.blobs.forEach((b, i) => { b.style.transform = `translate(${(Math.sin(t * 0.5 + i * 2) * 30).toFixed(1)}px, ${(Math.cos(t * 0.4 + i) * 24).toFixed(1)}px)`; });
+  const cur = SEC.find((x) => t < x.start + x.dur) || SEC[SEC.length - 1];
+  SEC.forEach((s) => {
+    const on = s === cur, lt = t - s.start;
+    const a = on ? Math.min(s.id === 'brand' ? 1 : pr(lt, 0, 0.3), s.id === 'end' ? 1 : 1 - pr(lt, s.dur - 0.25, s.dur)) : 0;
+    set(G[s.id], a);
+    if (on) F[s.id](lt, s.dur, s);
+  });
+  // hook tiles pop in and shake, then fly into the logo at the start of the brand scene
+  const hk = SEC[0], bs = SEC[1];
+  R.tiles.forEach((b, i) => {
+    if (cur === hk) {
+      const lt = t - hk.start, at = hk.ev.t[i], p = pr(lt, at, at + 0.3);
+      set(b, p, Math.sin(lt * 31 + i) * 1.6 * pr(lt, 1.6, 2.0), (1 - p) * 30, 0.6 + 0.4 * back((lt - at) / 0.4), Math.sin(lt * 2.2 + i * 1.3) * 1.4);
+      set(b.querySelector('.u'), pr(lt, at + 0.3, at + 0.5), 0, 0, 0.3 + 0.7 * back((lt - at - 0.3) / 0.3));
+    } else if (cur === bs && t - bs.start < 0.55) {
+      const p = eo((t - bs.start) / 0.5), [cx, cy] = R.tileC[i];
+      set(b, 1 - p, (R.logoC[0] - cx) * p, (R.logoC[1] - cy) * p, 1 - 0.85 * p);
+    } else set(b, 0);
+  });
+  set(R.mark, ['apps', 'check', 'stats'].includes(cur.id) ? 1 : 0);
+  const cap = cur.showCaps ? cur.caps.find((c) => t >= c.t0 - 0.05 && t < c.t1 + 0.25) : null;
+  if (cap && R.capSpan.textContent !== cap.show) R.capSpan.textContent = cap.show;
+  set(R.cap, cap ? Math.min(pr(t, cap.t0 - 0.05, cap.t0 + 0.15), 1 - pr(t, cap.t1 + 0.1, cap.t1 + 0.25)) : 0);
+}
+window.seekAd = seekAd; window.READY = false;
+fetch(`v15-${LANG}.json?ts=${Date.now()}`).then((r) => r.json()).then((d) => { D = d; build(); })
+  .then(() => Promise.all([...document.images].map((im) => (im.complete ? 1 : new Promise((ok) => { im.onload = im.onerror = ok; })))))
+  .then(() => document.fonts.ready)
+  .then(() => { measure(); window.READY = true; seekAd(0);
+    if (!Q.get('record')) { const t0 = performance.now(); (function loop() { seekAd(((performance.now() - t0) / 1000) % D.duration); requestAnimationFrame(loop); })(); } });
+</script>
+</body></html>

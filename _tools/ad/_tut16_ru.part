@@ -1,0 +1,40 @@
+// Русский: a Russian seller (writes Russian); customers in the USA (English) and China (Chinese)
+const HI_RU = { hiCode: 'RU', hiMine: 'Здравствуйте! Чем могу помочь?' };
+if (LANG === 'ru') TX = {
+  a1: 'Клиенты США', a2: 'Клиенты Китай',
+  ph: 'Введите сообщение', search: 'Поиск', mom: 'Мама',
+  intro: { t: 'Как пользоваться<br><span class="grad">GlotChat</span>', s: 'Полная настройка, шаг за шагом · версия 1.6',
+    ch: [['1', '#10b981', 'Включите ИИ-перевод (одна загрузка)'], ['2', '#0ea5e9', 'Добавьте аккаунты WhatsApp + QR-код'],
+      ['💬', '#7c3aed', 'Перевод текста, голосовых и фото'], ['3', '#f59e0b', 'Больше приложений: Telegram, Messenger, Instagram, BAND…'],
+      ['4', '#ef4444', 'Свой прокси IP для каждого аккаунта'], ['💳', '#64748b', 'Тарифы и оплата']] },
+  qr: { h: 'Войдите с телефона', steps: ['Откройте WhatsApp на телефоне', 'Нажмите Меню ⋮ или Настройки', 'Нажмите «Связанные устройства»', 'Нажмите «Привязка устройства»', 'Наведите телефон на этот экран'] },
+  ph1: { chats: 'Чаты', menu: ['Новая группа', 'Новая рассылка', 'Связанные устройства', 'Избранные', 'Настройки'],
+    ld: 'Связанные устройства', link: 'Привязка устройства', note: 'Используйте WhatsApp на компьютере, с GlotChat.',
+    scan: 'Сканировать QR-код', ok: 'Привязано', ios: 'iPhone: Настройки → Связанные устройства' },
+  list1: [['James Carter', 'Hello! How much for 500 pieces?', '10:42', 1, '#e11d48'], ['Emma Wilson', 'Thanks, received!', '09:15', 0, '#8b5cf6'], ['Michael Brown', 'Do you sell wholesale?', 'Вчера', 0, '#f59e0b'], ['Sarah Lee', 'OK', 'Вчера', 0, '#0ea5e9']],
+  list2: [['Wang Lei', '你好！这件夹克有 M 码吗？', '11:08', 1, '#0ea5e9'], ['Li Na', '谢谢！', '10:20', 0, '#ec4899'], ['Zhang Wei', '明天见。', 'Вчера', 0, '#10b981'], ['Liu Fang', '好的，谢谢。', 'Вчера', 0, '#f97316']],
+  online: 'в сети',
+  emptyT: 'WhatsApp', emptyS: 'Выберите чат, чтобы начать',
+  // the first message and its translation are the AI's real answer (GlotChat 1.6.1, "Попробуйте перевод")
+  c1: { in: 'Hello! How much for 500 pieces? Can you send them to Los Angeles?', code: '✨ ИИ · EN→RU', tr: 'Здравствуй! Сколько стоит 500 штук? Можешь отправить их в Лос-Анджелес?',
+        mine: 'Здравствуйте! 500 штук — по 3,5 доллара. Отправим в Лос-Анджелес на следующей неделе.', out: 'Hello! 500 pieces at $3.50 each. We will ship to Los Angeles next week.',
+        backT: 'Здравствуйте! 500 штук по 3,5 доллара за штуку. Отправим в Лос-Анджелес на следующей неделе.', code2: 'RU', sendIn: 'Отправить на языке «<b>Английский</b>»' },
+  c2: { in: '你好！这件夹克有 M 码吗？', code: '✨ ИИ · ZH→RU', tr: 'Здравствуйте! Эта куртка есть в размере M?',
+        mine: 'Да, размер M в наличии, отправим завтра.', out: '有的，M 码有现货，明天发货。',
+        backT: 'Да, размер M есть в наличии, отправим завтра.', code2: 'RU', sendIn: 'Отправить на языке «<b>Китайский</b>»', vl: 'ZH', pl: 'ZH',
+        vbtn: '🎤 Расшифровать', vtext: '你能把带价格的目录发给我吗？', vtr: 'Можете прислать каталог с ценами?',
+        pbtn: '🔤 Прочитать текст', paper: ['价格表', 'T恤 5 美元', '连帽衫 12 美元', '夹克 25 美元'], ptext: '价格表 T恤 5 美元 连帽衫 12 美元 夹克 25 美元',
+        ptr: 'Прайс-лист: футболка 5 $, худи 12 $, куртка 25 $' },
+  change: 'Сменить язык', back: '↩ Клиент прочитает:', wrote: 'Вы написали:', edit: 'Изменить', orig: 'Отправить оригинал', send: 'Отправить ➤',
+  apps: {
+    telegram: { who: 'Emma Wilson', in: 'Hi, can you ship tomorrow?', code: 'EN→RU', tr: 'Здравствуйте, можете отправить завтра?', hi: 'Hello! How can I help you?', ...HI_RU },
+    band: { who: 'Kim Min-jun', in: '회의는 내일 오후 3시입니다.', code: 'KO→RU', tr: 'Встреча завтра в 15:00.', hi: '안녕하세요! 무엇을 도와드릴까요?', ...HI_RU },
+    messenger: { who: 'Michael Brown', in: 'Can you give me a wholesale price?', code: 'EN→RU', tr: 'Можете дать оптовую цену?', hi: 'Hello! How can I help you?', ...HI_RU },
+    instagram: { who: 'Lucía García', in: '¿Lo tienen también en negro?', code: 'ES→RU', tr: 'А такой же есть в чёрном?', hi: '¡Hola! ¿En qué puedo ayudarte?', ...HI_RU },
+  },
+  end: { line: 'Все аккаунты. Все языки. Одно окно.',
+    tiles: [['✨', 'ИИ-перевод'], ['👥', 'Много аккаунтов'], ['💬', 'Перевод в обе стороны'], ['🎤', 'Голос и фото → текст'], ['🌍', 'Свой IP для аккаунта']],
+    sub: 'Для Windows 10 и 11 · ИИ-перевод на вашем ПК: без оплаты за сообщения · Бесплатно 7 дней',
+    legal: 'GlotChat не связан с WhatsApp, Meta, Telegram, Discord или BAND.' },
+};
+const MY = LANG === 'ru' ? 'ru' : 'zh', CUST2 = LANG === 'ru' ? 'zh' : 'ru';

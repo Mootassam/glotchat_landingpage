@@ -57,7 +57,7 @@ ui:
   - 內建官方 WhatsApp 網頁版和 Telegram
   - 聊天記錄只在你的電腦上
   - Windows 10 和 11
-  - 全球主流語言，離線翻譯
+  - 全球主流語言，AI 翻譯
   breadcrumb: 麵包屑導航
   breadcrumb_home: 首頁
   updated: 更新於
@@ -125,6 +125,35 @@ ui:
   cheaper:
     h: "比其他聊天翻譯軟體便宜約 5 倍"
     p: "$15 就有 450 萬字元 AI 翻譯 —— 其他聊天翻譯軟體同樣的量要 $80 以上。"
+  ai_sec:
+    k: "AI 翻譯"
+    h: "全球頂級 AI 為你翻譯 —— <span class=\"grad\">每個套餐都有</span>"
+    p: "很多聊天翻譯軟體給最便宜的套餐配弱翻譯引擎。GlotChat 人人都用 Claude、ChatGPT 和 Qwen —— 免費試用也一樣。"
+    every: "所有套餐 · 免費試用也有"
+    pro: "專業版和企業版"
+    pc_name: "免費離線 AI（電腦本機）"
+    tag:
+      claude: "譯文自然流暢，像真人寫的一樣 —— 我們的首選。"
+      openai: "快速可靠的日常翻譯，支援所有主流語言。"
+      qwen: "阿里巴巴的 AI，中文和亞洲語言尤其出色。"
+      deepl: "歐洲語言的高階翻譯，使用你自己的 DeepL 金鑰。"
+      pc: "在你自己的電腦上翻譯 —— 不用聯網，不限字元。16 GB 記憶體的電腦效果最佳。"
+    points: ["1 秒內出譯文", "支援所有主流語言", "訊息從不儲存", "一鍵切換翻譯引擎"]
+    cta: "免費試用 —— 送 5 萬字元"
+  vs_others:
+    k: "對比"
+    h: "同樣的 AI，<span class=\"grad\">價格只要零頭</span>"
+    p: "賣家在其他軟體上花多少錢做聊天翻譯 —— 在 GlotChat 又能得到什麼。"
+    them: "其他聊天翻譯軟體"
+    rows:
+    - ["免費試用", "2 萬字元", "5 萬字元"]
+    - ["最便宜套餐的翻譯引擎", "有道", "Claude、ChatGPT 和 Qwen"]
+    - ["GPT 級別翻譯", "$48 買 150 萬字元", "每月 $9，200 萬字元"]
+    - ["450 萬字元", "$128–188", "每月 $15"]
+    - ["DeepL", "只有 $70 的套餐才有", "專業版（$15）就包含"]
+    - ["電腦本機離線 AI", "套餐裡沒有", "專業版和企業版包含"]
+    note: "「其他聊天翻譯軟體」：一款面向賣家的熱門聊天翻譯軟體的公開價格，2026 年 12 月查詢。"
+    cta: "免費換過來 —— 送 5 萬字元"
   plan_f:
     apps_all: "包含所有應用"
     translate: 文字、語音和圖片翻譯
@@ -252,7 +281,7 @@ pages:
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "7 款聊天應用 · 全球主流語言 · 翻譯在本機執行，保護隱私"
+      eyebrow: "7 款聊天應用 · Claude、ChatGPT、Qwen 翻譯 · 全球主流語言"
       h1: "GlotChat 多合一聚合聊天軟體。<span class=\"grad\">所有應用，任何語言。</span>"
       lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads —— 每個應用想開多少帳號都行 —— 全部在電腦上的一個視窗裡。客戶的訊息用中文閱讀，回覆用客戶的語言發出，傳送前就知道對方會讀到什麼。"
       micro:
@@ -286,43 +315,34 @@ pages:
         label: 圖片
         cap: 發票、訂單、檔案的照片：識別文字並翻譯。
     - type: promise
-      id: private
-      k: "為什麼客戶選擇 GlotChat"
-      h: "翻譯<span class=\"grad\">私密、離線、不限量</span>"
-      p: "大多數聊天翻譯軟體會把每條訊息發到雲端，並按字元收費。GlotChat 的 AI 直接在你自己的電腦上翻譯。"
+      id: why
+      k: "客戶為什麼換用 GlotChat"
+      h: "翻譯更好，<span class=\"grad\">價格便宜約 5 倍</span>"
+      p: "其他聊天翻譯軟體放在最貴套餐裡的頂級 AI —— GlotChat 每個套餐都有，每月 $9 起。"
       items:
-      - icon: "🔒"
-        h: "100% 隱私"
-        p: "客戶的訊息、報價和電話號碼不會離開你的電腦，不上傳到任何翻譯伺服器。"
-      - icon: "📴"
-        h: "離線也能翻譯"
-        p: "AI 模型只需下載一次，之後翻譯不需要聯網。"
-      - icon: "♾️"
-        h: "不限字元"
-        p: "長訊息照樣翻，全天、每個帳號都能用。沒有額度，不用買翻譯字元包。"
+      - icon: "🧠"
+        h: "每個套餐都用最好的 AI"
+        p: "人人都用 Claude、ChatGPT 和 Qwen —— 從不用弱的廉價引擎。"
       - icon: "💸"
-        h: "不另收翻譯費"
-        p: "每個套餐都包含 AI 翻譯：不需要 API 金鑰，不按條收費，沒有意外帳單。"
-      bad_h: "常見的雲端翻譯軟體"
-      bad:
-      - "訊息上傳到雲端伺服器"
-      - "按字元或條數收費"
-      - "斷網就不能翻譯"
-      - "每月字元上限"
-      good_h: "GlotChat AI"
-      good:
-      - "在你的電腦上翻譯"
-      - "不按條收費"
-      - "離線也能用"
-      - "不限字元"
-      note: "可選的 DeepL 只有在你開啟時才會聯網。"
-      cta: "免費送 5 萬字元"
+        h: "便宜約 5 倍"
+        p: "每月 $9 就有 200 萬字元。別家 150 萬字元要 $48。"
+      - icon: "⚡"
+        h: "秒出譯文"
+        p: "1 秒內出譯文，最新訊息優先翻譯。"
+      - icon: "🔒"
+        h: "保護隱私"
+        p: "訊息翻譯後從不儲存。聊天記錄只在你的電腦上。"
+      cta: "免費試用 —— 送 5 萬字元"
+    - type: ai_engines
+      id: ai
+    - type: vs_others
+      soft: true
     - type: facts
       label: "關鍵資料"
       items:
       - ["7", "個聊天應用，一個視窗"]
       - ["∞", "多帳號互相隔離，並排使用"]
-      - ["AI", "全球主流語言，在你的電腦上翻譯"]
+      - ["AI", "Claude、ChatGPT 和 Qwen 翻譯"]
       - ["$0", "無需信用卡"]
       - ["5 萬", "免費字元起步，不限時間"]
     - type: apps
@@ -553,6 +573,9 @@ pages:
       k: 套餐
       h: 按你使用的帳號數量選擇
       p: 帳號按應用分別計算：入門版可用 10 個 WhatsApp、10 個 Telegram、10 個 Instagram 等。
+    - type: vs_others
+      soft: true
+    - type: ai_engines
     - type: buying
       soft: true
       k: 購買流程
@@ -691,6 +714,8 @@ pages:
       lead: 客戶的訊息在原文下方顯示翻譯。你的回覆在傳送前翻譯 —— 並且你能看到客戶將讀到什麼。語音和圖片也一樣，全球主流語言，在你的電腦上離線完成。
       media: video:chat
       media_alt: GlotChat 把西班牙語 WhatsApp 聊天翻譯成中文
+    - type: ai_engines
+      soft: true
     - type: steps
       id: how
       soft: false
@@ -915,6 +940,8 @@ pages:
         k: "BAND 翻譯器（電腦版）"
         h1: "在 BAND 上 <span class=\"grad\">用任何語言聊天</span>"
         lead: "合作伙伴、群成員或客戶在 BAND 上用韓語、日語或英語給你發訊息？GlotChat 把每條 BAND 聊天訊息翻譯在原文下方，你的回覆在傳送前翻譯成對方的語言。多個 BAND 帳號並排執行，和 WhatsApp、Telegram 等應用在同一個視窗。"
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "使用方法"
@@ -969,6 +996,8 @@ pages:
         k: "Threads 電腦版翻譯"
         h1: "用<span class=\"grad\">任何語言</span>回覆 Threads 私信"
         lead: "買家和粉絲在 Threads 上用西班牙語、阿拉伯語或日語給你發訊息？GlotChat 把每條 Threads 私信翻譯在原文下方，你的回覆在傳送前翻譯好。多個 Threads 帳號並排線上，和 WhatsApp、Telegram、Instagram 等應用在同一個視窗。"
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "使用方法"
@@ -1023,6 +1052,8 @@ pages:
         k: "GlotChat AI"
         h1: "每個聊天都用 AI 翻譯 —— <span class=\"grad\">在你的電腦上執行</span>"
         lead: "GlotChat AI 用安裝在你自己電腦上的 AI 模型，翻譯你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 聊天。它看得懂口語、電商用語、優惠和價格 —— 而且從不把客戶的訊息發到雲端。"
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "使用方法"
@@ -1079,6 +1110,7 @@ pages:
       cta2:
       - '#compare'
       - 直接看對比表
+    - type: vs_others
     - type: table
       id: compare
       k: 逐項對比
@@ -2419,6 +2451,8 @@ pages:
       lead: 開啟聊天，每條訊息都已經在原文下方翻譯好。用中文寫回復 —— GlotChat 翻譯、顯示客戶將讀到的內容，然後傳送。全球主流語言，在你的電腦上離線完成。
       media: video:telegram
       media_alt: GlotChat 把俄語 Telegram 聊天翻譯成中文
+    - type: ai_engines
+      soft: true
     - type: steps
       id: how
       soft: false
@@ -2614,6 +2648,8 @@ pages:
       lead: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在電腦上並排執行。每個應用新增多個帳號，一鍵切換，用中文閱讀和回覆每一位客戶 —— 離線翻譯，傳送前核對。
       media: video:apps
       media_alt: 在 GlotChat 中切換 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，每個聊天都已翻譯
+    - type: ai_engines
+      soft: true
     - type: facts
       label: 關鍵資料
       items:
@@ -2785,6 +2821,8 @@ pages:
       lead: Facebook 和 Marketplace 的客戶用德語、西班牙語或阿拉伯語給你發訊息？GlotChat 在原文下方顯示翻譯，你的回覆在傳送前翻譯成客戶的語言 —— 並顯示對方將讀到的內容。多個 Messenger 帳號並排執行。
       media: video:messenger
       media_alt: 在 GlotChat 中，Facebook Messenger 聊天在德語和中文之間翻譯
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: 使用方法
@@ -2870,6 +2908,8 @@ pages:
       lead: 其他國家的粉絲用他們的語言詢問價格和發貨？GlotChat 在原文下方翻譯每條 Instagram 私信，你的回覆在傳送前翻譯 —— 你運營的所有 Instagram 帳號並排顯示。
       media: video:instagram
       media_alt: 在 GlotChat 中，Instagram 私信在法語和中文之間翻譯
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: 使用方法
@@ -2955,6 +2995,8 @@ pages:
       lead: 客戶、玩家和成員用義大利語、俄語或葡萄牙語發訊息？GlotChat 在原文下方翻譯每條 Discord 訊息（伺服器和私信都可以），你的回覆在傳送前翻譯。多個 Discord 帳號並排執行。
       media: video:discord
       media_alt: 在 GlotChat 中，Discord 對話在義大利語和中文之間翻譯
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: 使用方法

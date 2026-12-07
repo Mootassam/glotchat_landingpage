@@ -1,0 +1,367 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>GlotChat accounts ad</title>
+<!-- GlotChat ad #5 (9:16, YouTube Shorts / Reels / TikTok): multiple accounts on every app, in the real GlotChat look.
+     Rendered frame by frame by accounts_build.py. ?lang=en|zh &fmt=story &record=1
+     Shorts safe zone: important things between y 140 and 760, and left of x 480 in the lower half. -->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; overflow: hidden;
+    font-family: "Segoe UI Variable Display", "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", "Yu Gothic UI", system-ui, sans-serif; }
+  #ad { position: relative; width: 540px; height: 960px; overflow: hidden; color: #0f172a; background: #f4f6fb; }
+  .g { position: absolute; inset: 0; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(46px); }
+  .dotgrid { position: absolute; inset: 0; background-image: radial-gradient(rgba(15,23,42,.075) 1.2px, transparent 1.3px); background-size: 22px 22px; }
+  .grad { background: linear-gradient(92deg, #0fb985, #0ea5e9 52%, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .ttl { position: absolute; left: 20px; right: 20px; text-align: center; font-weight: 850; font-size: 35px; line-height: 1.12; letter-spacing: -.6px; }
+  .ai { display: grid; place-items: center; border-radius: 13px; color: #fff; flex: none; overflow: hidden; }
+  .ai svg { width: 60%; height: 60%; }
+  /* hook */
+  .card { position: absolute; width: 222px; height: 104px; background: #fff; border-radius: 20px; padding: 14px 13px; display: flex; gap: 12px; align-items: center;
+          box-shadow: 0 16px 34px rgba(15,23,42,.13), 0 0 0 1px rgba(15,23,42,.05); }
+  .card .ai { width: 50px; height: 50px; border-radius: 15px; }
+  .card .an { font-size: 17px; font-weight: 800; white-space: nowrap; }
+  .card .st { margin-top: 5px; font-size: 14px; font-weight: 750; color: #64748b; white-space: nowrap; }
+  .card .st.off { display: inline-block; padding: 2px 9px; border-radius: 99px; background: #fee2e2; color: #dc2626; }
+  .card .u { position: absolute; right: -9px; top: -11px; min-width: 32px; height: 32px; padding: 0 7px; border-radius: 16px; background: #ef4444; color: #fff;
+             font-weight: 900; font-size: 16px; display: grid; place-items: center; box-shadow: 0 6px 14px rgba(239,68,68,.45); border: 3px solid #fff; }
+  .no { position: absolute; left: 16px; right: 16px; text-align: center; font-size: 26px; font-weight: 850; color: #dc2626; }
+  /* brand */
+  .logo { position: absolute; left: 50%; width: 128px; height: 128px; margin-left: -64px; border-radius: 35px; box-shadow: 0 22px 50px rgba(16,185,129,.42); }
+  .burst { position: absolute; left: 50%; width: 128px; height: 128px; margin-left: -64px; border-radius: 50%; border: 4px solid #10b981; }
+  .bname { position: absolute; left: 0; right: 0; text-align: center; font-size: 62px; font-weight: 850; letter-spacing: -1.2px; }
+  .bline { position: absolute; left: 24px; right: 24px; text-align: center; font-size: 31px; font-weight: 800; line-height: 1.22; color: #1e293b; }
+  .brow { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 12px; }
+  .brow .ai { width: 52px; height: 52px; border-radius: 15px; box-shadow: 0 10px 22px rgba(15,23,42,.18); }
+  /* the GlotChat panel: app rail + account list (as in the app) */
+  .panel { position: absolute; left: 34px; top: 232px; width: 436px; height: 460px; border-radius: 24px; overflow: hidden; background: #111b21; display: flex;
+           box-shadow: 0 34px 70px rgba(15,23,42,.34), 0 0 0 6px #fff, 0 0 0 7px rgba(15,23,42,.08); z-index: 3; }
+  .rail { position: relative; width: 96px; flex: none; background: #0b141a; border-right: 1px solid rgba(255,255,255,.06); }
+  .rail .gl { position: absolute; left: 26px; top: 12px; width: 44px; height: 44px; border-radius: 13px; }
+  .ri { position: absolute; left: 0; right: 0; height: 56px; display: flex; flex-direction: column; align-items: center; gap: 3px; color: #cbd5e1; font-size: 10.5px; font-weight: 650; }
+  .ri .ai { width: 38px; height: 38px; border-radius: 50%; }
+  .ri .u { position: absolute; left: 56px; top: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: #ef4444; color: #fff; font-size: 11.5px;
+           font-weight: 850; display: grid; place-items: center; border: 2px solid #0b141a; }
+  .rsel { position: absolute; left: 6px; right: 6px; height: 60px; border-radius: 14px; background: rgba(255,255,255,.08); }
+  .rbar { position: absolute; left: 0; width: 4px; height: 30px; border-radius: 0 4px 4px 0; background: #25d366; }
+  .radd .c { width: 38px; height: 38px; border-radius: 50%; border: 2px dashed rgba(203,213,225,.55); display: grid; place-items: center; font-size: 22px; color: #cbd5e1; }
+  .rsm { position: absolute; left: 0; right: 0; text-align: center; color: #94a3b8; font-size: 10px; font-weight: 650; }
+  .rsm b { display: block; font-size: 15px; }
+  .col { position: relative; flex: 1; }
+  .colh { position: absolute; left: 14px; right: 14px; top: 14px; display: flex; align-items: center; gap: 9px; color: #f1f5f9; font-size: 18px; font-weight: 800; }
+  .colh .ai { width: 28px; height: 28px; border-radius: 50%; }
+  .addb { position: absolute; left: 14px; right: 14px; top: 56px; height: 42px; border-radius: 12px; background: #22c55e; color: #fff; font-weight: 800; font-size: 15.5px;
+          display: grid; place-items: center; }
+  .tabs { position: absolute; left: 14px; right: 14px; top: 108px; height: 32px; border-radius: 10px; background: #0b141a; display: flex; padding: 3px; }
+  .tabs span { flex: 1; border-radius: 8px; display: grid; place-items: center; font-size: 13px; font-weight: 750; color: #94a3b8; }
+  .tabs span:first-child { background: #202c33; color: #f1f5f9; }
+  .tabs em { font-style: normal; margin-left: 6px; padding: 0 7px; border-radius: 8px; background: #334155; font-size: 11.5px; }
+  .list { position: absolute; left: 8px; right: 8px; top: 150px; }
+  .it { position: relative; height: 50px; margin-bottom: 2px; border-radius: 12px; display: flex; align-items: center; gap: 11px; padding: 0 8px; }
+  .it.on { background: #202c33; }
+  .it .ai { width: 36px; height: 36px; border-radius: 50%; position: relative; overflow: visible; }
+  .it .ai svg { width: 58%; height: 58%; }
+  .it .dot { position: absolute; right: -1px; bottom: -1px; width: 11px; height: 11px; border-radius: 50%; background: #22c55e; border: 2px solid #111b21; }
+  .it b { display: block; color: #f1f5f9; font-size: 15px; font-weight: 750; white-space: nowrap; }
+  .it small { display: block; color: #8696a0; font-size: 12px; white-space: nowrap; }
+  .it .lk { margin-left: auto; font-size: 13px; opacity: .85; }
+  .safe { position: absolute; left: 0; right: 0; top: 194px; display: flex; justify-content: center; }
+  .safe span { padding: 5px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 14.5px; font-weight: 750; }
+  /* notify */
+  .toast { position: absolute; left: 30px; width: 444px; border-radius: 20px; background: #fff; padding: 13px 15px; z-index: 5;
+           box-shadow: 0 24px 50px rgba(15,23,42,.28), 0 0 0 1px rgba(15,23,42,.06); }
+  .toast .tp { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 750; color: #64748b; }
+  .toast .tp .ai { width: 24px; height: 24px; border-radius: 7px; }
+  .toast .tp i { font-style: normal; margin-left: auto; font-weight: 600; }
+  .toast .row { display: flex; gap: 11px; margin-top: 9px; align-items: flex-start; }
+  .toast .av { width: 40px; height: 40px; border-radius: 50%; color: #fff; display: grid; place-items: center; font-weight: 800; flex: none; }
+  .toast b { display: block; font-size: 16px; }
+  .toast .o { display: block; margin-top: 2px; font-size: 16.5px; color: #334155; unicode-bidi: plaintext; }
+  .toast .tr { display: block; margin-top: 5px; font-size: 16.5px; font-weight: 750; color: #0f172a; }
+  .bd { display: inline-block; font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 9px; background: #7c5cff; color: #fff; margin-right: 7px; vertical-align: 2px; white-space: nowrap; }
+  /* chat (as in the app) */
+  .cw { position: absolute; left: 30px; top: 226px; width: 450px; height: 468px; border-radius: 24px; background: #0b141a; overflow: hidden;
+        box-shadow: 0 34px 70px rgba(15,23,42,.32), 0 0 0 6px #fff, 0 0 0 7px rgba(15,23,42,.08); }
+  .cbar { height: 52px; background: #111b21; display: flex; align-items: center; gap: 9px; padding: 0 14px; color: #f1f5f9; border-bottom: 1px solid rgba(255,255,255,.06); }
+  .cbar .ai { width: 28px; height: 28px; border-radius: 50%; }
+  .cbar b { font-size: 16px; } .cbar small { color: #8696a0; font-size: 12px; }
+  .cbar .cn { margin-left: auto; padding: 3px 10px; border-radius: 99px; background: rgba(34,197,94,.15); color: #4ade80; font-size: 12px; font-weight: 750; }
+  .chd { height: 58px; display: flex; align-items: center; gap: 10px; padding: 0 14px; background: #202c33; color: #e9edef; }
+  .chd .av { width: 38px; height: 38px; border-radius: 50%; background: #ec4899; display: grid; place-items: center; font-weight: 800; }
+  .chd b { display: block; font-size: 16px; } .chd small { color: #8696a0; font-size: 12px; }
+  .chips2 { margin-left: auto; display: flex; gap: 6px; }
+  .chips2 span { padding: 5px 11px; border-radius: 99px; background: #fff; color: #0f172a; font-size: 12.5px; font-weight: 800; }
+  .chips2 i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #7c5cff; margin-right: 6px; vertical-align: 1px; }
+  .cbody { position: absolute; left: 0; right: 0; top: 110px; bottom: 58px; overflow: hidden; background-image: radial-gradient(rgba(255,255,255,.04) 1px, transparent 1px); background-size: 20px 20px; }
+  .stk { position: absolute; left: 14px; right: 14px; bottom: 12px; display: flex; flex-direction: column; }
+  .w { max-width: 86%; padding: 9px 12px; font-size: 16.5px; line-height: 1.38; color: #e9edef; border-radius: 13px; align-self: flex-start; background: #202c33; margin-top: 8px; }
+  .w .o { display: block; unicode-bidi: plaintext; }
+  .w .t { display: block; margin-top: 6px; padding-top: 6px; border-top: 1px dashed rgba(233,237,239,.3); font-weight: 700; color: #fff; }
+  .w.out { align-self: flex-end; background: #005c4b; }
+  .w.out .t { font-weight: 600; font-size: 14px; color: rgba(233,237,239,.8); }
+  .bd.g2 { background: rgba(140,150,160,.55); }
+  .cin { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; background: #202c33; display: flex; align-items: center; gap: 9px; padding: 0 12px; }
+  .cin .box { flex: 1; height: 40px; border-radius: 20px; background: #2a3942; padding: 0 14px; display: flex; align-items: center; color: #e9edef; font-size: 15px; white-space: nowrap; overflow: hidden; }
+  .cin .ph { color: #8696a0; }
+  .cin .send { width: 40px; height: 40px; border-radius: 50%; background: #00a884; display: grid; place-items: center; flex: none; }
+  .cin .send svg { width: 20px; height: 20px; fill: #fff; }
+  .caret { display: inline-block; width: 2px; height: 19px; background: #00a884; margin-left: 1px; }
+  /* features */
+  .ft { position: absolute; width: 206px; height: 136px; border-radius: 22px; background: #fff; padding: 16px; box-shadow: 0 16px 34px rgba(15,23,42,.11), 0 0 0 1px rgba(15,23,42,.05); }
+  .ft .ic { width: 50px; height: 50px; border-radius: 15px; display: grid; place-items: center; font-size: 26px; }
+  .ft h3 { margin: 11px 0 0; font-size: 18.5px; font-weight: 850; letter-spacing: -.2px; white-space: nowrap; }
+  .ft p { margin: 3px 0 0; font-size: 13.5px; font-weight: 600; color: #64748b; line-height: 1.3; }
+  .ft .ring { position: absolute; inset: -5px; border-radius: 26px; border: 3px solid #10b981; box-shadow: 0 0 22px rgba(16,185,129,.45); }
+  /* end */
+  .endc { position: absolute; left: 22px; right: 22px; text-align: center; }
+  .endc .logo2 { width: 100px; height: 100px; border-radius: 29px; box-shadow: 0 18px 40px rgba(16,185,129,.42); }
+  .endc h2 { margin: 12px 0 0; font-size: 56px; font-weight: 850; letter-spacing: -1.2px; }
+  .endc .ln { margin-top: 8px; font-size: 25px; font-weight: 750; line-height: 1.25; color: #334155; }
+  .endc .brow { position: static; margin-top: 18px; }
+  .endc .brow .ai { width: 42px; height: 42px; border-radius: 12px; }
+  .cta { display: inline-flex; align-items: center; gap: 12px; margin-top: 24px; padding: 18px 30px; border-radius: 20px; background: linear-gradient(180deg, #19d39a, #0b9d72); color: #fff;
+         font-size: 28px; font-weight: 850; box-shadow: 0 18px 40px rgba(16,185,129,.45); white-space: nowrap; }
+  .cta svg { width: 30px; height: 30px; fill: none; stroke: #fff; stroke-width: 2; }
+  .sub { margin-top: 14px; font-size: 19px; font-weight: 700; color: #475569; }
+  .legal { position: absolute; left: 20px; right: 20px; text-align: center; font-size: 11px; color: rgba(15,23,42,.45); }
+  .cap { position: absolute; left: 24px; right: 60px; display: flex; justify-content: center; z-index: 9; }
+  .cap span { display: inline-block; max-width: 100%; padding: 9px 16px; border-radius: 14px; background: rgba(15,23,42,.9); color: #fff; font-size: 20px; font-weight: 700;
+              line-height: 1.3; text-align: center; box-shadow: 0 8px 24px rgba(15,23,42,.25); }
+  .mark { position: absolute; left: 22px; display: flex; align-items: center; gap: 8px; font-weight: 850; font-size: 17px; z-index: 8; }
+  .mark img { width: 28px; height: 28px; border-radius: 8px; }
+</style></head>
+<body>
+<div id="ad"><div class="blob"></div><div class="blob"></div><div class="blob"></div><div class="dotgrid"></div></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const LANG = Q.get('lang') || 'en';
+const W = 540, H = 960;
+const L = { ttl: 150, cards: [[30, 266], [266, 266], [30, 392], [266, 392], [30, 518], [266, 518]], no: 654,
+            logo: 200, bname: 346, bline: 432, brow: 540, toasts: [250, 392, 534], feat: [[44, 232], [262, 232], [44, 384], [262, 384], [44, 536], [262, 536]],
+            endc: 180, legal: 772, mark: 98, cap: 708 };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const pr = (t, a, b) => eo((t - a) / (b - a));
+const back = (x) => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const ad = document.getElementById('ad');
+const el = (html, parent = ad) => { const d = document.createElement('div'); d.innerHTML = html.trim(); const n = d.firstChild; parent.append(n); return n; };
+const set = (n, o, x = 0, y = 0, s = 1, r = 0) => { n.style.opacity = o.toFixed(3); n.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${s.toFixed(3)}) rotate(${r.toFixed(2)}deg)`; n.style.visibility = o < 0.002 ? 'hidden' : 'visible'; };
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const pos = (n, y) => { n.style.top = y + 'px'; return n; };
+const LOGO = '../../assets/img/icon-512.png';
+const SEND = '<svg viewBox="0 0 24 24"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>';
+const GLOBE = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>';
+
+let D, SEC, T, G = {}, R = {};
+const icon = (i, cls = '') => { const [, , c, svg] = T.rail[i]; return `<div class="ai ${cls}" style="background:${c}">${svg}</div>`; };
+const LISTS = [0, 1, 3];           // apps shown in the account list: WhatsApp, Telegram, Instagram
+const RAIL_Y = (i) => 66 + i * 58;
+
+function build() {
+  T = D.text; SEC = D.sections; window.DURATION = D.duration;
+  const [b1, b2, b3] = ad.querySelectorAll('.blob');
+  Object.assign(b1.style, { width: '380px', height: '380px', left: '-120px', top: '-90px', background: 'rgba(16,185,129,.30)' });
+  Object.assign(b2.style, { width: '420px', height: '420px', right: '-160px', top: H * 0.35 + 'px', background: 'rgba(124,58,237,.20)' });
+  Object.assign(b3.style, { width: '400px', height: '400px', left: '-60px', bottom: '-170px', background: 'rgba(14,165,233,.24)' });
+  R.blobs = [b1, b2, b3];
+  SEC.forEach((s) => { G[s.id] = el('<div class="g"></div>'); });
+  G.notify.style.zIndex = 4;
+  // ---------- hook: accounts everywhere, some logged out, unread piling up
+  const HK = T.hook;
+  R.hookT = pos(el(`<div class="ttl">${HK.title}</div>`, G.hook), L.ttl);
+  R.no = pos(el(`<div class="no">${esc(HK.no)}</div>`, G.hook), L.no);
+  R.cardG = el('<div class="g"></div>');
+  R.cards = HK.cards.map(([ai, nm, u], i) => {
+    const off = i % 2 === 1;
+    const n = el(`<div class="card">${icon(ai)}<div><div class="an">${esc(nm)}</div>
+      <div class="st ${off ? 'off' : ''}">${off ? '🔒 ' + esc(HK.out) : esc(T.rail[ai][1])}</div></div>${off ? '' : `<div class="u">${u}</div>`}</div>`, R.cardG);
+    n.style.left = L.cards[i][0] + 'px'; n.style.top = L.cards[i][1] + 'px'; return n;
+  });
+  // ---------- brand
+  R.burst = pos(el('<div class="burst"></div>', G.brand), L.logo);
+  R.logo = pos(el(`<img class="logo" src="${LOGO}">`, G.brand), L.logo);
+  R.bname = pos(el('<div class="bname">GlotChat</div>', G.brand), L.bname);
+  R.bline = pos(el(`<div class="bline">${T.brand.line}</div>`, G.brand), L.bline);
+  R.brow = pos(el(`<div class="brow">${T.rail.map((_, i) => icon(i)).join('')}</div>`, G.brand), L.brow);
+  // ---------- the panel (shared by the accounts + notify scenes)
+  R.accT = pos(el(`<div class="ttl">${T.accounts.title}</div>`, G.accounts), L.ttl);
+  R.safe = el(`<div class="safe"><span>🔒 ${esc(T.accounts.safe)}</span></div>`, G.accounts);
+  R.panel = el(`<div class="panel"><div class="rail"><img class="gl" src="${LOGO}"><div class="rsel"></div><div class="rbar"></div></div>
+      <div class="col"><div class="colh"></div><div class="addb">＋ ${esc(T.addAcc)}</div>
+      <div class="tabs"><span>${esc(T.all)}<em></em></span><span>${esc(T.unread)}</span></div><div class="list"></div></div></div>`);
+  const rail = R.panel.querySelector('.rail'); R.rsel = rail.querySelector('.rsel'); R.rbar = rail.querySelector('.rbar');
+  R.ri = T.rail.map((r, i) => { const n = el(`<div class="ri">${icon(i)}<span>${esc(r[1])}</span><div class="u"></div></div>`, rail); n.style.top = RAIL_Y(i) + 'px'; return n; });
+  R.radd = el(`<div class="ri radd"><div class="c">＋</div><span>${esc(T.railLab.add)}</span></div>`, rail); R.radd.style.top = RAIL_Y(5) + 'px';
+  R.rsm = el(`<div class="rsm"><b>⚡</b>${esc(T.railLab.tpl)}</div>`, rail); R.rsm.style.top = '400px';
+  R.rsm2 = el(`<div class="rsm"><b>🌐</b>${esc(T.railLab.lang)}</div>`, rail); R.rsm2.style.top = '420px'; R.rsm2.style.display = 'none';
+  R.colh = R.panel.querySelector('.colh'); R.addb = R.panel.querySelector('.addb'); R.cnt = R.panel.querySelector('.tabs em');
+  const listBox = R.panel.querySelector('.list');
+  R.lists = LISTS.map((ai) => {
+    const box = el('<div class="g" style="position:absolute;inset:0 0 auto 0"></div>', listBox);
+    const items = T.acc[ai].map(([nm, sub], k) => el(`<div class="it ${k === 0 ? 'on' : ''}"><div class="ai" style="background:${T.rail[ai][2]}">${T.rail[ai][3]}<span class="dot"></span></div>
+        <div><b>${esc(nm)}</b><small>${esc(sub)}</small></div><span class="lk">🔒</span></div>`, box));
+    return { ai, box, items };
+  });
+  // ---------- notify
+  R.notT = pos(el(`<div class="ttl">${T.notify.title}</div>`, G.notify), L.ttl);
+  R.toasts = T.notify.toasts.map(([ai, acc, who, col, o, code, tr], i) => pos(el(`<div class="toast"><div class="tp">${icon(ai)}${esc(T.rail[ai][1])} · ${esc(acc)}<i>now</i></div>
+      <div class="row"><div class="av" style="background:${col}">${esc(who[0])}</div><div><b>${esc(who)}</b><span class="o" dir="auto">${esc(o)}</span>
+      <span class="tr"><span class="bd">🌐 ${code}</span>${esc(tr)}</span></div></div></div>`, G.notify), L.toasts[i]));
+  if (LANG === 'zh') R.toasts.forEach((t) => { t.querySelector('.tp i').textContent = '刚刚'; });
+  // ---------- chat
+  const C = T.chat;
+  R.chatT = pos(el(`<div class="ttl">${C.title}</div>`, G.chat), L.ttl);
+  R.cw = el(`<div class="cw"><div class="cbar">${icon(0)}<b>${esc(C.acc)}</b><small>${esc(C.num)}</small><span class="cn">● ${esc(C.conn)}</span></div>
+      <div class="chd"><div class="av">M</div><div><b>${esc(C.who)}</b><small>${esc(C.status)}</small></div><div class="chips2"><span><i></i>${esc(C.auto)}</span><span>⚡ ${esc(C.tpl)}</span></div></div>
+      <div class="cbody"><div class="stk"></div></div><div class="cin"><div class="box"></div><div class="send">${SEND}</div></div></div>`, G.chat);
+  const st = R.cw.querySelector('.stk'); R.stk = st; R.box = R.cw.querySelector('.box'); R.sendB = R.cw.querySelector('.send');
+  R.m1 = el(`<div class="w"><span class="o" dir="auto">${esc(C.in1)}</span><span class="t"><span class="bd">🌐 ${C.code1}</span>${esc(C.tr1)}</span></div>`, st);
+  R.m2 = el(`<div class="w"><span class="o" dir="auto">${esc(C.in2)}</span><span class="t"><span class="bd">🌐 ${C.code1}</span>${esc(C.tr2)}</span></div>`, st);
+  R.m3 = el(`<div class="w out"><span class="o" dir="auto">${esc(C.out)}</span><span class="t"><span class="bd g2">✎ ${esc(C.wrote)}</span>${esc(C.reply)}</span></div>`, st);
+  // ---------- features
+  const FT = T.feat;
+  R.featT = pos(el(`<div class="ttl">${FT.title}</div>`, G.feat), L.ttl);
+  R.fts = FT.tiles.map(([ic, bg, h, p], i) => { const n = el(`<div class="ft"><div class="ic" style="background:${bg}">${ic}</div><h3>${esc(h)}</h3><p>${esc(p)}</p><div class="ring"></div></div>`, G.feat);
+    n.style.left = L.feat[i][0] + 'px'; n.style.top = L.feat[i][1] + 'px'; return n; });
+  // ---------- end
+  const E = T.end;
+  R.endc = pos(el(`<div class="endc"><img class="logo2" src="${LOGO}"><h2>GlotChat</h2><div class="ln">${E.line}</div>
+      <div class="brow">${T.rail.map((_, i) => icon(i)).join('')}</div>
+      <div class="cta">${GLOBE}<span>${esc(E.cta)}</span></div><div class="sub">⬇ ${esc(E.sub)}</div></div>`, G.end), L.endc);
+  R.cta = R.endc.querySelector('.cta'); R.endIcons = [...R.endc.querySelectorAll('.brow .ai')];
+  R.legal = pos(el(`<div class="legal">${esc(E.legal)}</div>`, G.end), L.legal);
+  R.mark = pos(el(`<div class="mark"><img src="${LOGO}">GlotChat</div>`), L.mark);
+  R.cap = pos(el('<div class="cap"><span></span></div>'), L.cap); R.capSpan = R.cap.firstChild;
+}
+
+function measure() {
+  R.cardC = R.cards.map((b) => [b.offsetLeft + b.offsetWidth / 2, b.offsetTop + b.offsetHeight / 2]);
+  R.logoC = [W / 2, L.logo + 64];
+}
+
+// panel state from the accounts-scene local time (lt), so the notify scene can keep the final state
+function panel(lt, s) {
+  const e = s.ev, sw = e.sw;
+  R.ri.forEach((n, i) => { const a = e.rail + i * 0.07; set(n, pr(lt, a, a + 0.3), 0, 0, 0.6 + 0.4 * back((lt - a) / 0.35)); });
+  set(R.radd, pr(lt, e.rail + 0.4, e.rail + 0.7)); set(R.rsm, pr(lt, e.rail + 0.5, e.rail + 0.8));
+  let k = 0; sw.forEach((w, j) => { if (lt >= w) k = j + 1; });
+  const yOf = (j) => RAIL_Y(LISTS[j]);
+  const mv = k === 0 ? 1 : pr(lt, sw[k - 1], sw[k - 1] + 0.3), y = yOf(Math.max(0, k - 1)) + (yOf(k) - yOf(Math.max(0, k - 1))) * mv;
+  R.rsel.style.top = (y - 3) + 'px'; R.rbar.style.top = (y + 12) + 'px';
+  const ai = LISTS[k], col = T.rail[ai][2]; R.rbar.style.background = (col.match(/#[0-9a-f]{6}/i) || ['#25d366'])[0];
+  if (R.colh.dataset.k !== String(k)) { R.colh.dataset.k = k; R.colh.innerHTML = icon(ai) + esc(T.rail[ai][1]); R.cnt.textContent = T.acc[ai].length; }
+  R.lists.forEach((L2, j) => {
+    const start = j === 0 ? e.list : sw[j - 1] + 0.3;
+    set(L2.box, j === k ? 1 : 0);
+    L2.items.forEach((n, i) => { const a = start + i * (j === 0 ? 0.22 : 0.18); set(n, pr(lt, a, a + 0.28), (1 - pr(lt, a, a + 0.28)) * -24, 0); });
+  });
+  const ad2 = lt - e.add; set(R.addb, 1, 0, 0, ad2 > 0 && ad2 < 0.5 ? 1 + Math.sin(ad2 / 0.5 * Math.PI) * 0.07 : 1);
+  R.addb.style.boxShadow = ad2 > 0 && ad2 < 0.8 ? `0 0 ${(24 * Math.sin(ad2 / 0.8 * Math.PI)).toFixed(0)}px rgba(34,197,94,.8)` : 'none';
+}
+
+const ev = (s, k) => s.ev[k];
+const F = {
+  hook(lt, d, s) {
+    set(R.hookT, pr(lt, 0.05, 0.45), 0, (1 - pr(lt, 0.05, 0.45)) * 22);
+    const a = pr(lt, ev(s, 'no'), ev(s, 'no') + 0.3), sh = Math.sin(lt * 40) * 5 * (1 - pr(lt, ev(s, 'no') + 0.2, ev(s, 'no') + 0.8));
+    set(R.no, a, a ? sh : 0, (1 - a) * 14);
+  },
+  brand(lt, d, s) {
+    const p = pr(lt, 0.25, 0.75);
+    set(R.logo, p, 0, 0, 0.3 + back((lt - 0.25) / 0.55) * 0.7, (1 - p) * -14);
+    const bp = clamp((lt - 0.35) / 0.7); set(R.burst, bp > 0 && bp < 1 ? (1 - bp) * 0.8 : 0, 0, 0, 1 + bp * 1.8);
+    set(R.bname, pr(lt, 0.55, 0.9), 0, (1 - pr(lt, 0.55, 0.9)) * 20);
+    const bl = s.caps[1] ? s.caps[1].t0 - s.start : 1.7;
+    set(R.bline, pr(lt, bl, bl + 0.4), 0, (1 - pr(lt, bl, bl + 0.4)) * 18);
+    [...R.brow.children].forEach((n, i) => { const a = bl + 0.2 + i * 0.08; set(n, pr(lt, a, a + 0.25), 0, 0, 0.5 + 0.5 * back((lt - a) / 0.35)); });
+    set(R.brow, 1);
+  },
+  accounts(lt, d, s) {
+    set(R.accT, pr(lt, 0.05, 0.4), 0, (1 - pr(lt, 0.05, 0.4)) * 18);
+    const sf = s.caps[2] ? s.caps[2].t0 - s.start : 6.4; set(R.safe, pr(lt, sf, sf + 0.3), 0, (1 - pr(lt, sf, sf + 0.3)) * 8);
+    set(R.panel, pr(lt, 0, 0.45), 0, (1 - pr(lt, 0, 0.45)) * 60, 0.94 + 0.06 * pr(lt, 0, 0.45));
+    panel(lt, s);
+  },
+  notify(lt, d, s) {
+    set(R.notT, pr(lt, 0.05, 0.4), 0, (1 - pr(lt, 0.05, 0.4)) * 18);
+    const as = SEC.find((x) => x.id === 'accounts'); panel(as.dur, as);
+    set(R.panel, 1 - 0.55 * pr(lt, 0.1, 0.5), 0, 0, 1 - 0.04 * pr(lt, 0.1, 0.5));
+    const tt = ev(s, 'toasts'), BAD = [[0, 3], [1, 2], [3, 1]];
+    R.toasts.forEach((n, i) => { const a = tt[i]; set(n, pr(lt, a, a + 0.35), (1 - pr(lt, a, a + 0.35)) * 120, 0, 0.96 + 0.04 * pr(lt, a, a + 0.35)); });
+    R.ri.forEach((n, i) => { const u = n.querySelector('.u'); const b = BAD.findIndex(([ri]) => ri === i);
+      if (b < 0) { set(u, 0); return; } u.textContent = BAD[b][1]; set(u, pr(lt, tt[b], tt[b] + 0.25), 0, 0, 0.4 + 0.6 * back((lt - tt[b]) / 0.3)); });
+  },
+  chat(lt, d, s) {
+    set(R.chatT, pr(lt, 0.05, 0.4), 0, (1 - pr(lt, 0.05, 0.4)) * 18);
+    set(R.cw, pr(lt, 0, 0.45), 0, (1 - pr(lt, 0, 0.45)) * 60, 0.94 + 0.06 * pr(lt, 0, 0.45));
+    const msg = (n, a, tr, out) => {
+      set(n, pr(lt, a, a + 0.3), 0, 0, 0.85 + 0.15 * back((lt - a) / 0.35)); n.style.transformOrigin = out ? '100% 100%' : '0% 100%';
+      if (tr != null) { const t = n.querySelector('.t'); set(t, lt >= tr ? 1 : 0); t.style.clipPath = `inset(0 ${(100 - 100 * pr(lt, tr, tr + 0.6)).toFixed(1)}% 0 0)`; }
+    };
+    msg(R.m1, ev(s, 'in1'), ev(s, 'tr1')); msg(R.m2, ev(s, 'in2'), ev(s, 'tr2')); msg(R.m3, ev(s, 'out'), null, true);
+    const hid = (1 - pr(lt, ev(s, 'out'), ev(s, 'out') + 0.3)) * (R.m3.offsetHeight + 8) + (1 - pr(lt, ev(s, 'in2'), ev(s, 'in2') + 0.3)) * (R.m2.offsetHeight + 8);
+    R.stk.style.transform = `translateY(${hid.toFixed(1)}px)`;
+    const t0 = ev(s, 'type'), t1 = ev(s, 'out') - 0.35, chars = Array.from(T.chat.reply);
+    if (lt >= t0 && lt < ev(s, 'out')) {
+      const k = Math.round(chars.length * clamp((lt - t0) / (t1 - t0))), vis = chars.slice(Math.max(0, k - 34), k).join('');
+      R.box.innerHTML = esc(vis) + '<span class="caret"></span>';
+    } else R.box.innerHTML = `<span class="ph">${esc(T.chat.placeholder)}</span>`;
+    const sp = lt - (ev(s, 'out') - 0.15); set(R.sendB, 1, 0, 0, sp > 0 && sp < 0.35 ? 1 - Math.sin(sp / 0.35 * Math.PI) * 0.18 : 1);
+  },
+  feat(lt, d, s) {
+    set(R.featT, pr(lt, 0.05, 0.4), 0, (1 - pr(lt, 0.05, 0.4)) * 18);
+    const hl = ev(s, 'hl'), idx = T.feat.hl;
+    let cur = -1; hl.forEach((h, j) => { if (lt >= h) cur = j; });
+    R.fts.forEach((n, i) => {
+      const a = ev(s, 'pop') + i * 0.12, on = cur >= 0 && idx[cur] === i;
+      const hs = on ? pr(lt, hl[cur], hl[cur] + 0.25) : 0;
+      set(n, pr(lt, a, a + 0.3), 0, (1 - pr(lt, a, a + 0.3)) * 24, (0.9 + 0.1 * back((lt - a) / 0.35)) * (1 + 0.06 * hs));
+      n.style.zIndex = on ? 2 : 1; set(n.querySelector('.ring'), hs);
+    });
+  },
+  end(lt, d, s) {
+    set(R.endc, pr(lt, 0, 0.5), 0, (1 - pr(lt, 0, 0.5)) * 30, 0.94 + 0.06 * pr(lt, 0, 0.5));
+    R.endIcons.forEach((n, i) => { const a = 0.35 + i * 0.07; set(n, pr(lt, a, a + 0.25), 0, 0, 0.5 + 0.5 * back((lt - a) / 0.35)); });
+    set(R.cta, 1, 0, 0, 1 + Math.max(0, Math.sin((lt - 1.0) * 4.2)) * 0.05 * pr(lt, 1.0, 1.3));
+    set(R.legal, pr(lt, 0.5, 0.9));
+  },
+};
+
+function seekAd(t) {
+  t = Math.min(t, D.duration - 0.001);
+  R.blobs.forEach((b, i) => { b.style.transform = `translate(${(Math.sin(t * 0.5 + i * 2) * 30).toFixed(1)}px, ${(Math.cos(t * 0.4 + i) * 24).toFixed(1)}px)`; });
+  const cur = SEC.find((x) => t < x.start + x.dur) || SEC[SEC.length - 1];
+  SEC.forEach((s) => {
+    const on = s === cur, lt = t - s.start;
+    const a = on ? Math.min(s.id === 'brand' ? 1 : pr(lt, 0, 0.3), s.id === 'end' ? 1 : 1 - pr(lt, s.dur - 0.25, s.dur)) : 0;
+    set(G[s.id], a);
+    if (on) F[s.id](lt, s.dur, s);
+  });
+  // the panel lives outside the scene groups: visible in accounts + notify, fades out at the end of notify
+  if (cur.id !== 'accounts' && cur.id !== 'notify') set(R.panel, 0);
+  else if (cur.id === 'notify') { const lt = t - cur.start; R.panel.style.opacity = (parseFloat(R.panel.style.opacity) * (1 - pr(lt, cur.dur - 0.25, cur.dur))).toFixed(3); }
+  else { const lt = t - cur.start; if (lt < 0.3) R.panel.style.opacity = (parseFloat(R.panel.style.opacity) * pr(lt, 0, 0.3)).toFixed(3); }
+  // hook cards pop in, then fly into the logo
+  const hk = SEC[0], bs = SEC[1];
+  R.cards.forEach((b, i) => {
+    if (cur === hk) {
+      const lt = t - hk.start, at = hk.ev.t[i], p = pr(lt, at, at + 0.3);
+      set(b, p, Math.sin(lt * 31 + i) * 1.8 * pr(lt, 1.6, 2.0), (1 - p) * 30, 0.6 + 0.4 * back((lt - at) / 0.4), Math.sin(lt * 2.2 + i * 1.3) * 1.4);
+      const u = b.querySelector('.u'); if (u) set(u, pr(lt, at + 0.3, at + 0.5), 0, 0, 0.3 + 0.7 * back((lt - at - 0.3) / 0.3));
+    } else if (cur === bs && t - bs.start < 0.55) {
+      const p = eo((t - bs.start) / 0.5), [cx, cy] = R.cardC[i];
+      set(b, 1 - p, (R.logoC[0] - cx) * p, (R.logoC[1] - cy) * p, 1 - 0.85 * p);
+    } else set(b, 0);
+  });
+  set(R.mark, ['accounts', 'notify', 'chat', 'feat'].includes(cur.id) ? 1 : 0);
+  const cap = cur.showCaps ? cur.caps.find((c) => t >= c.t0 - 0.05 && t < c.t1 + 0.25) : null;
+  if (cap && R.capSpan.textContent !== cap.show) R.capSpan.textContent = cap.show;
+  set(R.cap, cap ? Math.min(pr(t, cap.t0 - 0.05, cap.t0 + 0.15), 1 - pr(t, cap.t1 + 0.1, cap.t1 + 0.25)) : 0);
+}
+window.seekAd = seekAd; window.READY = false;
+fetch(`accounts-${LANG}.json?ts=${Date.now()}`).then((r) => r.json()).then((d) => { D = d; build(); })
+  .then(() => Promise.all([...document.images].map((im) => (im.complete ? 1 : new Promise((ok) => { im.onload = im.onerror = ok; })))))
+  .then(() => document.fonts.ready)
+  .then(() => { measure(); window.READY = true; seekAd(0);
+    if (!Q.get('record')) { const t0 = performance.now(); (function loop() { seekAd(((performance.now() - t0) / 1000) % D.duration); requestAnimationFrame(loop); })(); } });
+</script>
+</body></html>

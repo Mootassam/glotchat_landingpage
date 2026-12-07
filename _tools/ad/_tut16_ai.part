@@ -1,0 +1,19 @@
+SC.ai = {
+  plan(L, p) {
+    p.shot(0, 'home').alpha(0.2, 0.6, 1).moveTo(0.2, 0.25, [700, 420]);
+    const c0 = at(L, 0, 0.62); p.click(c0, Cc('home', 'nav-languages'), 0.9).shot(c0 + 0.05, 'lang-ai').snd('woosh', c0 + 0.05);
+    // AI translation is already chosen: best quality, offline
+    p.ring(L[1].t0 + 0.1, L[1].end - 0.1, Rr('lang-ai', 'engAi')).focus(L[1].t0, L[1].t0 + 0.8, pad(Rr('lang-ai', 'engAi'), 40), 1.55);
+    p.moveTo(L[1].t0 + 0.2, L[1].t0 + 0.9, Cc('lang-ai', 'engAi'));
+    // Download AI (one time)
+    p.focus(L[2].t0, L[2].t0 + 0.7, pad(union(Rr('lang-ai', 'engCard'), Rr('lang-ai', 'aiDl')), 30), 1.3);
+    const d = at(L, 2, 0.55); p.click(d, Cc('lang-ai', 'aiDlBtn'), 0.9).shot(d + 0.05, 'ai-dl1').snd('pop', d + 0.1);
+    p.ring(L[3].t0, L[3].end - 0.1, Rr('ai-dl1', 'aiDl')).shot(at(L, 3, 0.35), 'ai-dl2').shot(at(L, 3, 0.8), 'ai-dl3').alpha(L[3].t0 + 0.3, L[3].t0 + 0.6, 0);
+    // ready: every major language
+    const r = L[4].t0; p.shot(r, 'ai-ready').snd('chime', r).camTo(r, r + 0.6, 1, 640, 360).ring(r + 0.2, L[4].end, pad(Rr('ai-ready', 'readyT'), 6));
+    // test it in "Try a translation" (the AI's real answer)
+    const t = L[5].t0; p.shot(t, 'ai-try').snd('woosh', t).ring(t + 0.4, L[5].end, Rr('ai-try', 'tryBox')).focus(t + 0.2, t + 0.9, Rr('ai-try', 'tryBox'), 1.3);
+    p.camTo(L[5].end - 0.4, L[5].end + 0.2, 1, 640, 360);
+    return p;
+  },
+};

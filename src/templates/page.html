@@ -215,12 +215,70 @@
       <article class="pcard"><span class="pic" aria-hidden="true">{{ c.icon }}</span><h3>{{ c.h }}</h3><p>{{ c.p }}</p></article>
       {%- endfor %}
     </div>
+    {%- if b.bad %}
     <div class="pvs">
       <div class="bad"><h3>{{ b.bad_h }}</h3><ul>{% for s in b.bad %}<li>{{ s }}</li>{% endfor %}</ul></div>
       <div class="good"><h3>{{ b.good_h }}</h3><ul>{% for s in b.good %}<li>{{ s }}</li>{% endfor %}</ul></div>
     </div>
+    {%- endif %}
     {%- if b.note %}<p class="pnote">{{ b.note }}</p>{% endif %}
     {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'promise-' ~ page_id, b.cta, 'btn dl lg') }}</div>{% endif %}
+  </div>
+</section>
+
+{%- elif t == 'ai_engines' %}
+{%- set A = ui.ai_sec %}
+<section class="sec aisec{% if b.soft %} soft{% endif %}" id="{{ b.id or 'ai' }}">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">{{ A.k }}</span>
+      <h2>{{ A.h|safe }}</h2>
+      <p class="muted">{{ A.p }}</p>
+    </div>
+    <div class="ai-top">
+      {%- for key, name, maker in [('claude', 'Claude', 'Anthropic'), ('openai', 'ChatGPT', 'OpenAI'), ('qwen', 'Qwen', 'Alibaba Cloud')] %}
+      <article class="ai-card">
+        <div class="ai-logo">{{ brand[key]|safe }}</div>
+        <h3>{{ name }} <small>{{ maker }}</small></h3>
+        <p>{{ A.tag[key] }}</p>
+        <span class="ai-badge every">{{ A.every }}</span>
+      </article>
+      {%- endfor %}
+    </div>
+    <div class="ai-plus">
+      <article class="ai-card wide">
+        <div class="ai-logo">{{ brand.deepl|safe }}</div>
+        <div><h3>DeepL <small>DeepL SE</small></h3><p>{{ A.tag.deepl }}</p></div>
+        <span class="ai-badge pro">{{ A.pro }}</span>
+      </article>
+      <article class="ai-card wide">
+        <div class="ai-logo">{{ brand.pc|safe }}</div>
+        <div><h3>{{ A.pc_name }}</h3><p>{{ A.tag.pc }}</p></div>
+        <span class="ai-badge pro">{{ A.pro }}</span>
+      </article>
+    </div>
+    <ul class="ai-points">{% for x in A.points %}<li>{{ x }}</li>{% endfor %}</ul>
+    <div class="center-cta">{{ tgbtn('trial', 'ai-' ~ page_id, A.cta, 'btn dl lg') }}</div>
+  </div>
+</section>
+
+{%- elif t == 'vs_others' %}
+{%- set V = ui.vs_others %}
+<section class="sec vsec{% if b.soft %} soft{% endif %}" id="{{ b.id or 'compare-others' }}">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">{{ V.k }}</span>
+      <h2>{{ V.h|safe }}</h2>
+      <p class="muted">{{ V.p }}</p>
+    </div>
+    <div class="vo" role="table" aria-label="{{ V.h|striptags }}">
+      <div class="vo-row vo-head" role="row"><span role="columnheader"></span><span role="columnheader">{{ V.them }}</span><span role="columnheader" class="us">{{ icons.logo|default('')|safe }}GlotChat</span></div>
+      {%- for label, them, us in V.rows %}
+      <div class="vo-row" role="row"><span role="rowheader">{{ label }}</span><span class="them" role="cell">{{ them }}</span><span class="us" role="cell">{{ us|safe }}</span></div>
+      {%- endfor %}
+    </div>
+    <p class="vo-note">{{ V.note }}</p>
+    <div class="center-cta">{{ tgbtn('trial', 'vs-' ~ page_id, V.cta, 'btn dl lg') }}</div>
   </div>
 </section>
 

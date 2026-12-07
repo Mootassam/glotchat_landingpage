@@ -1,0 +1,564 @@
+{
+ "lang": "zh",
+ "duration": 92.0,
+ "sections": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "dur": 6.0,
+   "ev": {},
+   "caps": [
+    {
+     "t0": 0.4,
+     "t1": 5.74,
+     "show": "聊天账号太多？GlotChat 把它们放进一个窗口，还能翻译各种语言。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "apps",
+   "start": 6.0,
+   "dur": 17.0,
+   "ev": {
+    "seg": 3.4
+   },
+   "caps": [
+    {
+     "t0": 6.4,
+     "t1": 9.537,
+     "show": "WhatsApp、Telegram、Messenger、Instagram 和 BAND。"
+    },
+    {
+     "t0": 11.6,
+     "t1": 13.64,
+     "show": "一键切换，随时查看。"
+    },
+    {
+     "t0": 16.4,
+     "t1": 19.53,
+     "show": "每条消息，都自动翻译成你的语言。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "accounts",
+   "start": 23.0,
+   "dur": 11.0,
+   "ev": {
+    "a2": 3.0,
+    "a3": 5.0,
+    "sw": 7.2
+   },
+   "caps": [
+    {
+     "t0": 23.3,
+     "t1": 26.006,
+     "show": "每个应用，都能添加多个账号。"
+    },
+    {
+     "t0": 26.4,
+     "t1": 29.337,
+     "show": "每个账号独立登录，互不影响。"
+    },
+    {
+     "t0": 30.2,
+     "t1": 33.526,
+     "show": "按 Ctrl 加 K，快速找到任何账号。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "add",
+   "start": 34.0,
+   "dur": 7.0,
+   "ev": {
+    "done": 4.6
+   },
+   "caps": [
+    {
+     "t0": 34.4,
+     "t1": 37.575,
+     "show": "点击添加账号，扫码登录就行。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "translate",
+   "start": 41.0,
+   "dur": 13.0,
+   "ev": {
+    "chat": 2.8,
+    "in1": 3.2,
+    "tr1": 3.9,
+    "type": 5.4,
+    "typeEnd": 7.2,
+    "panel": 7.5,
+    "sent": 10.2
+   },
+   "caps": [
+    {
+     "t0": 41.3,
+     "t1": 44.345,
+     "show": "客户用他的语言，你看你的语言。"
+    },
+    {
+     "t0": 46.4,
+     "t1": 50.486,
+     "show": "你用中文回复，先看翻译，再用西班牙语发出。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "long",
+   "start": 54.0,
+   "dur": 8.0,
+   "ev": {
+    "in": 0.3,
+    "tr": 1.6
+   },
+   "caps": [
+    {
+     "t0": 54.4,
+     "t1": 57.546,
+     "show": "不限字数，长消息也能完整翻译。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "voice",
+   "start": 62.0,
+   "dur": 7.0,
+   "ev": {
+    "in": 0.3,
+    "click": 1.6,
+    "done": 2.7
+   },
+   "caps": [
+    {
+     "t0": 62.4,
+     "t1": 65.131,
+     "show": "语音消息，转成文字并翻译。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "photo",
+   "start": 69.0,
+   "dur": 7.0,
+   "ev": {
+    "in": 0.3,
+    "click": 1.6,
+    "done": 2.7
+   },
+   "caps": [
+    {
+     "t0": 69.4,
+     "t1": 72.469,
+     "show": "图片里的文字，也能识别并翻译。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "proxy",
+   "start": 76.0,
+   "dur": 9.0,
+   "ev": {
+    "b": 4.5
+   },
+   "caps": [
+    {
+     "t0": 76.3,
+     "t1": 80.377,
+     "show": "每个账号可以设置自己的代理，使用不同的 IP。"
+    },
+    {
+     "t0": 80.8,
+     "t1": 83.905,
+     "show": "点击检测，就能看到它使用的 IP。"
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "end",
+   "start": 85.0,
+   "dur": 7.0,
+   "ev": {},
+   "caps": [
+    {
+     "t0": 85.3,
+     "t1": 88.389,
+     "show": "翻译在你的电脑上运行，不按条收费。"
+    },
+    {
+     "t0": 88.6,
+     "t1": 91.038,
+     "show": "访问 glotchat.com，下载 GlotChat"
+    }
+   ],
+   "showCaps": false
+  }
+ ],
+ "text": {
+  "icons": {
+   "wa": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.3z\"/></svg>",
+   "tg": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.3l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.6 2.6c.9-.3 1.7.2 1.3 1.7z\"/></svg>",
+   "ms": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5C6.6 2.5 2.5 6.4 2.5 11.6c0 2.8 1.2 5.2 3.1 6.9v3.2l2.9-1.6c1.1.3 2.2.5 3.5.5 5.4 0 9.5-3.9 9.5-9S17.4 2.5 12 2.5zm1 12.2-2.4-2.6-4.7 2.6 5.2-5.5 2.5 2.6 4.6-2.6-5.2 5.5z\"/></svg>",
+   "ig": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3z\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"17.3\" cy=\"6.7\" r=\"1.2\" fill=\"currentColor\"/></svg>",
+   "dc": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M19.3 5.4A16.5 16.5 0 0 0 15.2 4l-.5 1a15 15 0 0 0-5.4 0l-.5-1a16.4 16.4 0 0 0-4.1 1.4C2.1 9.3 1.4 13.1 1.8 16.9a16.6 16.6 0 0 0 5 2.6l1.1-1.7a10.7 10.7 0 0 1-1.7-.8l.4-.3a11.8 11.8 0 0 0 10.2 0l.4.3-1.7.8 1.1 1.7a16.5 16.5 0 0 0 5-2.6c.5-4.4-.8-8.2-2.3-11.5zM8.5 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z\"/></svg>",
+   "bd": "<img src=\"../../assets/img/app-band.png\" alt=\"\">",
+   "ok": "✓",
+   "key": "⌘",
+   "plus": "+",
+   "eye": "👁",
+   "pen": "✍",
+   "long": "¶",
+   "mic": "🎤",
+   "img": "🔤",
+   "ip": "🌍",
+   "sh": "🔒"
+  },
+  "acc": "#10b981",
+  "ph": "输入消息",
+  "hook": {
+   "title": "所有聊天账号，<br><span class=\"grad\">一个窗口</span>，<br>各种语言。",
+   "apps": [
+    [
+     "wa",
+     "#25d366"
+    ],
+    [
+     "tg",
+     "#229ed9"
+    ],
+    [
+     "ms",
+     "linear-gradient(135deg,#0099ff,#a033ff 70%,#ff5280)"
+    ],
+    [
+     "ig",
+     "linear-gradient(135deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5)"
+    ],
+    [
+     "bd",
+     "#00c73c"
+    ]
+   ],
+   "sub": "WhatsApp · Telegram · Messenger · Instagram · BAND"
+  },
+  "apps": {
+   "wa": {
+    "who": "María López",
+    "sub": "在线",
+    "col": "#e11d48",
+    "tm": "10:42",
+    "in": "Hola, ¿tienen esta camisa en talla L?",
+    "code": "ES→ZH",
+    "tr": "你好，这件衬衫有 L 码吗？"
+   },
+   "tg": {
+    "who": "James Carter",
+    "sub": "在线",
+    "col": "#ef4444",
+    "tm": "09:30",
+    "in": "Hi, can you ship tomorrow?",
+    "code": "EN→ZH",
+    "tr": "你好，明天可以发货吗？"
+   },
+   "ms": {
+    "who": "Camille Martin",
+    "sub": "在线",
+    "col": "#8b5cf6",
+    "tm": "11:05",
+    "in": "Bonjour, vous livrez en France ?",
+    "code": "FR→ZH",
+    "tr": "你好，你们送货到法国吗？"
+   },
+   "ig": {
+    "who": "Fatima Al Zahra",
+    "sub": "在线",
+    "col": "#f97316",
+    "tm": "12:18",
+    "in": "مرحبا، هل هذا متوفر باللون الأسود؟",
+    "code": "AR→ZH",
+    "tr": "你好，这个有黑色的吗？"
+   },
+   "bd": {
+    "who": "Kim Min-jun",
+    "sub": "首尔团队",
+    "col": "#10b981",
+    "tm": "14:02",
+    "in": "내일 회의는 오후 3시입니다.",
+    "code": "KO→ZH",
+    "tr": "明天的会议在下午 3 点。"
+   }
+  },
+  "translate": {
+   "who": "María López",
+   "sub": "在线",
+   "in1": "Hola, ¿tienen esta camisa en talla L?",
+   "code1": "ES→ZH",
+   "tr1": "你好，这件衬衫有 L 码吗？",
+   "mine": "有的！L 码有现货，而且包邮。",
+   "out": "¡Sí! La talla L está disponible y el envío es gratis.",
+   "backT": "有的！L 码有货，而且免运费。",
+   "code2": "ZH",
+   "sendIn": "以<b>西班牙语</b>发送",
+   "change": "更改语言",
+   "back": "↩ 对方将读到：",
+   "wrote": "你写的是：",
+   "edit": "编辑",
+   "orig": "发送原文",
+   "send": "发送 ➤"
+  },
+  "long": {
+   "text": "Hola, quiero hacer un pedido grande:\n- 20 camisas talla M\n- 15 camisas talla L\n- 10 chaquetas negras\n- 30 gorras azules\nEnvío a Madrid, por favor.\n¿Pueden enviarlo antes del viernes?",
+   "code": "ES→ZH",
+   "tr": "你好，我想下一个大订单：\n- 20 件 M 码衬衫\n- 15 件 L 码衬衫\n- 10 件黑色夹克\n- 30 顶蓝色帽子\n请寄到马德里。\n周五之前能发货吗？"
+  },
+  "voice": {
+   "btn": "🎤 转文字",
+   "l1": "ES",
+   "text": "¿Me puedes enviar el catálogo con los precios?",
+   "code": "ES→ZH",
+   "tr": "你能把带价格的目录发给我吗？"
+  },
+  "photo": {
+   "btn": "🔤 识别文字",
+   "l1": "ES",
+   "paper": [
+    "Lista de precios",
+    "Camiseta 12 €",
+    "Camisa 18 €",
+    "Chaqueta 39 €"
+   ],
+   "text": "Lista de precios Camiseta 12 € Camisa 18 € Chaqueta 39 €",
+   "code": "ES→ZH",
+   "tr": "价格表：T恤 12 欧元，衬衫 18 欧元，夹克 39 欧元"
+  },
+  "proxy": {
+   "off": 45,
+   "ips": [
+    [
+     "欧洲销售",
+     "140.238.32.108"
+    ],
+    [
+     "迪拜店铺",
+     "46.101.21.9"
+    ]
+   ]
+  },
+  "side": {
+   "apps": {
+    "n": "5 个应用 · 1 个窗口",
+    "t": "所有聊天应用，<br><span class=\"grad\">一键切换</span>",
+    "pts": [
+     [
+      "wa",
+      "#25d366",
+      "WhatsApp"
+     ],
+     [
+      "tg",
+      "#229ed9",
+      "Telegram"
+     ],
+     [
+      "ms",
+      "linear-gradient(135deg,#0099ff,#a033ff 70%,#ff5280)",
+      "Messenger"
+     ],
+     [
+      "ig",
+      "linear-gradient(135deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5)",
+      "Instagram"
+     ],
+     [
+      "bd",
+      "#00c73c",
+      "BAND"
+     ]
+    ]
+   },
+   "accounts": {
+    "n": "多账号",
+    "t": "每个应用<br><span class=\"grad\">多个账号</span>",
+    "pts": [
+     [
+      "ok",
+      "#10b981",
+      "每个账号独立登录"
+     ],
+     [
+      "ok",
+      "#0ea5e9",
+      "一键切换账号"
+     ],
+     [
+      "key",
+      "#7c3aed",
+      "Ctrl + K：快速找账号"
+     ]
+    ]
+   },
+   "add": {
+    "n": "添加账号",
+    "t": "几秒钟<br><span class=\"grad\">添加账号</span>",
+    "pts": [
+     [
+      "plus",
+      "#10b981",
+      "点击添加账号"
+     ],
+     [
+      "pen",
+      "#0ea5e9",
+      "填写名称，选择语言"
+     ],
+     [
+      "ok",
+      "#7c3aed",
+      "扫码登录，完成"
+     ]
+    ]
+   },
+   "translate": {
+    "n": "翻译",
+    "t": "<span class=\"grad\">双向</span><br>自动翻译",
+    "pts": [
+     [
+      "eye",
+      "#0ea5e9",
+      "你看你的语言"
+     ],
+     [
+      "pen",
+      "#10b981",
+      "你用你的语言回复"
+     ],
+     [
+      "ok",
+      "#7c3aed",
+      "发送前先确认译文"
+     ]
+    ]
+   },
+   "long": {
+    "n": "不限字数",
+    "t": "<span class=\"grad\">不限</span><br>字数",
+    "pts": [
+     [
+      "long",
+      "#0ea5e9",
+      "长消息完整翻译"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "每一行都翻译"
+     ],
+     [
+      "sh",
+      "#7c3aed",
+      "在你的电脑上离线运行"
+     ]
+    ]
+   },
+   "voice": {
+    "n": "语音",
+    "t": "语音消息<br><span class=\"grad\">→ 文字</span>",
+    "pts": [
+     [
+      "mic",
+      "#0ea5e9",
+      "点击转文字"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "直接看文字"
+     ],
+     [
+      "eye",
+      "#7c3aed",
+      "自动翻译"
+     ]
+    ]
+   },
+   "photo": {
+    "n": "图片",
+    "t": "图片文字<br><span class=\"grad\">→ 翻译</span>",
+    "pts": [
+     [
+      "img",
+      "#f59e0b",
+      "点击识别文字"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "价目表、截图都行"
+     ],
+     [
+      "eye",
+      "#7c3aed",
+      "自动翻译"
+     ]
+    ]
+   },
+   "proxy": {
+    "n": "代理",
+    "t": "每个账号<br><span class=\"grad\">不同 IP</span>",
+    "pts": [
+     [
+      "ip",
+      "#0ea5e9",
+      "每个账号单独设置代理"
+     ],
+     [
+      "ok",
+      "#10b981",
+      "检测显示真实 IP"
+     ]
+    ]
+   }
+  },
+  "end": {
+   "line": "所有账号，各种语言，一个窗口。",
+   "tiles": [
+    [
+     "👥",
+     "多账号"
+    ],
+    [
+     "🌐",
+     "双向翻译"
+    ],
+    [
+     "🎤",
+     "语音转文字"
+    ],
+    [
+     "🔤",
+     "图片识别"
+    ],
+    [
+     "🌍",
+     "每账号独立 IP"
+    ]
+   ],
+   "cta": "glotchat.com",
+   "sub": "支持 Windows 10 和 11 · 离线翻译，不按条收费",
+   "legal": "GlotChat 与 WhatsApp、Meta、Telegram、Instagram 或 BAND 无关联。"
+  }
+ }
+}

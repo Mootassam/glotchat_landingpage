@@ -56,7 +56,7 @@ ui:
   - Resmi WhatsApp Web ve Telegram içinde
   - Sohbetler bilgisayarınızda kalır
   - Windows 10 ve 11
-  - Tüm yaygın diller, çevrimdışı
+  - Tüm önemli diller, yapay zekâ çevirisi
   breadcrumb: Sayfa yolu
   breadcrumb_home: Ana sayfa
   updated: Güncellendi
@@ -124,6 +124,35 @@ ui:
   cheaper:
     h: "Diğer sohbet çevirmenlerinden yaklaşık 5 kat daha ucuz"
     p: "15 $'a 4,5 milyon karakter yapay zekâ çevirisi — diğerleri aynı miktar için 80 $+ istiyor."
+  ai_sec:
+    k: "Yapay zekâ çevirisi"
+    h: "Dünyanın en iyi yapay zekâsı çevirir — <span class=\"grad\">her pakette</span>"
+    p: "Çoğu sohbet çevirmeni en ucuz pakete zayıf bir motor verir. GlotChat'te herkes Claude, ChatGPT ve Qwen kullanır — ücretsiz denemede bile."
+    every: "Tüm paketler · ücretsiz deneme de"
+    pro: "Pro ve Business"
+    pc_name: "Bilgisayarınızda ücretsiz çevrimdışı yapay zekâ"
+    tag:
+      claude: "Bir insan yazmış gibi doğal çeviriler — bizim ilk tercihimiz."
+      openai: "Tüm önemli dillerde hızlı ve güvenilir günlük çeviri."
+      qwen: "Alibaba'nın yapay zekâsı — özellikle Çince ve Asya dillerinde güçlü."
+      deepl: "Kendi DeepL anahtarınızla Avrupa dilleri için premium çeviri."
+      pc: "Kendi bilgisayarınızda çevirir — internet yok, karakter sınırı yok. En iyisi 16 GB'lık bilgisayarlarda."
+    points: ["1 saniyeden kısa sürede çeviri", "Tüm önemli diller", "Mesajlar asla saklanmaz", "Tek tıkla motor değiştirin"]
+    cta: "Ücretsiz deneyin — 50.000 karakter"
+  vs_others:
+    k: "Karşılaştırma"
+    h: "Aynı yapay zekâ. <span class=\"grad\">Fiyatın çok küçük bir kısmına.</span>"
+    p: "Satıcıların başka uygulamalarda sohbet çevirisi için ne ödediği — ve GlotChat'te ne aldıkları."
+    them: "Diğer sohbet çevirmenleri"
+    rows:
+    - ["Ücretsiz deneme", "20.000 karakter", "50.000 karakter"]
+    - ["En ucuz paketin çeviri motoru", "Youdao", "Claude, ChatGPT ve Qwen"]
+    - ["GPT düzeyinde çeviri", "1,5 milyon karakter için 48 $", "Ayda 9 $'a 2 milyon karakter"]
+    - ["4,5 milyon karakter", "128–188 $", "Ayda 15 $"]
+    - ["DeepL", "Sadece 70 $'lık pakette", "Pro'da dahil (15 $)"]
+    - ["Bilgisayarda çevrimdışı yapay zekâ", "Paketlerinde yok", "Pro ve Business'ta dahil"]
+    note: "“Diğer sohbet çevirmenleri”: satıcılara yönelik popüler bir sohbet çeviri uygulamasının açık fiyatları, Aralık 2026'da kontrol edildi."
+    cta: "Ücretsiz geçin — 50.000 karakter"
   plan_f:
     apps_all: "Tüm uygulamalar dahil"
     translate: Metin, ses ve fotoğraf çevirisi
@@ -251,7 +280,7 @@ pages:
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "6 sohbet uygulaması · Tüm yaygın diller · çeviri bilgisayarınızda, gizli"
+      eyebrow: "7 sohbet uygulaması · Claude, ChatGPT ve Qwen çevirisi · Tüm önemli diller"
       h1: "GlotChat: hepsi bir arada mesajlaşma. <span class=\"grad\">Her uygulama. Her dil.</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads — her birinden istediğiniz kadar hesap — bilgisayarınızda tek pencerede. Her müşteriyi Türkçe okuyun, onun dilinde yanıtlayın ve ne okuyacağını tam olarak bilin."
       micro:
@@ -285,43 +314,34 @@ pages:
         label: Fotoğraflar
         cap: 'Fatura, sipariş ve belge fotoğrafları: metin okunur ve çevrilir.'
     - type: promise
-      id: private
+      id: why
       k: "Müşteriler neden GlotChat'e geçiyor"
-      h: "Çeviri: <span class=\"grad\">gizli, çevrimdışı ve sınırsız</span>"
-      p: "Çoğu sohbet çevirmeni her mesajı buluta gönderir ve karakter başına ücret alır. GlotChat'in yapay zekâsı kendi bilgisayarınızda çevirir."
+      h: "Daha iyi çeviri. <span class=\"grad\">Yaklaşık 5 kat daha ucuz.</span>"
+      p: "Diğer sohbet çevirmenlerinin en pahalı paketlerine sakladığı en iyi yapay zekâ — GlotChat'in her paketinde, ayda 9 $'dan başlayan fiyatlarla."
       items:
-      - icon: "🔒"
-        h: "%100 gizli"
-        p: "Müşterilerinizin mesajları, fiyatları ve telefon numaraları bilgisayarınızdan çıkmaz. Hiçbir şey bir çeviri sunucusuna yüklenmez."
-      - icon: "📴"
-        h: "Çevrimdışı çalışır"
-        p: "Yapay zekâyı bir kez indirin, sonra internetsiz çevirir."
-      - icon: "♾️"
-        h: "Karakter sınırı yok"
-        p: "Uzun mesajları gün boyu, tüm hesaplarda çevirin. Kota yok, satın alınacak çeviri kredisi yok."
+      - icon: "🧠"
+        h: "Her pakette en iyi yapay zekâ"
+        p: "Herkes için Claude, ChatGPT ve Qwen — asla zayıf, ucuz bir motor yok."
       - icon: "💸"
-        h: "Ekstra çeviri ücreti yok"
-        p: "Yapay zekâ çevirisi her plana dahil: API anahtarı yok, mesaj başına ücret yok, sürpriz fatura yok."
-      bad_h: "Tipik bulut çevirmenleri"
-      bad:
-      - "Mesajları bulut sunucusuna gönderir"
-      - "Karakter veya mesaj başına ücret alır"
-      - "İnternet yoksa çevirmez"
-      - "Aylık karakter sınırı"
-      good_h: "GlotChat AI"
-      good:
-      - "Bilgisayarınızda çevirir"
-      - "Mesaj başına ücret yok"
-      - "Çevrimdışı çalışır"
-      - "Karakter sınırı yok"
-      note: "İsteğe bağlı DeepL yalnızca siz açarsanız internet kullanır."
+        h: "Yaklaşık 5 kat daha ucuz"
+        p: "Her ay 9 $'a 2 milyon karakter. Diğerleri 1,5 milyon için 48 $ istiyor."
+      - icon: "⚡"
+        h: "Anında"
+        p: "Çeviriler bir saniyeden kısa sürede gelir, önce en yeni mesajlar."
+      - icon: "🔒"
+        h: "Gizli"
+        p: "Mesajlar çevrilir ve asla saklanmaz. Sohbetleriniz bilgisayarınızda kalır."
       cta: "Ücretsiz deneyin — 50.000 karakter"
+    - type: ai_engines
+      id: ai
+    - type: vs_others
+      soft: true
     - type: facts
       label: "Temel bilgiler"
       items:
       - ["7", "sohbet uygulaması tek pencerede"]
       - ["∞", "ayrı hesap, yan yana"]
-      - ["AI", "tüm yaygın dillere çeviri, bilgisayarınızda"]
+      - ["AI", "Claude, ChatGPT ve Qwen çevirisi"]
       - ["$0", "kredi kartı gerekmez"]
       - ["50.000", "ücretsiz karakterle başlayın — süre sınırı yok"]
     - type: apps
@@ -551,6 +571,9 @@ pages:
       k: Paketler
       h: Kullandığınız hesap sayısına göre seçin
       p: "Hesaplar uygulama başına sayılır: Starter ile 10 WhatsApp, 10 Telegram, 10 Instagram vb. kullanırsınız."
+    - type: vs_others
+      soft: true
+    - type: ai_engines
     - type: buying
       soft: true
       k: Satın alma nasıl işler
@@ -689,6 +712,8 @@ pages:
       lead: Müşteri mesajları orijinalin altında çevrilir. Yanıtlarınız gönderilmeden önce çevrilir — ve müşterinin ne okuyacağını görürsünüz. Sesli mesajlar ve fotoğraflar da; tüm yaygın dillerde, kendi bilgisayarınızda çevrimdışı.
       media: video:chat
       media_alt: GlotChat içinde İspanyolcadan Türkçeye çevrilen bir WhatsApp sohbeti
+    - type: ai_engines
+      soft: true
     - type: steps
       id: how
       soft: false
@@ -913,6 +938,8 @@ pages:
         k: "PC için BAND çevirmeni"
         h1: "BAND'da <span class=\"grad\">her dilde sohbet edin</span>"
         lead: "İş ortaklarınız, grup üyeleriniz veya müşterileriniz BAND'da size Korece, Çince ya da Japonca mı yazıyor? GlotChat her BAND sohbet mesajını orijinalin altında çevirir — yanıtınızı da göndermeden önce. Birden fazla BAND hesabı yan yana, WhatsApp, Telegram ve diğer uygulamalarınızla birlikte."
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "Nasıl çalışır"
@@ -967,6 +994,8 @@ pages:
         k: "PC için Threads çevirmeni"
         h1: "Threads mesajlarını <span class=\"grad\">her dilde</span> yanıtlayın"
         lead: "Alıcılar ve takipçiler Threads'te size İspanyolca, Arapça veya Japonca mı yazıyor? GlotChat her Threads mesajını orijinalin altına çevirir — yanıtınızı da göndermeden önce. Birden çok Threads profili yan yana; WhatsApp, Telegram, Instagram ve diğer uygulamalarınızla aynı pencerede."
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "Nasıl çalışır"
@@ -1021,6 +1050,8 @@ pages:
         k: "GlotChat AI"
         h1: "Her sohbet için yapay zekâ çevirisi — <span class=\"grad\">bilgisayarınızda</span>"
         lead: "GlotChat AI; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads sohbetlerinizi kendi bilgisayarınızda duran bir yapay zekâ modeliyle çevirir. Argoyu, alışveriş dilini, indirimleri ve fiyatları anlar — müşterilerinizin mesajlarını asla buluta göndermez."
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "Nasıl çalışır"
@@ -1077,6 +1108,7 @@ pages:
       cta2:
       - '#compare'
       - Tabloya git
+    - type: vs_others
     - type: table
       id: compare
       k: Yan yana
@@ -1922,6 +1954,8 @@ pages:
       lead: Bir sohbet açın, her mesaj orijinalin altında zaten çevrilmiş. Yanıtınızı Türkçe yazın — GlotChat çevirir, müşterinin ne okuyacağını gösterir ve gönderir. Tüm yaygın diller, bilgisayarınızda çevrimdışı.
       media: video:telegram
       media_alt: GlotChat içinde çevrilen bir Telegram sohbeti
+    - type: ai_engines
+      soft: true
     - type: steps
       id: how
       soft: false
@@ -2117,6 +2151,8 @@ pages:
       lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads bilgisayarınızda yan yana. Her uygulamadan birden fazla hesap ekleyin, tek tıkla geçin, her müşteriyi kendi dilinde okuyup yanıtlayın — çevrimdışı çeviri, göndermeden önce kontrol.
       media: video:apps
       media_alt: GlotChat'te WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads arasında geçiş, her sohbet çevrilmiş
+    - type: ai_engines
+      soft: true
     - type: facts
       label: Temel bilgiler
       items:
@@ -2288,6 +2324,8 @@ pages:
       lead: Facebook ve Marketplace'ten gelen müşteriler Almanca, İspanyolca ya da Arapça mı yazıyor? GlotChat her mesajın çevirisini orijinalin altında gösterir ve yanıtınızı göndermeden önce çevirir — müşterinin ne okuyacağıyla birlikte. Birkaç Messenger hesabı yan yana.
       media: video:messenger
       media_alt: GlotChat içinde Almanca ve Türkçe arasında çevrilen bir Facebook Messenger sohbeti
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: Nasıl çalışır
@@ -2373,6 +2411,8 @@ pages:
       lead: Başka ülkelerden takipçiler fiyat ve kargoyu kendi dillerinde mi soruyor? GlotChat her Instagram DM'sini orijinalin altında, yanıtınızı ise göndermeden önce çevirir — yönettiğiniz her Instagram hesabında, yan yana.
       media: video:instagram
       media_alt: GlotChat içinde Fransızca ve Türkçe arasında çevrilen bir Instagram DM sohbeti
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: Nasıl çalışır
@@ -2458,6 +2498,8 @@ pages:
       lead: Müşteriler, oyuncular ve üyeler İtalyanca, Rusça ya da Portekizce mi yazıyor? GlotChat her Discord mesajını — sunucularda ve DM'lerde — orijinalin altında, yanıtınızı ise göndermeden önce çevirir. Birkaç Discord hesabı yan yana.
       media: video:discord
       media_alt: GlotChat içinde İtalyanca ve Türkçe arasında çevrilen bir Discord sohbeti
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: Nasıl çalışır

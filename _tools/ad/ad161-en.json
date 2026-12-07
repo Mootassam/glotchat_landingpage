@@ -1,0 +1,373 @@
+{
+ "lang": "en",
+ "duration": 53.2,
+ "sections": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "dur": 4.0,
+   "ev": {
+    "win": 2.2
+   },
+   "caps": [
+    {
+     "t0": 0.2,
+     "t1": 3.052,
+     "show": "Too many chat apps and accounts? Meet GlotChat."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "apps",
+   "start": 4.0,
+   "dur": 6.6,
+   "ev": {
+    "pan": [
+     1.0,
+     5.6
+    ]
+   },
+   "caps": [
+    {
+     "t0": 4.2,
+     "t1": 9.641,
+     "show": "WhatsApp, Telegram, Messenger, Instagram, Threads, Discord and BAND. All in one window."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "accounts",
+   "start": 10.6,
+   "dur": 6.2,
+   "ev": {
+    "list": 2.6
+   },
+   "caps": [
+    {
+     "t0": 10.8,
+     "t1": 15.099,
+     "show": "Add several accounts for every app. Each one stays logged in, on its own."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "ai",
+   "start": 16.8,
+   "dur": 6.6,
+   "ev": {
+    "pills": 1.6
+   },
+   "caps": [
+    {
+     "t0": 17.0,
+     "t1": 22.739,
+     "show": "Turn on AI translation: top quality, every major language, and no per-message fees."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "chat",
+   "start": 23.4,
+   "dur": 9.0,
+   "ev": {
+    "in1": 0.4,
+    "tr1": 1.2,
+    "type": 3.3,
+    "typeEnd": 4.8,
+    "panel": 5.1,
+    "sent": 7.1
+   },
+   "caps": [
+    {
+     "t0": 23.7,
+     "t1": 26.471,
+     "show": "Your customer writes English. You read Chinese."
+    },
+    {
+     "t0": 26.8,
+     "t1": 29.284,
+     "show": "You reply in Chinese. They read English."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "media",
+   "start": 32.4,
+   "dur": 5.6,
+   "ev": {
+    "vin": 0.2,
+    "vclick": 0.9,
+    "vdone": 1.7,
+    "pin": 2.5,
+    "pclick": 3.2,
+    "pdone": 4.0
+   },
+   "caps": [
+    {
+     "t0": 32.6,
+     "t1": 36.258,
+     "show": "Voice messages and photos? Translated into Chinese too."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "proxy",
+   "start": 38.0,
+   "dur": 5.2,
+   "ev": {
+    "ip1": 1.2,
+    "ip2": 2.4
+   },
+   "caps": [
+    {
+     "t0": 38.2,
+     "t1": 41.144,
+     "show": "Give every account its own proxy and IP address."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "tpl",
+   "start": 43.2,
+   "dur": 5.0,
+   "ev": {
+    "click": 2.2
+   },
+   "caps": [
+    {
+     "t0": 43.4,
+     "t1": 46.786,
+     "show": "Save quick replies. Send them in one click, translated."
+    }
+   ],
+   "showCaps": true
+  },
+  {
+   "id": "end",
+   "start": 48.2,
+   "dur": 5.0,
+   "ev": {},
+   "caps": [
+    {
+     "t0": 48.5,
+     "t1": 52.134,
+     "show": "GlotChat. Free 7-day trial at glotchat.com"
+    }
+   ],
+   "showCaps": true
+  }
+ ],
+ "text": {
+  "icons": {
+   "wa": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.3z\"/></svg>",
+   "tg": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.9 13.3l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.6 2.6c.9-.3 1.7.2 1.3 1.7z\"/></svg>",
+   "ms": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5C6.6 2.5 2.5 6.4 2.5 11.6c0 2.8 1.2 5.2 3.1 6.9v3.2l2.9-1.6c1.1.3 2.2.5 3.5.5 5.4 0 9.5-3.9 9.5-9S17.4 2.5 12 2.5zm1 12.2-2.4-2.6-4.7 2.6 5.2-5.5 2.5 2.6 4.6-2.6-5.2 5.5z\"/></svg>",
+   "ig": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3z\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"17.3\" cy=\"6.7\" r=\"1.2\" fill=\"currentColor\"/></svg>",
+   "dc": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M19.3 5.4A16.5 16.5 0 0 0 15.2 4l-.5 1a15 15 0 0 0-5.4 0l-.5-1a16.4 16.4 0 0 0-4.1 1.4C2.1 9.3 1.4 13.1 1.8 16.9a16.6 16.6 0 0 0 5 2.6l1.1-1.7a10.7 10.7 0 0 1-1.7-.8l.4-.3a11.8 11.8 0 0 0 10.2 0l.4.3-1.7.8 1.1 1.7a16.5 16.5 0 0 0 5-2.6c.5-4.4-.8-8.2-2.3-11.5zM8.5 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z\"/></svg>",
+   "bd": "<img src=\"../../assets/img/app-band.png\" alt=\"\">",
+   "th": "<svg fill=\"#fff\" viewBox=\"0 0 24 24\"><path d=\"M15.9 11.1c-.1 0-.2-.1-.3-.1-.2-3-1.8-4.7-4.6-4.7-1.6 0-3 .7-3.8 2l1.5 1c.6-.9 1.6-1.1 2.3-1.1 1 0 1.7.3 2.1.8.3.4.5.9.6 1.6-.8-.1-1.7-.2-2.6-.1-2.6.1-4.2 1.7-4.1 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.7 2.8.7 1.4-.1 2.5-.6 3.2-1.6.6-.7.9-1.7 1-2.9.6.4 1.1.9 1.4 1.5.5 1.1.5 2.8-.9 4.2-1.2 1.2-2.7 1.7-4.9 1.7-2.5 0-4.4-.8-5.6-2.4C4.4 16.5 3.8 14.4 3.8 12s.6-4.5 1.8-6c1.2-1.6 3.1-2.4 5.6-2.4 2.5 0 4.4.8 5.7 2.4.6.8 1.1 1.7 1.4 2.9l1.8-.5c-.4-1.4-1-2.6-1.8-3.6C16.6 2.8 14.2 1.8 11.2 1.8 8.2 1.8 5.8 2.8 4.2 4.8 2.8 6.6 2 9 2 12s.8 5.4 2.2 7.2c1.6 2 4 3 7 3 2.7 0 4.6-.7 6.1-2.2 2-2 1.9-4.5 1.3-6-.5-1.1-1.4-2-2.7-2.9zm-4.6 4.4c-1.1.1-2.2-.4-2.3-1.4 0-.8.6-1.6 2.3-1.7h.6c.6 0 1.2.1 1.8.2-.2 2.4-1.3 2.8-2.4 2.9z\" fill=\"#fff\"/></svg>"
+  },
+  "acc": "#10b981",
+  "apps7": [
+   [
+    "wa",
+    "WhatsApp",
+    "#25d366"
+   ],
+   [
+    "tg",
+    "Telegram",
+    "#229ed9"
+   ],
+   [
+    "ms",
+    "Messenger",
+    "linear-gradient(135deg,#0099ff,#a033ff 70%,#ff5280)"
+   ],
+   [
+    "ig",
+    "Instagram",
+    "linear-gradient(135deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5)"
+   ],
+   [
+    "th",
+    "Threads",
+    "#101010"
+   ],
+   [
+    "dc",
+    "Discord",
+    "#5865f2"
+   ],
+   [
+    "bd",
+    "BAND",
+    "#00c73c"
+   ]
+  ],
+  "rect": {
+   "add": [
+    450,
+    214,
+    1150,
+    785
+   ],
+   "list": [
+    0,
+    0,
+    400,
+    470
+   ],
+   "apps0": [
+    443,
+    140,
+    1180,
+    655
+   ],
+   "apps1": [
+    820,
+    140,
+    1557,
+    655
+   ],
+   "ai": [
+    458,
+    160,
+    1080,
+    418
+   ],
+   "proxy": [
+    1012,
+    662,
+    1560,
+    786
+   ],
+   "tpl": [
+    430,
+    312,
+    1008,
+    652
+   ],
+   "tb": [
+    400,
+    0,
+    1600,
+    70
+   ]
+  },
+  "steps": {
+   "apps": {
+    "t": "<span class=\"grad\">7 chat apps</span>, one window"
+   },
+   "accounts": {
+    "t": "Many <span class=\"grad\">accounts</span>, all separate"
+   },
+   "ai": {
+    "t": "<span class=\"grad\">AI translation</span> ✨"
+   },
+   "chat": {
+    "t": "Chat in <span class=\"grad\">Chinese</span>"
+   },
+   "media": {
+    "t": "Voice &amp; photos <span class=\"grad\">→ Chinese</span>"
+   },
+   "proxy": {
+    "t": "A <span class=\"grad\">proxy &amp; IP</span> per account"
+   },
+   "tpl": {
+    "t": "<span class=\"grad\">Quick replies</span>"
+   }
+  },
+  "hook": {
+   "t1": "Too many apps?<br>Too many accounts?",
+   "t2": "All in <span class=\"grad\">one window</span>"
+  },
+  "accounts": {
+   "ok": "✓ Each account: its own login"
+  },
+  "ai": {
+   "pills": [
+    "✨ Top quality",
+    "🌍 All major languages",
+    "🔒 Offline & private",
+    "💬 No per-message fees"
+   ]
+  },
+  "chat": {
+   "in1": "Hi! How much for 500 pieces? Can you ship to Los Angeles next week?",
+   "code1": "✨ AI · EN→ZH",
+   "tr1": "你好！500件多少钱？能下周把货送到洛杉矶吗？",
+   "mine": "您好！500 件每件 3.5 美元，下周可以发货到洛杉矶。",
+   "out": "Hello! 500 pieces, $3.5 each, will ship to Los Angeles next week.",
+   "code2": "ZH",
+   "sendIn": "Send in <b>English</b>",
+   "change": "Change language",
+   "back": "↩ They will read:",
+   "wrote": "You wrote:",
+   "edit": "Edit",
+   "orig": "Send original",
+   "send": "Send ➤",
+   "ph": "Type a message",
+   "backT": "Hello! 500 pieces, $3.5 each, will ship to Los Angeles next week."
+  },
+  "voice": {
+   "av": "M",
+   "btn": "🎤 Transcribe",
+   "l1": "ES",
+   "text": "¿Me puedes enviar el catálogo con los precios?",
+   "code": "ES→ZH",
+   "tr": "你能把带价格的目录发给我吗？"
+  },
+  "photo": {
+   "btn": "🔤 Read text",
+   "l1": "EN",
+   "paper": [
+    "Price list",
+    "T-shirt  $5",
+    "Hoodie  $12",
+    "Jacket  $25"
+   ],
+   "text": "Price list  T-shirt $5  Hoodie $12  Jacket $25",
+   "code": "EN→ZH",
+   "tr": "价格表：T恤 5 美元，连帽衫 12 美元，夹克 25 美元"
+  },
+  "proxy": {
+   "rows": [
+    [
+     "USA Customers",
+     "140.238.32.108"
+    ],
+    [
+     "Russia Sales",
+     "46.101.21.9"
+    ]
+   ],
+   "ip": "IP"
+  },
+  "tpl": {
+   "msg": "Hello! Here is our latest price list. Orders over 500 pieces get a discount.",
+   "out": "Hello! Here is our latest price list. Orders over 500 pieces get a discount.",
+   "label": "⚡ 1 click → sent in English"
+  },
+  "end": {
+   "line": "All your chat apps. Every language.<br>One window.",
+   "cta": "glotchat.com",
+   "sub": "Free 7-day trial · Windows 10 & 11",
+   "legal": "GlotChat is not affiliated with WhatsApp, Meta, Telegram, Discord or BAND."
+  },
+  "thumb": {
+   "badge": "WhatsApp · Telegram · Instagram · +4",
+   "t1": "All your accounts",
+   "t2": "in <span class=\"grad\">one window</span>",
+   "sub": "✨ AI translation into Chinese · proxy per account",
+   "zh": false
+  }
+ }
+}

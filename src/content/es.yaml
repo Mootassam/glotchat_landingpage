@@ -56,7 +56,7 @@ ui:
   - WhatsApp Web y Telegram oficiales dentro
   - Los chats se quedan en tu PC
   - Windows 10 y 11
-  - Todos los idiomas principales, sin internet
+  - Todos los idiomas principales, traducidos con IA
   breadcrumb: Ruta de navegación
   breadcrumb_home: Inicio
   updated: Actualizado
@@ -124,6 +124,35 @@ ui:
   cheaper:
     h: "Unas 5 veces más barato que otros traductores de chat"
     p: "4,5 millones de caracteres de traducción con IA por $15 — otros traductores de chat cobran $80+ por lo mismo."
+  ai_sec:
+    k: "Traducción con IA"
+    h: "Traduce la mejor IA del mundo — <span class=\"grad\">en todos los planes</span>"
+    p: "Muchos traductores de chat dan a su plan más barato un motor débil. En GlotChat todos usan Claude, ChatGPT y Qwen — incluso en la prueba gratuita."
+    every: "Todos los planes · también la prueba"
+    pro: "Pro y Business"
+    pc_name: "IA sin conexión gratis en tu PC"
+    tag:
+      claude: "Traducciones naturales, como escritas por una persona — nuestra favorita."
+      openai: "Traducción diaria rápida y fiable en todos los idiomas principales."
+      qwen: "La IA de Alibaba — especialmente fuerte en chino y lenguas asiáticas."
+      deepl: "Traducción premium para idiomas europeos, con tu propia clave de DeepL."
+      pc: "Traduce en tu propio ordenador — sin internet y sin límite de caracteres. Mejor en PC con 16 GB."
+    points: ["Traducción en menos de 1 segundo", "Todos los idiomas principales", "Los mensajes nunca se guardan", "Cambia de motor con un clic"]
+    cta: "Pruébalo gratis — 50.000 caracteres"
+  vs_others:
+    k: "Comparación"
+    h: "La misma IA. <span class=\"grad\">Por una fracción del precio.</span>"
+    p: "Lo que los vendedores pagan por traducir chats en otras apps — y lo que obtienen con GlotChat."
+    them: "Otros traductores de chat"
+    rows:
+    - ["Prueba gratis", "20.000 caracteres", "50.000 caracteres"]
+    - ["El plan más barato traduce con", "Youdao", "Claude, ChatGPT y Qwen"]
+    - ["Traducción nivel GPT", "$48 por 1,5M de caracteres", "$9 al mes por 2M de caracteres"]
+    - ["4,5 millones de caracteres", "$128–188", "$15 al mes"]
+    - ["DeepL", "Solo en el plan de $70", "Incluido en Pro ($15)"]
+    - ["IA sin conexión en tu PC", "No está en sus planes", "Incluida en Pro y Business"]
+    note: "«Otros traductores de chat»: precios públicos de una app de traducción de chat popular entre vendedores, consultados en diciembre de 2026."
+    cta: "Cámbiate gratis — 50.000 caracteres"
   plan_f:
     apps_all: "Todas las apps incluidas"
     translate: Traducción de texto, voz y fotos
@@ -251,7 +280,7 @@ pages:
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "7 apps de chat · Todos los idiomas principales · traducción privada en tu PC"
+      eyebrow: "7 apps de chat · Traducción con Claude, ChatGPT y Qwen · Todos los idiomas principales"
       h1: "GlotChat: mensajería todo en uno. <span class=\"grad\">Todas las apps. Todos los idiomas.</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads — con todas las cuentas que necesites de cada una — en una sola ventana en tu PC. Lee a cada cliente en español y responde en su idioma sabiendo exactamente qué va a leer."
       micro:
@@ -285,43 +314,34 @@ pages:
         label: Fotos
         cap: 'Fotos de facturas, pedidos y documentos: el texto se lee y se traduce.'
     - type: promise
-      id: private
+      id: why
       k: "Por qué los clientes se cambian a GlotChat"
-      h: "Traducción <span class=\"grad\">privada, sin conexión e ilimitada</span>"
-      p: "La mayoría de los traductores de chat envían cada mensaje a la nube y cobran por carácter. La IA de GlotChat traduce en tu propio PC."
+      h: "Mejor traducción. <span class=\"grad\">Unas 5 veces más barato.</span>"
+      p: "La misma IA de primer nivel que otros traductores de chat reservan para sus planes más caros — en todos los planes de GlotChat, desde $9 al mes."
       items:
-      - icon: "🔒"
-        h: "100 % privada"
-        p: "Los mensajes, precios y teléfonos de tus clientes nunca salen de tu ordenador. Nada se sube a un servidor de traducción."
-      - icon: "📴"
-        h: "Funciona sin conexión"
-        p: "Descarga la IA una vez y traduce sin internet."
-      - icon: "♾️"
-        h: "Sin límite de caracteres"
-        p: "Traduce mensajes largos, todo el día, en todas tus cuentas. Sin cuotas ni créditos de traducción que comprar."
+      - icon: "🧠"
+        h: "La mejor IA en todos los planes"
+        p: "Claude, ChatGPT y Qwen para todos — nunca un motor débil y barato."
       - icon: "💸"
-        h: "Sin costes extra de traducción"
-        p: "La traducción con IA está incluida en todos los planes: sin clave API, sin pago por mensaje, sin facturas sorpresa."
-      bad_h: "Traductores en la nube típicos"
-      bad:
-      - "Envían tus mensajes a un servidor en la nube"
-      - "Cobran por carácter o por mensaje"
-      - "Sin internet no traducen"
-      - "Límite mensual de caracteres"
-      good_h: "GlotChat AI"
-      good:
-      - "Traduce en tu PC"
-      - "Sin pago por mensaje"
-      - "Funciona sin conexión"
-      - "Sin límite de caracteres"
-      note: "DeepL (opcional) solo usa internet si lo activas."
+        h: "Unas 5 veces más barato"
+        p: "2 millones de caracteres cada mes por $9. Otros cobran $48 por 1,5 millones."
+      - icon: "⚡"
+        h: "Al instante"
+        p: "Las traducciones aparecen en menos de un segundo, primero los mensajes nuevos."
+      - icon: "🔒"
+        h: "Privado"
+        p: "Los mensajes se traducen y nunca se guardan. Tus chats se quedan en tu PC."
       cta: "Pruébalo gratis — 50.000 caracteres"
+    - type: ai_engines
+      id: ai
+    - type: vs_others
+      soft: true
     - type: facts
       label: "Datos clave"
       items:
       - ["7", "apps de chat en una ventana"]
       - ["∞", "cuentas separadas, lado a lado"]
-      - ["AI", "traducción en todos los idiomas principales, en tu PC"]
+      - ["AI", "traducción con Claude, ChatGPT y Qwen"]
       - ["$0", "sin tarjeta de crédito"]
       - ["50.000", "caracteres gratis para empezar — sin límite de tiempo"]
     - type: apps
@@ -551,6 +571,9 @@ pages:
       k: Planes
       h: Elige según cuántas cuentas usas
       p: "Las cuentas se cuentan por app: con Starter tienes 10 de WhatsApp, 10 de Telegram, 10 de Instagram, etc."
+    - type: vs_others
+      soft: true
+    - type: ai_engines
     - type: buying
       soft: true
       k: Cómo se compra
@@ -689,6 +712,8 @@ pages:
       lead: Los mensajes de los clientes se traducen bajo el original. Tus respuestas se traducen antes de enviarse — y ves qué leerá el cliente. También notas de voz y fotos, en todos los idiomas principales, sin internet en tu PC.
       media: video:chat
       media_alt: Un chat de WhatsApp traducido entre francés y español en GlotChat
+    - type: ai_engines
+      soft: true
     - type: steps
       id: how
       soft: false
@@ -913,6 +938,8 @@ pages:
         k: "Traductor de BAND para PC"
         h1: "Chatea en BAND <span class=\"grad\">en cualquier idioma</span>"
         lead: "¿Socios, miembros de grupos o clientes te escriben en BAND en coreano, chino o japonés? GlotChat traduce cada mensaje de chat de BAND bajo el original — y tu respuesta antes de enviarla. Varias cuentas de BAND lado a lado, junto a WhatsApp, Telegram y tus otras apps."
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "Cómo funciona"
@@ -967,6 +994,8 @@ pages:
         k: "Traductor de Threads para PC"
         h1: "Responde mensajes de Threads <span class=\"grad\">en cualquier idioma</span>"
         lead: "¿Compradores y seguidores te escriben en Threads en inglés, árabe o japonés? GlotChat traduce cada mensaje directo de Threads bajo el original — y tu respuesta antes de enviarla. Varios perfiles de Threads lado a lado, junto a WhatsApp, Telegram, Instagram y tus otras apps."
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "Cómo funciona"
@@ -1021,6 +1050,8 @@ pages:
         k: "GlotChat AI"
         h1: "Traducción con IA para cada chat — <span class=\"grad\">en tu propio PC</span>"
         lead: "GlotChat AI traduce tus chats de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads con un modelo de IA que vive en tu ordenador. Entiende la jerga, el lenguaje de venta, los descuentos y los precios — y nunca envía los mensajes de tus clientes a la nube."
+      - type: ai_engines
+        soft: true
       - type: steps
         soft: false
         k: "Cómo funciona"
@@ -1077,6 +1108,7 @@ pages:
       cta2:
       - '#compare'
       - Ir a la tabla
+    - type: vs_others
     - type: table
       id: compare
       k: Lado a lado
@@ -1922,6 +1954,8 @@ pages:
       lead: Abre un chat y cada mensaje ya está traducido bajo el original. Escribe tu respuesta en español — GlotChat la traduce, te muestra qué leerá el cliente y la envía. Todos los idiomas principales, sin internet en tu PC.
       media: video:telegram
       media_alt: Un chat de Telegram traducido entre ruso y español en GlotChat
+    - type: ai_engines
+      soft: true
     - type: steps
       id: how
       soft: false
@@ -2117,6 +2151,8 @@ pages:
       lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads lado a lado en tu PC. Añade varias cuentas de cada app, cambia con un clic y lee y responde a cada cliente en su idioma — traducido sin internet, revisado antes de enviar.
       media: video:apps
       media_alt: Cambiando entre WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en GlotChat, cada chat traducido
+    - type: ai_engines
+      soft: true
     - type: facts
       label: Datos clave
       items:
@@ -2288,6 +2324,8 @@ pages:
       lead: ¿Clientes de Facebook y Marketplace te escriben en alemán, francés o árabe? GlotChat muestra cada mensaje traducido bajo el original y traduce tu respuesta antes de enviarla — con lo que van a leer. Varias cuentas de Messenger, lado a lado.
       media: video:messenger
       media_alt: Un chat de Facebook Messenger traducido entre alemán y español en GlotChat
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: Cómo funciona
@@ -2373,6 +2411,8 @@ pages:
       lead: ¿Seguidores de otros países preguntan precios y envíos en su idioma? GlotChat traduce cada mensaje de Instagram Direct bajo el original y tu respuesta antes de enviarla — en todas las cuentas de Instagram que gestionas, lado a lado.
       media: video:instagram
       media_alt: Un chat de Instagram Direct traducido entre francés y español en GlotChat
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: Cómo funciona
@@ -2458,6 +2498,8 @@ pages:
       lead: ¿Clientes, jugadores y miembros escriben en italiano, ruso o portugués? GlotChat traduce cada mensaje de Discord — en servidores y MD — bajo el original, y tu respuesta antes de enviarla. Varias cuentas de Discord, lado a lado.
       media: video:discord
       media_alt: Una conversación de Discord traducida entre italiano y español en GlotChat
+    - type: ai_engines
+      soft: true
     - type: steps
       soft: false
       k: Cómo funciona
