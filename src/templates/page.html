@@ -362,7 +362,7 @@
         <div class="price p-y"><span class="cur">$</span><b class="amt">{{ p.price }}</b><em>{{ ui.per_year }}</em></div>
         <p class="once p-y">{{ ui.eq_month|replace('{p}', '%.2f'|format(p.price / 12)) }}</p>
         <ul class="ticks">
-          <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>{{ ui.plan_msgs|replace('{m}', fmt_chars(p.chars // cfg.CHARS_PER_MSG)) }}</small></li>
+          <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>Claude · ChatGPT · Qwen</small></li>
           <li>{{ (ui.unlimited_accounts if p.accounts is none else ui.up_to_accounts|replace('{n}', p.accounts|string))|safe }}</li>
           <li>{{ ui.plan_f.engines }}</li>
           <li{% if not p.extras %} class="no"{% endif %}>{{ ui.plan_f.extras if p.extras else ui.plan_f.no_extras }}</li>
