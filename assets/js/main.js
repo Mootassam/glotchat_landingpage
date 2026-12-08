@@ -55,17 +55,24 @@
   /* -------- first visit: send people to their language (once; a manual choice always wins) -------- */
   (function () {
     if (lang !== GC['default'] || store('gc-lang') || /[?&]nolang/.test(location.search)) return;
+    // 2026-12-08: the home page opens in Chinese for everyone (most customers are Chinese sellers), unless the browser
+    // asks for another language we have (Arabic, Spanish…). English guide pages reached from an English search stay
+    // English (the 看中文版 bar below offers Chinese). Search robots are never redirected: Bing keeps the English pages.
+    var home = location.pathname === '/' || location.pathname === '/index.html';
+    if (/bot|crawl|spider|slurp|bingpreview|lighthouse|headless/i.test(navigator.userAgent || '')) return;
+    var go = function (code) {
+      store('gc-lang', code); redirecting = true;
+      try { sessionStorage.setItem('gc-ref', document.referrer); sessionStorage.setItem('gc-qs', location.search); } catch (e) { /* private mode */ }
+      location.replace(GC.alts[code] + location.search + location.hash);
+    };
     var prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
     for (var i = 0; i < prefs.length; i++) {
       var tag = String(prefs[i]).toLowerCase(), code = tag.split('-')[0];
-      if (code === 'en') return;
+      if (code === 'en') break;
       if (/^zh-(tw|hk|mo|hant)/.test(tag)) code = 'zh-hant';        // Taiwan / Hong Kong / Macau read 繁體
-      if (GC.alts && GC.alts[code]) {
-        store('gc-lang', code); redirecting = true;
-        try { sessionStorage.setItem('gc-ref', document.referrer); sessionStorage.setItem('gc-qs', location.search); } catch (e) { /* private mode */ }
-        location.replace(GC.alts[code] + location.search + location.hash); return;
-      }
+      if (GC.alts && GC.alts[code]) return go(code);
     }
+    if (home && GC.alts && GC.alts.zh) go('zh');
   })();
   startAnalytics();
   $$('[data-lang]').forEach(function (a) { a.addEventListener('click', function () { store('gc-lang', a.getAttribute('data-lang')); track('language', { lang: a.getAttribute('data-lang') }); }); });

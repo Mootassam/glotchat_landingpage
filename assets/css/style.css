@@ -90,6 +90,10 @@ p { margin: 0; }
 @media (max-width: 1099px) { .mega { min-width: 600px; grid-template-columns: 1fr 1fr; } .mega-foot, .mega-foot + .mega-foot { grid-column: 1 / -1; } }
 .lang-b { border: 1px solid var(--line) !important; padding: 8px 11px !important; font-size: 13.5px !important; }
 .globe { width: 17px; height: 17px; }
+.flag { display: inline-block; flex: none; border-radius: 3px; vertical-align: -2px; box-shadow: 0 0 0 1px rgba(0,0,0,.06); }
+.lang-b .flag { margin-inline-start: -2px; }
+.lang-dd .dd-m a { align-items: center; }
+.foot-langs .flag { margin-inline-end: 5px; }
 .navtg { display: none; }
 .navdl span { display: none; }
 .navdl { padding: 0 12px; }
