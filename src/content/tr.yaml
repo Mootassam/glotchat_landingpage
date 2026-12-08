@@ -121,7 +121,7 @@ ui:
     all: "Her planda ücretsiz — ücretsiz denemede de"
     extra: "Pro ve Business"
     ai_pc: "Bilgisayarınızda yapay zekâ"
-    own_key: "Kendi anahtarınız · her plan"
+    own_key: "Kendi anahtarınız · ücretli planlar"
   cheaper:
     h: "Diğer sohbet çevirmenlerinden 5 kata kadar daha ucuz"
     p: "Ayda $29'a 5 milyon karakter yapay zekâ çevirisi — diğer sohbet çevirmenleri 4,5 milyon için $128–188 istiyor."
@@ -132,7 +132,7 @@ ui:
     every: "Tüm paketler · ücretsiz deneme de"
     pro: "Pro ve Business"
     pc_name: "Bilgisayarınızda ücretsiz çevrimdışı yapay zekâ"
-    own_key: "Kendi anahtarınız · her plan"
+    own_key: "Kendi anahtarınız · her ücretli plan"
     tag:
       claude: "Bir insan yazmış gibi doğal çeviriler — bizim ilk tercihimiz."
       openai: "Tüm önemli dillerde hızlı ve güvenilir günlük çeviri."
@@ -151,7 +151,7 @@ ui:
     - ["En ucuz paketin çeviri motoru", "Youdao", "Claude, ChatGPT ve Qwen"]
     - ["GPT düzeyinde çeviri", "1,5 milyon karakter için $48", "Ayda $15'a 2 milyon karakter"]
     - ["5 milyon karakter", "4,5 milyon için $128–188", "Ayda $29"]
-    - ["DeepL", "Yalnızca $70'lık planda", "Her planda, kendi DeepL anahtarınızla"]
+    - ["DeepL", "Yalnızca $70'lık planda", "Her ücretli planda, kendi DeepL anahtarınızla"]
     - ["Bilgisayarda çevrimdışı yapay zekâ", "Paketlerinde yok", "Pro ve Business'ta dahil"]
     note: "“Diğer sohbet çevirmenleri”: satıcılara yönelik popüler bir sohbet çeviri uygulamasının açık fiyatları, Aralık 2026'da kontrol edildi."
     cta: "Ücretsiz geçin — 50.000 karakter"

@@ -121,7 +121,7 @@ ui:
     all: "Gratis en todos los planes — y en la prueba gratuita"
     extra: "Pro y Business"
     ai_pc: "IA en tu PC"
-    own_key: "Tu propia clave · cualquier plan"
+    own_key: "Tu propia clave · planes de pago"
   cheaper:
     h: "Hasta 5× más barato que otros traductores de chat"
     p: "5 millones de caracteres de traducción con IA por $29 al mes — otros traductores de chat cobran $128–188 por 4,5 millones."
@@ -132,7 +132,7 @@ ui:
     every: "Todos los planes · también la prueba"
     pro: "Pro y Business"
     pc_name: "IA sin conexión gratis en tu PC"
-    own_key: "Tu propia clave · todos los planes"
+    own_key: "Tu propia clave · todos los planes de pago"
     tag:
       claude: "Traducciones naturales, como escritas por una persona — nuestra favorita."
       openai: "Traducción diaria rápida y fiable en todos los idiomas principales."
@@ -151,7 +151,7 @@ ui:
     - ["El plan más barato traduce con", "Youdao", "Claude, ChatGPT y Qwen"]
     - ["Traducción nivel GPT", "$48 por 1,5M de caracteres", "$15 al mes por 2M de caracteres"]
     - ["5 millones de caracteres", "$128–188 por 4,5M", "$29 al mes"]
-    - ["DeepL", "Solo en el plan de $70", "En cualquier plan, con tu propia clave de DeepL"]
+    - ["DeepL", "Solo en el plan de $70", "En cualquier plan de pago, con tu propia clave de DeepL"]
     - ["IA sin conexión en tu PC", "No está en sus planes", "Incluida en Pro y Business"]
     note: "«Otros traductores de chat»: precios públicos de una app de traducción de chat popular entre vendedores, consultados en diciembre de 2026."
     cta: "Cámbiate gratis — 50.000 caracteres"
