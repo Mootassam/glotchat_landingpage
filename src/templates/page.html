@@ -81,20 +81,24 @@
   <div class="mesh" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <span class="eyebrow"><span class="dotlive"></span><span>{{ b.eyebrow }}</span></span>
+      {%- if not b.points %}<span class="eyebrow"><span class="dotlive"></span><span>{{ b.eyebrow }}</span></span>{% endif %}
       <h1>{{ b.h1|safe }}</h1>
+      {%- if b.points %}
+      <ul class="hero-pts">{% for p in b.points %}<li><b>{{ p.v }}</b><span>{{ p.t }}</span></li>{% endfor %}</ul>
+      {%- else %}
       <p class="lead">{{ b.lead|safe }}</p>
+      {%- endif %}
       <div class="hero-cta">
         {{ tgbtn('trial', 'hero', ui.cta_trial, 'btn dl lg') }}
         <a class="btn ghost lg" href="#demo" data-watch><span class="play" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3 1.8v8.4L10 6z" fill="currentColor"/></svg></span><span>{{ ui.cta_demo }}</span></a>
       </div>
-      <ul class="micro">{% for m in b.micro %}<li>{{ m }}</li>{% endfor %}</ul>
+      {%- if not b.points %}<ul class="micro">{% for m in b.micro %}<li>{{ m }}</li>{% endfor %}</ul>{% endif %}
       {{ appbadges() }}
     </div>
     <div class="player" id="demo" role="region" aria-label="{{ ui.demo_label }}">
       <div class="steps2" role="tablist">
         {%- for c in b.chapters %}
-        <button type="button" role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}" data-ch="{{ c.id }}" data-cap="{{ c.cap }}"><span class="n">{{ loop.index }}</span><span class="l"><span aria-hidden="true">{{ c.icon }}</span> {{ c.label }}</span><i class="bar"><i></i></i></button>
+        <button type="button" role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}" data-ch="{{ c.id }}" data-cap="{{ c.cap }}"><span class="n">{{ loop.index }}</span><span class="l"><span aria-hidden="true">{{ c.icon|ico }}</span> {{ c.label }}</span><i class="bar"><i></i></i></button>
         {%- endfor %}
       </div>
       <div class="stagewrap">
@@ -108,7 +112,7 @@
       <p class="cap" aria-live="polite">{{ b.chapters[0].cap }}</p>
     </div>
   </div>
-  <div class="wrap"><ul class="trust">{% for x in ui.trust %}<li><span aria-hidden="true">{{ ['🛡', '💻', '⚡', '🌍'][loop.index0 % 4] }}</span>{{ x }}</li>{% endfor %}</ul></div>
+  <div class="wrap"><ul class="trust">{% for x in ui.trust %}<li><span aria-hidden="true">{{ ['🛡', '💻', '⚡', '🌍'][loop.index0 % 4]|ico }}</span>{{ x }}</li>{% endfor %}</ul></div>
 </section>
 
 {%- elif t == 'apps' %}
@@ -141,7 +145,14 @@
 <section class="sec show"{% if b.id %} id="{{ b.id }}"{% endif %}>
   <div class="wrap">
     {{ head(b) }}
-    {%- for r in b.rows %}
+    {%- if b.compact %}
+    <div class="fgrid">
+      {%- for c in b.cards %}
+      <article class="fcard"><span class="fic" aria-hidden="true">{{ c.icon|ico }}</span><h3>{{ c.h }}</h3><p>{{ c.p }}</p></article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {%- for r in (b.rows or []) %}
     <article class="srow{% if loop.index is even %} rev{% endif %}">
       <div class="stext">
         {%- if r.tag %}<span class="stag">{{ r.tag }}</span>{% else %}<span class="snum">{{ '%02d'|format(loop.index) }}</span>{% endif %}
@@ -153,7 +164,7 @@
       <div class="smedia">{{ media(r.media, r.h) }}</div>
     </article>
     {%- endfor %}
-    {%- if b.extras %}<ul class="extras">{% for x in b.extras %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+    {%- if b.extras %}<ul class="extras">{% for x in b.extras %}<li>{{ x|lead_ico }}</li>{% endfor %}</ul>{% endif %}
     {%- if not b.no_cta %}<div class="center-cta">{{ tgbtn('trial', 'showcase', ui.cta_trial, 'btn dl lg') }}</div>{% endif %}
   </div>
 </section>
@@ -211,27 +222,17 @@
   <div class="wrap pz">
     <div class="pz-text">
       <h2 class="pz-h"><span class="pz-l1">{{ b.h1 }}</span><span class="pz-pill">{{ b.h2 }}</span><span class="pz-l3">{{ b.h3 }}</span></h2>
-      <svg class="pz-swoosh" viewBox="0 0 400 24" aria-hidden="true"><path d="M4 18 C 120 4, 280 4, 396 14"/></svg>
-      <p class="pz-sub">{{ b.sub|safe }}</p>
+      <div class="pz-cta">{{ tgbtn('trial', 'punch-' ~ page_id, b.cta ~ ' →', 'btn pz-btn') }}</div>
     </div>
     <div class="pz-vis" aria-hidden="true">
       <div class="pz-seal"><svg viewBox="0 0 200 200"><defs><linearGradient id="pzGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset=".5" stop-color="#f7b500"/><stop offset="1" stop-color="#e08a00"/></linearGradient></defs>
         <path fill="url(#pzGold)" d="{{ b.seal_path }}"/><circle cx="100" cy="100" r="70" fill="none" stroke="#fff3c4" stroke-width="3" opacity=".8"/></svg>
-        <b>{{ b.seal_x }}</b><span>{{ b.seal_t }}</span><em>★★★★★</em></div>
-      <svg class="pz-arrow" viewBox="0 0 160 140"><path d="M10 130 C 40 120, 90 90, 118 34"/><path d="M96 40 L 122 22 L 130 54" class="hd"/></svg>
-      <div class="pz-stage">
-        <div class="pz-blk us"><div class="pz-face"><img src="/assets/img/logo-96.png" alt="" width="40" height="40"><span>GlotChat</span><b>{{ b.us_price }}</b><small>{{ b.per }}</small></div></div>
-        <div class="pz-blk them"><div class="pz-face"><b>{{ b.them_price }}</b><small>{{ b.per }}</small><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.4"/><circle cx="5.5" cy="9" r="2.6"/><circle cx="18.5" cy="9" r="2.6"/><path d="M5.5 20c0-4 3-6.5 6.5-6.5S18.5 16 18.5 20zM.5 20c0-3 2-4.8 4.6-4.8 1 0 1.9.3 2.6.7-1.5 1.3-2.4 2.9-2.6 4.1zM23.5 20c0-3-2-4.8-4.6-4.8-1 0-1.9.3-2.6.7 1.5 1.3 2.4 2.9 2.6 4.1z"/></svg></div></div>
-        <div class="pz-base"><span class="us">GlotChat</span><span class="them">{{ b.them }}</span></div>
-      </div>
-    </div>
-    <div class="pz-foot">
-      <ul class="pz-feats">
-        {%- for c in b.feats %}
-        <li><span class="pz-ic">{% if c.icon == 'rocket' %}<svg viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 4.5-2 6 1.5 0 4.5-.5 6-2M9 13l2 2M14.5 4.5c3-1.5 5.5-1.5 5.5-1.5s0 2.5-1.5 5.5L13 14l-3-3z"/><circle cx="15.5" cy="8.5" r="1.4"/></svg>{% elif c.icon == 'thumb' %}<svg viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg>{% else %}<svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S10 8 12 8zm0 0c2-4 6-4 6-1.5S14 8 12 8z"/></svg>{% endif %}</span><span><b>{{ c.h }}</b>{{ c.p }}</span></li>
-        {%- endfor %}
-      </ul>
-      {{ tgbtn('trial', 'punch-' ~ page_id, b.cta ~ ' →', 'btn pz-cta') }}
+        <b>{{ b.seal_x }}</b><span>{{ b.seal_t }}</span></div>
+      <svg class="pz-arrow" viewBox="0 0 160 140"><path d="M10 130 C 40 120, 90 90, 118 34"/><path d="M96 40 L 122 22 L 130 54"/></svg>
+      <div class="pz-tag us"><b>{{ b.us_price }}</b><small>{{ b.per }} · {{ b.us_note }}</small></div>
+      <div class="pz-blk us"><div class="pz-face"><img src="/assets/img/logo-96.png" alt="" width="40" height="40"></div></div>
+      <div class="pz-blk them"><div class="pz-face"><b>{{ b.them_price }}</b><small>{{ b.per }}</small><small class="pz-n">{{ b.them_note }}</small></div></div>
+      <div class="pz-base"><span class="us">GlotChat</span><span class="them">{{ b.them }}</span></div>
     </div>
     {%- if b.note %}<p class="pz-note">{{ b.note }}</p>{% endif %}
   </div>
@@ -244,7 +245,7 @@
     {{ head(b) }}
     <div class="pgrid">
       {%- for c in b['items'] %}
-      <article class="pcard"><span class="pic" aria-hidden="true">{{ c.icon }}</span><h3>{{ c.h }}</h3><p>{{ c.p }}</p></article>
+      <article class="pcard"><span class="pic" aria-hidden="true">{{ c.icon|ico }}</span><h3>{{ c.h }}</h3><p>{{ c.p }}</p></article>
       {%- endfor %}
     </div>
     {%- if b.bad %}
@@ -265,32 +266,14 @@
     <div class="head">
       <span class="kicker">{{ A.k }}</span>
       <h2>{{ A.h|safe }}</h2>
-      <p class="muted">{{ A.p }}</p>
+      <p class="muted">{{ A.p2 }}</p>
     </div>
-    <div class="ai-top">
-      {%- for key, name, maker in [('claude', 'Claude', 'Anthropic'), ('openai', 'ChatGPT', 'OpenAI'), ('qwen', 'Qwen', 'Alibaba Cloud')] %}
-      <article class="ai-card">
-        <div class="ai-logo">{{ brand[key]|safe }}</div>
-        <h3>{{ name }} <small>{{ maker }}</small></h3>
-        <p>{{ A.tag[key] }}</p>
-        <span class="ai-badge every">{{ A.every }}</span>
-      </article>
+    <ul class="ai-row">
+      {%- for key, name, lab, cls in [('claude', 'Claude', A.s_every, ''), ('openai', 'ChatGPT', A.s_every, ''), ('qwen', 'Qwen', A.s_every, ''), ('deepl', 'DeepL', A.s_key, 'key'), ('pc', A.s_pc, A.pro, 'pro')] %}
+      <li class="ai-tile {{ cls }}"><span class="ai-logo">{{ brand[key]|safe }}</span><b>{{ name }}</b><span class="ai-badge">{{ lab }}</span></li>
       {%- endfor %}
-    </div>
-    <div class="ai-plus">
-      <article class="ai-card wide">
-        <div class="ai-logo">{{ brand.deepl|safe }}</div>
-        <div><h3>DeepL <small>DeepL SE</small></h3><p>{{ A.tag.deepl }}</p></div>
-        <span class="ai-badge every">{{ A.own_key }}</span>
-      </article>
-      <article class="ai-card wide">
-        <div class="ai-logo">{{ brand.pc|safe }}</div>
-        <div><h3>{{ A.pc_name }}</h3><p>{{ A.tag.pc }}</p></div>
-        <span class="ai-badge pro">{{ A.pro }}</span>
-      </article>
-    </div>
-    <ul class="ai-points">{% for x in A.points %}<li>{{ x }}</li>{% endfor %}</ul>
-    <div class="center-cta">{{ tgbtn('trial', 'ai-' ~ page_id, A.cta, 'btn dl lg') }}</div>
+    </ul>
+    {%- if not b.no_cta %}<div class="center-cta">{{ tgbtn('trial', 'ai-' ~ page_id, A.cta, 'btn dl lg') }}</div>{% endif %}
   </div>
 </section>
 
@@ -326,7 +309,7 @@
     <div class="grid{% if b.cols == 2 %} g2{% elif b.cols == 4 %} g4{% endif %}{% if b.who %} who{% endif %}">
       {%- for c in b['items'] %}
       <article class="card">
-        {%- if c.icon %}<span class="ic" aria-hidden="true">{{ c.icon }}</span>{% endif %}
+        {%- if c.icon %}<span class="ic" aria-hidden="true">{{ c.icon|ico }}</span>{% endif %}
         <h3>{% if c.link %}<a href="{{ link(c.link) }}">{{ c.h }}</a>{% else %}{{ c.h }}{% endif %}</h3>
         <p>{{ c.p|safe }}</p>
         {%- if c.pair %}<span class="pair">{{ c.pair }}</span>{% endif %}
@@ -418,7 +401,9 @@
 <section class="sec{% if b.soft is not defined or b.soft %} soft{% endif %}" id="pricing">
   <div class="wrap">
     {{ head(b) }}
+    {%- if not b.lean %}
     <div class="cheaper"><span class="cheaper-x" aria-hidden="true">5×</span><div><b>{{ ui.cheaper.h }}</b><p>{{ ui.cheaper.p }}</p></div></div>
+    {%- endif %}
     {%- set ns = namespace(save=0) %}
     {%- for p in cfg.PLANS %}{% set sv = ((1 - p.price / (p.month * 12)) * 100)|round|int %}{% if sv > ns.save %}{% set ns.save = sv %}{% endif %}{% endfor %}
     <div class="period" role="group" aria-label="{{ ui.period_m }} / {{ ui.period_y }}">
@@ -468,6 +453,7 @@
       </article>
       {%- endfor %}
     </div>
+    {%- if not b.lean %}
     <div class="engines" aria-label="{{ ui.engines.h }}">
       <p class="engines-h">{{ ui.engines.h }}</p>
       <ul class="eng-row">
@@ -481,14 +467,13 @@
         <li class="eng"><span class="eng-dot">{{ brand.pc|safe }}</span><b>{{ ui.engines.ai_pc }}</b><small>{{ ui.engines.extra }}</small></li>
       </ul>
     </div>
-    <p class="trialstrip"><span aria-hidden="true">🎁</span> {{ ui.trial_strip|replace('{n}', fmt_chars(cfg.TRIAL_CHARS))|replace('{m}', fmt_chars(cfg.TRIAL_CHARS // cfg.CHARS_PER_MSG))|safe }}</p>
-    <p class="promise">{{ ui.price_promise }}</p>
-    <p class="guarantee"><span aria-hidden="true">🛡️</span> <a href="/refund/">{{ ui.guarantee }}</a></p>
-    <div class="custom">
-      <p>{{ ui.custom_html|safe }}</p>
-      {{ tgbtn('custom', 'custom', ui.custom_btn, 'btn tgo') }}
-    </div>
-    <p class="paynote"><span class="usdt" aria-hidden="true">₮</span> {{ ui.paynote }}</p>
+    {%- endif %}
+    <ul class="assure">
+      {%- for it in ui.assure %}
+      <li>{% if loop.index == 3 %}<a href="/refund/">{% endif %}<span class="as-ic" aria-hidden="true">{{ ['🎁', '🔒', '🛡', 'usdt'][loop.index0]|ico if loop.index0 < 3 else '₮' }}</span><span><b>{{ it[0] }}</b><small>{{ it[1] }}</small></span>{% if loop.index == 3 %}</a>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+    <p class="custom-line">{{ ui.custom_html.split('</b>')[0]|striptags }} {{ tgbtn('custom', 'custom', ui.custom_btn ~ ' ' ~ arr, 'more') }}</p>
     {%- if b.more %}<p class="center-more"><a class="more" href="{{ link('pricing') }}">{{ b.more }} {{ arr }}</a></p>{% endif %}
   </div>
 </section>
@@ -504,7 +489,7 @@
       {%- endfor %}
     </ol>
     <div class="center-cta">{{ tgbtn('general', 'buying-' ~ page_id, b.cta or ui.cta_live, 'btn tg lg') }}</div>
-    <p class="guarantee"><span aria-hidden="true">🛡️</span> <a href="/refund/">{{ ui.guarantee }}</a></p>
+    <p class="guarantee"><span aria-hidden="true">{{ "🛡"|ico }}</span> <a href="/refund/">{{ ui.guarantee }}</a></p>
   </div>
 </section>
 
@@ -541,13 +526,13 @@
 </section>
 
 {%- elif t == 'related' %}
-<section class="sec soft related">
+<section class="sec soft related{% if page_id == 'home' %} quiet{% endif %}">
   <div class="wrap">
     {{ head(b) }}
     <div class="grid">
       {%- for pid in b['items'] if pid in registry %}
       {%- set r = registry[pid] %}
-      <a class="card rel" href="{{ link(pid) }}"><span class="ic" aria-hidden="true">{{ r.icon }}</span><h3>{{ r.short }}</h3><p>{{ r.description }}</p><span class="more">{{ ui.learn_more }} {{ arr }}</span></a>
+      <a class="card rel" href="{{ link(pid) }}"><span class="ic" aria-hidden="true">{{ r.icon|ico }}</span><h3>{{ r.short }}</h3><p>{{ r.description }}</p><span class="more">{{ ui.learn_more }} {{ arr }}</span></a>
       {%- endfor %}
     </div>
   </div>
@@ -558,7 +543,7 @@
   <div class="wrap">
     <div class="grid g2">
       {%- for g in guides %}
-      <a class="card rel guide" href="{{ link(g.id) }}"><span class="ic" aria-hidden="true">{{ g.icon }}</span><h3>{{ g.h1 }}</h3><p>{{ g.description }}</p><span class="more">{{ ui.read_guide }} {{ arr }}</span></a>
+      <a class="card rel guide" href="{{ link(g.id) }}"><span class="ic" aria-hidden="true">{{ g.icon|ico }}</span><h3>{{ g.h1 }}</h3><p>{{ g.description }}</p><span class="more">{{ ui.read_guide }} {{ arr }}</span></a>
       {%- endfor %}
     </div>
   </div>
@@ -587,7 +572,7 @@
           <li>{{ ui.dl.no_admin }}</li>
         </ul>
       </div>
-      <div class="dlfree"><b>🎁 {{ ui.dl.free_h }}</b><ul>{% for x in ui.dl.free %}<li>{{ x }}</li>{% endfor %}</ul></div>
+      <div class="dlfree"><b>{{ "🎁"|ico }} {{ ui.dl.free_h }}</b><ul>{% for x in ui.dl.free %}<li>{{ x }}</li>{% endfor %}</ul></div>
     </div>
     <div class="phero-media">
       <div class="dlcard" aria-hidden="true">
@@ -659,12 +644,12 @@
     {{ head(b) }}
     <div class="dlspecs">
       <article class="card">
-        <span class="ic" aria-hidden="true">💻</span>
+        <span class="ic" aria-hidden="true">{{ "💻"|ico }}</span>
         <h3>{{ b.req_h }}</h3>
         <dl class="specs">{% for k, v in b.req %}<div><dt>{{ k }}</dt><dd{% if '{version}' in v %} class="ltr"{% endif %}>{{ v|replace('{version}', dl.version)|replace('{size}', dl.size_mb|string) }}</dd></div>{% endfor %}</dl>
       </article>
       <article class="card">
-        <span class="ic" aria-hidden="true">🛡️</span>
+        <span class="ic" aria-hidden="true">{{ "🛡"|ico }}</span>
         <h3>{{ b.safe_h }}</h3>
         <ul class="ticks">{% for x in b.safe %}<li>{{ x|safe }}</li>{% endfor %}</ul>
         <div class="hash">

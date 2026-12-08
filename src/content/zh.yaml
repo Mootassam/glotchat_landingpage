@@ -44,6 +44,11 @@ ui:
     wab: "WhatsApp Business 多开"
     pairs: "热门语言组合"
   cta_trial: 免费下载 · 送 5 万字符
+  assure:
+  - ["免费试用", "5 万字符，无需银行卡"]
+  - ["价格锁定", "续费期间永不涨价"]
+  - ["14 天退款", "全额退款，无需理由"]
+  - ["USDT 付款", "TRC20 · BEP20 · ERC20"]
   cta_demo: 观看演示
   cta_live: 预约在线演示
   expand: 全屏观看
@@ -141,6 +146,10 @@ ui:
       pc: "在你自己的电脑上翻译 —— 不用联网，不限字符。16 GB 内存的电脑效果最佳。"
     points: ["1 秒内出译文", "支持所有主流语言", "消息从不保存", "一键切换翻译引擎"]
     cta: "免费试用 —— 送 5 万字符"
+    p2: "免费试用也能用。"
+    s_every: "所有套餐"
+    s_key: "自带密钥"
+    s_pc: "离线 AI"
   vs_others:
     k: "对比"
     h: "同样的 AI，<span class=\"grad\">价格只要零头</span>"
@@ -283,8 +292,13 @@ pages:
     blocks:
     - type: hero_home
       eyebrow: "7 款聊天应用 · Claude、ChatGPT、Qwen 翻译 · 全球主流语言"
-      h1: "GlotChat 多合一聚合聊天软件。<span class=\"grad\">所有应用，任何语言。</span>"
+      h1: "多合一聊天软件，<span class=\"grad\">AI 自动翻译</span>"
       lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads —— 每个应用想开多少账号都行 —— 全部在电脑上的一个窗口里。客户的消息用中文阅读，回复用客户的语言发出，发送前就知道对方会读到什么。"
+      points:
+      - {v: "7 合 1", t: "聊天应用，一个窗口"}
+      - {v: "AI", t: "自动翻译每条消息"}
+      - {v: "不限", t: "账号数量"}
+      - {v: "5 倍", t: "比竞争对手便宜"}
       micro:
       - 免费送 5 万字符，无需付款
       - Telegram 真人客服回复
@@ -320,196 +334,20 @@ pages:
       h1: "价格比竞争对手"
       h2: "便宜 5 倍"
       h3: "同样顶级 AI 翻译！"
-      sub: "高级功能，<em>无人能比的价格！</em>"
       seal_x: "5×"
       seal_t: "更便宜"
       seal_path: "M100.0 4.0 L111.0 16.7 L124.8 7.3 L132.1 22.4 L148.0 16.9 L151.1 33.4 L167.9 32.1 L166.6 48.9 L183.1 52.0 L177.6 67.9 L192.7 75.2 L183.3 89.0 L196.0 100.0 L183.3 111.0 L192.7 124.8 L177.6 132.1 L183.1 148.0 L166.6 151.1 L167.9 167.9 L151.1 166.6 L148.0 183.1 L132.1 177.6 L124.8 192.7 L111.0 183.3 L100.0 196.0 L89.0 183.3 L75.2 192.7 L67.9 177.6 L52.0 183.1 L48.9 166.6 L32.1 167.9 L33.4 151.1 L16.9 148.0 L22.4 132.1 L7.3 124.8 L16.7 111.0 L4.0 100.0 L16.7 89.0 L7.3 75.2 L22.4 67.9 L16.9 52.0 L33.4 48.9 L32.1 32.1 L48.9 33.4 L52.0 16.9 L67.9 22.4 L75.2 7.3 L89.0 16.7Z"
       us_price: "$29"
       them_price: "$128+"
       per: "/月"
+      us_note: "500 万字符"
+      them_note: "450 万字符"
       them: "竞争对手"
-      feats:
-      - {icon: rocket, h: "顶级 AI", p: "Claude · ChatGPT · Qwen"}
-      - {icon: thumb, h: "超值", p: "每个应用不限账号"}
-      - {icon: gift, h: "免费试用", p: "送 5 万字符"}
-      cta: "立即免费试用"
-      note: "竞争对手 = 一款热门聊天翻译软件约 500 万字符的公开月价（2026 年 12 月）"
+      cta: 免费下载 · 送 5 万字符
+      note: "竞争对手 = 一款热门聊天翻译软件的公开月价（2026 年 12 月）"
     - type: ai_engines
+      no_cta: true
       id: ai
-    - type: vs_others
-      soft: true
-    - type: facts
-      label: "关键数据"
-      items:
-      - ["7", "个聊天应用，一个窗口"]
-      - ["∞", "多账号互相隔离，并排使用"]
-      - ["AI", "Claude、ChatGPT 和 Qwen 翻译"]
-      - ["$0", "无需信用卡"]
-      - ["5 万", "免费字符起步，不限时间"]
-    - type: apps
-      id: apps
-      k: 一个软件，管理所有聊天
-      h: "所有聊天应用，<em>一个窗口。</em>"
-      p: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 并排打开 —— 每个账号互不干扰，每条聊天都能翻译。"
-      items:
-      - icon: wa
-        cls: wa
-        name: WhatsApp 和 WhatsApp Business
-        p: 公司用到的所有号码 —— 扫码一次就保持连接。聊天、语音、图片全部翻译。
-        link: whatsapp-translator
-        more: WhatsApp 翻译器
-      - icon: tg
-        cls: tgc
-        name: Telegram
-        p: 所有 Telegram 账号并排使用 —— 个人号、店铺号、客服号。扫码或用手机号登录，聊天双向翻译。
-        link: telegram-translator
-        more: Telegram 翻译器
-      - icon: ms
-        cls: ms
-        name: Messenger
-        p: 多个 Facebook 账号的 Messenger 同时打开。每条消息下方显示翻译，回复在发送前翻译成客户的语言。
-        link: messenger-translator
-        more: Messenger 翻译器
-      - icon: ig
-        cls: ig
-        name: Instagram 私信
-        p: 你运营的每个 Instagram 账号的私信并排显示。客户消息自动翻译，你的回复用客户的语言发出。
-        link: instagram-dm-translator
-        more: Instagram 私信翻译
-      - icon: dc
-        cls: dc
-        name: Discord
-        p: 多个 Discord 账号的服务器和私信，每条消息和你写的内容都能翻译。
-        link: discord-translator
-        more: Discord 翻译器
-      - {icon: bd, cls: bd, name: "BAND", p: "多个 BAND 账号同时在线 —— 与团队、群组和合作伙伴的聊天双向翻译。", link: "band-translator", more: "BAND 翻译"}
-      - {icon: th, cls: th, name: "Threads", p: "你运营的每个 Threads 账号的私信 —— 用 Instagram 登录，用任何语言阅读和回复。", link: "threads-translator", more: "Threads 翻译"}
-      note: 所有套餐都包含这 7 个应用。每个应用都翻译文字消息；语音和图片翻译在 WhatsApp 和 Telegram 中可用。
-      link:
-      - all-in-one-messenger
-      - 查看 GlotChat 在每个应用中的功能
-    - type: showcase
-      id: features
-      k: 功能演示
-      h: 看看 GlotChat 怎么工作 —— 几段短视频
-      rows:
-      - media: video:chat
-        tag: 1.6 新功能
-        h: "✨ AI 翻译，就在你的电脑上"
-        p: "打开 GlotChat AI，每条聊天都由运行在你自己电脑上的 AI 模型翻译 —— 措辞自然，看得懂网络用语、优惠和价格。免费下载一次，之后离线可用，消息不上传云端。"
-        ticks:
-        - "看得懂电商用语：满200减30 → “30 off when you spend 200 or more”"
-        - "✨ 一键改错：发送前自动修正拼写和语法"
-        - "免费 —— 无需 API 密钥，没有额外费用，下载后无需联网"
-      - media: video:accounts
-        h: 所有号码、所有账号，一个窗口
-        p: 需要多少个 WhatsApp 和 Telegram 账号就加多少个。每个账号独立：独立登录、颜色、语言和通知。
-        ticks:
-        - 扫码一次，保持登录
-        - "商业版账号数量不限"
-        - 可为每个账号设置代理，每分钟自动检测
-      - media: video:telegram
-        tag: 1.3 新功能
-        h: Telegram 也能像 WhatsApp 一样翻译
-        p: 打开一个 Telegram 聊天，每条消息都已经翻译成中文。你用中文回复，客户收到他的语言。
-        ticks:
-        - 扫码或手机号登录
-        - 每条消息下方显示翻译，双向翻译
-        - 快捷回复模板在 Telegram 中同样可用
-        link:
-        - telegram-translator
-        - 了解 Telegram 翻译器
-      - media: video:apps
-        tag: 1.3 新功能
-        h: Messenger、Instagram、Discord、BAND 和 Threads —— 同一个窗口
-        p: Facebook 和 Marketplace 的买家、Instagram 和 Threads 粉丝、Discord 成员、BAND 群组 —— 每个聊天双向翻译，就在你的 WhatsApp 和 Telegram 账号旁边。
-        ticks:
-        - 每个应用可添加多个账号，彼此隔离
-        - 每个应用和账号都显示未读数
-        - 回复在发送前核对
-        link:
-        - all-in-one-messenger
-        - 了解聚合聊天软件
-      - media: video:chat
-        h: 发送前就知道客户会读到什么
-        p: 用中文写好，按 Enter。GlotChat 显示译文，并把译文再翻译回中文，让你确认意思没有变。
-        ticks:
-        - 每条译文下方都有“对方将读到”核对
-        - 自动检查价格、日期和电话号码
-        - “换个说法”提供几种不同表达
-      - media: video:voice
-        h: 语音消息 → 中文文字
-        p: 听不懂语音？点一下就能看文字 —— 即使是 5 分钟的长语音，也会显示进度，文字边转边出现。
-        ticks:
-        - 约 100 种口语语言
-        - 离线处理，音频不离开你的电脑
-        - 一键复制转写内容或译文
-      - media: video:photo
-        h: 识别图片和文件里的文字
-        p: 发票、订单、价目表、截图 —— 一键识别并翻译。
-        ticks:
-        - 拉丁文、阿拉伯文、西里尔文、中文等
-        - 客户不会收到任何提示
-      extras:
-      - ⚡ 快捷回复模板
-      - 🔔 通知显示账号名称
-      - 🛡 离线、私密翻译
-      - 🩹 卡住的账号自动重启
-      - 🀄 中文、英文和俄文界面
-    - type: cards
-      id: who
-      who: true
-      soft: true
-      k: 适合谁
-      h: 专为客户说外语的企业打造
-      p: 如果你要用多个号码或多个应用回复来自不同国家的客户，GlotChat 每天都能帮你节省几个小时。
-      cta: 告诉我们你的行业 —— 我们帮你看看是否适合
-      items:
-      - icon: 🚢
-        h: 外贸和批发
-        p: 在 WhatsApp 和 Telegram 上用阿拉伯语、西班牙语、俄语、葡萄牙语报价、谈判、跟进 —— 你只需用中文写。
-        pair: 中文 ⇄ العربية · Español
-        link: for/exporters
-      - icon: 🛒
-        h: 跨境电商和代理
-        p: 每个店铺或国家一个号码，快捷回复模板，订单和收据照片也能翻译。
-        pair: 中文 ⇄ Português · English
-      - icon: 🏠
-        h: 房产中介
-        p: 海外买家发来语音和证件照片，马上看懂，任何一个经纪人的号码都不漏掉客户。
-        pair: 中文 ⇄ Русский · العربية
-        link: for/real-estate
-      - icon: 🩺
-        h: 诊所和医疗旅游
-        p: 所有顾问的号码在一个窗口。患者用自己的语言写，团队用患者的语言回复。
-        pair: 中文 ⇄ English · Deutsch
-        link: for/clinics
-      - icon: ✈️
-        h: 旅游和出行
-        p: 来自世界各地游客的预订、变更和问题 —— 一台电脑全部处理。
-        pair: 中文 ⇄ Français · Italiano
-        link: for/travel
-      - icon: 🎧
-        h: 客服和销售团队
-        p: 员工用中文工作，每位客户都在 WhatsApp 和 Telegram 上收到他自己语言的回复。
-        pair: 中文 ⇄ English · Tiếng Việt
-    - type: vs
-      k: 为什么选 GlotChat
-      h: 不用再复制粘贴到翻译网站
-      bad_h: 没有 GlotChat
-      bad:
-      - 每个账号一部手机、一个浏览器或一个软件
-      - 每条消息都要复制 → 粘贴 → 翻译 → 再粘贴回去
-      - 不确定译文是不是你想表达的意思
-      - 听不懂的语音消息
-      - 客户聊天内容被粘贴到在线翻译网站
-      good_h: 使用 GlotChat
-      good:
-      - WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在一个窗口
-      - 每条消息下方自动显示翻译
-      - 发送前就能看到客户将读到的内容
-      - 语音转成中文文字
-      - 全部在你自己的电脑上离线翻译
     - type: steps
       k: 先试用，再付款
       h: 免费送 5 万字符，10 分钟就能用起来
@@ -519,12 +357,13 @@ pages:
       - - 一键开始免费试用
         - 打开 GlotChat，点击“开始免费试用”。立即获得 5 万字符 AI 翻译 —— 无需付款，也不用发消息。
       - - 满意再购买
-        - 用 USDT 付款，获得一年的授权码。账号和设置全部保留 —— 不需要重新设置。
-      cta: 下载并开始免费试用
+        - 用 USDT 付款，获得授权码。账号和设置全部保留 —— 不需要重新设置。
+      cta: 免费下载 · 送 5 万字符
     - type: plans
+      lean: true
       k: 价格
-      h: 简单的年度套餐，先免费试用
-      p: 每个套餐都包含全部 7 个应用、Claude 和 ChatGPT 翻译以及全部更新。先免费用 5 万字符 —— 满意再付款。
+      h: 简单透明的套餐，先免费试用
+      p: 每个套餐都包含全部 7 个应用、Claude、ChatGPT 和 Qwen 翻译以及全部更新。先免费用 5 万字符 —— 满意再付款。
       more: 查看套餐详细对比
       soft: false
     - type: faq

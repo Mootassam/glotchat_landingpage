@@ -46,6 +46,11 @@ ui:
     pricing: "Pricing"
     guides: "Guides"
   cta_trial: "Download free — 50,000 characters"
+  assure:
+  - ["Free trial", "50,000 characters, no card"]
+  - ["Price lock", "Never goes up while you renew"]
+  - ["14-day refund", "Full refund, no questions"]
+  - ["Pay with USDT", "TRC20 · BEP20 · ERC20"]
   cta_demo: "Watch it work"
   cta_live: "Ask for a live demo"
   expand: "Watch full screen"
@@ -128,6 +133,10 @@ ui:
       pc: "Translates on your own computer — no internet, no character limit. Best on PCs with 16 GB."
     points: ["Translation in under 1 second", "Every major language", "Messages are never stored", "Switch engines in one click"]
     cta: "Try it free — 50,000 characters"
+    p2: "Even on the free trial."
+    s_every: "Every plan"
+    s_key: "Your own key"
+    s_pc: "Offline AI"
   vs_others:
     k: "Compare"
     h: "Same AI. <span class=\"grad\">A fraction of the price.</span>"
@@ -251,8 +260,13 @@ pages:
     blocks:
     - type: hero_home
       eyebrow: "7 chat apps · Claude, ChatGPT & Qwen translation · Every major language"
-      h1: "GlotChat, the all-in-one messenger. <span class=\"grad\">Every app. Every language.</span>"
+      h1: "The all-in-one chat app <span class=\"grad\">with AI translation</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads — as many accounts of each as you need — in one window on your PC. Read every customer in your language and reply in theirs, knowing exactly what they'll read."
+      points:
+      - {v: "7-in-1", t: "chat apps, one window"}
+      - {v: "AI", t: "translates every message"}
+      - {v: "Unlimited", t: "accounts"}
+      - {v: "5×", t: "cheaper than competitors"}
       micro:
       - 50,000 characters free — no card, no time limit
       - Real person replies on Telegram
@@ -288,165 +302,20 @@ pages:
       h1: "Our prices are"
       h2: "5× cheaper"
       h3: "than our competitors!"
-      sub: "Premium features at an <em>unbeatable price!</em>"
       seal_x: "5×"
       seal_t: "CHEAPER"
       seal_path: "M100.0 4.0 L111.0 16.7 L124.8 7.3 L132.1 22.4 L148.0 16.9 L151.1 33.4 L167.9 32.1 L166.6 48.9 L183.1 52.0 L177.6 67.9 L192.7 75.2 L183.3 89.0 L196.0 100.0 L183.3 111.0 L192.7 124.8 L177.6 132.1 L183.1 148.0 L166.6 151.1 L167.9 167.9 L151.1 166.6 L148.0 183.1 L132.1 177.6 L124.8 192.7 L111.0 183.3 L100.0 196.0 L89.0 183.3 L75.2 192.7 L67.9 177.6 L52.0 183.1 L48.9 166.6 L32.1 167.9 L33.4 151.1 L16.9 148.0 L22.4 132.1 L7.3 124.8 L16.7 111.0 L4.0 100.0 L16.7 89.0 L7.3 75.2 L22.4 67.9 L16.9 52.0 L33.4 48.9 L32.1 32.1 L48.9 33.4 L52.0 16.9 L67.9 22.4 L75.2 7.3 L89.0 16.7Z"
       us_price: "$29"
       them_price: "$128+"
       per: "/month"
+      us_note: "5M characters"
+      them_note: "4.5M characters"
       them: "Competitors"
-      feats:
-      - {icon: rocket, h: "Top AI", p: "Claude · ChatGPT · Qwen"}
-      - {icon: thumb, h: "Great value", p: "Unlimited accounts"}
-      - {icon: gift, h: "Free trial", p: "50,000 characters"}
-      cta: "Start with GlotChat today"
-      note: "Competitors = public monthly price of a popular chat translator for ~5 million characters (December 2026)"
+      cta: Download free — 50,000 characters
+      note: "Competitors = public monthly price of a popular chat translator (December 2026)"
     - type: ai_engines
+      no_cta: true
       id: ai
-    - type: vs_others
-      soft: true
-    - type: facts
-      label: "Key facts"
-      items:
-      - ["7", "chat apps in one window"]
-      - ["∞", "separate accounts, side by side"]
-      - ["AI", "Claude, ChatGPT & Qwen translation"]
-      - ["$0", "no credit card required"]
-      - ["50,000", "free characters to start — no time limit"]
-    - type: apps
-      id: apps
-      k: One app for every chat
-      h: "All your chat apps. <em>One window.</em>"
-      p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads side by side — every account kept separate, every chat translated."
-      items:
-      - {icon: wa, cls: wa, name: "WhatsApp & WhatsApp Business", p: "Every number your business uses — scan the QR code once and it stays connected. Chats, voice notes and photos translated.", link: "whatsapp-translator", more: "WhatsApp translator"}
-      - {icon: tg, cls: tgc, name: "Telegram", p: "Every Telegram login side by side — personal, shop, support. Log in with a QR code or your phone number. Chats translated both ways.", link: "telegram-translator", more: "Telegram translator"}
-      - {icon: ms, cls: ms, name: "Messenger", p: "Several Facebook accounts' Messenger open at once. Every message translated under the original, every reply translated before you send it.", link: "messenger-translator", more: "Messenger translator"}
-      - {icon: ig, cls: ig, name: "Instagram Direct", p: "The DMs of every Instagram account you run, side by side. Customers' messages translated; your replies sent in their language.", link: "instagram-dm-translator", more: "Instagram DM translator"}
-      - {icon: dc, cls: dc, name: "Discord", p: "Servers and DMs of several Discord accounts, with every message — and what you write — translated.", link: "discord-translator", more: "Discord translator"}
-      - {icon: bd, cls: bd, name: "BAND", p: "Several BAND accounts side by side — chats with teams, groups and partners translated both ways.", link: "band-translator", more: "BAND translator"}
-      - {icon: th, cls: th, name: "Threads", p: "Threads direct messages from every profile you run — sign in with Instagram, read and reply in any language.", link: "threads-translator", more: "Threads translator"}
-      note: "All seven apps are included in every plan. Text messages are translated in every app; voice notes and photos on WhatsApp and Telegram."
-      link: ["all-in-one-messenger", "See what GlotChat does in each app"]
-    - type: showcase
-      id: features
-      k: How it works
-      h: See GlotChat at work — in short clips
-      rows:
-      - media: video:chat
-        tag: New in 1.6
-        h: "✨ AI translation, right on your PC"
-        p: "Turn on GlotChat AI and every chat is translated by an AI model that runs on your own computer — natural wording, slang, discounts and prices understood. One free download, then it works offline. Nothing goes to the cloud."
-        ticks:
-        - "Understands shop talk: 满200减30 → “30 off when you spend 200 or more”"
-        - "✨ Fix mistakes: one click corrects your spelling and grammar before you send"
-        - "Free — no API key, no extra fee, no internet needed after the download"
-      - media: video:accounts
-        h: Every number and every login in one window
-        p: Add as many WhatsApp and Telegram accounts as you need. Each one is separate, with its own login, colour, languages and notifications.
-        ticks:
-        - Scan the QR code once — it stays logged in
-        - "No limit on accounts with the Business plan"
-        - Optional proxy per account, checked every minute
-      - media: video:telegram
-        tag: New in 1.3
-        h: Telegram, translated like WhatsApp
-        p: Open a Telegram chat and every message is already in your language. Write your reply in yours — the customer gets theirs.
-        ticks:
-        - Log in with a QR code or your phone number
-        - Translation under every message, both directions
-        - Quick-reply templates work in Telegram too
-        link: ["telegram-translator", "More about the Telegram translator"]
-      - media: video:apps
-        tag: New in 1.3
-        h: Messenger, Instagram, Discord, BAND and Threads — in the same window
-        p: Facebook and Marketplace buyers, Instagram and Threads followers, Discord members, BAND groups — every chat translated both ways, next to your WhatsApp and Telegram accounts.
-        ticks:
-        - Several accounts per app, each isolated
-        - Unread count for every app and account
-        - Your reply checked before you send it
-        link: ["all-in-one-messenger", "More about the all-in-one messenger"]
-      - media: video:chat
-        h: Know what the customer will read — before you send
-        p: Write in your language and press Enter. GlotChat shows the translation, and the same text translated back into your language, so you can be sure it says what you mean.
-        ticks:
-        - “They will read” check under every translation
-        - Prices, dates and phone numbers are checked
-        - “Other wording” gives you a few ways to say it
-      - media: video:voice
-        h: Voice notes → text in your language
-        p: Can't understand a voice message? One click and you read it — even a 5-minute one, with the progress and the text appearing as it goes.
-        ticks:
-        - About 100 spoken languages
-        - Works offline — the audio stays on your PC
-        - Copy the transcript or the translation in one click
-      - media: video:photo
-        h: Read the text in photos and documents
-        p: Invoices, orders, price lists, screenshots — read and translated in one click.
-        ticks:
-        - Latin, Arabic, Cyrillic, Chinese and more
-        - The customer isn't notified
-      extras:
-      - ⚡ Quick-reply templates
-      - 🔔 Notifications name the account
-      - 🛡 Offline & private translation
-      - 🩹 Frozen accounts restart by themselves
-      - 🀄 English, 中文 & Русский interface
-    - type: cards
-      id: who
-      who: true
-      k: Who it's for
-      h: Made for businesses whose customers speak another language
-      p: If you answer customers from different countries — on more than one number or app — GlotChat saves you hours every day.
-      cta: Tell us your business — we'll show you how it fits
-      items:
-      - icon: 🏠
-        h: Real estate agencies
-        p: Foreign buyers send voice notes and photos of documents. Understand them instantly and never miss a lead on any agent's number.
-        pair: English ⇄ Русский · العربية
-        link: for/real-estate
-      - icon: 🩺
-        h: Clinics & medical tourism
-        p: One window for every coordinator's number. Patients write in their language, your team answers in theirs.
-        pair: Türkçe ⇄ English · Deutsch
-        link: for/clinics
-      - icon: 🚢
-        h: Exporters & wholesalers
-        p: Quote, negotiate and follow up with buyers on WhatsApp and Telegram in Arabic, Spanish, Russian or Portuguese — while you write in your own language.
-        pair: 中文 ⇄ العربية · Español
-        link: for/exporters
-      - icon: ✈️
-        h: Travel & tourism
-        p: Bookings, changes and questions from tourists all over the world — handled from one PC.
-        pair: English ⇄ Français · Italiano
-        link: for/travel
-      - icon: 🛒
-        h: E-commerce & resellers
-        p: Separate numbers for each shop or country, quick-reply templates, and translated photos of orders and receipts.
-        pair: Português ⇄ Español · English
-      - icon: 🎧
-        h: Support & sales teams
-        p: Your agents work in their own language; every customer gets answers in theirs — on WhatsApp and Telegram.
-        pair: 中文 ⇄ English · Tiếng Việt
-      soft: true
-    - type: vs
-      k: Why GlotChat
-      h: Stop copy-pasting into translators
-      bad_h: Without GlotChat
-      bad:
-      - A phone, a browser profile or an app for every account
-      - Copy → paste → translate → paste back, for every message
-      - Hoping the translation says what you meant
-      - Voice notes you can't understand
-      - Customer chats pasted into online translators
-      good_h: With GlotChat
-      good:
-      - WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in one window
-      - Translation appears under every message automatically
-      - You see what the customer will read before you send
-      - Voice notes turned into text, in your language
-      - Everything translated offline, on your own PC
     - type: steps
       k: Try before you pay
       h: 50,000 characters free. Up and running in 10 minutes.
@@ -456,12 +325,13 @@ pages:
       - - "Start your free trial in one click"
         - "Open GlotChat and click “Start my free trial”. 50,000 characters of AI translation are yours at once — no payment, no message needed."
       - - Love it? Keep it.
-        - Pay in USDT and get your yearly key. Your accounts and settings stay exactly as they are — nothing to set up again.
-      cta: "Download & start my free trial"
+        - Pay in USDT and get your license key. Your accounts and settings stay exactly as they are — nothing to set up again.
+      cta: Download free — 50,000 characters
     - type: plans
+      lean: true
       k: Pricing
-      h: Simple yearly plans. Try free first.
-      p: Every plan includes all seven apps, Claude & ChatGPT translation and all updates. Start free with 50,000 characters — pay only if you love it.
+      h: Simple plans. Try free first.
+      p: Every plan includes all seven apps, Claude, ChatGPT & Qwen translation and all updates. Start free with 50,000 characters — pay only if you love it.
       more: Compare plans in detail
       soft: false
     - type: faq

@@ -44,6 +44,11 @@ ui:
     wab: "Contas do WhatsApp Business"
     pairs: "Pares de idiomas populares"
   cta_trial: Baixe grátis — 50 mil caracteres
+  assure:
+  - ["Teste grátis", "50.000 caracteres, sem cartão"]
+  - ["Preço fixo", "Nunca sobe enquanto renovar"]
+  - ["Reembolso em 14 dias", "Reembolso total, sem perguntas"]
+  - ["Pague com USDT", "TRC20 · BEP20 · ERC20"]
   cta_demo: Veja funcionando
   cta_live: Peça uma demonstração ao vivo
   expand: Ver em tela cheia
@@ -141,6 +146,10 @@ ui:
       pc: "Traduz no seu próprio computador — sem internet e sem limite de caracteres. Melhor em PCs com 16 GB."
     points: ["Tradução em menos de 1 segundo", "Todos os principais idiomas", "As mensagens nunca são guardadas", "Troque de motor com um clique"]
     cta: "Teste grátis — 50 mil caracteres"
+    p2: "Também no teste grátis."
+    s_every: "Todos os planos"
+    s_key: "Sua própria chave"
+    s_pc: "IA offline"
   vs_others:
     k: "Comparação"
     h: "A mesma IA. <span class=\"grad\">Por uma fração do preço.</span>"
@@ -283,8 +292,13 @@ pages:
     blocks:
     - type: hero_home
       eyebrow: "7 apps de chat · Tradução com Claude, ChatGPT e Qwen · Todos os principais idiomas"
-      h1: "GlotChat: mensageiro tudo em um. <span class=\"grad\">Todos os apps. Todos os idiomas.</span>"
+      h1: "O app de chat tudo em um <span class=\"grad\">com tradução por IA</span>"
       lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads — com quantas contas de cada um você precisar — numa única janela no seu PC. Leia cada cliente em português e responda no idioma dele sabendo exatamente o que ele vai ler."
+      points:
+      - {v: "7 em 1", t: "apps de chat, uma janela"}
+      - {v: "IA", t: "traduz cada mensagem"}
+      - {v: "Ilimitadas", t: "contas"}
+      - {v: "5×", t: "mais barato que os concorrentes"}
       micro:
       - 50 mil caracteres grátis — sem cartão nem limite de tempo
       - Uma pessoa de verdade responde no Telegram
@@ -320,196 +334,20 @@ pages:
       h1: "Nossos preços são"
       h2: "5× mais baratos"
       h3: "que os concorrentes!"
-      sub: "Recursos premium a um <em>preço imbatível!</em>"
       seal_x: "5×"
       seal_t: "MAIS BARATO"
       seal_path: "M100.0 4.0 L111.0 16.7 L124.8 7.3 L132.1 22.4 L148.0 16.9 L151.1 33.4 L167.9 32.1 L166.6 48.9 L183.1 52.0 L177.6 67.9 L192.7 75.2 L183.3 89.0 L196.0 100.0 L183.3 111.0 L192.7 124.8 L177.6 132.1 L183.1 148.0 L166.6 151.1 L167.9 167.9 L151.1 166.6 L148.0 183.1 L132.1 177.6 L124.8 192.7 L111.0 183.3 L100.0 196.0 L89.0 183.3 L75.2 192.7 L67.9 177.6 L52.0 183.1 L48.9 166.6 L32.1 167.9 L33.4 151.1 L16.9 148.0 L22.4 132.1 L7.3 124.8 L16.7 111.0 L4.0 100.0 L16.7 89.0 L7.3 75.2 L22.4 67.9 L16.9 52.0 L33.4 48.9 L32.1 32.1 L48.9 33.4 L52.0 16.9 L67.9 22.4 L75.2 7.3 L89.0 16.7Z"
       us_price: "$29"
       them_price: "$128+"
       per: "/mês"
+      us_note: "5 mi de caracteres"
+      them_note: "4,5 mi de caracteres"
       them: "Concorrentes"
-      feats:
-      - {icon: rocket, h: "A melhor IA", p: "Claude · ChatGPT · Qwen"}
-      - {icon: thumb, h: "Ótimo valor", p: "Contas ilimitadas"}
-      - {icon: gift, h: "Teste grátis", p: "50.000 caracteres"}
-      cta: "Comece hoje com o GlotChat"
-      note: "Concorrentes = preço mensal público de um tradutor de chat popular para ~5 milhões de caracteres (dezembro de 2026)"
+      cta: Baixe grátis — 50 mil caracteres
+      note: "Concorrentes = preço mensal público de um tradutor de chat popular (dezembro de 2026)"
     - type: ai_engines
+      no_cta: true
       id: ai
-    - type: vs_others
-      soft: true
-    - type: facts
-      label: "Números principais"
-      items:
-      - ["7", "apps de chat em uma janela"]
-      - ["∞", "contas separadas, lado a lado"]
-      - ["AI", "tradução com Claude, ChatGPT e Qwen"]
-      - ["$0", "sem cartão de crédito"]
-      - ["50 mil", "caracteres grátis para começar — sem limite de tempo"]
-    - type: apps
-      id: apps
-      k: Um app para todas as conversas
-      h: "Todos os seus apps de chat. <em>Uma só janela.</em>"
-      p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads lado a lado — cada conta separada, cada conversa traduzida."
-      items:
-      - icon: wa
-        cls: wa
-        name: WhatsApp e WhatsApp Business
-        p: Todos os números da sua empresa — leia o QR code uma vez e fica conectado. Conversas, áudios e fotos traduzidos.
-        link: whatsapp-translator
-        more: Tradutor de WhatsApp
-      - icon: tg
-        cls: tgc
-        name: Telegram
-        p: Todas as contas de Telegram lado a lado — pessoal, loja, suporte. Entre com QR code ou número de telefone. Conversas traduzidas nos dois sentidos.
-        link: telegram-translator
-        more: Tradutor de Telegram
-      - icon: ms
-        cls: ms
-        name: Messenger
-        p: O Messenger de várias contas do Facebook aberto ao mesmo tempo. Cada mensagem traduzida embaixo do original, cada resposta traduzida antes do envio.
-        link: messenger-translator
-        more: Tradutor do Messenger
-      - icon: ig
-        cls: ig
-        name: Instagram Direct
-        p: As DMs de cada conta do Instagram que você gerencia, lado a lado. Mensagens dos clientes traduzidas; suas respostas vão no idioma deles.
-        link: instagram-dm-translator
-        more: Tradutor de DM do Instagram
-      - icon: dc
-        cls: dc
-        name: Discord
-        p: Servidores e DMs de várias contas do Discord, com cada mensagem — e o que você escreve — traduzida.
-        link: discord-translator
-        more: Tradutor do Discord
-      - {icon: bd, cls: bd, name: "BAND", p: "Várias contas do BAND lado a lado — chats com equipes, grupos e parceiros traduzidos nos dois sentidos.", link: "band-translator", more: "Tradutor de BAND"}
-      - {icon: th, cls: th, name: "Threads", p: "As mensagens diretas de cada perfil do Threads que você gerencia — entre com o Instagram, leia e responda em qualquer idioma.", link: "threads-translator", more: "Tradutor de Threads"}
-      note: Os sete apps estão incluídos em todos os planos. As mensagens de texto são traduzidas em todos; áudios e fotos, no WhatsApp e no Telegram.
-      link:
-      - all-in-one-messenger
-      - Veja o que o GlotChat faz em cada app
-    - type: showcase
-      id: features
-      k: Como funciona
-      h: Veja o GlotChat em ação — em vídeos curtos
-      rows:
-      - media: video:chat
-        tag: Novo na 1.6
-        h: "✨ Tradução com IA, no seu próprio PC"
-        p: "Ative o GlotChat AI e cada chat é traduzido por um modelo de IA que roda no seu computador — frases naturais, gírias, descontos e preços bem entendidos. Um download grátis e depois funciona sem internet. Nada vai para a nuvem."
-        ticks:
-        - "Entende a linguagem de vendas: descontos, tamanhos, frete"
-        - "✨ Corrigir erros: um clique corrige ortografia e gramática antes de enviar"
-        - "Grátis — sem chave de API, sem custo extra, sem internet após o download"
-      - media: video:accounts
-        h: Cada número e cada conta numa janela
-        p: Adicione quantas contas de WhatsApp e Telegram precisar. Cada uma separada, com sessão, cor, idiomas e notificações próprias.
-        ticks:
-        - Leia o QR code uma vez — continua conectada
-        - "Contas sem limite no plano Business"
-        - Proxy opcional por conta, verificado a cada minuto
-      - media: video:telegram
-        tag: Novo na 1.3
-        h: Telegram, traduzido como o WhatsApp
-        p: Abra uma conversa no Telegram e cada mensagem já está em português. Escreva sua resposta em português — o cliente recebe no idioma dele.
-        ticks:
-        - Entre com QR code ou número de telefone
-        - Tradução embaixo de cada mensagem, nos dois sentidos
-        - As respostas rápidas também funcionam no Telegram
-        link:
-        - telegram-translator
-        - Mais sobre o tradutor de Telegram
-      - media: video:apps
-        tag: Novo na 1.3
-        h: Messenger, Instagram, Discord, BAND e Threads — na mesma janela
-        p: Compradores do Facebook e do Marketplace, seguidores do Instagram e do Threads, membros do Discord e grupos do BAND — cada conversa traduzida nos dois sentidos, ao lado das suas contas de WhatsApp e Telegram.
-        ticks:
-        - Várias contas por app, cada uma isolada
-        - Não lidas por app e por conta
-        - Sua resposta conferida antes do envio
-        link:
-        - all-in-one-messenger
-        - Mais sobre o mensageiro tudo em um
-      - media: video:chat
-        h: Saiba o que o cliente vai ler — antes de enviar
-        p: Escreva em português e aperte Enter. O GlotChat mostra a tradução e o mesmo texto traduzido de volta para o português, para você ter certeza de que diz o que você quer.
-        ticks:
-        - Conferência “Ele vai ler” em cada tradução
-        - Preços, datas e telefones verificados
-        - “Outra forma” mostra jeitos diferentes de dizer
-      - media: video:voice
-        h: Áudios → texto no seu idioma
-        p: Não entendeu um áudio? Um clique e você lê — até um de 5 minutos, com o progresso e o texto aparecendo aos poucos.
-        ticks:
-        - Cerca de 100 idiomas falados
-        - Sem internet — o áudio fica no seu PC
-        - Copie a transcrição ou a tradução com um clique
-      - media: video:photo
-        h: Leia o texto de fotos e documentos
-        p: Notas fiscais, pedidos, tabelas de preços, prints — lidos e traduzidos com um clique.
-        ticks:
-        - Latino, árabe, cirílico, chinês e mais
-        - O cliente não é avisado
-      extras:
-      - ⚡ Respostas rápidas
-      - 🔔 Notificações dizem a conta
-      - 🛡 Tradução privada sem internet
-      - 🩹 Contas travadas reiniciam sozinhas
-      - 🀄 Interface em inglês, chinês e russo
-    - type: cards
-      id: who
-      who: true
-      soft: true
-      k: Para quem é
-      h: Feito para empresas cujos clientes falam outro idioma
-      p: Se você atende clientes de países diferentes — em mais de um número ou app — o GlotChat economiza horas do seu dia.
-      cta: Conte sobre seu negócio — mostramos como se encaixa
-      items:
-      - icon: 🛒
-        h: E-commerce e revendedores
-        p: Números separados por loja ou país, respostas rápidas e fotos de pedidos e comprovantes traduzidas.
-        pair: Português ⇄ Español · English
-      - icon: 🚢
-        h: Exportadores e atacadistas
-        p: Cote, negocie e acompanhe compradores no WhatsApp e Telegram em espanhol, inglês, árabe ou chinês — escrevendo em português.
-        pair: Português ⇄ Español · 中文
-        link: for/exporters
-      - icon: 🏠
-        h: Imobiliárias
-        p: Compradores estrangeiros mandam áudios e fotos de documentos. Entenda na hora e não perca nenhum contato no número de nenhum corretor.
-        pair: Português ⇄ English · Русский
-        link: for/real-estate
-      - icon: 🩺
-        h: Clínicas e turismo médico
-        p: Uma janela para o número de cada coordenador. Pacientes escrevem no idioma deles, sua equipe responde no deles.
-        pair: Português ⇄ English · Español
-        link: for/clinics
-      - icon: ✈️
-        h: Viagens e turismo
-        p: Reservas, mudanças e perguntas de turistas do mundo inteiro — de um único PC.
-        pair: Português ⇄ English · Français
-        link: for/travel
-      - icon: 🎧
-        h: Equipes de suporte e vendas
-        p: Seus atendentes trabalham no idioma deles; cada cliente recebe respostas no seu — no WhatsApp e no Telegram.
-        pair: Português ⇄ English · Italiano
-    - type: vs
-      k: Por que o GlotChat
-      h: Pare de copiar e colar em tradutores
-      bad_h: Sem o GlotChat
-      bad:
-      - Um celular, perfil de navegador ou app para cada conta
-      - Copiar → colar → traduzir → colar de volta, em cada mensagem
-      - Torcer para a tradução dizer o que você quis
-      - Áudios que você não entende
-      - Conversas de clientes coladas em tradutores online
-      good_h: Com o GlotChat
-      good:
-      - WhatsApp, Telegram, Messenger, Instagram, Discord, BAND e Threads numa janela
-      - A tradução aparece sozinha embaixo de cada mensagem
-      - Você vê o que o cliente vai ler antes de enviar
-      - Áudios viram texto no seu idioma
-      - Tudo traduzido sem internet, no seu próprio PC
     - type: steps
       k: Teste antes de pagar
       h: 50 mil caracteres grátis. Pronto em 10 minutos.
@@ -519,12 +357,13 @@ pages:
       - - Inicie o teste grátis com um clique
         - Abra o GlotChat e clique em “Iniciar meu teste grátis”. Você recebe 50 mil caracteres de tradução com IA na hora — sem pagamento, sem mensagem.
       - - Gostou? Continue.
-        - Pague em USDT e receba sua chave anual. Suas contas e configurações ficam do jeito que estão — nada para configurar de novo.
-      cta: Baixar e iniciar meu teste grátis
+        - Pague em USDT e receba sua chave de licença. Suas contas e configurações ficam do jeito que estão — nada para configurar de novo.
+      cta: Baixe grátis — 50 mil caracteres
     - type: plans
+      lean: true
       k: Preços
-      h: Planos anuais simples. Teste grátis primeiro.
-      p: Todo plano inclui os 7 apps, tradução com Claude e ChatGPT e todas as atualizações. Comece com 50 mil caracteres grátis — pague só se gostar.
+      h: Planos simples. Teste grátis primeiro.
+      p: Todo plano inclui os 7 apps, tradução com Claude, ChatGPT e Qwen e todas as atualizações. Comece com 50 mil caracteres grátis — pague só se gostar.
       more: Comparar planos em detalhes
       soft: false
     - type: faq

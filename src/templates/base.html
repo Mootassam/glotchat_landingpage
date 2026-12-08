@@ -77,7 +77,7 @@
 <a class="skip" href="#main">{{ ui.skip }}</a>
 
 <a class="promo" data-place="promo" href="{{ link('download') }}">
-  <span class="promo-in"><span class="gift" aria-hidden="true">🎁</span><span>{{ ui.promo_html|safe }}</span><span class="promo-go">{{ ui.promo_go }}</span></span>
+  <span class="promo-in"><span class="gift" aria-hidden="true">{{ "🎁"|ico }}</span><span>{{ ui.promo_html|safe }}</span><span class="promo-go">{{ ui.promo_go }}</span></span>
 </a>
 
 <header class="nav" id="top">
@@ -105,16 +105,16 @@
             <a href="{{ link('band-translator') }}"><span class="mi bd" aria-hidden="true">{{ icons.bd|safe }}</span><span><b>{{ ui.nav.bd }}</b><small>{{ ui.nav.bd_s }}</small></span></a>
             <a href="{{ link('threads-translator') }}"><span class="mi th" aria-hidden="true">{{ icons.th|safe }}</span><span><b>{{ ui.nav.th }}</b><small>{{ ui.nav.th_s }}</small></span></a>
           </div>
-          <a class="mega-foot" href="{{ link('ai-chat-translator') }}"><b>✨ {{ ui.nav.aitr }}</b><small>{{ ui.nav.aitr_s }}</small></a>
-          <a class="mega-foot" href="{{ link('all-in-one-messenger') }}"><b>🧩 {{ ui.nav.all_in_one }}</b><small>{{ ui.nav.all_in_one_s }}</small></a>
-          <a class="mega-foot" href="{{ link('compare') }}"><b>⚖️ {{ ui.nav.compare }}</b><small>{{ ui.nav.compare_s }}</small></a>
+          <a class="mega-foot" href="{{ link('ai-chat-translator') }}"><b>{{ "✨"|ico }} {{ ui.nav.aitr }}</b><small>{{ ui.nav.aitr_s }}</small></a>
+          <a class="mega-foot" href="{{ link('all-in-one-messenger') }}"><b>{{ "🧩"|ico }} {{ ui.nav.all_in_one }}</b><small>{{ ui.nav.all_in_one_s }}</small></a>
+          <a class="mega-foot" href="{{ link('compare') }}"><b>{{ "⚖️"|ico }} {{ ui.nav.compare }}</b><small>{{ ui.nav.compare_s }}</small></a>
         </div>
       </div>
       <div class="dd">
         <button class="dd-b" type="button" aria-expanded="false">{{ ui.nav.usecases }} <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
         <div class="dd-m">
 {%- for s in industries %}
-          <a href="{{ link('for/' ~ s.slug) }}"><span class="mi" aria-hidden="true">{{ s.icon }}</span><span><b>{{ s.name }}</b><small>{{ s.short }}</small></span></a>
+          <a href="{{ link('for/' ~ s.slug) }}"><span class="mi" aria-hidden="true">{{ s.icon|ico }}</span><span><b>{{ s.name }}</b><small>{{ s.short }}</small></span></a>
 {%- endfor %}
         </div>
       </div>
@@ -149,10 +149,10 @@
     <a href="{{ link('discord-translator') }}">{{ ui.nav.dc }}</a>
     <a href="{{ link('band-translator') }}">{{ ui.nav.bd }}</a>
     <a href="{{ link('threads-translator') }}">{{ ui.nav.th }}</a>
-    <a href="{{ link('ai-chat-translator') }}">✨ {{ ui.nav.aitr }}</a>
+    <a href="{{ link('ai-chat-translator') }}">{{ "✨"|ico }} {{ ui.nav.aitr }}</a>
     <span class="mnav-h">{{ ui.nav.usecases }}</span>
 {%- for s in industries %}
-    <a href="{{ link('for/' ~ s.slug) }}">{{ s.icon }} {{ s.name }}</a>
+    <a href="{{ link('for/' ~ s.slug) }}">{{ s.icon|ico }} {{ s.name }}</a>
 {%- endfor %}
     <span class="mnav-h">GlotChat</span>
     <a href="{{ link('pricing') }}">{{ ui.nav.pricing }}</a>
@@ -177,7 +177,7 @@
       <p>{{ ui.footer.tagline }}</p>
       <div class="foot-apps" aria-label="{{ ui.apps_label }}">
         <span class="appchip wa">{{ icons.wa|safe }}WhatsApp</span><span class="appchip tgc">{{ icons.tg|safe }}Telegram</span>
-        <span class="appchip ms">{{ icons.ms|safe }}Messenger</span><span class="appchip ig">{{ icons.ig|safe }}Instagram</span><span class="appchip dc">{{ icons.dc|safe }}Discord</span>
+        <span class="appchip ms">{{ icons.ms|safe }}Messenger</span><span class="appchip ig">{{ icons.ig|safe }}Instagram</span><span class="appchip dc">{{ icons.dc|safe }}Discord</span><span class="appchip">BAND</span><span class="appchip">Threads</span>
       </div>
       <a class="btn tg sm" data-tg="general" data-place="footer" href="{{ tg }}" target="_blank" rel="noopener">{{ icon_tg|safe }}<span>@{{ cfg.TELEGRAM_USER }}</span></a>
       {%- if cfg.EMAIL %}
@@ -236,7 +236,7 @@
 <div class="modal" id="leave" hidden role="dialog" aria-modal="true" aria-labelledby="leaveH">
   <div class="modal-box">
     <button class="modal-x" type="button" data-close aria-label="{{ ui.close }}">×</button>
-    <span class="gift big" aria-hidden="true">🎁</span>
+    <span class="gift big" aria-hidden="true">{{ "🎁"|ico }}</span>
     <h2 id="leaveH">{{ ui.leave.h }}</h2>
     <p>{{ ui.leave.p }}</p>
     <a class="btn dl lg block" data-place="exit-popup" href="{{ link('download') }}">{{ icons.dl|safe }}<span>{{ ui.leave.btn }}</span></a>

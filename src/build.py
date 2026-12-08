@@ -224,6 +224,9 @@ def build(make_og=True):
     env = Environment(loader=FileSystemLoader(os.path.join(HERE, "templates")), autoescape=True,
                       trim_blocks=False, lstrip_blocks=False)
     env.filters["mark"] = mark
+    from line_icons import ico, lead_ico
+    env.filters["ico"] = ico
+    env.filters["lead_ico"] = lead_ico
     tpl = env.get_template("page.html")
 
     def asset_hash():
@@ -439,7 +442,7 @@ def make_jsonld(lang, pid, page, url, crumbs, ui, og_rel, blocks):
         if b["type"] == "hero_home":
             vids += [(c["id"], c["label"], c["cap"]) for c in b["chapters"]]
         elif b["type"] == "showcase":
-            vids += [(r["media"].split(":")[1], r["h"], r["p"]) for r in b["rows"] if r["media"].startswith("video:")]
+            vids += [(r["media"].split(":")[1], r["h"], r["p"]) for r in b.get("rows", []) if r["media"].startswith("video:")]
     seen = set()
     for scene, name, desc in vids:
         if scene in seen:
