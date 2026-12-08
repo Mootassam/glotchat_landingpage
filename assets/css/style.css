@@ -409,6 +409,7 @@ a.card.rel .more { margin-top: 14px; }
 .plan .who { color: var(--muted); font-size: 14.5px; margin-top: 4px; }
 .price { display: flex; align-items: baseline; gap: 8px; margin-top: 20px; direction: ltr; }
 [dir="rtl"] .price { justify-content: flex-end; }
+.price .cny { font-size: 13px; color: var(--muted, #667085); font-weight: 600; }
 .price b { font-size: 52px; font-weight: 800; letter-spacing: -.04em; color: var(--ink); }
 .price span { font-weight: 800; color: #26a17b; font-size: 18px; }
 .price em { font-style: normal; color: var(--muted); font-weight: 600; font-size: 15px; }

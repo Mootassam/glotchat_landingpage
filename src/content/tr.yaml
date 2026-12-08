@@ -51,7 +51,7 @@ ui:
   micro:
   - 50.000 karakter ücretsiz — kart yok, süre sınırı yok
   - Telegram'da gerçek kişi yanıtlar
-  - Ayda $9'dan başlayan fiyatlar
+  - Ayda $15'dan başlayan fiyatlar
   trust:
   - Resmi WhatsApp Web ve Telegram içinde
   - Sohbetler bilgisayarınızda kalır
@@ -105,7 +105,7 @@ ui:
   plan_chars: "Ayda <b>{n}</b> karakter yapay zekâ çevirisi"
   plan_msgs: "≈ {m} mesaj"
   trial_strip: "<b>Ücretsiz deneme:</b> {n} karakter yapay zekâ çevirisi (yaklaşık {m} mesaj), sınırsız hesap, kart yok, süre sınırı yok."
-  value_line: "15 $'a 4,5 milyon karakter — diğer sohbet çevirmenleri aynı miktar için 80 $+ istiyor"
+  value_line: "$29'a 5 milyon karakter — diğer sohbet çevirmenleri 4,5 milyon için $128+ istiyor"
   price_promise: "Fiyat sözü: yeniledikçe fiyatın asla artmaz"
   unlimited_accounts: <b>Sınırsız</b> hesap
   free_plan:
@@ -121,9 +121,10 @@ ui:
     all: "Her planda ücretsiz — ücretsiz denemede de"
     extra: "Pro ve Business"
     ai_pc: "Bilgisayarınızda yapay zekâ"
+    own_key: "Kendi anahtarınız · her plan"
   cheaper:
-    h: "Diğer sohbet çevirmenlerinden yaklaşık 5 kat daha ucuz"
-    p: "15 $'a 4,5 milyon karakter yapay zekâ çevirisi — diğerleri aynı miktar için 80 $+ istiyor."
+    h: "Diğer sohbet çevirmenlerinden 5 kata kadar daha ucuz"
+    p: "Ayda $29'a 5 milyon karakter yapay zekâ çevirisi — diğer sohbet çevirmenleri 4,5 milyon için $128–188 istiyor."
   ai_sec:
     k: "Yapay zekâ çevirisi"
     h: "Dünyanın en iyi yapay zekâsı çevirir — <span class=\"grad\">her pakette</span>"
@@ -131,6 +132,7 @@ ui:
     every: "Tüm paketler · ücretsiz deneme de"
     pro: "Pro ve Business"
     pc_name: "Bilgisayarınızda ücretsiz çevrimdışı yapay zekâ"
+    own_key: "Kendi anahtarınız · her plan"
     tag:
       claude: "Bir insan yazmış gibi doğal çeviriler — bizim ilk tercihimiz."
       openai: "Tüm önemli dillerde hızlı ve güvenilir günlük çeviri."
@@ -147,9 +149,9 @@ ui:
     rows:
     - ["Ücretsiz deneme", "20.000 karakter", "50.000 karakter"]
     - ["En ucuz paketin çeviri motoru", "Youdao", "Claude, ChatGPT ve Qwen"]
-    - ["GPT düzeyinde çeviri", "1,5 milyon karakter için 48 $", "Ayda 9 $'a 2 milyon karakter"]
-    - ["4,5 milyon karakter", "128–188 $", "Ayda 15 $"]
-    - ["DeepL", "Sadece 70 $'lık pakette", "Pro'da dahil (15 $)"]
+    - ["GPT düzeyinde çeviri", "1,5 milyon karakter için $48", "Ayda $15'a 2 milyon karakter"]
+    - ["5 milyon karakter", "4,5 milyon için $128–188", "Ayda $29"]
+    - ["DeepL", "Yalnızca $70'lık planda", "Her planda, kendi DeepL anahtarınızla"]
     - ["Bilgisayarda çevrimdışı yapay zekâ", "Paketlerinde yok", "Pro ve Business'ta dahil"]
     note: "“Diğer sohbet çevirmenleri”: satıcılara yönelik popüler bir sohbet çeviri uygulamasının açık fiyatları, Aralık 2026'da kontrol edildi."
     cta: "Ücretsiz geçin — 50.000 karakter"
@@ -157,8 +159,8 @@ ui:
     apps_all: "Tüm uygulamalar dahil"
     translate: Metin, ses ve fotoğraf çevirisi
     engines: "Claude, ChatGPT ve Qwen çevirisi"
-    extras: "+ DeepL ve kendi bilgisayarında yapay zekâ (çevrimdışı)"
-    no_extras: "DeepL / bilgisayarda yapay zekâ yok"
+    extras: "+ Kendi bilgisayarınızda yapay zekâ (çevrimdışı)"
+    no_extras: "Bilgisayarınızda yapay zekâ yok"
     templates: Hızlı yanıtlar · EN / 中文 / RU arayüz
     updates: Tüm güncellemeler dahil
     apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads
@@ -286,7 +288,7 @@ pages:
       micro:
       - 50.000 karakter ücretsiz — kart yok, süre sınırı yok
       - Telegram'da gerçek kişi yanıtlar
-      - "Ayda $9'dan başlayan fiyatlar"
+      - "Ayda $15'dan başlayan fiyatlar"
       media_alt: "GlotChat hepsi bir arada mesajlaşma: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesapları tek pencerede, sohbetler çevrilmiş"
       chapters:
       - id: apps
@@ -316,15 +318,15 @@ pages:
     - type: promise
       id: why
       k: "Müşteriler neden GlotChat'e geçiyor"
-      h: "Daha iyi çeviri. <span class=\"grad\">Yaklaşık 5 kat daha ucuz.</span>"
-      p: "Diğer sohbet çevirmenlerinin en pahalı paketlerine sakladığı en iyi yapay zekâ — GlotChat'in her paketinde, ayda 9 $'dan başlayan fiyatlarla."
+      h: "Daha iyi çeviri. <span class=\"grad\">5 kata kadar daha ucuz.</span>"
+      p: "Diğer sohbet çevirmenlerinin en pahalı paketlerine sakladığı en iyi yapay zekâ — GlotChat'in her paketinde, ayda 15 $'dan başlayan fiyatlarla."
       items:
       - icon: "🧠"
         h: "Her pakette en iyi yapay zekâ"
         p: "Herkes için Claude, ChatGPT ve Qwen — asla zayıf, ucuz bir motor yok."
       - icon: "💸"
-        h: "Yaklaşık 5 kat daha ucuz"
-        p: "Her ay 9 $'a 2 milyon karakter. Diğerleri 1,5 milyon için 48 $ istiyor."
+        h: "5 kata kadar daha ucuz"
+        p: "Ayda $29'a 5 milyon karakter. Diğerleri 4,5 milyon için $128–188 istiyor."
       - icon: "⚡"
         h: "Anında"
         p: "Çeviriler bir saniyeden kısa sürede gelir, önce en yeni mesajlar."
@@ -553,8 +555,8 @@ pages:
       - telegram-translator
       - instagram-dm-translator
   pricing:
-    title: GlotChat Fiyatları – Ayda $9'dan, Ücretsiz Deneme
-    description: "GlotChat paketleri: Starter $9, Pro $15, Business $29/ay ya da yılda $69, $129, $249 (%36'ya kadar tasarruf). Yapay zekâ çevirisi, 50.000 karakter ücretsiz."
+    title: GlotChat Fiyatları – Ayda $15'dan, Ücretsiz Deneme
+    description: "GlotChat paketleri: Starter $15, Pro $29, Business $59/ay ya da yılda $150, $290, $590 (%17'ya kadar tasarruf). Yapay zekâ çevirisi, 50.000 karakter ücretsiz."
     short: Fiyatlar
     icon: 💳
     og_heading: Aylık veya yıllık paketler. Her pakette Claude ve ChatGPT. 50.000 karakter ücretsiz.
@@ -562,7 +564,7 @@ pages:
     - type: hero
       k: Fiyatlar
       h1: Aylık veya yıllık. <span class="grad">Önce ücretsiz deneyin.</span>
-      lead: Aylık $9'dan başlayın ya da yıllık ödeyip %36'ya kadar tasarruf edin. Her pakette Claude, ChatGPT ve Qwen, tüm uygulamalar ve güncellemeler. 50.000 ücretsiz karakterle başlayın — kart yok, süre sınırı yok, iptal edilecek bir şey yok.
+      lead: Aylık $15'dan başlayın ya da yıllık ödeyip %17'ya kadar tasarruf edin. Her pakette Claude, ChatGPT ve Qwen, tüm uygulamalar ve güncellemeler. 50.000 ücretsiz karakterle başlayın — kart yok, süre sınırı yok, iptal edilecek bir şey yok.
       cta2:
       - '#pricing'
       - Paketleri görün
@@ -597,18 +599,9 @@ pages:
       - Pro
       - Business
       rows:
-      - - Uygulama başına hesap
-        - 10'a kadar
-        - 30'a kadar
-        - Sınırsız
-      - - Yapay zekâ çevirisi (aylık)
-        - 2 milyon karakter
-        - 4,5 milyon karakter
-        - 10 milyon karakter
-      - - DeepL + bilgisayarında yapay zekâ (çevrimdışı)
-        - '—'
-        - ✓
-        - ✓
+      - ["Uygulama başına hesap", "Sınırsız", "Sınırsız", "Sınırsız"]
+      - ["Yapay zekâ çevirisi (aylık)", "2 milyon karakter", "5 milyon karakter", "12 milyon karakter"]
+      - ["Kendi bilgisayarınızda yapay zekâ (çevrimdışı)", "—", "✓", "✓"]
       - - Bilgisayar
         - '1'
         - '1'
@@ -666,13 +659,13 @@ pages:
         - ✓ Kurulum yardımı
         - ✓ Öncelikli destek
       - - Yıllık fiyat
-        - $69
-        - $129
-        - $249
+        - $150
+        - $290
+        - $590
       - - "Aylık fiyat"
-        - $9
         - $15
         - $29
+        - $59
     - type: calc
       soft: true
       k: Değer mi?
@@ -687,7 +680,7 @@ pages:
       - - Nasıl öderim?
         - TRC20, BEP20 veya ERC20 ağında USDT ile, aylık veya yıllık. Ödeme adresini Telegram'dan göndeririz, ödeme gelir gelmez anahtarınızı iletiriz.
       - - Telegram hesapları ayrı mı sayılır?
-        - 'Evet. Her uygulamanın kendi sınırı var: Pro ile 30 WhatsApp numarası ve 30 Telegram hesabı — ayrıca 30 Messenger, 30 Instagram, 30 Discord, 30 BAND ve 30 Threads hesabı kullanırsınız.'
+        - "Her planda her uygulamada sınırsız hesap var — bilgisayarınızın kaldırabildiği kadar WhatsApp numarası ve Telegram, Messenger, Instagram, Discord, BAND ve Threads hesabı."
       - - Ayım veya yılım bitince ne olur?
         - Aynı fiyattan yenilersiniz — yeni süre paketinize eklenir, hiç gün kaybetmezsiniz. Hesaplarınız, sohbetleriniz ve ayarlarınız her zaman bilgisayarınızda kalır.
       - - Yükseltme veya bilgisayar ekleme yapabilir miyim?
@@ -901,7 +894,7 @@ pages:
         - Ücretsiz
         - Ücretsiz
         - Ücretsiz / ücretli
-        - Ayda $9'dan
+        - Ayda $15'dan
       note: İki üç numara için ücretsiz yöntemler yeterlidir. GlotChat, çok numara yönettiğinizde — ve başka dillerde müşterilerle konuştuğunuzda — içindir.
     - type: faq
       soft: true
@@ -973,7 +966,7 @@ pages:
         h: "BAND çevirmeni — sorular"
         items:
           - ["BAND sohbetlerini otomatik çevirebilir miyim?", "Evet. GlotChat'te açtığınız BAND sohbetindeki her mesaj otomatik çevrilir ve orijinalin altında gösterilir. Yanıtlarınız göndermeden önce çevrilir."]
-          - ["Aynı anda birden fazla BAND hesabı kullanabilir miyim?", "Evet. Her BAND hesabı kendi yalıtılmış oturumunda, yan yana çalışır — Starter'da 10, Pro'da 30, Business'ta sınırsız BAND hesabı."]
+          - ["Aynı anda birden fazla BAND hesabı kullanabilir miyim?", "Evet. Her BAND hesabı kendi yalıtılmış oturumunda yan yana çalışır — her planda sınırsız."]
           - ["Google ile giriş yapabilir miyim?", "BAND, masaüstü uygulamalarının içinde Google ile girişi kabul etmiyor. Önce BAND hesabınıza bir e-posta bağlayın (BAND → Ayarlar → Hesap → E-posta bağla), sonra GlotChat'e bu e-posta ve şifrenizle girin."]
           - ["Resmi BAND mı?", "Evet. GlotChat her hesap için resmi BAND sitesini (band.us) açar ve kendi başına hiçbir şey göndermez."]
       - type: related
@@ -1030,7 +1023,7 @@ pages:
         items:
           - ["Threads mesajlarını çevirebilir miyim?", "Evet. GlotChat'te açtığınız Threads sohbetindeki her mesaj çevrilir ve orijinalin altında gösterilir. Yanıtlarınız göndermeden önce çevrilir — asla iki kez gönderilmez."]
           - ["GlotChat'te Threads'e nasıl giriş yaparım?", "Threads, Instagram ile giriş yapar. “Instagram ile devam et”e tıklayın ve o profilin Instagram kullanıcı adı ve şifresini kullanın. Instagram kod isterse telefonunuza veya e-postanıza gelir."]
-          - ["Aynı anda birden çok Threads hesabı kullanabilir miyim?", "Evet. Her Threads profili kendi ayrı oturumunda yan yana çalışır — Starter'da 10, Pro'da 30, Business'ta sınırsız."]
+          - ["Aynı anda birden çok Threads hesabı kullanabilir miyim?", "Evet. Her Threads profili kendi yalıtılmış oturumunda yan yana çalışır — her planda sınırsız."]
           - ["Threads gönderileri de çevrilir mi?", "Threads'te herhangi bir metni — gönderi, yanıt — seçip tek tıkla çevirin. Mesajlar otomatik çevrilir."]
           - ["Resmî Threads mi?", "Evet. GlotChat her hesap için resmî Threads sitesini (threads.com) açar ve kendi başına hiçbir şey göndermez."]
       - type: related
@@ -1175,7 +1168,7 @@ pages:
         - Ücretsiz
         - Ücretsiz / aylık
         - Hesap başına aylık
-        - Ayda $9'dan
+        - Ayda $15'dan
       note: Her kategorideki tipik araçların genel karşılaştırmasıdır, belirli bir ürünün değil. Özellikler değişir — düşündüğünüz her aracın ayrıntılarını kontrol edin.
     - type: cards
       soft: true
@@ -1240,7 +1233,7 @@ pages:
           - ["Sesli mesaj ve fotoğraftaki metin çevirisi", "✕", "✕", "✕", "✕", "✓ WhatsApp ve Telegram"]
           - ["Yüzlerce başka uygulama (Slack, Gmail…)", "✓", "✓", "✓", "✓", "✕ yalnızca sohbet uygulamaları"]
           - ["Windows / Mac / Linux", "✓ üçü de", "✓ üçü de", "✓ üçü de", "✓ üçü de", "Yalnızca Windows"]
-          - ["Fiyat", "Ücretsiz paket; Pro ayda yaklaşık 7 $", "Ücretsiz, açık kaynak", "3 servis ücretsiz; Pro yılda 60 $", "Ücretsiz paket; Pro ayda yaklaşık 8 $", "50.000 karakter ücretsiz; ayda $9'dan"]
+          - ["Fiyat", "Ücretsiz paket; Pro ayda yaklaşık 7 $", "Ücretsiz, açık kaynak", "3 servis ücretsiz; Pro yılda 60 $", "Ücretsiz paket; Pro ayda yaklaşık 8 $", "50.000 karakter ücretsiz; ayda $15'dan"]
         note: "Ekim 2026'da her ürünün resmi sitesinden kontrol edildi. Çeviride “✕”, yerleşik iki yönlü sohbet çevirisi olmadığı anlamına gelir (bazı uygulamalara üçüncü taraf eklenti kurulabilir). Özellikler ve fiyatlar değişebilir; satın almadan önce kontrol edin. Rambox, Ferdium, Franz ve Wavebox sahiplerinin ticari markalarıdır; GlotChat'in onlarla bağlantısı yoktur."
       - type: cards
         soft: true
@@ -1259,7 +1252,7 @@ pages:
           - {icon: "🌐", h: "Orijinalin altında çeviri", p: "Gelen her mesajın çevirisi hemen altında, tüm yaygın dillerde."}
           - {icon: "↩", h: "Göndermeden önce kontrol", p: "Kendi dilinizde yazın. Müşterinin ne okuyacağını geri çeviriyle göndermeden önce görün."}
           - {icon: "🎙", h: "Sesli mesajlar ve fotoğraflar", p: "WhatsApp ve Telegram'da sesli mesajlar metne dönüşür, fotoğraftaki metin çevrilir."}
-          - {icon: "🗂", h: "Uygulama başına hesap", p: "Her uygulamadan 10, 30 veya sınırsız hesap: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads."}
+          - {icon: "🗂", h: "Uygulama başına hesap", p: "Her planda her uygulamadan sınırsız hesap — WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads."}
           - {icon: "🔒", h: "Çevrimdışı çeviri", p: "Çevirmen PC'nizde çalışır; sohbetleriniz bulut çevirmenine gitmez (DeepL'i açmadıkça)."}
           - {icon: "⚡", h: "Şablonlar", p: "Günlük yanıtlarınız bir kez kaydedilir, her uygulamada tek tıkla eklenir."}
       - type: faq
@@ -1267,7 +1260,7 @@ pages:
         h: "Rambox, Ferdium veya Franz'dan geçiş"
         items:
           - ["Rambox mesajları çeviriyor mu?", "Kendi başına hayır. Ekim 2026 itibarıyla Rambox'ta yerleşik iki yönlü sohbet çevirisi yok; üçüncü taraf bir eklenti gerekir ve müşterinin ne okuyacağını göremezsiniz. GlotChat her sohbeti kendisi iki yönlü çevirir."]
-          - ["Çevirili ücretsiz bir Rambox alternatifi var mı?", "Ferdium ücretsiz ama çeviri yapmıyor. GlotChat 50.000 karakteri ücretsiz veriyor, sonra yılda $69'dan başlıyor — aylık ödenen Rambox Pro'dan daha ucuz."]
+          - ["Çevirili ücretsiz bir Rambox alternatifi var mı?", "Ferdium ücretsiz ama çeviri yapmıyor. GlotChat 50.000 karakteri ücretsiz veriyor, sonra yılda $150'dan başlıyor — aylık ödenen Rambox Pro'dan daha ucuz."]
           - ["Rambox veya Ferdium'dan GlotChat'e nasıl geçerim?", "İçe aktarılacak bir şey yok. GlotChat'i kurun, Hesap ekle'ye tıklayın, uygulamayı seçin ve QR kodu okutun ya da giriş yapın. Hesap başına yaklaşık bir dakika."]
           - ["GlotChat Mac veya Linux'ta çalışıyor mu?", "Henüz değil — GlotChat Windows 10 ve 11'de çalışır."]
           - ["GlotChat hangi uygulamaları destekliyor?", "WhatsApp ve WhatsApp Business, Telegram, Facebook Messenger, Instagram DM, Discord, BAND ve Threads — her birinden birden fazla hesap."]
@@ -1317,7 +1310,7 @@ pages:
       h: Pazarlama soruları
       items:
       - - Birkaç müşteri için Instagram ve Messenger yönetebilir miyim?
-        - Evet. Her müşterinin hesaplarını ayrı hesaplar olarak ekleyin; her birinin kendi girişi, bildirimleri ve isteğe bağlı proxy'si olur. Pro uygulama başına 30 hesap içerir, Business sınırsızdır.
+        - "Evet. Her müşterinin hesaplarını ayrı hesaplar olarak ekleyin. Her birinin kendi girişi, bildirimleri ve isteğe bağlı proxy'si olur. Her plan uygulama başına sınırsız hesap içerir."
       - - GlotChat toplu mesaj gönderir mi?
         - Hayır. GlotChat adaylarınız ve müşterilerinizle gerçek sohbetler içindir, toplu mesaj için değil. Lütfen her sohbet uygulamasının kurallarına uyun.
       - - Önce gerçek hesaplarımla deneyebilir miyim?
@@ -1507,7 +1500,7 @@ pages:
       - - Türkçe yazıp alıcının Arapça veya Rusça almasını sağlayabilir miyiz?
         - 'Evet. Türkçe yazın; alıcı kendi dilini alır. Tersi de geçerli: onun mesajları size Türkçe çevrilmiş görünür.'
       - - Kaç satış numarası çalıştırabiliriz?
-        - Pro 30 WhatsApp hesabına kadar, Kurumsal sınırsızdır.
+        - "Bilgisayarınızın kaldırabildiği kadar — her planda uygulama başına sınırsız hesap."
       - - USDT ile ödeyebilir miyiz?
         - Evet — tüm paketler USDT ile ödenir (TRC20, BEP20 veya ERC20).
     - type: related
@@ -1718,7 +1711,7 @@ pages:
         | Tek pencere | Hayır | Hayır | Evet |
         | Bildirim hesabı gösterir | Kısmen | Kısmen | Evet |
         | Çeviri | Hayır | Hayır | Evet (GlotChat) |
-        | Maliyet | Ücretsiz | Ücretsiz | Ücretli (GlotChat ayda $9'dan) |
+        | Maliyet | Ücretsiz | Ücretsiz | Ücretli (GlotChat ayda $15'dan) |
 
         ## Buna izin var mı? Hesaplarım kapatılır mı?
 
@@ -1920,7 +1913,7 @@ pages:
       open_first: true
       items:
       - - GlotChat'i indirmek ücretsiz mi?
-        - Evet. İndirme ücretsizdir ve deneme ödemesiz 50.000 karakter yapay zekâ çevirisi verir. Sonrasında paketler ayda $9'dan başlar.
+        - Evet. İndirme ücretsizdir ve deneme ödemesiz 50.000 karakter yapay zekâ çevirisi verir. Sonrasında paketler ayda $15'dan başlar.
       - - Windows neden “Windows bilgisayarınızı korudu” diyor?
         - Windows SmartScreen bu uyarıyı henüz çok görmediği yeni uygulamalar için gösterir. <b>Ek bilgi</b>'ye, ardından <b>Yine de çalıştır</b>'a tıklayın. GlotChat'i her zaman bu sayfadan indirin — dosyanın orijinal olduğundan emin olmak için SHA-256 değerini karşılaştırabilirsiniz.
       - - Kurulum dosyasının sürümü neden en yeni GlotChat'ten eski?
@@ -2115,7 +2108,7 @@ pages:
       - - Maliyet
         - Ücretsiz
         - Ücretsiz
-        - Ayda $9'dan
+        - Ayda $15'dan
       note: Telegram'ın hesap sınırları değişebilir; bu tablo 2026 itibarıyla Telegram Desktop'u yansıtır.
     - type: faq
       k: SSS
@@ -2295,7 +2288,7 @@ pages:
       - - Aynı uygulamadan birden fazla hesap ekleyebilir miyim?
         - Evet. Paketinizin izin verdiği kadar hesap ekleyin — örneğin 3 WhatsApp numarası, 2 Telegram ve 2 Instagram hesabı. Her biri yalıtılmıştır.
       - - Paketlerde hesaplar nasıl sayılır?
-        - 'Uygulama başına: Starter her uygulamadan 10 hesap, Pro her uygulamadan 30, Business sınırsız — örneğin Starter ile 10 WhatsApp + 10 Telegram + 10 Instagram.'
+        - "Hesap sınırı yok: her plan her uygulamada sınırsız hesap içerir. Planlar aylık yapay zekâ çeviri karakteri, kendi bilgisayarınızda yapay zekâ ve bilgisayar sayısıyla ayrılır."
       - - Sesli mesajlar ve fotoğraflar her uygulamada çevriliyor mu?
         - Sesli mesajlar ve fotoğraflardaki metin WhatsApp ve Telegram'da çevrilir. Messenger, Instagram, Discord, BAND ve Threads'da metin mesajları iki yönlü çevrilir.
       - - Resmi WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads mu?
@@ -2605,7 +2598,7 @@ pages:
 
           - **Kimler için:** yurt dışı müşterisi olan satıcılar, ihracatçılar, ajanslar ve destek ekipleri.
           - **Kimler için değil:** Mac kullanıcıları ve Slack, e-posta gibi iş uygulamalarına ihtiyaç duyanlar.
-          - **Fiyat:** 50.000 karakter ücretsiz, sonra ayda $9, $15 veya $29 — ya da yılda $69, $129, $249 (uygulama başına 10, 30 veya sınırsız hesap; ayda 2, 4,5 veya 10 milyon karakter yapay zekâ çevirisi).
+          - **Fiyat:** 50.000 karakter ücretsiz, sonra ayda $15, $29 veya $59 — ya da yılda $150, $290, $590 (her planda sınırsız hesap; ayda 2, 5 veya 12 milyon karakter yapay zekâ çevirisi).
 
           ## 2. Rambox — çok sayıda iş uygulaması için en iyisi
 
@@ -2645,7 +2638,7 @@ pages:
           | Sesli mesaj ve fotoğraf çevirisi | **Evet** (WhatsApp, Telegram) | Hayır | Hayır | Hayır | Hayır |
           | Diğer iş uygulamaları (Slack, Gmail…) | Hayır | Evet | Evet | Evet | Evet |
           | Windows / Mac / Linux | Windows | Hepsi | Hepsi | Hepsi | Hepsi |
-          | Fiyat | ayda $9'dan | ücretsiz / ayda ~7 $ | ücretsiz | ücretsiz / yılda 60 $ | ücretsiz / ayda ~8 $ |
+          | Fiyat | ayda $15'dan | ücretsiz / ayda ~7 $ | ücretsiz | ücretsiz / yılda 60 $ | ücretsiz / ayda ~8 $ |
 
           ## Nasıl seçilir
 
@@ -2695,13 +2688,13 @@ pages:
 
           ## 2. Paketinizi seçin
 
-          Hesaplar **uygulama başına** sayılır: Starter size 10 WhatsApp + 10 Telegram + 10 Instagram vb. verir.
+          Her planda her uygulamada **sınırsız hesap** var: WhatsApp, Telegram, Instagram ve diğerleri.
 
           | Paket | Uygulama başına hesap | Bilgisayar | Fiyat |
           |---|---|---|---|
-          | Starter | 10'a kadar | 1 | Ayda $9 · yılda $69 |
-          | Pro | 30'a kadar | 1 | Ayda $15 · yılda $129 |
-          | Business | sınırsız | 3'e kadar | Ayda $29 · yılda $249 |
+          | Starter | sınırsız | 1 | Ayda $15 · yılda $150 |
+          | Pro | sınırsız | 1 | Ayda $29 · yılda $290 |
+          | Business | sınırsız | 3'e kadar | Ayda $59 · yılda $590 |
 
           ## 3. Makine Kimliğinizi kopyalayın
 
@@ -2850,7 +2843,7 @@ pages:
         cols: ["", "WhatsApp Business API araçları", "GlotChat"]
         rows:
           - ["Kurulum", "Meta doğrulaması, bir sağlayıcı, onaylı şablonlar", "QR kodu okutmak — 1 dakika"]
-          - ["Maliyet", "Aylık ücret + konuşma başına ücret", "Ayda $9'dan, mesaj başına ücret yok"]
+          - ["Maliyet", "Aylık ücret + konuşma başına ücret", "Ayda $15'dan, mesaj başına ücret yok"]
           - ["Mevcut numaranız ve sohbetleriniz", "Genellikle API'ye taşınır", "Telefonunuzda olduğu gibi kalır"]
           - ["Çeviri", "Nadiren dahil", "✓ Her sohbet, iki yönlü"]
           - ["Kimler için", "Büyük otomatik kampanyalar", "Müşterilerle konuşan insanlar"]
@@ -2858,7 +2851,7 @@ pages:
         k: "SSS"
         h: "WhatsApp Business soruları"
         items:
-          - ["Tek PC'de birden fazla WhatsApp Business hesabı kullanabilir miyim?", "Evet. GlotChat'te her WhatsApp Business numarası kendi yalıtılmış oturumunda, tek pencerede yan yana çalışır — Starter'da 10, Pro'da 30, Business'ta sınırsız."]
+          - ["Tek PC'de birden fazla WhatsApp Business hesabı kullanabilir miyim?", "Evet. GlotChat'te her WhatsApp Business numarası kendi yalıtılmış oturumunda, tek pencerede yan yana çalışır — her planda sınırsız."]
           - ["WhatsApp Business API gerekir mi?", "Hayır. GlotChat telefonunuzdaki normal WhatsApp Business uygulamasını, WhatsApp Web gibi bağlayarak kullanır. Meta onayı yok, mesaj başına ücret yok."]
           - ["Etiketler ve katalog çalışmaya devam eder mi?", "Evet. GlotChat resmi WhatsApp Web'i gösterir, bu yüzden oradaki Business özellikleri her zamanki gibi çalışır."]
           - ["Normal WhatsApp ile WhatsApp Business'ı birlikte kullanabilir miyim?", "Evet. İkisi de paketinizde WhatsApp hesabı sayılır ve yan yana çalışır."]

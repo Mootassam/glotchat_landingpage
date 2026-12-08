@@ -12,14 +12,14 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 - Translation: every major language — online AI translation (Claude, ChatGPT or Qwen) included in every plan; Pro and Business add DeepL and an AI that runs on the user's own PC; voice notes recognised in about 100 languages
 - Free trial: 50,000 characters of AI translation (Claude, ChatGPT, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app ("Start my free trial"), one trial per computer
 - Download (Windows installer, version 1.6.1, 382 MB): https://download.glotchat.com/GlotChat-Setup-1.6.1.exe — install guide: https://www.glotchat.com/download/
-- Prices (paid in USDT TRC20 · BEP20 · ERC20, monthly or yearly): Starter 9 USDT a month or 69 USDT a year (up to 10 accounts per app, 2 million characters of AI translation a month, 1 PC), Pro 15 USDT a month or 129 USDT a year (up to 30 accounts per app, 4.5 million characters of AI translation a month, 1 PC), Business 29 USDT a month or 249 USDT a year (unlimited accounts per app, 10 million characters of AI translation a month, 3 PCs)
+- Prices (paid in USDT TRC20 · BEP20 · ERC20, monthly or yearly): Starter 15 USDT a month or 150 USDT a year (unlimited accounts per app, 2 million characters of AI translation a month, 1 PC), Pro 29 USDT a month or 290 USDT a year (unlimited accounts per app, 5 million characters of AI translation a month, 1 PC), Business 59 USDT a month or 590 USDT a year (unlimited accounts per app, 12 million characters of AI translation a month, 3 PCs)
 - Contact / purchase: Telegram https://t.me/GlotChat
 - Website languages: English, 简体中文, 繁體中文, العربية, Türkçe, Español, Português, Русский
 
 ## Pages
 
 - [Home](https://www.glotchat.com/): All-in-one messenger for PC: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads in one window, every chat translated by AI. Free trial.
-- [Pricing](https://www.glotchat.com/pricing/): GlotChat plans: Starter $9, Pro $15, Business $29 a month — or $69, $129, $249 a year (save up to 36%). AI translation, 50,000 characters free, pay in USDT.
+- [Pricing](https://www.glotchat.com/pricing/): GlotChat plans: Starter $15, Pro $29, Business $59 a month — or $150, $290, $590 a year (save up to 17%). AI translation, 50,000 characters free, pay in USDT.
 - [WhatsApp translator](https://www.glotchat.com/whatsapp-translator/): Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in every major language, offline — with a check before you send. Free trial.
 - [Telegram translator](https://www.glotchat.com/telegram-translator/): Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. Every major language, offline. Free trial.
 - [Multiple WhatsApp accounts](https://www.glotchat.com/multiple-whatsapp-accounts/): Run 2, 10 or more WhatsApp accounts side by side on Windows. Isolated sessions, a proxy per account, notifications per account, built-in translation.

@@ -249,7 +249,7 @@
       <article class="ai-card wide">
         <div class="ai-logo">{{ brand.deepl|safe }}</div>
         <div><h3>DeepL <small>DeepL SE</small></h3><p>{{ A.tag.deepl }}</p></div>
-        <span class="ai-badge pro">{{ A.pro }}</span>
+        <span class="ai-badge every">{{ A.own_key }}</span>
       </article>
       <article class="ai-card wide">
         <div class="ai-logo">{{ brand.pc|safe }}</div>
@@ -418,9 +418,9 @@
         <span class="ribbon pick-r">{{ ui.for_you }}</span>
         <h3>{{ pt.name }}</h3>
         <p class="who">{{ pt.who }}</p>
-        <div class="price p-m"><span class="cur">$</span><b class="amt">{{ p.month }}</b><em>{{ ui.per_month_s }}</em></div>
+        <div class="price p-m"><span class="cur">$</span><b class="amt">{{ p.month }}</b><em>{{ ui.per_month_s }}</em>{% if lang in ('zh', 'zh-hant') %}<small class="cny">≈ ¥{{ (p.month * cfg.CNY_RATE)|round|int }}</small>{% endif %}</div>
         <p class="once p-m">{{ ui.or_year|replace('{p}', p.price|string)|replace('{n}', sv|string) }}</p>
-        <div class="price p-y"><span class="cur">$</span><b class="amt">{{ p.price }}</b><em>{{ ui.per_year }}</em></div>
+        <div class="price p-y"><span class="cur">$</span><b class="amt">{{ p.price }}</b><em>{{ ui.per_year }}</em>{% if lang in ('zh', 'zh-hant') %}<small class="cny">≈ ¥{{ (p.price * cfg.CNY_RATE)|round|int }}</small>{% endif %}</div>
         <p class="once p-y">{{ ui.eq_month|replace('{p}', '%.2f'|format(p.price / 12)) }}</p>
         <ul class="ticks">
           <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>Claude · ChatGPT · Qwen</small></li>
@@ -445,7 +445,7 @@
       </ul>
       <p class="eng-note">✓ {{ ui.engines.all }}</p>
       <ul class="eng-row extra">
-        <li class="eng"><span class="eng-dot">{{ brand.deepl|safe }}</span><b>DeepL</b><small>{{ ui.engines.extra }}</small></li>
+        <li class="eng"><span class="eng-dot">{{ brand.deepl|safe }}</span><b>DeepL</b><small>{{ ui.engines.own_key }}</small></li>
         <li class="eng"><span class="eng-dot">{{ brand.pc|safe }}</span><b>{{ ui.engines.ai_pc }}</b><small>{{ ui.engines.extra }}</small></li>
       </ul>
     </div>
