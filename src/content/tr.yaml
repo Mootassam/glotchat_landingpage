@@ -572,7 +572,7 @@ pages:
       soft: false
       k: Paketler
       h: Kullandığınız hesap sayısına göre seçin
-      p: "Hesaplar uygulama başına sayılır: Starter ile 10 WhatsApp, 10 Telegram, 10 Instagram vb. kullanırsınız."
+      p: "Her planda her uygulamada sınırsız hesap var: WhatsApp, Telegram, Instagram ve diğerleri."
     - type: vs_others
       soft: true
     - type: ai_engines
@@ -670,7 +670,7 @@ pages:
       soft: true
       k: Değer mi?
       h: Fiyatı bugün kaybettiğiniz zamanla karşılaştırın
-      p: Pro ayda yaklaşık $10,75. Kaç saatlik kopyala-yapıştır çevirinin yerini aldığını görün.
+      p: Pro yıllık ödemede ayda yaklaşık $24. Kaç saatlik kopyala-yapıştır çevirinin yerini aldığını görün.
     - type: faq
       k: Ödeme soruları
       h: Ödeme, yenileme ve yükseltme
@@ -2115,7 +2115,7 @@ pages:
       h: Birden fazla Telegram hesabı — sorular
       items:
       - - Tek PC'de kaç Telegram hesabı kullanabilirim?
-        - 'GlotChat''te paketiniz kadar — Starter 10, Pro 30, Business sınırsız (uygulama başına; WhatsApp numaralarınız bu sayıdan düşmez). Pratik sınır bellektir: hesap başına yaklaşık 300–450 MB.'
+        - 'GlotChat''te her planda sınırsız (uygulama başına; WhatsApp numaralarınız bu sayıdan düşmez). Pratik sınır bellektir: hesap başına yaklaşık 300–450 MB.'
       - - Telegram hesabını nasıl eklerim?
         - Hesap ekle'ye tıklayın, Telegram'ı seçin ve QR kodu telefonunuzla okutun (Telegram → Ayarlar → Cihazlar → Cihaz bağla) ya da telefon numaranızla giriş yapın.
       - - Telegram buna izin veriyor mu?

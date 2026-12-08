@@ -572,7 +572,7 @@ pages:
       soft: false
       k: Planes
       h: Elige según cuántas cuentas usas
-      p: "Las cuentas se cuentan por app: con Starter tienes 10 de WhatsApp, 10 de Telegram, 10 de Instagram, etc."
+      p: "Todos los planes tienen cuentas ilimitadas en cada app: WhatsApp, Telegram, Instagram y las demás."
     - type: vs_others
       soft: true
     - type: ai_engines
@@ -670,7 +670,7 @@ pages:
       soft: true
       k: ¿Merece la pena?
       h: Compara el precio con el tiempo que pierdes hoy
-      p: Pro cuesta unos $10,75 al mes. Mira cuántas horas de copiar y pegar traducciones sustituye.
+      p: Pro cuesta unos $24 al mes con el plan anual. Mira cuántas horas de copiar y pegar traducciones sustituye.
     - type: faq
       k: Preguntas de pago
       h: Pagar, renovar y mejorar
@@ -2115,7 +2115,7 @@ pages:
       h: Varias cuentas de Telegram — preguntas
       items:
       - - ¿Cuántas cuentas de Telegram puedo usar en un PC?
-        - 'En GlotChat, las que incluya tu plan — Starter 10, Pro 30, Business ilimitadas (por app, así que tus números de WhatsApp no las gastan). El límite práctico es la memoria: unos 300–450 MB por cuenta.'
+        - 'En GlotChat, ilimitadas en todos los planes (por app, así que tus números de WhatsApp no las gastan). El límite práctico es la memoria: unos 300–450 MB por cuenta.'
       - - ¿Cómo añado una cuenta de Telegram?
         - Haz clic en Añadir cuenta, elige Telegram y escanea el QR con tu móvil (Telegram → Ajustes → Dispositivos → Vincular dispositivo) o entra con tu número.
       - - ¿Telegram lo permite?

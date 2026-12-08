@@ -509,7 +509,7 @@ pages:
         soft: false
         k: "Plans"
         h: "Pick by how many accounts you use"
-        p: "Accounts count per app: Starter gives you 10 WhatsApp, 10 Telegram, 10 Instagram and so on."
+        p: "Every plan has unlimited accounts in every app: WhatsApp, Telegram, Instagram and the rest."
       - type: vs_others
         soft: true
       - type: ai_engines
@@ -552,7 +552,7 @@ pages:
         soft: true
         k: "Is it worth it?"
         h: "Compare the price with the time you lose today"
-        p: "Pro costs about $10.75 a month. See how many hours of copy-paste translation it replaces."
+        p: "Pro costs about $24 a month on the yearly plan. See how many hours of copy-paste translation it replaces."
       - type: faq
         k: "Billing questions"
         h: "Paying, renewing and upgrading"
@@ -824,7 +824,7 @@ pages:
         k: "FAQ"
         h: "Multiple Telegram accounts — questions"
         items:
-          - ["How many Telegram accounts can I use on one PC?", "In GlotChat, as many as your plan includes — Starter 10, Pro 30, Business unlimited (per app, so your WhatsApp numbers don't use them up). Memory is the practical limit: about 300–450 MB per account."]
+          - ["How many Telegram accounts can I use on one PC?", "In GlotChat, unlimited on every plan (per app, so your WhatsApp numbers don't use them up). Memory is the practical limit: about 300–450 MB per account."]
           - ["How do I add a Telegram account?", "Click Add account, choose Telegram, then scan the QR code with your phone (Telegram → Settings → Devices → Add device) or log in with your phone number."]
           - ["Is it allowed by Telegram?", "Yes. GlotChat opens the official Telegram Web for each account, exactly like logging in from a browser. Follow Telegram's rules — no spam or bulk unsolicited messages."]
           - ["Can I use Telegram and WhatsApp together?", "Yes. Both appear on the left of the same window; switch between apps and accounts with one click."]
@@ -3031,7 +3031,7 @@ pages:
 
           ## The license
 
-          - A license lets you use GlotChat for the period and within the limits of your plan (number of accounts per app, and computers).
+          - A license lets you use GlotChat for the period and within the limits of your plan (characters of AI translation, and computers).
           - Licenses are personal to the buyer and tied to the computer(s) they are issued for. You may not resell, share or copy license keys.
           - The free trial gives 50,000 characters of AI translation on one computer, with no payment, no time limit and nothing to cancel.
 

@@ -554,7 +554,7 @@ def write_llms(en, available):
              f"- Platform: {cfg.FACTS['os']} (64-bit)",
              "- Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord (several accounts of each; all apps in every plan)",
              f"- Accounts: tested with {cfg.FACTS['accounts_tested']} accounts at the same time; each uses about {cfg.FACTS['ram_per_account']} of memory",
-             f"- Translation: every major language — online AI translation (Claude, ChatGPT or Qwen) included in every plan; Pro and Business add DeepL and an AI that runs on the user's own PC; voice notes recognised in about {cfg.FACTS['voice_languages']} languages",
+             f"- Translation: every major language — online AI translation (Claude, ChatGPT or Qwen) included in every plan; Pro and Business add an AI that runs on the user's own PC; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about {cfg.FACTS['voice_languages']} languages",
              f"- Free trial: {cfg.TRIAL_CHARS:,} characters of AI translation (Claude, ChatGPT, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app (\"Start my free trial\"), one trial per computer",
              f"- Download (Windows installer, version {cfg.DOWNLOAD['version']}, {cfg.DOWNLOAD['size_mb']} MB): {cfg.DOWNLOAD['url']} — install guide: {S}{path_of('en', 'download')}",
              "- Prices (paid in USDT " + cfg.PAY_NETWORKS + ", monthly or yearly): " + ", ".join(
