@@ -52,30 +52,36 @@
     try { if (window.clarity) { window.clarity('event', name); if (data && data.place) window.clarity('set', name + '_place', String(data.place)); } } catch (e) { /* optional */ }
   }
 
-  /* -------- first visit: send people to their language (once; a manual choice always wins) -------- */
+  /* -------- the home page opens in Chinese (2026-12-08, the owner's rule) --------
+     glotchat.com/ always goes to /zh/ (繁體 for Taiwan / Hong Kong / Macau browsers). Picking English in the language
+     menu keeps English for this visit only (sessionStorage); the next visit opens Chinese again. Search robots are never
+     redirected (Bing keeps the English pages). Other English pages: first visit follows the browser's language, as before. */
   (function () {
-    if (lang !== GC['default'] || store('gc-lang') || /[?&]nolang/.test(location.search)) return;
-    // 2026-12-08: the home page opens in Chinese for everyone (most customers are Chinese sellers), unless the browser
-    // asks for another language we have (Arabic, Spanish…). English guide pages reached from an English search stay
-    // English (the 看中文版 bar below offers Chinese). Search robots are never redirected: Bing keeps the English pages.
-    var home = location.pathname === '/' || location.pathname === '/index.html';
+    if (lang !== GC['default'] || /[?&]nolang/.test(location.search) || !GC.alts) return;
     if (/bot|crawl|spider|slurp|bingpreview|lighthouse|headless/i.test(navigator.userAgent || '')) return;
+    var picked = null; try { picked = sessionStorage.getItem('gc-pick'); } catch (e) { /* private mode */ }
+    if (picked === lang) return;                                    // chose English in this visit
     var go = function (code) {
       store('gc-lang', code); redirecting = true;
       try { sessionStorage.setItem('gc-ref', document.referrer); sessionStorage.setItem('gc-qs', location.search); } catch (e) { /* private mode */ }
       location.replace(GC.alts[code] + location.search + location.hash);
     };
     var prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+    var home = location.pathname === '/' || location.pathname === '/index.html';
+    if (home) {
+      var hant = /^zh-(tw|hk|mo|hant)/i.test(String(prefs[0] || ''));
+      return go(hant && GC.alts['zh-hant'] ? 'zh-hant' : 'zh');
+    }
+    if (store('gc-lang') || picked) return;                         // a manual choice wins on the other pages
     for (var i = 0; i < prefs.length; i++) {
       var tag = String(prefs[i]).toLowerCase(), code = tag.split('-')[0];
       if (code === 'en') break;
-      if (/^zh-(tw|hk|mo|hant)/.test(tag)) code = 'zh-hant';        // Taiwan / Hong Kong / Macau read 繁體
-      if (GC.alts && GC.alts[code]) return go(code);
+      if (/^zh-(tw|hk|mo|hant)/.test(tag)) code = 'zh-hant';
+      if (GC.alts[code]) return go(code);
     }
-    if (home && GC.alts && GC.alts.zh) go('zh');
   })();
   startAnalytics();
-  $$('[data-lang]').forEach(function (a) { a.addEventListener('click', function () { store('gc-lang', a.getAttribute('data-lang')); track('language', { lang: a.getAttribute('data-lang') }); }); });
+  $$('[data-lang]').forEach(function (a) { a.addEventListener('click', function () { store('gc-lang', a.getAttribute('data-lang')); try { sessionStorage.setItem('gc-pick', a.getAttribute('data-lang')); } catch (e) { /* private mode */ } track('language', { lang: a.getAttribute('data-lang') }); }); });
 
   /* -------- gentle, dismissible "read this in your language" bar --------
      Complements the first-visit redirect above. That redirect only fires when the
