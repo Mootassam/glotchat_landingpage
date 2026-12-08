@@ -315,25 +315,25 @@ pages:
         icon: 📷
         label: Fotos
         cap: 'Fotos de notas, pedidos e documentos: o texto é lido e traduzido.'
-    - type: promise
+    - type: price_punch
       id: why
-      k: "Por que os clientes mudam para o GlotChat"
-      h: "Tradução melhor. <span class=\"grad\">Até 5× mais barato.</span>"
-      p: "A mesma IA de ponta que outros tradutores de chat guardam para os planos mais caros — em todos os planos do GlotChat, a partir de $15 por mês."
-      items:
-      - icon: "🧠"
-        h: "A melhor IA em todos os planos"
-        p: "Claude, ChatGPT e Qwen para todos — nunca um motor fraco e barato."
-      - icon: "💸"
-        h: "Até 5× mais barato"
-        p: "5 milhões de caracteres por mês por $29. Outros cobram $128–188 por 4,5 milhões."
-      - icon: "⚡"
-        h: "Instantâneo"
-        p: "As traduções aparecem em menos de um segundo, mensagens novas primeiro."
-      - icon: "🔒"
-        h: "Privado"
-        p: "As mensagens são traduzidas e nunca guardadas. Suas conversas ficam no seu PC."
-      cta: "Teste grátis — 50 mil caracteres"
+      h1: "Nossos preços são"
+      h2: "5× mais baratos"
+      h3: "que os concorrentes!"
+      sub: "Recursos premium a um <em>preço imbatível!</em>"
+      seal_x: "5×"
+      seal_t: "MAIS BARATO"
+      seal_path: "M100.0 4.0 L111.0 16.7 L124.8 7.3 L132.1 22.4 L148.0 16.9 L151.1 33.4 L167.9 32.1 L166.6 48.9 L183.1 52.0 L177.6 67.9 L192.7 75.2 L183.3 89.0 L196.0 100.0 L183.3 111.0 L192.7 124.8 L177.6 132.1 L183.1 148.0 L166.6 151.1 L167.9 167.9 L151.1 166.6 L148.0 183.1 L132.1 177.6 L124.8 192.7 L111.0 183.3 L100.0 196.0 L89.0 183.3 L75.2 192.7 L67.9 177.6 L52.0 183.1 L48.9 166.6 L32.1 167.9 L33.4 151.1 L16.9 148.0 L22.4 132.1 L7.3 124.8 L16.7 111.0 L4.0 100.0 L16.7 89.0 L7.3 75.2 L22.4 67.9 L16.9 52.0 L33.4 48.9 L32.1 32.1 L48.9 33.4 L52.0 16.9 L67.9 22.4 L75.2 7.3 L89.0 16.7Z"
+      us_price: "$29"
+      them_price: "$128+"
+      per: "/mês"
+      them: "Concorrentes"
+      feats:
+      - {icon: rocket, h: "A melhor IA", p: "Claude · ChatGPT · Qwen"}
+      - {icon: thumb, h: "Ótimo valor", p: "Contas ilimitadas"}
+      - {icon: gift, h: "Teste grátis", p: "50.000 caracteres"}
+      cta: "Comece hoje com o GlotChat"
+      note: "Concorrentes = preço mensal público de um tradutor de chat popular para ~5 milhões de caracteres (dezembro de 2026)"
     - type: ai_engines
       id: ai
     - type: vs_others

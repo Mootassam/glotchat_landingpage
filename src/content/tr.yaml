@@ -315,25 +315,25 @@ pages:
         icon: 📷
         label: Fotoğraflar
         cap: 'Fatura, sipariş ve belge fotoğrafları: metin okunur ve çevrilir.'
-    - type: promise
+    - type: price_punch
       id: why
-      k: "Müşteriler neden GlotChat'e geçiyor"
-      h: "Daha iyi çeviri. <span class=\"grad\">5 kata kadar daha ucuz.</span>"
-      p: "Diğer sohbet çevirmenlerinin en pahalı paketlerine sakladığı en iyi yapay zekâ — GlotChat'in her paketinde, ayda 15 $'dan başlayan fiyatlarla."
-      items:
-      - icon: "🧠"
-        h: "Her pakette en iyi yapay zekâ"
-        p: "Herkes için Claude, ChatGPT ve Qwen — asla zayıf, ucuz bir motor yok."
-      - icon: "💸"
-        h: "5 kata kadar daha ucuz"
-        p: "Ayda $29'a 5 milyon karakter. Diğerleri 4,5 milyon için $128–188 istiyor."
-      - icon: "⚡"
-        h: "Anında"
-        p: "Çeviriler bir saniyeden kısa sürede gelir, önce en yeni mesajlar."
-      - icon: "🔒"
-        h: "Gizli"
-        p: "Mesajlar çevrilir ve asla saklanmaz. Sohbetleriniz bilgisayarınızda kalır."
-      cta: "Ücretsiz deneyin — 50.000 karakter"
+      h1: "Fiyatlarımız rakiplerden"
+      h2: "5 kat ucuz"
+      h3: "aynı güçlü yapay zekâ!"
+      sub: "Premium özellikler, <em>rakipsiz fiyat!</em>"
+      seal_x: "5×"
+      seal_t: "UCUZ"
+      seal_path: "M100.0 4.0 L111.0 16.7 L124.8 7.3 L132.1 22.4 L148.0 16.9 L151.1 33.4 L167.9 32.1 L166.6 48.9 L183.1 52.0 L177.6 67.9 L192.7 75.2 L183.3 89.0 L196.0 100.0 L183.3 111.0 L192.7 124.8 L177.6 132.1 L183.1 148.0 L166.6 151.1 L167.9 167.9 L151.1 166.6 L148.0 183.1 L132.1 177.6 L124.8 192.7 L111.0 183.3 L100.0 196.0 L89.0 183.3 L75.2 192.7 L67.9 177.6 L52.0 183.1 L48.9 166.6 L32.1 167.9 L33.4 151.1 L16.9 148.0 L22.4 132.1 L7.3 124.8 L16.7 111.0 L4.0 100.0 L16.7 89.0 L7.3 75.2 L22.4 67.9 L16.9 52.0 L33.4 48.9 L32.1 32.1 L48.9 33.4 L52.0 16.9 L67.9 22.4 L75.2 7.3 L89.0 16.7Z"
+      us_price: "$29"
+      them_price: "$128+"
+      per: "/ay"
+      them: "Rakipler"
+      feats:
+      - {icon: rocket, h: "En iyi yapay zekâ", p: "Claude · ChatGPT · Qwen"}
+      - {icon: thumb, h: "Büyük değer", p: "Sınırsız hesap"}
+      - {icon: gift, h: "Ücretsiz deneme", p: "50.000 karakter"}
+      cta: "GlotChat'i bugün dene"
+      note: "Rakipler = popüler bir sohbet çevirmeninin ~5 milyon karakter için herkese açık aylık fiyatı (Aralık 2026)"
     - type: ai_engines
       id: ai
     - type: vs_others
