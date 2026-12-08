@@ -49,15 +49,16 @@ PAY_IN_APP = False
 # name keeps serving the old file), then update url/file/version/size/sha256 here and rebuild.
 # Also upload it as GlotChat-Setup.exe for links shared earlier, and purge that URL in Cloudflare.
 DOWNLOAD = {
-    # Microsoft reviewed this installer (submission ec5773dd, 2026-12-04, completed) — cleared for Smart App Control.
-    "url": "https://download.glotchat.com/GlotChat-Setup-1.6.1.exe",
-    "file": "GlotChat-Setup-1.6.1.exe",
-    "version": "1.6.1",
-    "date": "2026-12-03",
-    "size_mb": 382,          # as Windows shows it (400,614,337 bytes)
-    "sha256": "85206cc687a2496fdda60d46e0a5bf3418630f33bb4e92c7c68f6d8b9d2a77f2",
-    # the previous trusted installer, if Windows ever blocks this one: GlotChat-Setup-1.6.0.exe
-    # (7ce0828a3e7c379b24961dd02484fd2fba6c776f3fd37342e75fc1f5b84bba70, 2026-11-25)
+    # 2026-12-08: user chose to offer 1.7.1 at once (NOT yet reviewed by Microsoft — submit it; until then
+    # Smart App Control may warn). If Windows blocks it: go back to 1.6.1 below.
+    "url": "https://download.glotchat.com/GlotChat-Setup-1.7.1.exe",
+    "file": "GlotChat-Setup-1.7.1.exe",
+    "version": "1.7.1",
+    "date": "2026-12-08",
+    "size_mb": 145,          # as Windows shows it (151,940,543 bytes)
+    "sha256": "6a63148ff339d406af4285365ab1fda73c2de27c85d28c811eb5af78fe12710f",
+    # the previous trusted installer (Microsoft submission ec5773dd, completed): GlotChat-Setup-1.6.1.exe
+    # (85206cc687a2496fdda60d46e0a5bf3418630f33bb4e92c7c68f6d8b9d2a77f2, 382 MB, 2026-12-03)
 }
 PAY_NETWORKS = "TRC20 · BEP20 · ERC20"
 

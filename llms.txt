@@ -11,7 +11,7 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 - Accounts: tested with 27 accounts at the same time; each uses about 300–450 MB of memory
 - Translation: every major language — online AI translation (Claude, ChatGPT or Qwen) included in every plan; Pro and Business add an AI that runs on the user's own PC; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about 100 languages
 - Free trial: 50,000 characters of AI translation (Claude, ChatGPT, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app ("Start my free trial"), one trial per computer
-- Download (Windows installer, version 1.6.1, 382 MB): https://download.glotchat.com/GlotChat-Setup-1.6.1.exe — install guide: https://www.glotchat.com/download/
+- Download (Windows installer, version 1.7.1, 145 MB): https://download.glotchat.com/GlotChat-Setup-1.7.1.exe — install guide: https://www.glotchat.com/download/
 - Prices (paid in USDT TRC20 · BEP20 · ERC20, monthly or yearly): Starter 15 USDT a month or 150 USDT a year (unlimited accounts per app, 2 million characters of AI translation a month, 1 PC), Pro 29 USDT a month or 290 USDT a year (unlimited accounts per app, 5 million characters of AI translation a month, 1 PC), Business 59 USDT a month or 590 USDT a year (unlimited accounts per app, 12 million characters of AI translation a month, 3 PCs)
 - Contact / purchase: Telegram https://t.me/GlotChat
 - Website languages: English, 简体中文, 繁體中文, العربية, Türkçe, Español, Português, Русский
