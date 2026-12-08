@@ -136,7 +136,7 @@ ui:
     tag:
       claude: "Traduções naturais, como se uma pessoa tivesse escrito — a nossa favorita."
       openai: "Tradução do dia a dia rápida e confiável em todos os principais idiomas."
-      qwen: "A IA da Alibaba — especialmente forte em chinês e idiomas asiáticos."
+      qwen: "A IA da Alibaba — tradução rápida e confiável em todos os principais idiomas."
       deepl: "Tradução premium para idiomas europeus, com a sua própria chave DeepL."
       pc: "Traduz no seu próprio computador — sem internet e sem limite de caracteres. Melhor em PCs com 16 GB."
     points: ["Tradução em menos de 1 segundo", "Todos os principais idiomas", "As mensagens nunca são guardadas", "Troque de motor com um clique"]

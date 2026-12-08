@@ -136,7 +136,7 @@ ui:
     tag:
       claude: "Bir insan yazmış gibi doğal çeviriler — bizim ilk tercihimiz."
       openai: "Tüm önemli dillerde hızlı ve güvenilir günlük çeviri."
-      qwen: "Alibaba'nın yapay zekâsı — özellikle Çince ve Asya dillerinde güçlü."
+      qwen: "Alibaba'nın yapay zekâsı — tüm büyük dillerde hızlı ve güvenilir çeviri."
       deepl: "Kendi DeepL anahtarınızla Avrupa dilleri için premium çeviri."
       pc: "Kendi bilgisayarınızda çevirir — internet yok, karakter sınırı yok. En iyisi 16 GB'lık bilgisayarlarda."
     points: ["1 saniyeden kısa sürede çeviri", "Tüm önemli diller", "Mesajlar asla saklanmaz", "Tek tıkla motor değiştirin"]

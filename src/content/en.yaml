@@ -123,7 +123,7 @@ ui:
     tag:
       claude: "Natural translations that read like a person wrote them — our top pick."
       openai: "Fast, reliable everyday translation in every major language."
-      qwen: "Alibaba's AI — especially strong in Chinese and Asian languages."
+      qwen: "Alibaba's AI — fast, reliable translation in every major language."
       deepl: "Premium translation for European languages, with your own DeepL key."
       pc: "Translates on your own computer — no internet, no character limit. Best on PCs with 16 GB."
     points: ["Translation in under 1 second", "Every major language", "Messages are never stored", "Switch engines in one click"]
