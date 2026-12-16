@@ -399,25 +399,11 @@ pages:
         hl: 2
         cols: ["", "Starter", "Pro", "Business"]
         rows:
-          - ["Accounts per app", "Unlimited", "Unlimited", "Unlimited"]
-          - ["AI translation (per month)", "2 million characters", "5 million characters", "12 million characters"]
-          - ["AI on your own PC (offline)", "—", "✓", "✓"]
-          - ["Computers", "1", "1", "Up to 3"]
-          - ["WhatsApp & WhatsApp Business", "✓", "✓", "✓"]
-          - ["Telegram", "✓", "✓", "✓"]
-          - ["Messenger, Instagram & Discord", "✓", "✓", "✓"]
-          - ["BAND", "✓", "✓", "✓"]
-          - ["Threads", "✓", "✓", "✓"]
-          - ["Two-way chat translation (every major language)", "✓", "✓", "✓"]
-          - ["“They will read” check + number check", "✓", "✓", "✓"]
-          - ["Voice notes → text (~100 languages)", "✓", "✓", "✓"]
-          - ["Text in photos translated", "✓", "✓", "✓"]
-          - ["Proxy per account", "✓", "✓", "✓"]
-          - ["Quick-reply templates", "✓", "✓", "✓"]
-          - ["All updates during your year", "✓", "✓", "✓"]
-          - ["Support", "Telegram support", "✓ Setup help", "✓ Priority support"]
-          - ["Price per year", "$150", "$290", "$590"]
           - ["Price per month", "$15", "$29", "$59"]
+          - ["Price per year", "$150", "$290", "$590"]
+          - ["AI translation (per month)<br><small>Claude · ChatGPT · Qwen</small>", "2 million characters", "5 million characters", "12 million characters"]
+          - ["Accounts per app", "Unlimited", "Unlimited", "Unlimited"]
+          - ["Computers", "1", "1", "Up to 3"]
       - type: calc
         soft: true
         k: "Is it worth it?"

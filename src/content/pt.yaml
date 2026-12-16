@@ -438,73 +438,11 @@ pages:
       - Pro
       - Business
       rows:
+      - ["Preço por mês", "$15", "$29", "$59"]
+      - ["Preço por ano", "$150", "$290", "$590"]
+      - ["Tradução com IA (por mês)<br><small>Claude · ChatGPT · Qwen</small>", "2 milhões de caracteres", "5 milhões de caracteres", "12 milhões de caracteres"]
       - ["Contas por app", "Ilimitadas", "Ilimitadas", "Ilimitadas"]
-      - ["Tradução com IA (por mês)", "2 milhões de caracteres", "5 milhões de caracteres", "12 milhões de caracteres"]
-      - ["IA no seu próprio PC (offline)", "—", "✓", "✓"]
-      - - Computadores
-        - '1'
-        - '1'
-        - Até 3
-      - - WhatsApp e WhatsApp Business
-        - ✓
-        - ✓
-        - ✓
-      - - Telegram
-        - ✓
-        - ✓
-        - ✓
-      - - Messenger, Instagram e Discord
-        - ✓
-        - ✓
-        - ✓
-      - - BAND
-        - ✓
-        - ✓
-        - ✓
-      - - Threads
-        - ✓
-        - ✓
-        - ✓
-      - - Tradução das conversas nos dois sentidos (todos os principais idiomas)
-        - ✓
-        - ✓
-        - ✓
-      - - Conferência “Ele vai ler” + números
-        - ✓
-        - ✓
-        - ✓
-      - - Áudios → texto (~100 idiomas)
-        - ✓
-        - ✓
-        - ✓
-      - - Texto de fotos traduzido
-        - ✓
-        - ✓
-        - ✓
-      - - Proxy por conta
-        - ✓
-        - ✓
-        - ✓
-      - - Respostas rápidas
-        - ✓
-        - ✓
-        - ✓
-      - - Todas as atualizações do ano
-        - ✓
-        - ✓
-        - ✓
-      - - Suporte
-        - Suporte pelo Telegram
-        - ✓ Ajuda na configuração
-        - ✓ Suporte prioritário
-      - - Preço por ano
-        - $150
-        - $290
-        - $590
-      - - "Preço por mês"
-        - $15
-        - $29
-        - $59
+      - ["Computadores", "1", "1", "Até 3"]
     - type: calc
       soft: true
       k: Vale a pena?

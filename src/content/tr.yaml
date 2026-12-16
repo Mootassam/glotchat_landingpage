@@ -438,73 +438,11 @@ pages:
       - Pro
       - Business
       rows:
+      - ["Aylık fiyat", "$15", "$29", "$59"]
+      - ["Yıllık fiyat", "$150", "$290", "$590"]
+      - ["Yapay zekâ çevirisi (aylık)<br><small>Claude · ChatGPT · Qwen</small>", "2 milyon karakter", "5 milyon karakter", "12 milyon karakter"]
       - ["Uygulama başına hesap", "Sınırsız", "Sınırsız", "Sınırsız"]
-      - ["Yapay zekâ çevirisi (aylık)", "2 milyon karakter", "5 milyon karakter", "12 milyon karakter"]
-      - ["Kendi bilgisayarınızda yapay zekâ (çevrimdışı)", "—", "✓", "✓"]
-      - - Bilgisayar
-        - '1'
-        - '1'
-        - 3'e kadar
-      - - WhatsApp ve WhatsApp Business
-        - ✓
-        - ✓
-        - ✓
-      - - Telegram
-        - ✓
-        - ✓
-        - ✓
-      - - Messenger, Instagram ve Discord
-        - ✓
-        - ✓
-        - ✓
-      - - BAND
-        - ✓
-        - ✓
-        - ✓
-      - - Threads
-        - ✓
-        - ✓
-        - ✓
-      - - Çift yönlü sohbet çevirisi (tüm yaygın diller)
-        - ✓
-        - ✓
-        - ✓
-      - - “Okuyacağı” kontrolü + rakam kontrolü
-        - ✓
-        - ✓
-        - ✓
-      - - Sesli mesaj → metin (~100 dil)
-        - ✓
-        - ✓
-        - ✓
-      - - Fotoğraftaki metnin çevirisi
-        - ✓
-        - ✓
-        - ✓
-      - - Hesap başına proxy
-        - ✓
-        - ✓
-        - ✓
-      - - Hızlı yanıt şablonları
-        - ✓
-        - ✓
-        - ✓
-      - - Yıl boyunca tüm güncellemeler
-        - ✓
-        - ✓
-        - ✓
-      - - Destek
-        - Telegram desteği
-        - ✓ Kurulum yardımı
-        - ✓ Öncelikli destek
-      - - Yıllık fiyat
-        - $150
-        - $290
-        - $590
-      - - "Aylık fiyat"
-        - $15
-        - $29
-        - $59
+      - ["Bilgisayar", "1", "1", "3'e kadar"]
     - type: calc
       soft: true
       k: Değer mi?

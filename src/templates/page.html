@@ -419,11 +419,6 @@
         <ul class="ticks">
           <li class="chars">{{ ui.free_plan.chars|safe }}<small>Claude · ChatGPT · Qwen</small></li>
           <li>{{ ui.free_plan.acc|safe }}</li>
-          <li class="no">{{ ui.plan_f.no_extras }}</li>
-          <li class="apps-all">{{ ui.plan_f.apps_all }}<span class="mini" aria-label="{{ ui.plan_f.apps }}">{{ icons.wa|safe }}{{ icons.tg|safe }}{{ icons.ms|safe }}{{ icons.ig|safe }}{{ icons.dc|safe }}{{ icons.bd|safe }}{{ icons.th|safe }}</span></li>
-          <li>{{ ui.plan_f.translate }}</li>
-          <li>{{ ui.plan_f.templates }}</li>
-          <li>{{ ui.free_plan.pcs }}</li>
         </ul>
         {{ dlbtn('planFree', 'btn dlo block', ui.free_plan.cta) }}
       </article>
@@ -442,12 +437,7 @@
         <ul class="ticks">
           <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>Claude · ChatGPT · Qwen</small></li>
           <li>{{ (ui.unlimited_accounts if p.accounts is none else ui.up_to_accounts|replace('{n}', p.accounts|string))|safe }}</li>
-          <li{% if not p.extras %} class="no"{% endif %}>{{ ui.plan_f.extras if p.extras else ui.plan_f.no_extras }}</li>
-          <li class="apps-all">{{ ui.plan_f.apps_all }}<span class="mini" aria-label="{{ ui.plan_f.apps }}">{{ icons.wa|safe }}{{ icons.tg|safe }}{{ icons.ms|safe }}{{ icons.ig|safe }}{{ icons.dc|safe }}{{ icons.bd|safe }}{{ icons.th|safe }}</span></li>
-          <li>{{ ui.plan_f.translate }}</li>
-          <li>{{ ui.plan_f.templates }}</li>
-          <li>{{ ui.plan_f.updates }}</li>
-          <li>{{ pt.pcs }}</li>
+          {%- if p.pcs > 1 %}<li>{{ pt.pcs }}</li>{% endif %}
         </ul>
         {{ tgbtn('planMonth', 'buy-' ~ p.id|lower, ui.buy|replace('{plan}', pt.name), 'btn tg block' if p.popular else 'btn tgo block', p.id, p.month) }}
       </article>
@@ -464,7 +454,6 @@
       <p class="eng-note">✓ {{ ui.engines.all }}</p>
       <ul class="eng-row extra">
         <li class="eng"><span class="eng-dot">{{ brand.deepl|safe }}</span><b>DeepL</b><small>{{ ui.engines.own_key }}</small></li>
-        <li class="eng"><span class="eng-dot">{{ brand.pc|safe }}</span><b>{{ ui.engines.ai_pc }}</b><small>{{ ui.engines.extra }}</small></li>
       </ul>
     </div>
     {%- endif %}
