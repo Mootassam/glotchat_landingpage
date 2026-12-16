@@ -443,7 +443,7 @@
       </article>
       {%- endfor %}
     </div>
-    {%- if not b.lean %}
+    {%- if not b.lean and b.engines is not sameas false %}
     <div class="engines" aria-label="{{ ui.engines.h }}">
       <p class="engines-h">{{ ui.engines.h }}</p>
       <ul class="eng-row">

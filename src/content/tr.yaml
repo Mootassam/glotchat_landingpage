@@ -408,26 +408,11 @@ pages:
       - '#pricing'
       - Paketleri görün
     - type: plans
+      engines: false
       soft: false
       k: Paketler
       h: Kullandığınız hesap sayısına göre seçin
       p: "Her planda her uygulamada sınırsız hesap var: WhatsApp, Telegram, Instagram ve diğerleri."
-    - type: vs_others
-      soft: true
-    - type: ai_engines
-    - type: buying
-      soft: true
-      k: Satın alma nasıl işler
-      h: Denemeden kendi anahtarınıza 3 adımda
-      p: Hesap açmak yok, kart yok. Her siparişle Telegram'da gerçek bir kişi ilgilenir, genellikle dakikalar içinde.
-      items:
-      - - Telegram'dan bize yazın
-        - Paketinizi seçin ve Makine Kimliğinizi gönderin — GlotChat bunu Ayarlar → Lisans bölümünde bir Kopyala düğmesiyle gösterir.
-      - - USDT ile ödeyin
-        - TRC20, BEP20 veya ERC20. Size tam adresi ve tutarı göndeririz — kart yok, hesap yok.
-      - - Anahtarınızı yapıştırın
-        - Anahtarınız dakikalar içinde gelir. GlotChat → Ayarlar → Yeni anahtar gir bölümüne yapıştırın. Hesaplarınız, oturumlarınız ve ayarlarınız olduğu gibi kalır.
-      cta: Satın almadan önce her şeyi sorun
     - type: table
       k: Paketleri karşılaştırın
       h: Her pakette neler var
@@ -443,31 +428,15 @@ pages:
       - ["Yapay zekâ çevirisi (aylık)<br><small>Claude · ChatGPT · Qwen</small>", "2 milyon karakter", "5 milyon karakter", "12 milyon karakter"]
       - ["Uygulama başına hesap", "Sınırsız", "Sınırsız", "Sınırsız"]
       - ["Bilgisayar", "1", "1", "3'e kadar"]
-    - type: calc
-      soft: true
-      k: Değer mi?
-      h: Fiyatı bugün kaybettiğiniz zamanla karşılaştırın
-      p: Pro yıllık ödemede ayda yaklaşık $24. Kaç saatlik kopyala-yapıştır çevirinin yerini aldığını görün.
     - type: faq
       k: Ödeme soruları
       h: Ödeme, yenileme ve yükseltme
       items:
-      - - Ücretsiz deneme nasıl çalışır?
-        - "GlotChat'i indirip kurun, ardından uygulamada “Ücretsiz denememi başlat”a tıklayın. Deneme hemen başlar: 50.000 karakter yapay zekâ çevirisi (yaklaşık 500 mesaj) ve sınırsız hesap, süre sınırı yok. Ödeme bilgisi gerekmez; bilgisayar başına bir ücretsiz deneme vardır."
-      - - Nasıl öderim?
-        - TRC20, BEP20 veya ERC20 ağında USDT ile, aylık veya yıllık. Ödeme adresini Telegram'dan göndeririz, ödeme gelir gelmez anahtarınızı iletiriz.
-      - - Telegram hesapları ayrı mı sayılır?
-        - "Her planda her uygulamada sınırsız hesap var — bilgisayarınızın kaldırabildiği kadar WhatsApp numarası ve Telegram, Messenger, Instagram, Discord, BAND ve Threads hesabı."
-      - - Ayım veya yılım bitince ne olur?
-        - Aynı fiyattan yenilersiniz — yeni süre paketinize eklenir, hiç gün kaybetmezsiniz. Hesaplarınız, sohbetleriniz ve ayarlarınız her zaman bilgisayarınızda kalır.
-      - - Yükseltme veya bilgisayar ekleme yapabilir miyim?
-        - Evet, istediğiniz zaman. Sadece paketinizin kalan süresi için farkı ödersiniz. Daha fazla bilgisayar veya ömür boyu lisans için özel teklif isteyin.
-      - - Güncellemeler dahil mi?
-        - Evet. Paketiniz boyunca çıkan tüm güncellemeler dahildir ve otomatik kurulur.
-    - type: related
-      k: Satın almadan önce
-      h: Tam olarak ne aldığınızı görün
-      items: ["how-to-buy", "is-it-safe", "compare"]
+        - ["Ücretsiz deneme nasıl çalışır?", "GlotChat'i indirip kurun, ardından uygulamada “Ücretsiz denememi başlat”a tıklayın. Deneme hemen başlar: 50.000 karakter yapay zekâ çevirisi (yaklaşık 500 mesaj) ve sınırsız hesap, süre sınırı yok. Ödeme bilgisi gerekmez; bilgisayar başına bir ücretsiz deneme vardır."]
+        - ["Nasıl öderim?", "TRC20, BEP20 veya ERC20 ağında USDT ile, aylık veya yıllık. Ödeme adresini Telegram'dan göndeririz, ödeme gelir gelmez anahtarınızı iletiriz."]
+        - ["Ayım veya yılım bitince ne olur?", "Aynı fiyattan yenilersiniz — yeni süre paketinize eklenir, hiç gün kaybetmezsiniz. Hesaplarınız, sohbetleriniz ve ayarlarınız her zaman bilgisayarınızda kalır."]
+        - ["Yükseltme veya bilgisayar ekleme yapabilir miyim?", "Evet, istediğiniz zaman. Sadece paketinizin kalan süresi için farkı ödersiniz. Daha fazla bilgisayar veya ömür boyu lisans için özel teklif isteyin."]
+
   whatsapp-translator:
     title: PC için WhatsApp Çevirmeni – Sohbet, Ses ve Fotoğraf, Çevrimdışı
     description: 'WhatsApp sohbetlerini PC''de iki yönlü çevirin: mesajlar, sesli mesajlar ve fotoğraftaki metinler, tüm yaygın dillerde, çevrimdışı — göndermeden önce kontrolle.'

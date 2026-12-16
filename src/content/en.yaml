@@ -376,23 +376,11 @@ pages:
         lead: "Pay monthly from $15, or yearly and save up to 17%. Claude, ChatGPT and Qwen translation on every plan, all apps, all updates. Start with 50,000 free characters — no card, no time limit, nothing to cancel."
         cta2: ["#pricing", "See the plans"]
       - type: plans
+        engines: false
         soft: false
         k: "Plans"
         h: "Pick by how many accounts you use"
         p: "Every plan has unlimited accounts in every app: WhatsApp, Telegram, Instagram and the rest."
-      - type: vs_others
-        soft: true
-      - type: ai_engines
-      - type: buying
-        soft: true
-        k: "How buying works"
-        h: "From trial to your own key in 3 steps"
-        p: "No account to create, no card. A real person handles every order on Telegram, usually within minutes."
-        items:
-          - ["Message us on Telegram", "Pick your plan and send your Machine ID — GlotChat shows it in Settings → License, with a Copy button."]
-          - ["Pay in USDT", "TRC20, BEP20 or ERC20. We send you the exact address and amount — no card, no account to create."]
-          - ["Paste your key", "Your key arrives within minutes. Paste it in GlotChat → Settings → Enter a new key. Your accounts, logins and settings stay as they are."]
-        cta: "Ask us anything before buying"
       - type: table
         k: "Compare plans"
         h: "What's in each plan"
@@ -404,26 +392,15 @@ pages:
           - ["AI translation (per month)<br><small>Claude · ChatGPT · Qwen</small>", "2 million characters", "5 million characters", "12 million characters"]
           - ["Accounts per app", "Unlimited", "Unlimited", "Unlimited"]
           - ["Computers", "1", "1", "Up to 3"]
-      - type: calc
-        soft: true
-        k: "Is it worth it?"
-        h: "Compare the price with the time you lose today"
-        p: "Pro costs about $24 a month on the yearly plan. See how many hours of copy-paste translation it replaces."
       - type: faq
         k: "Billing questions"
         h: "Paying, renewing and upgrading"
         items:
           - ["How does the free trial work?", "Download and install GlotChat, then click “Start my free trial” in the app. Your trial starts at once: 50,000 characters of AI translation (about 500 messages) and unlimited accounts, with no time limit. No payment details are needed, and there is one free trial per computer."]
           - ["How do I pay?", "In USDT on TRC20, BEP20 or ERC20, monthly or yearly. We send you the payment address on Telegram, and your key as soon as the payment arrives."]
-          - ["Do Telegram accounts count separately?", "Every plan has unlimited accounts in every app — as many WhatsApp numbers and Telegram, Messenger, Instagram, Discord, BAND and Threads accounts as your PC can run."]
           - ["What happens when my month or year ends?", "You renew at the same price — the new time is added to your plan, so you lose no days. Your accounts, chats and settings stay on your PC the whole time."]
           - ["Can I upgrade or add computers?", "Yes, at any time. You only pay the difference for the rest of your plan. For more computers or a lifetime license, ask for a custom offer."]
-          - ["Do I get updates?", "Yes. All updates released during your plan are included and install automatically."]
-      - type: related
-        k: "Before you buy"
-        h: "See exactly what you get"
-        items: ["how-to-buy", "is-it-safe", "compare"]
-  # ================================================================ WHATSAPP TRANSLATOR
+
   whatsapp-translator:
     title: "WhatsApp Translator for PC – Chats, Voice & Photos, Offline"
     description: "Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in every major language, offline — with a check before you send. Free trial."

@@ -408,26 +408,11 @@ pages:
       - '#pricing'
       - Ver los planes
     - type: plans
+      engines: false
       soft: false
       k: Planes
       h: Elige según cuántas cuentas usas
       p: "Todos los planes tienen cuentas ilimitadas en cada app: WhatsApp, Telegram, Instagram y las demás."
-    - type: vs_others
-      soft: true
-    - type: ai_engines
-    - type: buying
-      soft: true
-      k: Cómo se compra
-      h: De la prueba a tu clave en 3 pasos
-      p: Sin crear cuentas ni usar tarjeta. Una persona real atiende cada pedido en Telegram, normalmente en minutos.
-      items:
-      - - Escríbenos por Telegram
-        - Elige tu plan y envía tu Machine ID — GlotChat lo muestra en Ajustes → Licencia, con un botón Copiar.
-      - - Paga en USDT
-        - TRC20, BEP20 o ERC20. Te enviamos la dirección y el importe exactos — sin tarjeta ni registro.
-      - - Pega tu clave
-        - Tu clave llega en minutos. Pégala en GlotChat → Ajustes → Introducir nueva clave. Tus cuentas, sesiones y ajustes se quedan como están.
-      cta: Pregúntanos lo que quieras antes de comprar
     - type: table
       k: Comparar planes
       h: Qué incluye cada plan
@@ -443,31 +428,15 @@ pages:
       - ["Traducción con IA (al mes)<br><small>Claude · ChatGPT · Qwen</small>", "2 millones de caracteres", "5 millones de caracteres", "12 millones de caracteres"]
       - ["Cuentas por app", "Ilimitadas", "Ilimitadas", "Ilimitadas"]
       - ["Ordenadores", "1", "1", "Hasta 3"]
-    - type: calc
-      soft: true
-      k: ¿Merece la pena?
-      h: Compara el precio con el tiempo que pierdes hoy
-      p: Pro cuesta unos $24 al mes con el plan anual. Mira cuántas horas de copiar y pegar traducciones sustituye.
     - type: faq
       k: Preguntas de pago
       h: Pagar, renovar y mejorar
       items:
-      - - ¿Cómo funciona la prueba gratis?
-        - "Descarga e instala GlotChat y haz clic en «Empezar mi prueba gratis» en la app. La prueba empieza al momento: 50.000 caracteres de traducción con IA (unos 500 mensajes) y cuentas ilimitadas, sin límite de tiempo. No necesitas datos de pago, y hay una prueba gratis por ordenador."
-      - - ¿Cómo pago?
-        - En USDT por TRC20, BEP20 o ERC20, al mes o al año. Te enviamos la dirección de pago por Telegram y tu clave en cuanto llega el pago.
-      - - ¿Las cuentas de Telegram cuentan aparte?
-        - "Todos los planes tienen cuentas ilimitadas en cada app: tantos números de WhatsApp y cuentas de Telegram, Messenger, Instagram, Discord, BAND y Threads como aguante tu PC."
-      - - ¿Qué pasa cuando termina mi mes o mi año?
-        - Renuevas al mismo precio — el tiempo nuevo se suma a tu plan, así que no pierdes ningún día. Tus cuentas, chats y ajustes siguen en tu PC en todo momento.
-      - - ¿Puedo mejorar el plan o añadir ordenadores?
-        - Sí, cuando quieras. Solo pagas la diferencia por lo que queda de tu plan. Para más ordenadores o una licencia de por vida, pide una oferta a medida.
-      - - ¿Recibo actualizaciones?
-        - Sí. Todas las actualizaciones publicadas durante tu plan están incluidas y se instalan solas.
-    - type: related
-      k: Antes de comprar
-      h: Mira exactamente qué obtienes
-      items: ["how-to-buy", "is-it-safe", "compare"]
+        - ["¿Cómo funciona la prueba gratis?", "Descarga e instala GlotChat y haz clic en «Empezar mi prueba gratis» en la app. La prueba empieza al momento: 50.000 caracteres de traducción con IA (unos 500 mensajes) y cuentas ilimitadas, sin límite de tiempo. No necesitas datos de pago, y hay una prueba gratis por ordenador."]
+        - ["¿Cómo pago?", "En USDT por TRC20, BEP20 o ERC20, al mes o al año. Te enviamos la dirección de pago por Telegram y tu clave en cuanto llega el pago."]
+        - ["¿Qué pasa cuando termina mi mes o mi año?", "Renuevas al mismo precio — el tiempo nuevo se suma a tu plan, así que no pierdes ningún día. Tus cuentas, chats y ajustes siguen en tu PC en todo momento."]
+        - ["¿Puedo mejorar el plan o añadir ordenadores?", "Sí, cuando quieras. Solo pagas la diferencia por lo que queda de tu plan. Para más ordenadores o una licencia de por vida, pide una oferta a medida."]
+
   whatsapp-translator:
     title: Traductor de WhatsApp para PC – Chats, voz y fotos, sin internet
     description: 'Traduce chats de WhatsApp en ambos sentidos en tu PC: mensajes, notas de voz y texto de fotos, en todos los idiomas principales — con revisión antes de enviar.'
