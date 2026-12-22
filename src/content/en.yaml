@@ -34,7 +34,7 @@ ui:
     th: "Threads translator"
     th_s: "Threads DMs in any language"
     aitr: "AI chat translator"
-    aitr_s: "Offline AI translation + Fix mistakes"
+    aitr_s: "Claude, ChatGPT & Qwen translation + Fix mistakes"
     alt: "Rambox alternative"
     buy: "How to buy"
     safe: "Is it safe?"
@@ -123,20 +123,20 @@ ui:
     p: "Most chat translators give their cheapest plan a weak engine. GlotChat gives everyone Claude, ChatGPT and Qwen — even the free trial."
     every: "Every plan · free trial too"
     pro: "Pro & Business"
-    pc_name: "Free offline AI on your PC"
+    pc_name: "Gemini"
     own_key: "Your own key · every paid plan"
     tag:
       claude: "Natural translations that read like a person wrote them — our top pick."
       openai: "Fast, reliable everyday translation in every major language."
       qwen: "Alibaba's AI — fast, reliable translation in every major language."
       deepl: "Premium translation for European languages, with your own DeepL key."
-      pc: "Translates on your own computer — no internet, no character limit. Best on PCs with 16 GB."
+      pc: "Google's AI — quick, natural translation in every major language."
     points: ["Translation in under 1 second", "Every major language", "Messages are never stored", "Switch engines in one click"]
     cta: "Try it free — 50,000 characters"
     p2: "Even on the free trial."
     s_every: "Every plan"
     s_key: "Your own key"
-    s_pc: "Offline AI"
+    s_pc: "Gemini"
   vs_others:
     k: "Compare"
     h: "Same AI. <span class=\"grad\">A fraction of the price.</span>"
@@ -148,7 +148,7 @@ ui:
     - ["GPT-level translation", "$48 for 1.5M characters", "$15 a month for 2M characters"]
     - ["5 million characters", "$128–188 for 4.5M", "$29 a month"]
     - ["DeepL", "Only in the $70 plan", "Every paid plan, with your own DeepL key"]
-    - ["Offline AI on your PC", "Not in their plans", "Included in Pro & Business"]
+    - ["Characters run out", "Upgrade to a bigger plan", "Add a character pack any time"]
     note: "“Other chat translators”: public prices of a popular chat translation app for sellers, checked December 2026."
     cta: "Switch for free — 50,000 characters"
   plan_f:
@@ -156,8 +156,8 @@ ui:
     apps: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads"
     translate: "Text, voice & photo translation"
     engines: "Claude, ChatGPT & Qwen translation"
-    extras: "+ AI on your own PC (offline)"
-    no_extras: "No AI on your PC"
+    extras: "+ More characters every month"
+    no_extras: "Standard character allowance"
     templates: "Quick replies · EN / 中文 / RU interface"
     updates: "All updates included"
   buy: "Get {plan} on Telegram"
@@ -200,7 +200,7 @@ ui:
   og_sub: "Text, voice notes & photos translated by top AI."
   og_chips: ["7 apps, one window", "Every major language", "50,000 characters free"]
   app_description: "All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats with top AI (Claude, ChatGPT, Qwen) in every major language (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent."
-  feature_list: ["Multiple WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window", "Isolated session and optional proxy per account", "Notifications per account", "Two-way chat translation in every major language", "Back-translation check before sending", "Prices and numbers checked in every translation", "Voice message transcription and translation with progress", "Text-in-photo translation (OCR)", "Never-translate list for brand names", "Quick-reply templates", "Offline translation on your PC", "English, Chinese and Russian interface"]
+  feature_list: ["Multiple WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window", "Isolated session and optional proxy per account", "Notifications per account", "Two-way chat translation in every major language", "Back-translation check before sending", "Prices and numbers checked in every translation", "Voice message transcription and translation with progress", "Text-in-photo translation (OCR)", "Never-translate list for brand names", "Quick-reply templates", "Top AI translation (Claude, ChatGPT, Qwen, Gemini)", "English, Chinese and Russian interface"]
   msg:
     general: "Hi! I'm interested in GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads + translation). Can you tell me more?"
     demo: "Hi! Can you show me GlotChat in a live demo?"
@@ -347,7 +347,7 @@ pages:
       - - How good is the translation?
         - "Very good for everyday business chat — prices, orders, appointments, questions. And you never have to guess: before you send, GlotChat shows what the customer will read, checks every number, and offers other wordings. For contracts or medical wording, have important texts checked by a person."
       - - Does translation need the internet?
-        - No. Translation, voice transcription and photo reading run on your own PC. You download a language pack once (English is built in). WhatsApp and Telegram themselves of course need the internet.
+        - Yes. Translation is done online by top AI (Claude, ChatGPT, Qwen, Gemini) over an encrypted connection, and message text is not stored. Voice transcription and photo reading run on your own PC, and your chat history stays there.
       - - Which computer do I need?
         - 'Windows 10 or 11 (64-bit). Each account uses about 300–450 MB of memory: 8 GB RAM is fine for about 10 accounts, 16 GB or more for 20–30.'
       - - How do I pay and receive the software?
@@ -402,17 +402,17 @@ pages:
           - ["Can I upgrade or add computers?", "Yes, at any time. You only pay the difference for the rest of your plan. For more computers or a lifetime license, ask for a custom offer."]
 
   whatsapp-translator:
-    title: "WhatsApp Translator for PC – Chats, Voice & Photos, Offline"
+    title: "WhatsApp Translator for PC – Chats, Voice & Photos, Top AI"
     description: "Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, every major language, top AI — checked before you send. Free trial."
     keywords: "whatsapp translator, whatsapp translator pc, translate whatsapp messages, whatsapp auto translate, whatsapp voice message translator"
     short: "WhatsApp translator"
     icon: "🌐"
-    og_heading: "WhatsApp translator for PC — chats, voice notes and photos, offline"
+    og_heading: "WhatsApp translator for PC — chats, voice notes and photos"
     blocks:
       - type: hero
         k: "WhatsApp translator for PC"
         h1: "Translate every WhatsApp chat — <span class=\"grad\">both ways, right inside WhatsApp</span>"
-        lead: "Customer messages are translated under the original. Your replies are translated before they're sent — and you see what the customer will read. Voice notes and photos too, in every major language, offline on your own PC."
+        lead: "Customer messages are translated under the original. Your replies are translated before they're sent — and you see what the customer will read. Voice notes and photos too, in every major language, with top AI."
         media: "video:chat"
         media_alt: "A WhatsApp chat translated between Spanish and English inside GlotChat"
       - type: ai_engines
@@ -436,7 +436,7 @@ pages:
           - {icon: "🖼", h: "Photos & screenshots", p: "Read the text in invoices, price lists, IDs and screenshots — Latin, Arabic, Cyrillic, Chinese, Korean, Thai and more."}
           - {icon: "↩", h: "“They will read” check", p: "Before you send, see your translation translated back into your language — and pick another wording with one click."}
           - {icon: "🔢", h: "Numbers stay right", p: "Prices, quantities, dates, phone numbers and links are checked in every translation. Your brand names are never changed."}
-          - {icon: "🛡", h: "Private by design", p: "Translation happens on your PC. Your customers' messages are never sent to Google, DeepL or an AI service."}
+          - {icon: "🛡", h: "Private by design", p: "Translation goes over an encrypted connection and message text is not stored. Your chat history stays on your PC."}
       - type: split
         k: "Check before you send"
         h: "Never send a translation you can't read"
@@ -449,9 +449,9 @@ pages:
       - type: split
         soft: true
         rev: true
-        k: "Offline & private"
-        h: "Your customer chats never leave your computer"
-        p: "Online translators and most browser extensions send the text you translate to their servers. GlotChat uses translation models that run on your own PC — after a one-time download per language, it works without sending a single message anywhere."
+        k: "Private"
+        h: "Your chat history stays on your computer"
+        p: "GlotChat keeps your chat history, voice notes and photos on your own PC. Only the text being translated is sent, over an encrypted connection, to the AI — and it is not stored after translation."
         ticks: ["No translation subscription, no per-character fees", "Works even if your internet is slow — only WhatsApp itself needs it", "Safer for medical, legal and financial conversations"]
         media: "video:voice"
         alt: "A WhatsApp voice note transcribed and translated in GlotChat"
@@ -471,8 +471,8 @@ pages:
           - ["Can I translate WhatsApp messages automatically on PC?", "Yes. GlotChat translates every incoming message automatically and shows the translation under the original, in every chat and on every account you add."]
           - ["Does the customer see that I use a translator?", "No. They simply receive your message in their language. Nothing is added to the conversation."]
           - ["How do I know the translation is right?", "Before sending, GlotChat shows your translation translated back into your language (“They will read”). It also checks every price, date and phone number, and offers other wordings if you want a different one."]
-          - ["Can it translate WhatsApp voice messages?", "Yes. Click Transcribe under a voice note: GlotChat turns it into text and translates it, offline. About 100 spoken languages are recognised, and long voice notes show their progress."]
-          - ["Do I need an internet connection to translate?", "Only once, to download each language pack. After that translation works offline on your PC."]
+          - ["Can it translate WhatsApp voice messages?", "Yes. Click Transcribe under a voice note: GlotChat turns it into text on your PC and translates it. About 100 spoken languages are recognised, and long voice notes show their progress."]
+          - ["Do I need an internet connection to translate?", "Yes. Translation is done online by top AI and message text is not stored. Voice and photo reading run on your PC."]
           - ["Does it translate Telegram too?", "Yes — the same translation works in Telegram accounts. See the Telegram translator page."]
       - type: related
         k: "Keep exploring"
@@ -491,7 +491,7 @@ pages:
       - type: hero
         k: "Telegram translator for PC"
         h1: "Talk to every Telegram customer <span class=\"grad\">in their language</span>"
-        lead: "Open a chat and every message is already translated under the original. Write your reply in your language — GlotChat translates it, shows what the customer will read, and sends it. Every major language, offline on your PC."
+        lead: "Open a chat and every message is already translated under the original. Write your reply in your language — GlotChat translates it, shows what the customer will read, and sends it. Every major language, with top AI."
         media: "video:telegram"
         media_alt: "A Telegram chat translated between Russian and English inside GlotChat"
       - type: ai_engines
@@ -515,12 +515,12 @@ pages:
           - {icon: "🗂", h: "Many Telegram accounts", p: "Personal, shop, support and agent logins side by side, each isolated, each with its own notifications.", link: "multiple-telegram-accounts"}
           - {icon: "⚡", h: "Quick replies", p: "Save your answers once — prices, delivery, payment — and insert them in any Telegram chat, translated."}
           - {icon: "💬", h: "WhatsApp in the same window", p: "Your WhatsApp numbers sit next to your Telegram accounts. One window, one way of working."}
-          - {icon: "🛡", h: "Offline & private", p: "Translation runs on your PC. Telegram chats are never sent to an online translator or AI service."}
+          - {icon: "🛡", h: "Private", p: "Message text is not stored after translation. Your Telegram chat history stays on your PC."}
       - type: split
         k: "Why not Telegram's own translation?"
         h: "Built for selling, not just reading"
         p: "Telegram can translate a message you tap on — but it doesn't translate what you write, and its full translation features need a Premium subscription per account. GlotChat translates both directions automatically, on every account, and checks your reply before you send it."
-        ticks: ["Your replies translated, not just incoming messages", "Works the same on every account — no subscription per account", "Translation happens on your PC, not on a server"]
+        ticks: ["Your replies translated, not just incoming messages", "Works the same on every account — no subscription per account", "Message text is not stored after translation"]
         mock:
           top: "<span>Send in <b>Russian</b></span><span>from English</span>"
           main: "Да, мы можем отправить заказ завтра. Оплата при получении."
@@ -674,12 +674,12 @@ pages:
     short: "All-in-one messenger"
     icon: "🧩"
     og_heading: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads — one window"
-    og_sub: "Every chat translated offline on your PC — checked before you send."
+    og_sub: "Every chat translated by top AI — checked before you send."
     blocks:
       - type: hero
         k: "All-in-one messenger for PC"
         h1: "Every chat app, every account — <span class=\"grad\">one window, your language</span>"
-        lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads side by side on your PC. Add several accounts of each app, switch with one click, and read and answer every customer in their language — translated offline, checked before you send."
+        lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads side by side on your PC. Add several accounts of each app, switch with one click, and read and answer every customer in their language — translated by top AI, checked before you send."
         media: "video:apps"
         media_alt: "Switching between WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in GlotChat, each chat translated"
       - type: ai_engines
@@ -713,7 +713,7 @@ pages:
           - {icon: "🌐", h: "Every chat translated", p: "Incoming messages are translated under the original; your replies are translated before you send them — in all seven apps."}
           - {icon: "↩", h: "Checked before it's sent", p: "See what the customer will read, translated back into your language. Not happy? Pick another wording."}
           - {icon: "🌍", h: "Proxy per account", p: "Give any account its own HTTP or SOCKS5 proxy — useful when you sell in several countries."}
-          - {icon: "🛡", h: "Offline & private", p: "Translation runs on your PC. No chat is sent to an online translator or AI service."}
+          - {icon: "🛡", h: "Private", p: "Message text is not stored after translation. Your chat history stays on your PC."}
       - type: steps
         k: "How it works"
         h: "Add your apps in a few minutes"
@@ -729,7 +729,7 @@ pages:
         items:
           - ["Which apps does GlotChat support?", "WhatsApp and WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND and Threads. All of them are included in every plan."]
           - ["Can I add several accounts of the same app?", "Yes. Add as many accounts as your plan allows — for example 3 WhatsApp numbers, 2 Telegram accounts and 2 Instagram accounts. Each one is isolated."]
-          - ["How are accounts counted in the plans?", "There is no account limit: every plan includes unlimited accounts of every app. The plans differ in AI translation characters per month, AI on your own PC and the number of computers."]
+          - ["How are accounts counted in the plans?", "There is no account limit: every plan includes unlimited accounts of every app. The plans differ in AI translation characters per month and the number of computers."]
           - ["Are voice notes and photos translated in every app?", "Voice notes and text in photos are translated on WhatsApp and Telegram. On Messenger, Instagram, Discord, BAND and Threads, text messages are translated both ways."]
           - ["Is it the official WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads?", "Yes. GlotChat opens each app's official website in its own isolated session — like a browser, just organised and translated. It never sends anything by itself."]
           - ["Does it work on Mac or phone?", "GlotChat is a Windows 10 / 11 desktop app. Your phones keep working normally."]
@@ -746,7 +746,7 @@ pages:
     short: "Messenger translator"
     icon: "💬"
     og_heading: "Facebook Messenger translator — many accounts, every language"
-    og_sub: "Every chat translated offline on your PC — checked before you send."
+    og_sub: "Every chat translated by top AI — checked before you send."
     blocks:
       - type: hero
         k: "Messenger translator for PC"
@@ -806,7 +806,7 @@ pages:
     short: "Instagram DM translator"
     icon: "📸"
     og_heading: "Instagram DM translator — every account, every language"
-    og_sub: "Every chat translated offline on your PC — checked before you send."
+    og_sub: "Every chat translated by top AI — checked before you send."
     blocks:
       - type: hero
         k: "Instagram DM translator for PC"
@@ -866,7 +866,7 @@ pages:
     short: "Discord translator"
     icon: "🎮"
     og_heading: "Discord translator — servers and DMs in any language"
-    og_sub: "Every chat translated offline on your PC — checked before you send."
+    og_sub: "Every chat translated by top AI — checked before you send."
     blocks:
       - type: hero
         k: "Discord translator for PC"
@@ -926,7 +926,7 @@ pages:
     short: "BAND translator"
     icon: "👥"
     og_heading: "BAND translator — every BAND chat in your language"
-    og_sub: "Several BAND accounts on your PC, every chat translated offline."
+    og_sub: "Several BAND accounts on your PC, every chat translated."
     blocks:
       - type: hero
         k: "BAND translator for PC"
@@ -956,7 +956,7 @@ pages:
         k: "What you get"
         h: "For teams, groups and partners on BAND"
         items:
-          - {icon: "🌐", h: "Every chat translated", p: "Incoming BAND chat messages translated automatically into your language — Every major language, offline on your PC."}
+          - {icon: "🌐", h: "Every chat translated", p: "Incoming BAND chat messages translated automatically into your language — every major language, with top AI."}
           - {icon: "↩", h: "“They will read” check", p: "See your reply translated back before it goes out, with prices and numbers checked."}
           - {icon: "🗂", h: "Many BAND accounts", p: "Each account isolated, with its own login and notifications — as many as your plan includes."}
           - {icon: "⚡", h: "Templates", p: "Save the answers you write every day and insert them with one click."}
@@ -1012,7 +1012,7 @@ pages:
         k: "What you get"
         h: "Made for brands and sellers on Threads"
         items:
-          - {icon: "🌐", h: "Every DM translated", p: "Incoming Threads messages translated automatically into your language — with GlotChat AI or classic offline translation, on your PC."}
+          - {icon: "🌐", h: "Every DM translated", p: "Incoming Threads messages translated automatically into your language — with Claude, ChatGPT, Qwen or Gemini."}
           - {icon: "↩", h: "“They will read” check", p: "See your reply translated back before it goes out. Prices and numbers are checked."}
           - {icon: "✨", h: "Fix mistakes", p: "One click corrects the spelling and grammar of what you wrote, before it is translated and sent.", link: "ai-chat-translator"}
           - {icon: "⚡", h: "Templates", p: "Save the answers you write every day and insert them with one click — translated like everything else."}
@@ -1032,18 +1032,18 @@ pages:
         h: "Related"
         items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
   ai-chat-translator:
-    title: "AI Chat Translator for PC — Offline, Private, Free"
-    description: "GlotChat AI translates WhatsApp, Telegram, Instagram and more with an AI model that runs on your own PC: natural wording, Fix mistakes, no cloud, no API fee."
-    keywords: "ai chat translator, offline ai translator, ai translation for whatsapp, ai translator pc, private ai translation, chatgpt alternative translation, fix grammar before sending, ai message translator"
+    title: "AI Chat Translator for PC — Claude, ChatGPT, Qwen, Free Trial"
+    description: "GlotChat AI translates WhatsApp, Telegram, Instagram, TikTok and more with Claude, ChatGPT, Qwen and Gemini: natural wording, one-click Fix mistakes, no API key, messages not stored."
+    keywords: "ai chat translator, ai translator for whatsapp, claude translator, chatgpt translator, ai translator pc, ai message translator, fix grammar before sending, qwen translation"
     short: "AI chat translator"
     icon: "✨"
-    og_heading: "AI chat translation that runs on your PC"
-    og_sub: "Natural translations and one-click Fix mistakes — offline, private, free."
+    og_heading: "AI chat translation with the world's best AI"
+    og_sub: "Natural translations and one-click Fix mistakes — top AI, messages not stored."
     blocks:
       - type: hero
         k: "GlotChat AI"
-        h1: "AI translation for every chat — <span class=\"grad\">running on your PC</span>"
-        lead: "GlotChat AI translates your WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads chats with an AI model that lives on your own computer. It understands slang, shop talk, discounts and prices — and it never sends your customers' messages to the cloud."
+        h1: "AI translation for every chat — <span class=\"grad\">with the world's best AI</span>"
+        lead: "GlotChat AI translates your WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads and TikTok chats with Claude, ChatGPT, Qwen and Gemini. It understands slang, shop talk, discounts and prices — and message text is not stored after translation."
       - type: ai_engines
         soft: true
       - type: steps
@@ -1051,9 +1051,9 @@ pages:
         k: "How it works"
         h: "Turn on AI translation in three steps"
         items:
-          - ["Choose AI translation", "Open Languages in GlotChat and pick ✨ AI translation."]
-          - ["Download it once", "Click Download AI (about 1.6 GB, one time). You can keep chatting while it downloads — it pauses and continues if the internet drops."]
-          - ["Chat in any language", "Every chat is now translated by the AI on your PC — 36 languages ready, nothing else to download."]
+          - ["Open Languages", "Open the Languages page in GlotChat and check your own language."]
+          - ["Choose an AI engine", "Claude (default), ChatGPT, Qwen or Gemini. Switch in one click — nothing to download, no key needed."]
+          - ["Chat in any language", "Every chat is now translated: customers write in their language, you read and reply in yours."]
       - type: split
         k: "Why AI"
         h: "Translations that sound like a person wrote them"
@@ -1068,22 +1068,22 @@ pages:
         k: "What you get"
         h: "AI that works for your chats"
         items:
-          - {icon: "🔒", h: "Private by design", p: "The AI runs on your computer. Customer messages are never uploaded to an AI company."}
+          - {icon: "🔒", h: "Private by design", p: "Your chat history stays on your computer. Translation goes over an encrypted connection and GlotChat does not store message text."}
           - {icon: "✨", h: "Fix mistakes", p: "One click corrects the spelling and grammar of what you wrote — with Undo — before it is translated and sent."}
           - {icon: "↻", h: "Translate again", p: "Not happy with a translation? One click asks the AI for another one."}
-          - {icon: "💸", h: "No API fee", p: "No ChatGPT or DeepL subscription, no key, no per-word cost. It is included in GlotChat."}
-          - {icon: "📴", h: "Works offline", p: "After the one-time download, translation keeps working without internet."}
-          - {icon: "🔀", h: "Your choice of engine", p: "Prefer the classic offline translator (all major languages) or your own DeepL key? Switch any time on the Languages page."}
+          - {icon: "💸", h: "No API fee", p: "No ChatGPT or DeepL subscription, no key. AI translation characters are included in every plan."}
+          - {icon: "⚡", h: "Under 1 second", p: "AI translation usually arrives in under a second, even for long messages."}
+          - {icon: "🔀", h: "Your choice of engine", p: "Claude, ChatGPT, Qwen, Gemini, or your own DeepL key — switch any time on the Languages page."}
       - type: faq
         k: "FAQ"
         h: "GlotChat AI — questions"
         items:
-          - ["Is GlotChat AI free?", "Yes. It is included in every GlotChat plan and in the free trial. There is no API key and no per-message cost."]
-          - ["Does the AI send my messages to the cloud?", "No. The AI model is downloaded once and runs on your own PC. Your chats stay on your computer."]
-          - ["What computer do I need?", "Windows 10 or 11 with 8 GB of memory or more works best, and about 2 GB of free disk space. Each message takes a few seconds on a normal laptop."]
-          - ["Which languages does the AI translate?", "36 languages, including English, Chinese (Simplified and Traditional), Spanish, Arabic, Portuguese, Russian, French, German, Japanese, Korean, Turkish, Vietnamese, Indonesian, Thai and Hindi."]
+          - ["Is GlotChat AI free?", "AI translation is included in every GlotChat plan (from 2 million characters a month), and the free trial gives you 50,000 characters. No API key, no per-message cost."]
+          - ["Does the AI send my messages to the cloud?", "The text being translated goes to the AI over an encrypted connection and is not stored after translation. Your chat history stays on your PC."]
+          - ["What computer do I need?", "Windows 10 or 11. Translation is done online, so even a normal laptop usually gets a translation in under a second."]
+          - ["Which languages does the AI translate?", "Every major language, including English, Chinese (Simplified and Traditional), Spanish, Arabic, Portuguese, Russian, French, German, Japanese, Korean, Turkish, Vietnamese, Indonesian, Thai and Hindi."]
           - ["Does Fix mistakes change my meaning?", "No. It only corrects spelling, grammar and punctuation of your own text, and you can undo it with one click."]
-          - ["Which version do I need?", "GlotChat 1.6 or newer. GlotChat updates itself — open it while online and it installs the newest version."]
+          - ["Which version do I need?", "GlotChat 1.7 or newer. GlotChat updates itself — open it while online and it installs the newest version."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -1115,7 +1115,7 @@ pages:
           - ["See what the customer will read", "✕", "✕", "✕", "✕ usually", "✓"]
           - ["Voice notes → text", "✕", "✕", "✕ usually", "~ rare", "✓ ~100 languages"]
           - ["Text in photos translated", "✕", "✕", "✕", "✕ usually", "✓"]
-          - ["Messages stay on your PC", "✓", "✓", "✕ usually cloud", "~ depends", "✓ offline"]
+          - ["Chat history stays on your PC", "✓", "✓", "✕ usually cloud", "~ depends", "✓"]
           - ["Typical cost", "Free", "Free", "Free / monthly", "Monthly per account", "From $15 / month"]
         note: "A general comparison of typical tools in each category, not of one specific product. Features change — always check the details of any tool you consider."
       - type: cards
@@ -1127,12 +1127,12 @@ pages:
           - {icon: "📱", h: "Just two numbers, one language", p: "WhatsApp Desktop for one number and WhatsApp Web in a browser for the other is free and enough."}
           - {icon: "🧩", h: "One account, occasional translation", p: "A translator browser extension can work — but your messages usually go to an online translation service."}
           - {icon: "🗂", h: "Several accounts, one language", p: "Browser profiles or a multi-account app keep sessions apart. Expect more windows and less overview with profiles."}
-          - {icon: "🌍", h: "Many accounts, customers in other languages", p: "That's GlotChat's job: WhatsApp and Telegram in one window, every chat, voice note and photo translated, every reply checked, and nothing sent to the cloud.", link: "pricing"}
+          - {icon: "🌍", h: "Many accounts, customers in other languages", p: "That's GlotChat's job: WhatsApp and Telegram in one window, every chat, voice note and photo translated, every reply checked, and your chat history stays on your PC.", link: "pricing"}
       - type: faq
         k: "FAQ"
         h: "Comparison questions"
         items:
-          - ["Is GlotChat better than a translator extension?", "For one account and occasional translation, an extension may be enough. GlotChat adds many WhatsApp and Telegram accounts in one window, voice-note and photo translation, a check of your replies before sending, and it translates offline instead of sending your chats to a web service."]
+          - ["Is GlotChat better than a translator extension?", "For one account and occasional translation, an extension may be enough. GlotChat adds many WhatsApp and Telegram accounts in one window, voice-note and photo translation, a check of your replies before sending, and top AI translation that doesn't store your messages."]
           - ["Why pay when WhatsApp Web and Telegram Desktop are free?", "They show one account at a time and don't translate your replies. When you run many accounts and talk to customers in other languages, the time lost switching and copy-pasting quickly costs more than a GlotChat plan."]
           - ["Can I try GlotChat before deciding?", "Yes — 50,000 characters of AI translation free, with no time limit. Compare it with your current setup on your real accounts."]
       - type: related
@@ -1152,7 +1152,7 @@ pages:
       - type: hero
         k: "Rambox alternative"
         h1: "The Rambox alternative that <span class=\"grad\">speaks your customers' language</span>"
-        lead: "Rambox, Ferdium, Franz and Wavebox put your chat apps in one window. GlotChat does that too — and translates every message both ways, offline on your PC. Made for people who sell to customers in other countries."
+        lead: "Rambox, Ferdium, Franz and Wavebox put your chat apps in one window. GlotChat does that too — and translates every message both ways with top AI. Made for people who sell to customers in other countries."
         cta2: ["#compare", "See the comparison"]
       - type: table
         id: compare
@@ -1188,7 +1188,7 @@ pages:
           - {icon: "↩", h: "Checked before sending", p: "Write in your language. See what the customer will read, translated back, before it goes."}
           - {icon: "🎙", h: "Voice notes and photos", p: "Voice notes turned into text and text in photos translated, on WhatsApp and Telegram."}
           - {icon: "🗂", h: "Accounts per app", p: "Unlimited accounts of each app on every plan — WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads."}
-          - {icon: "🔒", h: "Offline translation", p: "The translator runs on your PC, so your chats don't go to a cloud translator (unless you turn on DeepL)."}
+          - {icon: "🔒", h: "Private translation", p: "Message text is not stored after translation, and your chat history stays on your PC."}
           - {icon: "⚡", h: "Templates", p: "Your everyday answers saved once and inserted with one click — in every app."}
       - type: faq
         k: "FAQ"
@@ -1289,7 +1289,7 @@ pages:
           - {icon: "🎤", h: "Voice notes into text", p: "Understand long voice messages in seconds, with the translation."}
           - {icon: "🖼", h: "Read documents & screenshots", p: "Passport pages, payment receipts, floor plans with notes — read and translated."}
           - {icon: "🔢", h: "Prices stay exact", p: "Prices, areas, dates and phone numbers are checked in every translation you send."}
-          - {icon: "🛡", h: "Client data stays private", p: "Translation runs on your PC — buyers' messages aren't sent to online translators."}
+          - {icon: "🛡", h: "Client data stays private", p: "Message text is not stored after translation; chat history stays on your PC."}
       - type: faq
         k: "FAQ"
         h: "Real estate questions"
@@ -1313,7 +1313,7 @@ pages:
       - type: hero
         k: "For clinics & medical tourism"
         h1: "Answer international patients <span class=\"grad\">in their own language</span>"
-        lead: "Hair, dental, cosmetic and treatment clinics get most enquiries on WhatsApp and Telegram — in English, German, Arabic, Russian and more. GlotChat puts every coordinator's account in one window and translates every message, offline."
+        lead: "Hair, dental, cosmetic and treatment clinics get most enquiries on WhatsApp and Telegram — in English, German, Arabic, Russian and more. GlotChat puts every coordinator's account in one window and translates every message."
         media: "video:voice"
         media_alt: "A patient's voice note transcribed and translated"
       - type: cards
@@ -1333,13 +1333,13 @@ pages:
           - {icon: "🖼", h: "Photos & reports", p: "Read the text in medical reports, prescriptions and test results patients send."}
           - {icon: "↩", h: "Check before you send", p: "See your reply translated back into your language before the patient reads it."}
           - {icon: "🔔", h: "Never miss an enquiry", p: "Notifications show which coordinator's account a message came to."}
-          - {icon: "🛡", h: "Offline translation", p: "Patient messages are not sent to Google, DeepL or AI services."}
+          - {icon: "🛡", h: "Private translation", p: "Message text is not stored after translation; chat history stays on your PC."}
       - type: faq
         k: "FAQ"
         h: "Clinic questions"
         items:
           - ["Is translation accurate enough for medical topics?", "It's reliable for everyday patient communication — questions, scheduling, prices, travel — and you can check each reply before sending. For diagnoses, consent forms or medical instructions, have the final wording checked by a qualified person."]
-          - ["Are patient messages sent to any server?", "No. Translation, voice transcription and photo reading run on your own PC. WhatsApp and Telegram themselves work as usual."]
+          - ["Are patient messages stored on a server?", "No. The text is translated over an encrypted connection and not stored. Voice transcription and photo reading run on your own PC, and chat history stays there."]
           - ["Can we use it on several computers?", "Business includes up to 3 computers. Larger teams can ask us for a custom offer."]
       - type: related
         k: "More"
@@ -1357,7 +1357,7 @@ pages:
       - type: hero
         k: "For exporters, traders & wholesalers"
         h1: "Talk to buyers in their own language — <span class=\"grad\">while you write in yours</span>"
-        lead: "Quotes, samples, payment terms and shipping updates happen on WhatsApp and Telegram. GlotChat keeps every sales account in one window and translates every message, voice note and photo of an order — offline."
+        lead: "Quotes, samples, payment terms and shipping updates happen on WhatsApp and Telegram. GlotChat keeps every sales account in one window and translates every message, voice note and photo of an order."
         media: "video:photo"
         media_alt: "An order screenshot translated in GlotChat"
       - type: cards
@@ -1463,12 +1463,12 @@ pages:
           - "Each account has its own name, colour and proxy"
           - "Works with WhatsApp and WhatsApp Business"
         - media: video:chat
-          tag: "AI on your PC"
+          tag: "Top AI"
           h: "Every chat translated automatically"
           p: "Customers write in their language, you read yours. You reply in your language and they receive theirs — and before you send, you see what they'll read."
           ticks:
-          - "AI translation runs offline on your PC: private, nothing sent to the cloud"
-          - "No per-message fees, no character limit"
+          - "Claude, ChatGPT, Qwen and Gemini: natural, private, messages not stored"
+          - "No per-message fees: characters included in every plan"
           - "Prices, dates and phone numbers are checked"
         - media: video:notify
           h: "Never answer from the wrong number"
@@ -1492,34 +1492,33 @@ pages:
       - type: promise
         id: private
         k: "Why customers switch to GlotChat"
-        h: "Translation that's <span class=\"grad\">private, offline and unlimited</span>"
-        p: "Most chat translators send every message to a cloud service and charge you per character. GlotChat's AI translates on your own PC."
+        h: "Translation that's <span class=\"grad\">private, natural and fair</span>"
+        p: "Most chat translators give cheap plans a weak engine and charge extra for good AI. GlotChat gives every plan the best AI."
         items:
         - icon: "🔒"
-          h: "100% private"
-          p: "Your customers' messages, prices and phone numbers never leave your computer. Nothing is uploaded to a translation server."
-        - icon: "📴"
-          h: "Works offline"
-          p: "Download the AI once, then it translates without the internet."
-        - icon: "♾️"
-          h: "No character limit"
-          p: "Translate long messages, all day, on every account. No quotas, no translation credits to buy."
+          h: "Private"
+          p: "Message text is not stored after translation. Your chat history, voice notes and photos stay on your computer."
+        - icon: "✨"
+          h: "The best AI"
+          p: "Claude, ChatGPT, Qwen and Gemini on every plan, even the free trial. Translations read like a person wrote them."
+        - icon: "📦"
+          h: "Generous characters"
+          p: "2M, 5M or 12M characters a month, and character packs if you need more. No per-message cost."
         - icon: "💸"
           h: "No extra translation fees"
           p: "AI translation is included in every plan: no API key, no per-message cost, no surprise bill."
-        bad_h: "Typical cloud translators"
+        bad_h: "Typical chat translators"
         bad:
-        - "Send your messages to a cloud server"
-        - "Charge per character or per message"
-        - "Stop translating without internet"
-        - "Monthly character limits"
+        - "Weak engine on the cheap plan"
+        - "Good AI only on expensive plans"
+        - "No check of what the customer reads"
+        - "One account at a time"
         good_h: "GlotChat AI"
         good:
-        - "Translates on your PC"
+        - "Top AI on every plan"
         - "No per-message fees"
-        - "Works offline"
-        - "No character limit"
-        note: "Optional DeepL uses the internet only if you turn it on."
+        - "Back-translation check before sending"
+        - "Unlimited accounts"
       - type: prose
         toc: true
         md: |
@@ -1658,9 +1657,9 @@ pages:
           1. Install GlotChat on Windows 10 or 11 and add your Telegram account (log in or scan the QR code).
           2. Pick your language once. Incoming messages appear translated under the original.
           3. Type your reply in your own language — before it sends, GlotChat shows **what the other person will read**, checks every number, and offers other wordings.
-          4. Voice notes and photo text are translated too, and translation runs **on your own PC**, so your chats aren't sent to a cloud service.
+          4. Voice notes and photo text are translated too, and the text isn't stored after translation, so your chat history stays on your PC.
 
-          **Good for:** real conversations, customers who write in other languages, and anyone who also uses WhatsApp — GlotChat runs WhatsApp accounts in the same window. It translates every major language offline.
+          **Good for:** real conversations, customers who write in other languages, and anyone who also uses WhatsApp — GlotChat runs WhatsApp accounts in the same window. It translates every major language with top AI.
 
           ## Which method should you choose?
 
@@ -1669,12 +1668,12 @@ pages:
           | Reads incoming automatically | No | No | Yes |
           | Translates your reply | By hand | No | Yes (with a check first) |
           | Voice notes & photos | No | No | Yes (GlotChat) |
-          | Stays on your PC | No | No | Yes (GlotChat) |
+          | Chat history stays on your PC | No | No | Yes (GlotChat) |
           | Cost | Free | Free | Paid (GlotChat, 50,000 characters free) |
 
           ## A note on privacy
 
-          Copy-paste and bots send your text to someone else's server. For personal, business or financial chats that matters. An app that translates **offline on your computer** keeps the conversation on your machine — only turn on an online engine if you choose to.
+          Copy-paste and bots send your text to someone else's server. For personal, business or financial chats that matters. An app that keeps your chat history **on your computer** and doesn't store the text it translates is the safer choice.
 
           ## Tips for Telegram in another language
 
@@ -1688,7 +1687,7 @@ pages:
         h: "Quick answers"
         items:
           - ["Can I translate Telegram messages automatically on a PC?", "Yes. An app like GlotChat opens Telegram in its own window, translates incoming messages automatically, and translates your replies before you send them."]
-          - ["Is my Telegram chat sent to an online translator?", "With copy-paste or a bot, yes. GlotChat translates offline on your own computer, so your chats stay on your PC unless you turn on an optional online engine."]
+          - ["Is my Telegram chat sent to an online translator?", "With copy-paste or a bot, your text goes to their server and may be kept. GlotChat translates with top AI and doesn't store the text; your chat history stays on your PC."]
           - ["Can I translate Telegram voice notes?", "Yes. GlotChat transcribes and translates voice notes and reads text inside photos, in addition to normal messages."]
       - type: related
         k: "Next"
@@ -1825,7 +1824,7 @@ pages:
           GlotChat is a Windows app made specifically for running many messaging accounts in one window, with translation built in.
 
           - **Accounts:** as many as you need, each in its own isolated session.
-          - **Good:** one window, per-account notifications, optional proxy per account, and **two-way translation** in every major language that runs on your PC — with a check of what the other person will read before you send. Telegram, Messenger, Instagram, Discord, BAND and Threads run in the same window.
+          - **Good:** one window, per-account notifications, optional proxy per account, and **two-way translation** in every major language with top AI — with a check of what the other person will read before you send. Telegram, Messenger, Instagram, Discord, BAND and Threads run in the same window.
           - **Limits:** Windows only, and it's paid after the trial (50,000 characters free, then from $15 a month).
 
           ## Side-by-side
@@ -1835,7 +1834,7 @@ pages:
           | Accounts | 2 | 3–5 | Several | Many |
           | One window | No | No | Yes | Yes |
           | Notification shows account | Partly | Partly | Partly | Yes |
-          | Translation | No | No | No | Yes (offline) |
+          | Translation | No | No | No | Yes (top AI) |
           | Other apps too | No | No | Yes | Yes |
           | Cost | Free | Free | Free / ~$7 mo | 50,000 characters free, from $15/mo |
 
@@ -1904,7 +1903,7 @@ pages:
           4. **Voice notes:** click *Transcribe* to turn a voice message into text and translate it.
           5. **Photos:** click *Read text* to read and translate invoices, price lists or screenshots.
 
-          Translation runs **offline on your PC** in every major language, so messages aren't sent to Google, DeepL or an AI service. The same works for Telegram accounts in GlotChat.
+          Translation uses **top AI** (Claude, ChatGPT, Qwen, Gemini) in every major language, and the text isn't stored after translation. The same works for Telegram accounts in GlotChat.
 
           ## How to translate WhatsApp voice messages
 
@@ -1923,7 +1922,7 @@ pages:
           | Voice notes | No | Rarely | Yes |
           | Photos | No | No | Yes |
           | Many accounts | No | Usually no | Yes, + Telegram |
-          | Messages stay on your PC | No | Usually no | Yes |
+          | Chat history stays on your PC | No | Usually no | Yes |
 
           ## Tips for translations customers trust
 
@@ -1939,8 +1938,8 @@ pages:
         h: "Quick answers"
         items:
           - ["Can WhatsApp Web translate messages?", "WhatsApp Web has no built-in translation for chats. You need to copy messages into a translator, use an extension, or use a desktop app with translation built in, like GlotChat."]
-          - ["How do I translate a WhatsApp voice message on my computer?", "Transcribe it to text first, then translate it. GlotChat does both with one click, offline, for about 100 spoken languages."]
-          - ["Is it safe to paste customer messages into online translators?", "It sends the text to a third party. For personal, medical or financial details, use a translator that works offline on your own computer."]
+          - ["How do I translate a WhatsApp voice message on my computer?", "Transcribe it to text first, then translate it. GlotChat does both with one click, for about 100 spoken languages."]
+          - ["Is it safe to paste customer messages into online translators?", "It sends the text to a third party. For personal, medical or financial details, use a translator that doesn't store your messages."]
       - type: related
         k: "Next"
         h: "Keep reading"
@@ -2060,7 +2059,7 @@ pages:
 
           ## 1. GlotChat — best for customers in other languages
 
-          GlotChat runs **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads** in one window on Windows, with several accounts of each app. What makes it different: every chat is **translated both ways** in every major language. Incoming messages show a translation under the original, and your reply is translated before you send it — with what the customer will read shown first. On WhatsApp and Telegram, voice notes and text in photos are translated too. The translator runs offline on your PC.
+          GlotChat runs **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads** in one window on Windows, with several accounts of each app. What makes it different: every chat is **translated both ways** in every major language. Incoming messages show a translation under the original, and your reply is translated before you send it — with what the customer will read shown first. On WhatsApp and Telegram, voice notes and text in photos are translated too. Translation uses top AI and the text isn't stored.
 
           - **Best for:** sellers, exporters, agencies and support teams with international customers.
           - **Not for:** Mac users, or people who need Slack, email and other work apps.
@@ -2123,7 +2122,7 @@ pages:
         h: "Quick answers"
         items:
           - ["What is the best all-in-one messenger app?", "It depends on what you need. For customers in other languages, GlotChat — it's the only one here that translates chats both ways. For many work apps, Rambox or Wavebox. For free and open source, Ferdium."]
-          - ["Which all-in-one messenger translates messages?", "GlotChat translates every chat in WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, both ways, in every major language — offline on your PC."]
+          - ["Which all-in-one messenger translates messages?", "GlotChat translates every chat in WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, both ways, in every major language, with top AI."]
           - ["Can I use several WhatsApp accounts in one app?", "Yes. All five apps in this list can open several WhatsApp accounts side by side."]
           - ["Is there a free all-in-one messenger?", "Ferdium is free. Rambox, Franz and Wavebox have limited free plans. GlotChat gives you 50,000 characters free, with unlimited accounts."]
       - type: related
@@ -2233,7 +2232,7 @@ pages:
           - {icon: "🔗", h: "Official linking", p: "WhatsApp accounts are linked with WhatsApp's own Linked devices feature, by scanning a QR code with your phone."}
           - {icon: "🤚", h: "Never sends by itself", p: "GlotChat only sends what you write and confirm. No bots, no bulk messages, no automatic replies."}
           - {icon: "💻", h: "Chats stay on your PC", p: "Messages, contacts and media are stored only on your computer. Text you translate is passed to an AI translation service and not stored."}
-          - {icon: "🔒", h: "Offline translation", p: "Translation, voice transcription and photo reading run on your PC, not on a cloud service (unless you turn on DeepL)."}
+          - {icon: "🔒", h: "Private translation", p: "Message text is not stored after translation. Voice transcription and photo reading run on your PC."}
           - {icon: "🧱", h: "Every account sealed", p: "Each account has its own isolated session and storage, and optionally its own proxy — logins never mix."}
       - type: prose
         md: |
@@ -2340,7 +2339,7 @@ pages:
       - type: hero
         k: "Chinese ↔ English"
         h1: "Chinese ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Chinese? GlotChat translates every message into English under the original — and turns your English reply into natural Chinese before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Chinese? GlotChat translates every message into English under the original — and turns your English reply into natural Chinese before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Chinese customers"
         h: "Read in English, reply in Chinese"
@@ -2356,7 +2355,7 @@ pages:
         h: "Everything you need to sell in Chinese"
         items:
           - {icon: "⭐", h: "Simplified & Traditional", p: "Both Chinese scripts are supported — pick the one your customer uses."}
-          - {icon: "🎙", h: "Chinese voice notes", p: "Click Transcribe under a Chinese voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Chinese voice notes", p: "Click Transcribe under a Chinese voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Chinese."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2367,8 +2366,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Chinese to English automatically?", "Yes. GlotChat translates every incoming Chinese message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Chinese without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Chinese and shows what the customer will read before you send it."]
-          - ["Does it translate Chinese voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Chinese audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Chinese voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Chinese audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2385,7 +2384,7 @@ pages:
       - type: hero
         k: "Arabic ↔ English"
         h1: "Arabic ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Arabic? GlotChat translates every message into English under the original — and turns your English reply into natural Arabic before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Arabic? GlotChat translates every message into English under the original — and turns your English reply into natural Arabic before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Arabic customers"
         h: "Read in English, reply in Arabic"
@@ -2401,7 +2400,7 @@ pages:
         h: "Everything you need to sell in Arabic"
         items:
           - {icon: "⭐", h: "Right-to-left, done right", p: "Arabic messages and your Arabic replies display right-to-left, mixed correctly with numbers and prices."}
-          - {icon: "🎙", h: "Arabic voice notes", p: "Click Transcribe under a Arabic voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Arabic voice notes", p: "Click Transcribe under a Arabic voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Arabic."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2412,8 +2411,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Arabic to English automatically?", "Yes. GlotChat translates every incoming Arabic message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Arabic without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Arabic and shows what the customer will read before you send it."]
-          - ["Does it translate Arabic voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Arabic audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Arabic voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Arabic audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2430,7 +2429,7 @@ pages:
       - type: hero
         k: "Spanish ↔ English"
         h1: "Spanish ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Spanish? GlotChat translates every message into English under the original — and turns your English reply into natural Spanish before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Spanish? GlotChat translates every message into English under the original — and turns your English reply into natural Spanish before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Spanish customers"
         h: "Read in English, reply in Spanish"
@@ -2446,7 +2445,7 @@ pages:
         h: "Everything you need to sell in Spanish"
         items:
           - {icon: "⭐", h: "Spain and Latin America", p: "Natural Spanish for customers from Madrid to Mexico City and Buenos Aires."}
-          - {icon: "🎙", h: "Spanish voice notes", p: "Click Transcribe under a Spanish voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Spanish voice notes", p: "Click Transcribe under a Spanish voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Spanish."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2457,16 +2456,16 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Spanish to English automatically?", "Yes. GlotChat translates every incoming Spanish message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Spanish without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Spanish and shows what the customer will read before you send it."]
-          - ["Does it translate Spanish voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Spanish audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Spanish voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Spanish audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
         items: ["whatsapp-translator", "telegram-translator", "translate/portuguese-english"]
 
   translate/portuguese-english:
-    title: "Portuguese to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Portuguese and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
+    title: "Portuguese to English Translator for Chats — Brazil & Portugal (Free)"
+    description: "Read Brazilian customers in English, reply in natural Portuguese — Claude & ChatGPT inside WhatsApp, Telegram and Instagram. Voice notes too. Free trial."
     keywords: "portuguese to english whatsapp translator, english to portuguese whatsapp, translate portuguese whatsapp messages, portuguese telegram translator, portuguese english chat translator"
     short: "Portuguese ↔ English"
     icon: "🌐"
@@ -2475,7 +2474,7 @@ pages:
       - type: hero
         k: "Portuguese ↔ English"
         h1: "Portuguese ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Portuguese? GlotChat translates every message into English under the original — and turns your English reply into natural Portuguese before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Portuguese? GlotChat translates every message into English under the original — and turns your English reply into natural Portuguese before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Portuguese customers"
         h: "Read in English, reply in Portuguese"
@@ -2491,7 +2490,7 @@ pages:
         h: "Everything you need to sell in Portuguese"
         items:
           - {icon: "⭐", h: "Brazil or Portugal", p: "Choose Brazilian or European Portuguese for your replies."}
-          - {icon: "🎙", h: "Portuguese voice notes", p: "Click Transcribe under a Portuguese voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Portuguese voice notes", p: "Click Transcribe under a Portuguese voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Portuguese."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2502,8 +2501,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Portuguese to English automatically?", "Yes. GlotChat translates every incoming Portuguese message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Portuguese without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Portuguese and shows what the customer will read before you send it."]
-          - ["Does it translate Portuguese voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Portuguese audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Portuguese voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Portuguese audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2520,7 +2519,7 @@ pages:
       - type: hero
         k: "Russian ↔ English"
         h1: "Russian ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Russian? GlotChat translates every message into English under the original — and turns your English reply into natural Russian before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Russian? GlotChat translates every message into English under the original — and turns your English reply into natural Russian before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Russian customers"
         h: "Read in English, reply in Russian"
@@ -2536,7 +2535,7 @@ pages:
         h: "Everything you need to sell in Russian"
         items:
           - {icon: "⭐", h: "Telegram-ready", p: "Russian speakers live on Telegram — every Telegram chat, group and voice note translated.", link: "telegram-translator"}
-          - {icon: "🎙", h: "Russian voice notes", p: "Click Transcribe under a Russian voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Russian voice notes", p: "Click Transcribe under a Russian voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Russian."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2547,16 +2546,16 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Russian to English automatically?", "Yes. GlotChat translates every incoming Russian message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Russian without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Russian and shows what the customer will read before you send it."]
-          - ["Does it translate Russian voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Russian audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Russian voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Russian audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
         items: ["whatsapp-translator", "telegram-translator", "translate/turkish-english"]
 
   translate/turkish-english:
-    title: "Turkish to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Turkish and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
+    title: "Turkish to English Translator for Chats — Natural AI, Both Ways (Free)"
+    description: "Read Turkish customers in English, reply in natural Turkish — Claude & ChatGPT inside WhatsApp, Telegram and Instagram. Voice notes too. Free trial."
     keywords: "turkish to english whatsapp translator, english to turkish whatsapp, translate turkish whatsapp messages, turkish telegram translator, turkish english chat translator"
     short: "Turkish ↔ English"
     icon: "🌐"
@@ -2565,7 +2564,7 @@ pages:
       - type: hero
         k: "Turkish ↔ English"
         h1: "Turkish ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Turkish? GlotChat translates every message into English under the original — and turns your English reply into natural Turkish before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Turkish? GlotChat translates every message into English under the original — and turns your English reply into natural Turkish before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Turkish customers"
         h: "Read in English, reply in Turkish"
@@ -2581,7 +2580,7 @@ pages:
         h: "Everything you need to sell in Turkish"
         items:
           - {icon: "⭐", h: "Prices and dates checked", p: "Turkish writes numbers differently — GlotChat checks every price and date in your reply."}
-          - {icon: "🎙", h: "Turkish voice notes", p: "Click Transcribe under a Turkish voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Turkish voice notes", p: "Click Transcribe under a Turkish voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Turkish."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2592,8 +2591,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Turkish to English automatically?", "Yes. GlotChat translates every incoming Turkish message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Turkish without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Turkish and shows what the customer will read before you send it."]
-          - ["Does it translate Turkish voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Turkish audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Turkish voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Turkish audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2610,7 +2609,7 @@ pages:
       - type: hero
         k: "French ↔ English"
         h1: "French ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in French? GlotChat translates every message into English under the original — and turns your English reply into natural French before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in French? GlotChat translates every message into English under the original — and turns your English reply into natural French before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "French customers"
         h: "Read in English, reply in French"
@@ -2626,7 +2625,7 @@ pages:
         h: "Everything you need to sell in French"
         items:
           - {icon: "⭐", h: "Europe, Canada, Africa", p: "One translator for French-speaking customers on three continents."}
-          - {icon: "🎙", h: "French voice notes", p: "Click Transcribe under a French voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "French voice notes", p: "Click Transcribe under a French voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from French."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2637,8 +2636,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from French to English automatically?", "Yes. GlotChat translates every incoming French message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in French without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into French and shows what the customer will read before you send it."]
-          - ["Does it translate French voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the French audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate French voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the French audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2655,7 +2654,7 @@ pages:
       - type: hero
         k: "Korean ↔ English"
         h1: "Korean ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Korean? GlotChat translates every message into English under the original — and turns your English reply into natural Korean before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Korean? GlotChat translates every message into English under the original — and turns your English reply into natural Korean before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Korean customers"
         h: "Read in English, reply in Korean"
@@ -2671,7 +2670,7 @@ pages:
         h: "Everything you need to sell in Korean"
         items:
           - {icon: "⭐", h: "BAND too", p: "Korean partners often use BAND — GlotChat translates BAND chats as well.", link: "band-translator"}
-          - {icon: "🎙", h: "Korean voice notes", p: "Click Transcribe under a Korean voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Korean voice notes", p: "Click Transcribe under a Korean voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Korean."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2682,8 +2681,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Korean to English automatically?", "Yes. GlotChat translates every incoming Korean message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Korean without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Korean and shows what the customer will read before you send it."]
-          - ["Does it translate Korean voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Korean audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Korean voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Korean audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2700,7 +2699,7 @@ pages:
       - type: hero
         k: "Vietnamese ↔ English"
         h1: "Vietnamese ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Vietnamese? GlotChat translates every message into English under the original — and turns your English reply into natural Vietnamese before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Vietnamese? GlotChat translates every message into English under the original — and turns your English reply into natural Vietnamese before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Vietnamese customers"
         h: "Read in English, reply in Vietnamese"
@@ -2716,7 +2715,7 @@ pages:
         h: "Everything you need to sell in Vietnamese"
         items:
           - {icon: "⭐", h: "Supplier chats", p: "Quotes, samples and shipping updates with Vietnamese factories, translated both ways."}
-          - {icon: "🎙", h: "Vietnamese voice notes", p: "Click Transcribe under a Vietnamese voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Vietnamese voice notes", p: "Click Transcribe under a Vietnamese voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Vietnamese."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2727,8 +2726,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Vietnamese to English automatically?", "Yes. GlotChat translates every incoming Vietnamese message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Vietnamese without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Vietnamese and shows what the customer will read before you send it."]
-          - ["Does it translate Vietnamese voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Vietnamese audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Vietnamese voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Vietnamese audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2745,7 +2744,7 @@ pages:
       - type: hero
         k: "Indonesian ↔ English"
         h1: "Indonesian ↔ English translator <span class=\"grad\">for WhatsApp & Telegram</span>"
-        lead: "Customers write in Indonesian? GlotChat translates every message into English under the original — and turns your English reply into natural Indonesian before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, offline on your PC."
+        lead: "Customers write in Indonesian? GlotChat translates every message into English under the original — and turns your English reply into natural Indonesian before you send it. In WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads, with top AI."
       - type: split
         k: "Indonesian customers"
         h: "Read in English, reply in Indonesian"
@@ -2761,7 +2760,7 @@ pages:
         h: "Everything you need to sell in Indonesian"
         items:
           - {icon: "⭐", h: "Malay too", p: "Bahasa Melayu is supported as well, for customers in Malaysia and Brunei."}
-          - {icon: "🎙", h: "Indonesian voice notes", p: "Click Transcribe under a Indonesian voice note on WhatsApp or Telegram: it becomes text and is translated — offline."}
+          - {icon: "🎙", h: "Indonesian voice notes", p: "Click Transcribe under a Indonesian voice note on WhatsApp or Telegram: it becomes text and is translated."}
           - {icon: "🖼", h: "Photos and screenshots", p: "Text in photos — price lists, labels, receipts — read and translated from Indonesian."}
           - {icon: "🔢", h: "Numbers checked", p: "Every price, quantity, date and phone number in your reply is checked before it goes out."}
           - {icon: "🗂", h: "Many accounts", p: "Several WhatsApp and Telegram accounts side by side — each translated the same way."}
@@ -2772,8 +2771,8 @@ pages:
         items:
           - ["Can I translate WhatsApp messages from Indonesian to English automatically?", "Yes. GlotChat translates every incoming Indonesian message into English and shows it under the original, in every chat and on every account."]
           - ["Can I reply in Indonesian without speaking it?", "Yes. Write in English and press Enter: GlotChat translates your reply into Indonesian and shows what the customer will read before you send it."]
-          - ["Does it translate Indonesian voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Indonesian audio into text and translates it, offline on your PC."]
-          - ["Is my chat sent to an online translator?", "No. Translation runs offline on your computer. Only if you turn on the optional DeepL engine is text sent to DeepL."]
+          - ["Does it translate Indonesian voice notes?", "Yes, on WhatsApp and Telegram. Click Transcribe under the voice note: GlotChat turns the Indonesian audio into text on your PC and translates it."]
+          - ["Is my chat sent to an online translator?", "The text is translated online by top AI over an encrypted connection and is not stored. Your chat history stays on your computer."]
       - type: related
         k: "Keep exploring"
         h: "Related"
@@ -2986,7 +2985,7 @@ pages:
     - type: dl_hero
       k: Free download · Windows 10 & 11
       h1: Download GlotChat <span class="grad">for Windows</span>
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in one window, every message translated on your PC. Installs in about a minute — then 50,000 characters of AI translation are yours free."
+      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in one window, every message translated by top AI. Installs in about a minute — then 50,000 characters of AI translation are yours free."
       card:
       - "7 chat apps, many accounts"
       - Text, voice & photo translation
@@ -3024,7 +3023,7 @@ pages:
       - - Free disk space
         - 2 GB
       - - Internet
-        - Needed for the chat apps (translation is offline)
+        - Needed for the chat apps and AI translation
       - - Admin rights
         - Not needed
       - - Installer
@@ -3110,7 +3109,7 @@ pages:
         2. The text is translated into your language and shown under the image.
         3. Reply in your language; the customer receives theirs.
 
-        It reads Latin script, Arabic, Cyrillic, Chinese, Korean, Thai and more. Recognition and translation run on your computer, so the image is never uploaded to a translation service.
+        It reads Latin script, Arabic, Cyrillic, Chinese, Korean, Thai and more. Text recognition runs on your computer, so the image itself is never uploaded.
 
         ## What about voice notes?
 
@@ -3140,7 +3139,7 @@ pages:
       - - Can WhatsApp translate a picture?
         - No. WhatsApp has no built-in image translation. Use your phone's camera translation, the Windows Snipping Tool's text actions, or GlotChat's Read text button, which recognises and translates the image inside the chat.
       - - Is my screenshot uploaded when I translate it?
-        - Phone translator apps and translation websites usually send the image or text to an online service. GlotChat recognises and translates it on your own PC.
+        - Phone translator apps and translation websites usually send the image or text to an online service. GlotChat reads the text on your own PC and only the text is translated.
       - - Which scripts can be recognised?
         - GlotChat reads Latin script (English, Spanish, Portuguese and more), Arabic, Cyrillic (Russian), Chinese, Korean, Thai and others, and translates the text into your language.
     - type: related

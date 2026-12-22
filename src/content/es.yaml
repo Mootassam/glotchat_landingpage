@@ -37,7 +37,7 @@ ui:
     th: "Traductor de Threads"
     th_s: "Mensajes de Threads en cualquier idioma"
     aitr: "Traductor de chat con IA"
-    aitr_s: "IA sin conexión en tu PC + Corregir errores"
+    aitr_s: "Traducción con Claude, ChatGPT y Qwen + Corregir errores"
     alt: "Alternativa a Rambox"
     buy: "Cómo comprar"
     safe: "¿Es seguro?"
@@ -125,7 +125,7 @@ ui:
     h: "Traducción con la mejor IA"
     all: "Gratis en todos los planes — y en la prueba gratuita"
     extra: "Pro y Business"
-    ai_pc: "IA en tu PC"
+    ai_pc: "La mejor IA"
     own_key: "Tu propia clave · planes de pago"
   cheaper:
     h: "Hasta 5× más barato que otros traductores de chat"
@@ -136,20 +136,20 @@ ui:
     p: "Muchos traductores de chat dan a su plan más barato un motor débil. En GlotChat todos usan Claude, ChatGPT y Qwen — incluso en la prueba gratuita."
     every: "Todos los planes · también la prueba"
     pro: "Pro y Business"
-    pc_name: "IA sin conexión gratis en tu PC"
+    pc_name: "Gemini"
     own_key: "Tu propia clave · todos los planes de pago"
     tag:
       claude: "Traducciones naturales, como escritas por una persona — nuestra favorita."
       openai: "Traducción diaria rápida y fiable en todos los idiomas principales."
       qwen: "La IA de Alibaba — traducción rápida y fiable en todos los idiomas principales."
       deepl: "Traducción premium para idiomas europeos, con tu propia clave de DeepL."
-      pc: "Traduce en tu propio ordenador — sin internet y sin límite de caracteres. Mejor en PC con 16 GB."
+      pc: "La IA de Google — traducción rápida y natural en todos los idiomas principales."
     points: ["Traducción en menos de 1 segundo", "Todos los idiomas principales", "Los mensajes nunca se guardan", "Cambia de motor con un clic"]
     cta: "Pruébalo gratis — 50.000 caracteres"
     p2: "También en la prueba gratis."
     s_every: "Todos los planes"
     s_key: "Tu propia clave"
-    s_pc: "IA sin internet"
+    s_pc: "Gemini"
   vs_others:
     k: "Comparación"
     h: "La misma IA. <span class=\"grad\">Por una fracción del precio.</span>"
@@ -161,15 +161,15 @@ ui:
     - ["Traducción nivel GPT", "$48 por 1,5M de caracteres", "$15 al mes por 2M de caracteres"]
     - ["5 millones de caracteres", "$128–188 por 4,5M", "$29 al mes"]
     - ["DeepL", "Solo en el plan de $70", "En cualquier plan de pago, con tu propia clave de DeepL"]
-    - ["IA sin conexión en tu PC", "No está en sus planes", "Incluida en Pro y Business"]
+    - ["Se acaban los caracteres", "Pasar a un plan más caro", "Añade un paquete de caracteres cuando quieras"]
     note: "«Otros traductores de chat»: precios públicos de una app de traducción de chat popular entre vendedores, consultados en diciembre de 2026."
     cta: "Cámbiate gratis — 50.000 caracteres"
   plan_f:
     apps_all: "Todas las apps incluidas"
     translate: Traducción de texto, voz y fotos
     engines: "Traducción con Claude, ChatGPT y Qwen"
-    extras: "+ IA en tu propio PC (sin conexión)"
-    no_extras: "Sin IA en tu PC"
+    extras: "+ Más caracteres cada mes"
+    no_extras: "Cantidad estándar de caracteres"
     templates: Respuestas rápidas · interfaz EN / 中文 / RU
     updates: Todas las actualizaciones incluidas
     apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads
@@ -213,12 +213,12 @@ ui:
     refund: Política de reembolso
     trademark: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads son marcas de sus respectivos propietarios. GlotChat es un producto independiente y no está afiliado, respaldado ni patrocinado por ninguno de ellos.
   og_kicker: "Mensajería todo en uno con traducción para PC"
-  og_sub: Texto, notas de voz y fotos traducidos sin conexión en tu PC.
+  og_sub: Texto, notas de voz y fotos traducidos con la mejor IA.
   og_chips:
   - 7 apps, una ventana
   - Todos los idiomas principales
   - 50.000 caracteres gratis
-  app_description: "App de mensajería todo en uno para Windows que reúne muchas cuentas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en una ventana — cada una aislada, con sus notificaciones y su proxy — y traduce los chats sin internet en todos los idiomas principales (y en WhatsApp y Telegram también notas de voz y fotos), revisando cada traducción antes de enviarla."
+  app_description: "App de mensajería todo en uno para Windows que reúne muchas cuentas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en una ventana — cada una aislada, con sus notificaciones y su proxy — y traduce los chats con la mejor IA en todos los idiomas principales (y en WhatsApp y Telegram también notas de voz y fotos), revisando cada traducción antes de enviarla."
   feature_list:
   - Varias cuentas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en una ventana
   - Sesión aislada y proxy opcional por cuenta
@@ -230,7 +230,7 @@ ui:
   - Traducción del texto de fotos (OCR)
   - Lista de palabras que no se traducen para marcas
   - Plantillas de respuesta rápida
-  - Traducción sin internet en tu PC
+  - Traducción con la mejor IA (Claude, ChatGPT, Qwen, Gemini)
   - Interfaz en inglés, chino y ruso
   msg:
     general: ¡Hola! Me interesa GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads + traducción). ¿Me cuentas más?
@@ -379,7 +379,7 @@ pages:
       - - ¿Qué tal es la traducción?
         - 'Muy buena para la conversación comercial diaria — precios, pedidos, citas, preguntas. Y no tienes que adivinar: antes de enviar, GlotChat te muestra qué leerá el cliente, comprueba cada número y te ofrece otras formas. Para contratos o textos médicos, que los revise una persona.'
       - - ¿La traducción necesita internet?
-        - No. La traducción, la transcripción de voz y la lectura de fotos funcionan en tu PC. Descargas cada paquete de idioma una vez (el inglés viene incluido). WhatsApp y Telegram, claro, sí necesitan internet.
+        - Sí. La traducción la hace en línea la mejor IA (Claude, ChatGPT, Qwen, Gemini) por una conexión cifrada, y el texto de los mensajes no se guarda. La transcripción de voz y la lectura de fotos funcionan en tu PC, y tu historial de chats se queda ahí.
       - - ¿Qué ordenador necesito?
         - 'Windows 10 u 11 (64 bits). Cada cuenta usa unos 300–450 MB de memoria: 8 GB de RAM bastan para unas 10 cuentas, 16 GB o más para 20–30.'
       - - ¿Cómo pago y recibo el programa?
@@ -438,17 +438,17 @@ pages:
         - ["¿Puedo mejorar el plan o añadir ordenadores?", "Sí, cuando quieras. Solo pagas la diferencia por lo que queda de tu plan. Para más ordenadores o una licencia de por vida, pide una oferta a medida."]
 
   whatsapp-translator:
-    title: Traductor de WhatsApp para PC – Chats, voz y fotos, sin internet
+    title: Traductor de WhatsApp para PC – Chats, voz y fotos con la mejor IA
     description: 'Traduce chats de WhatsApp en ambos sentidos en tu PC: mensajes, notas de voz y texto de fotos, en todos los idiomas principales — con revisión antes de enviar.'
     keywords: traductor whatsapp, traductor de whatsapp para pc, traducir mensajes de whatsapp, traducir audios de whatsapp, whatsapp traducción automática
     short: Traductor de WhatsApp
     icon: 🌐
-    og_heading: Traductor de WhatsApp para PC — chats, notas de voz y fotos, sin internet
+    og_heading: Traductor de WhatsApp para PC — chats, notas de voz y fotos
     blocks:
     - type: hero
       k: Traductor de WhatsApp para PC
       h1: Traduce cada chat de WhatsApp — <span class="grad">en ambos sentidos, dentro de WhatsApp</span>
-      lead: Los mensajes de los clientes se traducen bajo el original. Tus respuestas se traducen antes de enviarse — y ves qué leerá el cliente. También notas de voz y fotos, en todos los idiomas principales, sin internet en tu PC.
+      lead: Los mensajes de los clientes se traducen bajo el original. Tus respuestas se traducen antes de enviarse — y ves qué leerá el cliente. También notas de voz y fotos, en todos los idiomas principales, con la mejor IA.
       media: video:chat
       media_alt: Un chat de WhatsApp traducido entre francés y español en GlotChat
     - type: ai_engines
@@ -487,7 +487,7 @@ pages:
         p: Precios, cantidades, fechas, teléfonos y enlaces se comprueban en cada traducción. Tus marcas nunca se traducen.
       - icon: 🛡
         h: Privado por diseño
-        p: La traducción se hace en tu PC. Los mensajes de tus clientes nunca se envían a Google, DeepL ni a ninguna IA.
+        p: La traducción va por una conexión cifrada y el texto de los mensajes no se guarda. Tu historial de chats se queda en tu PC.
     - type: split
       k: Revisa antes de enviar
       h: Nunca envíes una traducción que no puedes leer
@@ -524,9 +524,9 @@ pages:
       - - ¿Cómo sé que la traducción es correcta?
         - Antes de enviar, GlotChat muestra tu traducción traducida de vuelta a tu idioma («Leerá»). Además comprueba cada precio, fecha y teléfono, y te ofrece otras formas si quieres.
       - - ¿Traduce los audios de WhatsApp?
-        - 'Sí. Haz clic en Transcribir bajo una nota de voz: GlotChat la convierte en texto y la traduce, sin internet. Reconoce unos 100 idiomas y los audios largos muestran su progreso.'
+        - 'Sí. Haz clic en Transcribir bajo una nota de voz: GlotChat la convierte en texto en tu PC y la traduce. Reconoce unos 100 idiomas y los audios largos muestran su progreso.'
       - - ¿Necesito internet para traducir?
-        - Solo una vez, para descargar cada paquete de idioma. Después la traducción funciona sin internet en tu PC.
+        - Sí. La traducción la hace en línea la mejor IA y el texto de los mensajes no se guarda. La voz y las fotos se leen en tu PC.
       - - ¿También traduce Telegram?
         - Sí — la misma traducción funciona en las cuentas de Telegram. Mira la página del traductor de Telegram.
     - type: related
@@ -671,7 +671,7 @@ pages:
     short: "Traductor de BAND"
     icon: "👥"
     og_heading: "Traductor de BAND: cada chat de BAND en tu idioma"
-    og_sub: "Varias cuentas de BAND en tu PC, cada chat traducido sin conexión."
+    og_sub: "Varias cuentas de BAND en tu PC, cada chat traducido."
     blocks:
       - type: hero
         k: "Traductor de BAND para PC"
@@ -701,7 +701,7 @@ pages:
         k: "Lo que obtienes"
         h: "Para equipos, grupos y socios en BAND"
         items:
-          - {icon: "🌐", h: "Cada chat traducido", p: "Los mensajes de chat de BAND se traducen solos a tu idioma — Todos los idiomas principales, sin conexión en tu PC."}
+          - {icon: "🌐", h: "Cada chat traducido", p: "Los mensajes de chat de BAND se traducen solos a tu idioma — todos los idiomas principales, con la mejor IA."}
           - {icon: "↩", h: "Revisión «Leerán»", p: "Ve tu respuesta traducida de vuelta antes de enviarla, con precios y cifras revisados."}
           - {icon: "🗂", h: "Muchas cuentas de BAND", p: "Cada cuenta aislada, con su propio inicio de sesión y notificaciones — tantas como incluya tu plan."}
           - {icon: "⚡", h: "Plantillas", p: "Guarda las respuestas que escribes cada día e insértalas con un clic."}
@@ -722,7 +722,7 @@ pages:
 
   threads-translator:
     title: "Traductor de Threads — Traduce mensajes de Threads en PC"
-    description: "Traduce los mensajes directos de Threads en Windows y ten varios perfiles de Threads abiertos junto a WhatsApp y Telegram. IA o sin conexión. Prueba gratis."
+    description: "Traduce los mensajes directos de Threads en Windows y ten varios perfiles de Threads abiertos junto a WhatsApp y Telegram. Claude, ChatGPT, Qwen o Gemini. Prueba gratis."
     keywords: "traductor de threads, traducir mensajes de threads, threads en pc, varias cuentas de threads, traducir dm de threads"
     short: "Traductor de Threads"
     icon: "🧵"
@@ -757,7 +757,7 @@ pages:
         k: "Qué incluye"
         h: "Para marcas y vendedores en Threads"
         items:
-          - {icon: "🌐", h: "Cada mensaje traducido", p: "Los mensajes de Threads que recibes se traducen solos a tu idioma — con GlotChat AI o la traducción clásica sin conexión, en tu PC."}
+          - {icon: "🌐", h: "Cada mensaje traducido", p: "Los mensajes de Threads que recibes se traducen solos a tu idioma — con Claude, ChatGPT, Qwen o Gemini."}
           - {icon: "↩", h: "Comprobación “Leerán”", p: "Ve tu respuesta traducida de vuelta antes de enviarla. Se comprueban precios y números."}
           - {icon: "✨", h: "Corregir errores", p: "Un clic corrige la ortografía y la gramática de lo que escribiste antes de traducirlo y enviarlo.", link: "ai-chat-translator"}
           - {icon: "⚡", h: "Plantillas", p: "Guarda las respuestas que escribes cada día e insértalas con un clic — traducidas como todo."}
@@ -777,18 +777,18 @@ pages:
         h: "Relacionado"
         items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
   ai-chat-translator:
-    title: "Traductor de chat con IA para PC — Privado y gratis"
-    description: "GlotChat AI traduce WhatsApp, Telegram, Instagram y más con una IA que funciona en tu propio PC: frases naturales, Corregir errores, sin nube y sin coste de API."
-    keywords: "traductor de chat con ia, traductor ia sin conexión, traducción ia para whatsapp, traductor ia pc, traducción ia privada, corregir gramática antes de enviar"
+    title: "Traductor de chat con IA para PC — Claude, ChatGPT, Qwen, prueba gratis"
+    description: "GlotChat AI traduce WhatsApp, Telegram, Instagram, TikTok y más con Claude, ChatGPT, Qwen y Gemini: frases naturales, Corregir errores en un clic, sin clave API y sin guardar tus mensajes."
+    keywords: "traductor de chat con ia, traducción ia para whatsapp, traductor claude, traductor chatgpt, traductor ia pc, corregir gramática antes de enviar, traducción qwen"
     short: "Traductor de chat con IA"
     icon: "✨"
-    og_heading: "Traducción de chats con IA que funciona en tu PC"
-    og_sub: "Traducciones naturales y Corregir errores en un clic — sin conexión, privado, gratis."
+    og_heading: "Traducción de chats con la mejor IA del mundo"
+    og_sub: "Traducciones naturales y Corregir errores en un clic — la mejor IA, mensajes no guardados."
     blocks:
       - type: hero
         k: "GlotChat AI"
-        h1: "Traducción con IA para cada chat — <span class=\"grad\">en tu propio PC</span>"
-        lead: "GlotChat AI traduce tus chats de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads con un modelo de IA que vive en tu ordenador. Entiende la jerga, el lenguaje de venta, los descuentos y los precios — y nunca envía los mensajes de tus clientes a la nube."
+        h1: "Traducción con IA para cada chat — <span class=\"grad\">con la mejor IA del mundo</span>"
+        lead: "GlotChat AI traduce tus chats de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok con Claude, ChatGPT, Qwen y Gemini. Entiende la jerga, el lenguaje de venta, los descuentos y los precios — y el texto de los mensajes no se guarda tras la traducción."
       - type: ai_engines
         soft: true
       - type: steps
@@ -796,39 +796,39 @@ pages:
         k: "Cómo funciona"
         h: "Activa la traducción con IA en tres pasos"
         items:
-          - ["Elige traducción con IA", "Abre Idiomas en GlotChat y elige ✨ Traducción con IA."]
-          - ["Descárgala una vez", "Haz clic en Descargar IA (unos 1,6 GB, una sola vez). Puedes seguir chateando mientras descarga — se pausa si cae internet y continúa donde se quedó."]
-          - ["Chatea en cualquier idioma", "Ahora cada chat se traduce con la IA de tu PC — 36 idiomas listos, nada más que descargar."]
+          - ["Abre Idiomas", "Abre la página Idiomas en GlotChat y revisa tu idioma."]
+          - ["Elige un motor de IA", "Claude (por defecto), ChatGPT, Qwen o Gemini. Cambia en un clic — nada que descargar, sin clave."]
+          - ["Chatea en cualquier idioma", "Ahora cada chat se traduce: los clientes escriben en su idioma y tú lees y respondes en el tuyo."]
       - type: split
         k: "Por qué IA"
-        h: "Traducciones que parecen escritas por una persona"
-        p: "Los traductores palabra por palabra fallan con el lenguaje de venta. GlotChat AI lee el mensaje entero, así promociones, tallas, preguntas de envío y charla informal salen como las diría un nativo."
-        ticks: ["Los descuentos se traducen con su sentido real", "Tallas, cantidades y precios se conservan", "Jerga y saludos naturales"]
+        h: "Traducciones que suenan como escritas por una persona"
+        p: "Los traductores palabra por palabra se equivocan con el lenguaje de venta. GlotChat AI lee el mensaje completo, así promociones, tallas, preguntas de envío y charla cotidiana salen como las diría un nativo."
+        ticks: ["满200减30 → «30 de descuento a partir de 200»", "打8折 → «20 % de descuento»", "亲，明天能发货吗？ → «Hola, ¿puedes enviarlo mañana?»"]
         mock:
           top: "<span>Traducido por <b>GlotChat AI</b></span><span>del chino</span>"
-          main: "¿Este bolso viene en negro? 30 de descuento al gastar 200 o más"
+          main: "¿Este bolso viene en negro? 30 de descuento a partir de 200"
           notes: [["back", "这款包包有黑色的吗？满200减30"]]
       - type: cards
         soft: true
-        k: "Qué incluye"
-        h: "Una IA que trabaja para tus chats"
+        k: "Qué obtienes"
+        h: "IA que trabaja para tus chats"
         items:
-          - {icon: "🔒", h: "Privada por diseño", p: "La IA funciona en tu ordenador. Los mensajes de clientes nunca se suben a ninguna empresa de IA."}
-          - {icon: "✨", h: "Corregir errores", p: "Un clic corrige la ortografía y gramática de lo que escribiste — con Deshacer — antes de traducir y enviar."}
-          - {icon: "↻", h: "Traducir de nuevo", p: "¿No te convence una traducción? Un clic pide otra a la IA."}
-          - {icon: "💸", h: "Sin coste de API", p: "Sin suscripción a ChatGPT o DeepL, sin clave, sin coste por palabra. Incluido en GlotChat."}
-          - {icon: "📴", h: "Funciona sin conexión", p: "Tras la descarga única, la traducción sigue funcionando sin internet."}
-          - {icon: "🔀", h: "Tú eliges el motor", p: "¿Prefieres el traductor clásico sin conexión (todos los idiomas principales) o tu propia clave de DeepL? Cambia cuando quieras en Idiomas."}
+          - {icon: "🔒", h: "Privada por diseño", p: "Tu historial de chats se queda en tu ordenador. La traducción va por una conexión cifrada y GlotChat no guarda el texto de los mensajes."}
+          - {icon: "✨", h: "Corregir errores", p: "Un clic corrige la ortografía y la gramática de lo que escribiste — con Deshacer — antes de traducirlo y enviarlo."}
+          - {icon: "↻", h: "Traducir de nuevo", p: "¿No te gusta una traducción? Un clic y la IA te da otra."}
+          - {icon: "💸", h: "Sin coste de API", p: "Sin suscripción a ChatGPT o DeepL y sin clave. Los caracteres de traducción con IA vienen en cada plan."}
+          - {icon: "⚡", h: "En menos de 1 segundo", p: "La traducción con IA suele llegar en menos de un segundo, incluso en mensajes largos."}
+          - {icon: "🔀", h: "Tú eliges el motor", p: "Claude, ChatGPT, Qwen, Gemini o tu propia clave de DeepL — cambia cuando quieras en Idiomas."}
       - type: faq
         k: "Preguntas"
         h: "GlotChat AI — preguntas"
         items:
-          - ["¿GlotChat AI es gratis?", "Sí. Está incluido en todos los planes de GlotChat y en la prueba gratis. Sin clave API ni coste por mensaje."]
-          - ["¿La IA envía mis mensajes a la nube?", "No. El modelo se descarga una vez y funciona en tu PC. Tus chats se quedan en tu ordenador."]
-          - ["¿Qué ordenador necesito?", "Windows 10 u 11 con 8 GB de memoria o más funciona mejor, y unos 2 GB libres en disco. Cada mensaje tarda unos segundos en un portátil normal."]
-          - ["¿Qué idiomas traduce la IA?", "36 idiomas, entre ellos español, inglés, chino, árabe, portugués, ruso, francés, alemán, japonés, coreano, turco, vietnamita, indonesio, tailandés e hindi."]
+          - ["¿GlotChat AI es gratis?", "La traducción con IA está incluida en todos los planes de GlotChat (desde 2 millones de caracteres al mes) y la prueba gratis te da 50.000 caracteres. Sin clave API ni pago por mensaje."]
+          - ["¿La IA envía mis mensajes a la nube?", "El texto que se traduce va a la IA por una conexión cifrada y no se guarda tras la traducción. Tu historial de chats se queda en tu PC."]
+          - ["¿Qué ordenador necesito?", "Windows 10 u 11. La traducción se hace en línea, así que incluso un portátil normal suele recibirla en menos de un segundo."]
+          - ["¿Qué idiomas traduce la IA?", "Todos los idiomas principales, entre ellos español, inglés, chino, árabe, portugués, ruso, francés, alemán, japonés, coreano, turco, vietnamita, indonesio, tailandés e hindi."]
           - ["¿Corregir errores cambia lo que quiero decir?", "No. Solo corrige ortografía, gramática y puntuación de tu propio texto, y puedes deshacerlo con un clic."]
-          - ["¿Qué versión necesito?", "GlotChat 1.6 o posterior. GlotChat se actualiza solo — ábrelo con internet e instala la versión más reciente."]
+          - ["¿Qué versión necesito?", "GlotChat 1.7 o posterior. GlotChat se actualiza solo — ábrelo con internet y instala la versión más reciente."]
       - type: related
         k: "Sigue explorando"
         h: "Relacionado"
@@ -903,12 +903,12 @@ pages:
         - ✕
         - ✕ normalmente
         - ✓
-      - - Los mensajes se quedan en tu PC
+      - - El historial de chats se queda en tu PC
         - ✓
         - ✓
         - ✕ suele ser la nube
         - ~ depende
-        - ✓ sin internet
+        - ✓
       - - Coste habitual
         - Gratis
         - Gratis
@@ -933,14 +933,14 @@ pages:
         p: Los perfiles del navegador o una app multicuenta separan sesiones. Con perfiles, más ventanas y menos visión de conjunto.
       - icon: 🌍
         h: Muchas cuentas, clientes en otros idiomas
-        p: 'Ese es el trabajo de GlotChat: WhatsApp y Telegram en una ventana, cada chat, nota de voz y foto traducidos, cada respuesta revisada y nada enviado a la nube.'
+        p: 'Ese es el trabajo de GlotChat: WhatsApp y Telegram en una ventana, cada chat, nota de voz y foto traducidos, cada respuesta revisada y tu historial de chats en tu PC.'
         link: pricing
     - type: faq
       k: Preguntas frecuentes
       h: Preguntas de la comparativa
       items:
       - - ¿GlotChat es mejor que una extensión de traducción?
-        - Para una cuenta y traducciones puntuales, una extensión puede bastar. GlotChat añade muchas cuentas de WhatsApp y Telegram en una ventana, traducción de voz y fotos, revisión de tus respuestas antes de enviar, y traduce sin internet en lugar de mandar tus chats a un servicio web.
+        - Para una cuenta y traducciones puntuales, una extensión puede bastar. GlotChat añade muchas cuentas de WhatsApp y Telegram en una ventana, traducción de voz y fotos, revisión de tus respuestas antes de enviar, y traducción con la mejor IA que no guarda tus mensajes.
       - - ¿Por qué pagar si WhatsApp Web y Telegram Desktop son gratis?
         - Muestran una cuenta cada vez y no traducen tus respuestas. Cuando llevas muchas cuentas y hablas con clientes en otros idiomas, el tiempo perdido cambiando y copiando cuesta enseguida más que un plan de GlotChat.
       - - ¿Puedo probar GlotChat antes de decidir?
@@ -963,7 +963,7 @@ pages:
       - type: hero
         k: "Alternativa a Rambox"
         h1: "La alternativa a Rambox que <span class=\"grad\">habla el idioma de tus clientes</span>"
-        lead: "Rambox, Ferdium, Franz y Wavebox juntan tus apps de chat en una ventana. GlotChat también — y además traduce cada mensaje en ambos sentidos, sin conexión en tu PC. Hecho para quien vende a clientes de otros países."
+        lead: "Rambox, Ferdium, Franz y Wavebox juntan tus apps de chat en una ventana. GlotChat también — y además traduce cada mensaje en ambos sentidos con la mejor IA. Hecho para quien vende a clientes de otros países."
         cta2: ["#compare", "Ver la comparación"]
       - type: table
         id: compare
@@ -999,7 +999,7 @@ pages:
           - {icon: "↩", h: "Revisado antes de enviar", p: "Escribe en tu idioma. Ve lo que leerá el cliente, traducido de vuelta, antes de enviar."}
           - {icon: "🎙", h: "Notas de voz y fotos", p: "Notas de voz pasadas a texto y texto en fotos traducido, en WhatsApp y Telegram."}
           - {icon: "🗂", h: "Cuentas por app", p: "Cuentas ilimitadas de cada app en todos los planes: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads."}
-          - {icon: "🔒", h: "Traducción sin conexión", p: "El traductor funciona en tu PC, así tus chats no van a un traductor en la nube (salvo que actives DeepL)."}
+          - {icon: "🔒", h: "Traducción privada", p: "El texto de los mensajes no se guarda tras la traducción y tu historial de chats se queda en tu PC."}
           - {icon: "⚡", h: "Plantillas", p: "Tus respuestas de cada día guardadas una vez e insertadas con un clic, en todas las apps."}
       - type: faq
         k: "Preguntas"
@@ -1118,7 +1118,7 @@ pages:
         p: Guarda respuestas sobre precios, visitas y planes de pago; se traducen para cada comprador.
       - icon: 🛡
         h: Los datos del cliente siguen privados
-        p: La traducción corre en tu PC — los mensajes de los compradores no se envían a traductores online.
+        p: El texto de los mensajes no se guarda tras la traducción; el historial de chats se queda en tu PC.
     - type: faq
       k: Preguntas frecuentes
       h: Preguntas de inmobiliarias
@@ -1138,7 +1138,7 @@ pages:
       - pricing
   for/clinics:
     title: WhatsApp para Clínicas y Turismo Médico – Traduce a tus Pacientes
-    description: Responde a pacientes internacionales por WhatsApp en su idioma. Los números de todos los coordinadores en una ventana; voz y fotos traducidas sin conexión.
+    description: Responde a pacientes internacionales por WhatsApp en su idioma. Los números de todos los coordinadores en una ventana; voz y fotos también traducidas.
     short: Clínicas y turismo médico
     nav_sub: Pacientes internacionales, cada coordinador
     icon: 🩺
@@ -1147,7 +1147,7 @@ pages:
     - type: hero
       k: Para clínicas y turismo médico
       h1: Responde a pacientes internacionales <span class="grad">en su propio idioma</span>
-      lead: Las clínicas dentales, estéticas y de tratamiento reciben la mayoría de sus consultas por WhatsApp — en inglés, francés, alemán, portugués y más. GlotChat reúne el número de cada coordinador en una ventana y traduce cada mensaje, sin conexión.
+      lead: Las clínicas dentales, estéticas y de tratamiento reciben la mayoría de sus consultas por WhatsApp — en inglés, francés, alemán, portugués y más. GlotChat reúne el número de cada coordinador en una ventana y traduce cada mensaje.
       media: video:voice
       media_alt: La nota de voz de un paciente transcrita y traducida
     - type: cards
@@ -1162,7 +1162,7 @@ pages:
         p: Con traducción, cualquier coordinador puede atender a un paciente que escribe en inglés, francés o alemán.
       - icon: 🔒
         h: La información de salud es sensible
-        p: Pegar mensajes de pacientes en traductores online los envía a terceros. GlotChat traduce en tu PC.
+        p: Pegar mensajes de pacientes en traductores online los envía a terceros. GlotChat no guarda el texto de los mensajes.
     - type: cards
       soft: true
       k: Con GlotChat
@@ -1184,8 +1184,8 @@ pages:
         h: No pierdas ninguna consulta
         p: Las notificaciones muestran a qué número de coordinador llegó el mensaje.
       - icon: 🛡
-        h: Traducción sin conexión
-        p: Los mensajes de los pacientes no se envían a Google, DeepL ni a servicios de IA.
+        h: Traducción privada
+        p: El texto de los mensajes no se guarda tras la traducción; el historial de chats se queda en tu PC.
     - type: faq
       k: Preguntas frecuentes
       h: Preguntas de clínicas
@@ -1193,7 +1193,7 @@ pages:
       - - ¿La traducción es lo bastante precisa para temas médicos?
         - Es fiable para la comunicación diaria con pacientes — preguntas, citas, precios, viaje. Para diagnósticos, consentimientos o indicaciones médicas, haz revisar el texto final por una persona cualificada.
       - - ¿Los mensajes de los pacientes se envían a algún servidor?
-        - No. La traducción, la transcripción de voz y la lectura de fotos corren en tu propio PC. WhatsApp funciona como siempre.
+        - No. El texto se traduce por una conexión cifrada y no se guarda. La transcripción de voz y la lectura de fotos corren en tu propio PC, y el historial de chats se queda ahí.
       - - ¿Podemos usarlo en varias computadoras?
         - Business incluye hasta 3 computadoras. Los equipos más grandes pueden pedir una oferta a medida.
     - type: related
@@ -1214,7 +1214,7 @@ pages:
     - type: hero
       k: Para exportadores, importadores y mayoristas
       h1: Habla con compradores y proveedores en todos los idiomas principales — <span class="grad">mientras escribes en español</span>
-      lead: Cotizaciones, muestras, condiciones de pago y avisos de envío pasan por WhatsApp. GlotChat mantiene todos tus números de ventas en una ventana y traduce cada mensaje, nota de voz y foto de pedido, sin conexión.
+      lead: Cotizaciones, muestras, condiciones de pago y avisos de envío pasan por WhatsApp. GlotChat mantiene todos tus números de ventas en una ventana y traduce cada mensaje, nota de voz y foto de pedido.
       media: video:photo
       media_alt: Una captura de pedido traducida en GlotChat
     - type: cards
@@ -1352,12 +1352,12 @@ pages:
         - "Cada cuenta con su nombre, color y proxy"
         - "Funciona con WhatsApp y WhatsApp Business"
       - media: video:chat
-        tag: "IA en tu PC"
+        tag: "La mejor IA"
         h: "Cada chat traducido automáticamente"
         p: "Tus clientes escriben en su idioma y tú lees en el tuyo. Respondes en tu idioma y ellos reciben el suyo; antes de enviar, ves lo que leerán."
         ticks:
-        - "La traducción con IA funciona sin conexión en tu PC: privada, nada va a la nube"
-        - "Sin pago por mensaje, sin límite de caracteres"
+        - "Claude, ChatGPT, Qwen y Gemini: natural, privada, los mensajes no se guardan"
+        - "Sin pago por mensaje: caracteres incluidos en cada plan"
         - "Se revisan precios, fechas y teléfonos"
       - media: video:notify
         h: "Nunca respondas desde el número equivocado"
@@ -1381,34 +1381,33 @@ pages:
     - type: promise
       id: private
       k: "Por qué los clientes se cambian a GlotChat"
-      h: "Traducción <span class=\"grad\">privada, sin conexión e ilimitada</span>"
-      p: "La mayoría de los traductores de chat envían cada mensaje a la nube y cobran por carácter. La IA de GlotChat traduce en tu propio PC."
+      h: "Traducción <span class=\"grad\">privada, natural y justa</span>"
+      p: "La mayoría de los traductores de chat dan un motor débil al plan barato y cobran aparte la buena IA. GlotChat da la mejor IA en todos los planes."
       items:
       - icon: "🔒"
-        h: "100 % privada"
-        p: "Los mensajes, precios y teléfonos de tus clientes nunca salen de tu ordenador. Nada se sube a un servidor de traducción."
-      - icon: "📴"
-        h: "Funciona sin conexión"
-        p: "Descarga la IA una vez y traduce sin internet."
-      - icon: "♾️"
-        h: "Sin límite de caracteres"
-        p: "Traduce mensajes largos, todo el día, en todas tus cuentas. Sin cuotas ni créditos de traducción que comprar."
+        h: "Privada"
+        p: "El texto de los mensajes no se guarda tras la traducción. Tu historial de chats, notas de voz y fotos se quedan en tu ordenador."
+      - icon: "✨"
+        h: "La mejor IA"
+        p: "Claude, ChatGPT, Qwen y Gemini en todos los planes, incluso en la prueba gratis. Las traducciones suenan como escritas por una persona."
+      - icon: "📦"
+        h: "Muchos caracteres"
+        p: "2, 5 o 12 millones de caracteres al mes, y paquetes de caracteres si necesitas más. Sin pago por mensaje."
       - icon: "💸"
         h: "Sin costes extra de traducción"
         p: "La traducción con IA está incluida en todos los planes: sin clave API, sin pago por mensaje, sin facturas sorpresa."
-      bad_h: "Traductores en la nube típicos"
+      bad_h: "Traductores de chat típicos"
       bad:
-      - "Envían tus mensajes a un servidor en la nube"
-      - "Cobran por carácter o por mensaje"
-      - "Sin internet no traducen"
-      - "Límite mensual de caracteres"
+      - "Motor débil en el plan barato"
+      - "La buena IA solo en planes caros"
+      - "No muestran qué leerá el cliente"
+      - "Una cuenta a la vez"
       good_h: "GlotChat AI"
       good:
-      - "Traduce en tu PC"
+      - "La mejor IA en todos los planes"
       - "Sin pago por mensaje"
-      - "Funciona sin conexión"
-      - "Sin límite de caracteres"
-      note: "DeepL (opcional) solo usa internet si lo activas."
+      - "Revisión con traducción inversa antes de enviar"
+      - "Cuentas ilimitadas"
     - type: prose
       toc: true
       md: |
@@ -1520,7 +1519,7 @@ pages:
       md: |
         Cuando los clientes escriben en un idioma que no hablas, cada mensaje se vuelve un pequeño proyecto. Estas son las formas de traducir WhatsApp en una computadora, de la más simple a la más rápida.
 
-        > **Respuesta rápida:** para un mensaje de vez en cuando, cópialo en un traductor online. Para conversaciones diarias con clientes extranjeros, usa traducción integrada en tu WhatsApp — idealmente una que también traduzca notas de voz y fotos, y que traduzca en tu PC para que los chats sigan siendo privados.
+        > **Respuesta rápida:** para un mensaje de vez en cuando, cópialo en un traductor online. Para conversaciones diarias con clientes extranjeros, usa traducción integrada en tu WhatsApp — idealmente una que también traduzca notas de voz y fotos, y que no guarde tus mensajes.
 
         ## Opción 1: Copiar y pegar en un traductor online (gratis, manual)
 
@@ -1545,7 +1544,7 @@ pages:
         3. **Notas de voz:** haz clic en *Transcribir* para convertir un mensaje de voz en texto y traducirlo.
         4. **Fotos:** haz clic en *Leer texto* para leer y traducir facturas, listas de precios o capturas.
 
-        La traducción funciona **sin conexión en tu PC** en todos los idiomas principales, así que los mensajes no se envían a Google, DeepL ni a un servicio de IA.
+        La traducción la hace **la mejor IA** (Claude, ChatGPT, Qwen, Gemini) en todos los idiomas principales, y el texto no se guarda tras la traducción.
 
         ## Cómo traducir mensajes de voz de WhatsApp
 
@@ -1564,7 +1563,7 @@ pages:
         | Notas de voz | No | Rara vez | Sí |
         | Fotos | No | No | Sí |
         | Muchas cuentas | No | Normalmente no | Sí |
-        | Los mensajes se quedan en tu PC | No | Normalmente no | Sí |
+        | El historial de chats se queda en tu PC | No | Normalmente no | Sí |
 
         ## Consejos para traducciones en las que tus clientes confíen
 
@@ -1582,9 +1581,9 @@ pages:
       - - ¿WhatsApp Web puede traducir mensajes?
         - WhatsApp Web no tiene traducción integrada. Necesitas copiar los mensajes a un traductor, usar una extensión o una app de escritorio con traducción integrada, como GlotChat.
       - - ¿Cómo traduzco un mensaje de voz de WhatsApp en mi computadora?
-        - Primero transcríbelo a texto y luego tradúcelo. GlotChat hace ambas cosas con un clic, sin conexión, para unos 100 idiomas hablados.
+        - Primero transcríbelo a texto y luego tradúcelo. GlotChat hace ambas cosas con un clic, para unos 100 idiomas hablados.
       - - ¿Es seguro pegar mensajes de clientes en traductores online?
-        - Envía el texto a un tercero. Para datos personales, médicos o financieros, usa un traductor que funcione sin conexión en tu propia computadora.
+        - Envía el texto a un tercero. Para datos personales, médicos o financieros, usa un traductor que no guarde tus mensajes.
     - type: related
       k: Siguiente
       h: Sigue leyendo
@@ -1594,7 +1593,7 @@ pages:
       - pricing
   download:
     title: Descargar GlotChat para Windows – Traductor de WhatsApp y Telegram
-    description: 'Descarga GlotChat gratis para Windows 10 y 11: cuentas de WhatsApp y Telegram en una ventana con traducción sin internet. 50.000 caracteres gratis, sin tarjeta.'
+    description: 'Descarga GlotChat gratis para Windows 10 y 11: cuentas de WhatsApp y Telegram en una ventana con traducción con la mejor IA. 50.000 caracteres gratis, sin tarjeta.'
     short: Descargar
     icon: ⬇️
     og_heading: Descarga GlotChat para Windows — 50.000 caracteres gratis
@@ -1602,7 +1601,7 @@ pages:
     - type: dl_hero
       k: Descarga gratis · Windows 10 y 11
       h1: Descarga GlotChat <span class="grad">para Windows</span>
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en una ventana, cada mensaje traducido en tu PC. Se instala en un minuto y luego tienes 50.000 caracteres de traducción con IA gratis."
+      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en una ventana, cada mensaje traducido con la mejor IA. Se instala en un minuto y luego tienes 50.000 caracteres de traducción con IA gratis."
       card:
       - "7 apps de chat, muchas cuentas"
       - Traducción de texto, voz y fotos
@@ -1640,7 +1639,7 @@ pages:
       - - Espacio libre en disco
         - 2 GB
       - - Internet
-        - Necesario para las apps de chat (la traducción es sin internet)
+        - Necesario para las apps de chat y la traducción con IA
       - - Permisos de administrador
         - No necesarios
       - - Instalador
@@ -1690,7 +1689,7 @@ pages:
     - type: hero
       k: Traductor de Telegram para PC
       h1: Habla con cada cliente de Telegram <span class="grad">en su idioma</span>
-      lead: Abre un chat y cada mensaje ya está traducido bajo el original. Escribe tu respuesta en español — GlotChat la traduce, te muestra qué leerá el cliente y la envía. Todos los idiomas principales, sin internet en tu PC.
+      lead: Abre un chat y cada mensaje ya está traducido bajo el original. Escribe tu respuesta en español — GlotChat la traduce, te muestra qué leerá el cliente y la envía. Todos los idiomas principales, con la mejor IA.
       media: video:telegram
       media_alt: Un chat de Telegram traducido entre ruso y español en GlotChat
     - type: ai_engines
@@ -1729,8 +1728,8 @@ pages:
         h: WhatsApp en la misma ventana
         p: Tus números de WhatsApp junto a tus cuentas de Telegram. Una ventana, una forma de trabajar.
       - icon: 🛡
-        h: Sin internet y privado
-        p: La traducción se hace en tu PC. Los chats de Telegram nunca van a un traductor online ni a una IA.
+        h: Privado
+        p: El texto de los mensajes no se guarda tras la traducción. Tu historial de chats de Telegram se queda en tu PC.
     - type: split
       k: ¿Por qué no la traducción de Telegram?
       h: Hecho para vender, no solo para leer
@@ -1738,7 +1737,7 @@ pages:
       ticks:
       - Se traducen tus respuestas, no solo lo que recibes
       - Igual en todas las cuentas — sin suscripción por cuenta
-      - La traducción ocurre en tu PC, no en un servidor
+      - El texto de los mensajes no se guarda tras la traducción
       mock:
         top: <span>Enviar en <b>ruso</b></span><span>desde español</span>
         main: Да, мы можем отправить заказ завтра. Оплата при получении.
@@ -1882,12 +1881,12 @@ pages:
     short: Mensajería todo en uno
     icon: 🧩
     og_heading: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads — una ventana
-    og_sub: Cada chat traducido sin internet en tu PC — revisado antes de enviar.
+    og_sub: Cada chat traducido con la mejor IA — revisado antes de enviar.
     blocks:
     - type: hero
       k: Mensajería todo en uno para PC
       h1: Todas tus apps, todas tus cuentas — <span class="grad">una ventana, en tu idioma</span>
-      lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads lado a lado en tu PC. Añade varias cuentas de cada app, cambia con un clic y lee y responde a cada cliente en su idioma — traducido sin internet, revisado antes de enviar.
+      lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads lado a lado en tu PC. Añade varias cuentas de cada app, cambia con un clic y lee y responde a cada cliente en su idioma — traducido con la mejor IA, revisado antes de enviar.
       media: video:apps
       media_alt: Cambiando entre WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en GlotChat, cada chat traducido
     - type: ai_engines
@@ -2011,8 +2010,8 @@ pages:
         h: Proxy por cuenta
         p: Da a cualquier cuenta su propio proxy HTTP o SOCKS5 — útil si vendes en varios países.
       - icon: 🛡
-        h: Sin internet y privado
-        p: La traducción se hace en tu PC. Ningún chat se envía a un traductor online ni a un servicio de IA.
+        h: Privado
+        p: El texto de los mensajes no se guarda tras la traducción. Tu historial de chats se queda en tu PC.
     - type: steps
       k: Cómo funciona
       h: Añade tus apps en unos minutos
@@ -2055,7 +2054,7 @@ pages:
     short: Traductor de Messenger
     icon: 💬
     og_heading: Traductor de Facebook Messenger — varias cuentas, todos los idiomas
-    og_sub: Cada chat traducido sin internet en tu PC — revisado antes de enviar.
+    og_sub: Cada chat traducido con la mejor IA — revisado antes de enviar.
     blocks:
     - type: hero
       k: Traductor de Messenger para PC
@@ -2142,7 +2141,7 @@ pages:
     short: Traductor de DM de Instagram
     icon: 📸
     og_heading: Traductor de DM de Instagram — cada cuenta, cada idioma
-    og_sub: Cada chat traducido sin internet en tu PC — revisado antes de enviar.
+    og_sub: Cada chat traducido con la mejor IA — revisado antes de enviar.
     blocks:
     - type: hero
       k: Traductor de DM de Instagram para PC
@@ -2229,7 +2228,7 @@ pages:
     short: Traductor de Discord
     icon: 🎮
     og_heading: Traductor de Discord — servidores y MD en cualquier idioma
-    og_sub: Cada chat traducido sin internet en tu PC — revisado antes de enviar.
+    og_sub: Cada chat traducido con la mejor IA — revisado antes de enviar.
     blocks:
     - type: hero
       k: Traductor de Discord para PC
@@ -2340,7 +2339,7 @@ pages:
 
           ## 1. GlotChat — la mejor para clientes de otros idiomas
 
-          GlotChat reúne **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads** en una ventana en Windows, con varias cuentas de cada app. Lo que la hace distinta: cada chat se **traduce en ambos sentidos** en todos los idiomas principales. Los mensajes entrantes muestran la traducción bajo el original y tu respuesta se traduce antes de enviarla — mostrando primero lo que leerá el cliente. En WhatsApp y Telegram también se traducen las notas de voz y el texto de las fotos. El traductor funciona sin conexión en tu PC.
+          GlotChat reúne **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads** en una ventana en Windows, con varias cuentas de cada app. Lo que la hace distinta: cada chat se **traduce en ambos sentidos** en todos los idiomas principales. Los mensajes entrantes muestran la traducción bajo el original y tu respuesta se traduce antes de enviarla — mostrando primero lo que leerá el cliente. En WhatsApp y Telegram también se traducen las notas de voz y el texto de las fotos. La traducción la hace la mejor IA y el texto no se guarda.
 
           - **Ideal para:** vendedores, exportadores, agencias y equipos de soporte con clientes internacionales.
           - **No es para:** usuarios de Mac, ni quien necesita Slack, correo y otras apps de trabajo.
@@ -2403,7 +2402,7 @@ pages:
         h: "Respuestas rápidas"
         items:
           - ["¿Cuál es la mejor app de mensajería todo en uno?", "Depende de lo que necesites. Para clientes de otros idiomas, GlotChat: es la única de la lista que traduce los chats en ambos sentidos. Para muchas apps de trabajo, Rambox o Wavebox. Gratis y de código abierto, Ferdium."]
-          - ["¿Qué app de mensajería todo en uno traduce mensajes?", "GlotChat traduce cada chat de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads, en ambos sentidos, en todos los idiomas principales — sin conexión en tu PC."]
+          - ["¿Qué app de mensajería todo en uno traduce mensajes?", "GlotChat traduce cada chat de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads, en ambos sentidos, en todos los idiomas principales, con la mejor IA."]
           - ["¿Puedo usar varias cuentas de WhatsApp en una sola app?", "Sí. Las cinco apps de esta lista pueden abrir varias cuentas de WhatsApp lado a lado."]
           - ["¿Hay una app de mensajería todo en uno gratis?", "Ferdium es gratis. Rambox, Franz y Wavebox tienen planes gratis limitados. GlotChat te da 50.000 caracteres gratis, con cuentas ilimitadas."]
       - type: related
@@ -2510,8 +2509,8 @@ pages:
           - {icon: "✅", h: "Versiones web oficiales", p: "Cada cuenta abre la web oficial de WhatsApp Web, Telegram Web, Messenger, Instagram, Discord, BAND o Threads — lo mismo que ves en tu navegador."}
           - {icon: "🔗", h: "Vinculación oficial", p: "Las cuentas de WhatsApp se vinculan con la función Dispositivos vinculados de WhatsApp, escaneando un QR con tu teléfono."}
           - {icon: "🤚", h: "Nunca envía nada solo", p: "GlotChat solo envía lo que tú escribes y confirmas. Sin bots, sin envíos masivos, sin respuestas automáticas."}
-          - {icon: "💻", h: "Los chats se quedan en tu PC", p: "Mensajes, contactos y archivos se guardan solo en tu ordenador. Nosotros nunca los recibimos."}
-          - {icon: "🔒", h: "Traducción sin conexión", p: "La traducción, la transcripción de voz y la lectura de fotos funcionan en tu PC, no en la nube (salvo que actives DeepL)."}
+          - {icon: "💻", h: "Los chats se quedan en tu PC", p: "Mensajes, contactos y archivos se guardan solo en tu ordenador. El texto a traducir pasa a la IA y no se guarda."}
+          - {icon: "🔒", h: "Traducción privada", p: "El texto de los mensajes no se guarda tras la traducción. La transcripción de voz y la lectura de fotos funcionan en tu PC."}
           - {icon: "🧱", h: "Cada cuenta aislada", p: "Cada cuenta tiene su propia sesión y almacenamiento, y si quieres su propio proxy: los inicios de sesión nunca se mezclan."}
       - type: prose
         md: |
@@ -2542,7 +2541,7 @@ pages:
         items:
           - ["¿Es seguro usar GlotChat?", "Sí. GlotChat muestra las versiones web oficiales de cada app en sesiones aisladas, nunca envía nada por sí solo y guarda tus chats en tu PC."]
           - ["¿Me bloqueará WhatsApp por usar varias cuentas en un PC?", "No solo por eso. Los dispositivos vinculados son una función oficial de WhatsApp. Los bloqueos vienen del spam, los envíos masivos, las denuncias y las apps modificadas, no de abrir tus cuentas en un ordenador."]
-          - ["¿Puede GlotChat leer mis mensajes?", "No. Tus mensajes se guardan solo en tu ordenador y se traducen ahí. Nunca los recibimos. La licencia solo usa tu clave y tu Machine ID."]
+          - ["¿Puede GlotChat leer mis mensajes?", "No. Tus mensajes se guardan solo en tu ordenador. El texto a traducir pasa a la IA por una conexión cifrada y no se guarda. La licencia solo usa tu clave y tu Machine ID."]
           - ["¿El cliente sabe que uso un traductor?", "No. Simplemente recibe tu mensaje en su idioma. No se añade nada al chat."]
           - ["¿GlotChat envía mensajes automáticamente?", "Nunca. Cada mensaje lo escribes y lo confirmas tú."]
       - type: related
@@ -2607,7 +2606,7 @@ pages:
         items: ["multiple-whatsapp-accounts", "whatsapp-translator", "is-it-safe"]
   translate/spanish-english:
     title: "Traductor de WhatsApp español-inglés para PC | GlotChat"
-    description: "Traduce chats de WhatsApp y Telegram entre español e inglés en tu PC: automático, en ambos sentidos y sin conexión. También notas de voz y fotos. Prueba gratis."
+    description: "Traduce chats de WhatsApp y Telegram entre español e inglés en tu PC: automático, en ambos sentidos y con la mejor IA. También notas de voz y fotos. Prueba gratis."
     keywords: "traductor whatsapp español inglés, traducir whatsapp de inglés a español, traductor de chat inglés español, traductor telegram inglés"
     short: "Español ↔ inglés"
     icon: "🌐"
@@ -2616,7 +2615,7 @@ pages:
       - type: hero
         k: "Español ↔ inglés"
         h1: "Traductor español ↔ inglés <span class=\"grad\">para WhatsApp y Telegram</span>"
-        lead: "¿Tus clientes escriben en inglés? GlotChat traduce cada mensaje al español bajo el original — y convierte tu respuesta en un inglés natural antes de enviarla. En WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads, sin conexión en tu PC."
+        lead: "¿Tus clientes escriben en inglés? GlotChat traduce cada mensaje al español bajo el original — y convierte tu respuesta en un inglés natural antes de enviarla. En WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads, con la mejor IA."
       - type: split
         k: "Clientes en inglés"
         h: "Lee en español, responde en inglés"
@@ -2631,7 +2630,7 @@ pages:
         k: "Hecho para esto"
         h: "Todo lo que necesitas para vender en inglés"
         items:
-          - {icon: "🎙", h: "Notas de voz en inglés", p: "Pulsa Transcribir bajo una nota de voz en WhatsApp o Telegram: se convierte en texto y se traduce, sin conexión."}
+          - {icon: "🎙", h: "Notas de voz en inglés", p: "Pulsa Transcribir bajo una nota de voz en WhatsApp o Telegram: se convierte en texto y se traduce."}
           - {icon: "🖼", h: "Fotos y capturas", p: "El texto de las fotos — listas de precios, etiquetas, recibos — leído y traducido."}
           - {icon: "🔢", h: "Cifras revisadas", p: "Cada precio, cantidad, fecha y teléfono de tu respuesta se revisa antes de enviarla."}
           - {icon: "🗂", h: "Muchas cuentas", p: "Varias cuentas de WhatsApp y Telegram lado a lado, todas traducidas igual."}
@@ -2642,8 +2641,8 @@ pages:
         items:
           - ["¿Puedo traducir mensajes de WhatsApp del inglés al español automáticamente?", "Sí. GlotChat traduce al español cada mensaje en inglés que llega y lo muestra bajo el original, en cada chat y cada cuenta."]
           - ["¿Puedo responder en inglés sin hablarlo?", "Sí. Escribe en español y pulsa Enter: GlotChat traduce tu respuesta al inglés y te muestra lo que leerá el cliente antes de enviarla."]
-          - ["¿Traduce las notas de voz?", "Sí, en WhatsApp y Telegram. Pulsa Transcribir bajo la nota de voz: GlotChat la pasa a texto y la traduce, sin conexión en tu PC."]
-          - ["¿Mis chats van a un traductor en línea?", "No. La traducción funciona sin conexión en tu ordenador. Solo si activas el motor opcional DeepL se envía el texto a DeepL."]
+          - ["¿Traduce las notas de voz?", "Sí, en WhatsApp y Telegram. Pulsa Transcribir bajo la nota de voz: GlotChat la pasa a texto en tu PC y la traduce."]
+          - ["¿Mis chats van a un traductor en línea?", "La mejor IA traduce el texto en línea por una conexión cifrada y no lo guarda. Tu historial de chats se queda en tu ordenador."]
       - type: related
         k: "Sigue explorando"
         h: "Relacionado"

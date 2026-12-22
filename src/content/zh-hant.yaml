@@ -783,11 +783,11 @@ pages:
         items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
   ai-chat-translator:
     title: "AI 聊天翻譯軟體 — Claude、ChatGPT、Qwen 翻譯，免費試用"
-    description: "GlotChat AI 用執行在你電腦上的 AI 模型翻譯 WhatsApp、Telegram、Instagram 等聊天：措辭自然，一鍵改錯，不上雲，無 API 費用。"
+    description: "GlotChat AI 用 Claude、ChatGPT、Qwen、Gemini 翻譯 WhatsApp、Telegram、Instagram、TikTok 等聊天：措辭自然，一鍵改錯，不需要 API 金鑰，訊息內容不儲存。"
     keywords: "AI 聊天翻譯, AI 翻譯軟體, Claude 翻譯, ChatGPT 翻譯, WhatsApp AI 翻譯, 外貿 AI 翻譯, Qwen 翻譯, 跨境電商翻譯軟體, 聊天翻譯外掛, 一鍵改錯, AI 改語法"
     short: "AI 聊天翻譯"
     icon: "✨"
-    og_heading: "在你電腦上執行的 AI 聊天翻譯"
+    og_heading: "全球頂級 AI 聊天翻譯"
     og_sub: "翻譯自然，一鍵改錯 —— 頂級 AI，訊息不儲存。"
     blocks:
       - type: hero

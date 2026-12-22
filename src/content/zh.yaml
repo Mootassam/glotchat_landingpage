@@ -782,11 +782,11 @@ pages:
         items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
   ai-chat-translator:
     title: "AI 聊天翻译软件 — Claude、ChatGPT、Qwen 翻译，免费试用"
-    description: "GlotChat AI 用运行在你电脑上的 AI 模型翻译 WhatsApp、Telegram、Instagram 等聊天：措辞自然，一键改错，不上云，无 API 费用。"
+    description: "GlotChat AI 用 Claude、ChatGPT、Qwen、Gemini 翻译 WhatsApp、Telegram、Instagram、TikTok 等聊天：措辞自然，一键改错，不需要 API 密钥，消息内容不保存。"
     keywords: "AI 聊天翻译, AI 翻译软件, Claude 翻译, ChatGPT 翻译, WhatsApp AI 翻译, 外贸 AI 翻译, Qwen 翻译, 跨境电商翻译软件, 聊天翻译插件, 一键改错, AI 改语法"
     short: "AI 聊天翻译"
     icon: "✨"
-    og_heading: "在你电脑上运行的 AI 聊天翻译"
+    og_heading: "全球顶级 AI 聊天翻译"
     og_sub: "翻译自然，一键改错 —— 顶级 AI，消息不保存。"
     blocks:
       - type: hero
@@ -1580,7 +1580,6 @@ pages:
       - "不按条收费"
       - "$29 每月 500 万字符"
       - "免费送 5 万字符"
-      note: "可选的 DeepL 只有在你开启时才会联网。"
     - type: prose
       toc: true
       md: |
