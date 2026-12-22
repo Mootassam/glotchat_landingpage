@@ -197,9 +197,9 @@ ui:
     refund: Refund policy
     trademark: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads are trademarks of their respective owners. GlotChat is an independent product and is not affiliated with, endorsed or sponsored by any of them."
   og_kicker: "All-in-one messenger with translation for PC"
-  og_sub: "Text, voice notes & photos translated offline on your PC."
+  og_sub: "Text, voice notes & photos translated by top AI."
   og_chips: ["7 apps, one window", "Every major language", "50,000 characters free"]
-  app_description: "All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats offline in every major language (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent."
+  app_description: "All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats with top AI (Claude, ChatGPT, Qwen) in every major language (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent."
   feature_list: ["Multiple WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window", "Isolated session and optional proxy per account", "Notifications per account", "Two-way chat translation in every major language", "Back-translation check before sending", "Prices and numbers checked in every translation", "Voice message transcription and translation with progress", "Text-in-photo translation (OCR)", "Never-translate list for brand names", "Quick-reply templates", "Offline translation on your PC", "English, Chinese and Russian interface"]
   msg:
     general: "Hi! I'm interested in GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads + translation). Can you tell me more?"
@@ -403,7 +403,7 @@ pages:
 
   whatsapp-translator:
     title: "WhatsApp Translator for PC – Chats, Voice & Photos, Offline"
-    description: "Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in every major language, offline — with a check before you send. Free trial."
+    description: "Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, every major language, top AI — checked before you send. Free trial."
     keywords: "whatsapp translator, whatsapp translator pc, translate whatsapp messages, whatsapp auto translate, whatsapp voice message translator"
     short: "WhatsApp translator"
     icon: "🌐"
@@ -482,7 +482,7 @@ pages:
   # ================================================================ TELEGRAM TRANSLATOR (new)
   telegram-translator:
     title: "Telegram Translator for PC – Auto-Translate Every Chat"
-    description: "Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. Every major language, offline. Free trial."
+    description: "Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. Every major language, top AI. Free trial."
     keywords: "telegram translator, telegram translator pc, translate telegram messages, telegram auto translate, telegram chat translator"
     short: "Telegram translator"
     icon: "✈️"
@@ -741,7 +741,7 @@ pages:
   # ================================================================ MESSENGER (new)
   messenger-translator:
     title: "Facebook Messenger Translator & Multiple Accounts on PC"
-    description: "Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. Every major language, offline. Free trial."
+    description: "Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. Every major language, top AI. Free trial."
     keywords: "messenger translator, facebook messenger translator, translate messenger messages, multiple messenger accounts, facebook messenger multiple accounts pc, messenger auto translate"
     short: "Messenger translator"
     icon: "💬"
@@ -801,7 +801,7 @@ pages:
   # ================================================================ INSTAGRAM (new)
   instagram-dm-translator:
     title: "Instagram DM Translator & Multiple Instagram Accounts on PC"
-    description: "Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. Every major language, offline. Free trial."
+    description: "Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. Every major language, top AI. Free trial."
     keywords: "instagram dm translator, instagram translator, translate instagram messages, multiple instagram accounts on pc, instagram direct on pc, instagram multi account"
     short: "Instagram DM translator"
     icon: "📸"
@@ -861,7 +861,7 @@ pages:
   # ================================================================ DISCORD (new)
   discord-translator:
     title: "Discord Translator & Multiple Discord Accounts on PC"
-    description: "Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. Every major language, offline. Free trial."
+    description: "Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. Every major language, top AI. Free trial."
     keywords: "discord translator, translate discord messages, discord auto translate, multiple discord accounts, discord multi account pc, discord translation"
     short: "Discord translator"
     icon: "🎮"
@@ -921,7 +921,7 @@ pages:
   # ================================================================ COMPARE
   band-translator:
     title: "BAND Translator & Multiple BAND Accounts on PC"
-    description: "Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. Every major language, offline. Free trial."
+    description: "Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. Every major language, top AI. Free trial."
     keywords: "band translator, band app translator, translate band chat, band app pc, multiple band accounts, band multi account, band.us translation"
     short: "BAND translator"
     icon: "👥"
@@ -977,7 +977,7 @@ pages:
 
   threads-translator:
     title: "Threads Translator — Translate Threads DMs on PC"
-    description: "Translate Threads direct messages on Windows and keep several Threads profiles open side by side, next to WhatsApp and Telegram. AI or offline. Free trial."
+    description: "Translate Threads direct messages on Windows and keep several Threads profiles open side by side, next to WhatsApp and Telegram. Top AI translation. Free trial."
     keywords: "threads translator, translate threads messages, threads dm translator, threads app pc, multiple threads accounts, threads messages on pc, threads direct message translate"
     short: "Threads translator"
     icon: "🧵"
@@ -1304,7 +1304,7 @@ pages:
 
   for/clinics:
     title: "WhatsApp for Clinics & Medical Tourism – Translate Patients"
-    description: "Answer international patients on WhatsApp and Telegram in their language. Every coordinator's account in one window, voice notes and photos translated, offline."
+    description: "Answer international patients on WhatsApp and Telegram in their language. Every coordinator's account in one window, voice notes and photos translated too."
     short: "Clinics & medical tourism"
     nav_sub: "International patients, every coordinator"
     icon: "🩺"
@@ -1384,7 +1384,7 @@ pages:
 
   for/travel:
     title: "WhatsApp for Travel Agencies & Tour Operators – Translate Guests"
-    description: "Handle bookings and questions from tourists worldwide on WhatsApp and Telegram. Every booking account in one window, chats and voice notes translated offline."
+    description: "Handle bookings and questions from tourists worldwide on WhatsApp and Telegram. Every booking account in one window, chats and voice notes translated."
     short: "Travel & tourism"
     nav_sub: "Guests from every country"
     icon: "✈️"
@@ -2232,7 +2232,7 @@ pages:
           - {icon: "✅", h: "Official web versions", p: "Each account opens the official WhatsApp Web, Telegram Web, Messenger, Instagram, Discord, BAND or Threads website — exactly what your browser shows."}
           - {icon: "🔗", h: "Official linking", p: "WhatsApp accounts are linked with WhatsApp's own Linked devices feature, by scanning a QR code with your phone."}
           - {icon: "🤚", h: "Never sends by itself", p: "GlotChat only sends what you write and confirm. No bots, no bulk messages, no automatic replies."}
-          - {icon: "💻", h: "Chats stay on your PC", p: "Messages, contacts and media are stored only on your computer. We never receive them."}
+          - {icon: "💻", h: "Chats stay on your PC", p: "Messages, contacts and media are stored only on your computer. Text you translate is passed to an AI translation service and not stored."}
           - {icon: "🔒", h: "Offline translation", p: "Translation, voice transcription and photo reading run on your PC, not on a cloud service (unless you turn on DeepL)."}
           - {icon: "🧱", h: "Every account sealed", p: "Each account has its own isolated session and storage, and optionally its own proxy — logins never mix."}
       - type: prose
@@ -2264,7 +2264,7 @@ pages:
         items:
           - ["Is GlotChat safe to use?", "Yes. GlotChat shows the official web versions of each app in isolated sessions, never sends anything by itself and keeps your chats on your PC."]
           - ["Will WhatsApp ban me for using several accounts on one PC?", "Not for that alone. Linked devices are an official WhatsApp feature. Bans come from spam, bulk messages, reports and modified apps — not from opening your accounts on a computer."]
-          - ["Can GlotChat read my messages?", "No. Your messages are stored only on your computer and translated there. We never receive them. Licensing only uses your key and Machine ID."]
+          - ["Can GlotChat read my messages?", "Your chat history is stored only on your computer. When a message is translated, its text passes through our server to the AI translation service over an encrypted connection and is not stored — we only count characters. Licensing uses your key and Machine ID."]
           - ["Does the customer know I use a translator?", "No. They simply receive your message in their language. Nothing is added to the chat."]
           - ["Does GlotChat send messages automatically?", "Never. Every message is written and confirmed by you."]
       - type: related
@@ -2331,7 +2331,7 @@ pages:
 
   translate/chinese-english:
     title: "Chinese to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Chinese and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Chinese and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "chinese to english whatsapp translator, english to chinese whatsapp, translate chinese whatsapp messages, chinese telegram translator, chinese english chat translator"
     short: "Chinese ↔ English"
     icon: "🌐"
@@ -2376,7 +2376,7 @@ pages:
 
   translate/arabic-english:
     title: "Arabic to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Arabic and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Arabic and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "arabic to english whatsapp translator, english to arabic whatsapp, translate arabic whatsapp messages, arabic telegram translator, arabic english chat translator"
     short: "Arabic ↔ English"
     icon: "🌐"
@@ -2421,7 +2421,7 @@ pages:
 
   translate/spanish-english:
     title: "Spanish to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Spanish and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Spanish and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "spanish to english whatsapp translator, english to spanish whatsapp, translate spanish whatsapp messages, spanish telegram translator, spanish english chat translator"
     short: "Spanish ↔ English"
     icon: "🌐"
@@ -2466,7 +2466,7 @@ pages:
 
   translate/portuguese-english:
     title: "Portuguese to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Portuguese and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Portuguese and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "portuguese to english whatsapp translator, english to portuguese whatsapp, translate portuguese whatsapp messages, portuguese telegram translator, portuguese english chat translator"
     short: "Portuguese ↔ English"
     icon: "🌐"
@@ -2511,7 +2511,7 @@ pages:
 
   translate/russian-english:
     title: "Russian to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Russian and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Russian and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "russian to english whatsapp translator, english to russian whatsapp, translate russian whatsapp messages, russian telegram translator, russian english chat translator"
     short: "Russian ↔ English"
     icon: "🌐"
@@ -2556,7 +2556,7 @@ pages:
 
   translate/turkish-english:
     title: "Turkish to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Turkish and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Turkish and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "turkish to english whatsapp translator, english to turkish whatsapp, translate turkish whatsapp messages, turkish telegram translator, turkish english chat translator"
     short: "Turkish ↔ English"
     icon: "🌐"
@@ -2601,7 +2601,7 @@ pages:
 
   translate/french-english:
     title: "French to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between French and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between French and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "french to english whatsapp translator, english to french whatsapp, translate french whatsapp messages, french telegram translator, french english chat translator"
     short: "French ↔ English"
     icon: "🌐"
@@ -2646,7 +2646,7 @@ pages:
 
   translate/korean-english:
     title: "Korean to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Korean and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Korean and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "korean to english whatsapp translator, english to korean whatsapp, translate korean whatsapp messages, korean telegram translator, korean english chat translator"
     short: "Korean ↔ English"
     icon: "🌐"
@@ -2691,7 +2691,7 @@ pages:
 
   translate/vietnamese-english:
     title: "Vietnamese to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Vietnamese and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Vietnamese and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "vietnamese to english whatsapp translator, english to vietnamese whatsapp, translate vietnamese whatsapp messages, vietnamese telegram translator, vietnamese english chat translator"
     short: "Vietnamese ↔ English"
     icon: "🌐"
@@ -2736,7 +2736,7 @@ pages:
 
   translate/indonesian-english:
     title: "Indonesian to English WhatsApp Translator on PC | GlotChat"
-    description: "Translate WhatsApp and Telegram chats between Indonesian and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial."
+    description: "Translate WhatsApp and Telegram chats between Indonesian and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial."
     keywords: "indonesian to english whatsapp translator, english to indonesian whatsapp, translate indonesian whatsapp messages, indonesian telegram translator, indonesian english chat translator"
     short: "Indonesian ↔ English"
     icon: "🌐"
@@ -2781,7 +2781,7 @@ pages:
 
   privacy:
     title: "Privacy Policy – GlotChat"
-    description: "How GlotChat handles data: chats and translations stay on your PC, the site uses cookie-free analytics, and the trial and license use your email and Machine ID."
+    description: "How GlotChat handles data: chats stay on your PC, translated text is not stored, and the trial and license use your email and Machine ID."
     short: "Privacy policy"
     icon: "🔒"
     single: true
@@ -2791,11 +2791,11 @@ pages:
       - type: hero
         k: "Legal"
         h1: "Privacy policy"
-        lead: "Short version: your chats, translations, voice notes and photos stay on your own computer. We never receive them."
+        lead: "Short version: your chats, voice notes and photos stay on your own computer. Text you translate passes through our server to an AI translation service and is not stored."
         no_cta: true
       - type: html
         md: |
-          *Last updated: 12 November 2026*
+          *Last updated: 21 December 2026*
 
           ## Who we are
 
@@ -2803,8 +2803,9 @@ pages:
 
           ## The GlotChat app
 
-          - **Your chat data stays on your PC.** GlotChat shows the official web versions of WhatsApp, Telegram and the other apps you add (Messenger, Instagram, Discord, BAND, Threads). Messages, contacts, media and settings are stored only on your computer. We have no access to them.
-          - **Translation is offline.** Text translation, voice transcription and reading text in photos run on your computer. Language packs are downloaded once; your messages are never sent to us or to any translation or AI service.
+          - **Your chat data stays on your PC.** GlotChat shows the official web versions of WhatsApp, Telegram and the other apps you add (Messenger, Instagram, Discord, BAND, Threads, TikTok). Messages, contacts, media and settings are stored only on your computer. We have no access to them.
+          - **Translation.** When a message is translated, its text and your license key are sent over an encrypted connection to our license server, which passes the text to the AI translation service selected in the app — Anthropic (Claude), OpenAI (ChatGPT), Alibaba Cloud (Qwen) or Google (Gemini), directly or through OpenRouter (openrouter.ai) — and returns the translation. We do not store the text of your messages or translations; we only count the number of characters per license and month. The AI services process the text only to return the translation, under their own terms. If you use your own DeepL key, the text goes from your PC directly to DeepL.
+          - **Voice notes and photos.** Turning voice notes into text and reading text in photos run on your computer (the recognition files are downloaded once, the first time you use them). Only the recognised text is translated as described above; the audio and pictures are not sent.
           - **Proxies.** If you set a proxy for an account, that account's traffic goes through the proxy you chose. GlotChat checks that the proxy works by asking a public "what is my IP" service through it.
           - **Licensing.** To activate and check your license, the app sends our license server your license key, your computer's Machine ID (an identifier derived from your Windows installation) and the app version. We use this only to issue, verify and renew licenses.
           - **Free trial.** When you start the free trial, the app asks for your email address, and our license server records the IP address and country the request comes from, plus the app language and version. To make sure the address is really yours, we email you a 6-digit code to type in the app. The app also sends your Windows display languages, so our emails come in a language you read. We use your email to help you with your trial and license and to send messages about them (a welcome email, a reminder before your trial ends and a note when it has ended). We send tips and offers only if you tick that box. Every email has a link to stop our emails. Our emails are delivered by Resend (resend.com), an email service that uses your address only to deliver them. IP address and country help us stop trial abuse and understand where our customers are. We never sell or share this information.
@@ -2977,7 +2978,7 @@ pages:
 
   download:
     title: Download GlotChat for Windows – WhatsApp & Telegram Translator
-    description: 'Download GlotChat free for Windows 10 & 11: WhatsApp and Telegram accounts in one window with offline translation. 50,000 characters free, no card.'
+    description: 'Download GlotChat free for Windows 10 & 11: WhatsApp and Telegram accounts in one window with AI translation. 50,000 characters free, no card.'
     short: Download
     icon: ⬇️
     og_heading: Download GlotChat for Windows — 50,000 characters free

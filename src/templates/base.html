@@ -104,6 +104,7 @@
             <a href="{{ link('discord-translator') }}"><span class="mi dc" aria-hidden="true">{{ icons.dc|safe }}</span><span><b>{{ ui.nav.dc }}</b><small>{{ ui.nav.dc_s }}</small></span></a>
             <a href="{{ link('band-translator') }}"><span class="mi bd" aria-hidden="true">{{ icons.bd|safe }}</span><span><b>{{ ui.nav.bd }}</b><small>{{ ui.nav.bd_s }}</small></span></a>
             <a href="{{ link('threads-translator') }}"><span class="mi th" aria-hidden="true">{{ icons.th|safe }}</span><span><b>{{ ui.nav.th }}</b><small>{{ ui.nav.th_s }}</small></span></a>
+            {%- if lang in ('zh', 'zh-hant') %}<a href="{{ link('tiktok-translator') }}"><span class="mi th" aria-hidden="true">{{ icons.tt|safe }}</span><span><b>{{ ui.nav.tt }}</b><small>{{ ui.nav.tt_s }}</small></span></a>{% endif %}
           </div>
           <a class="mega-foot" href="{{ link('ai-chat-translator') }}"><b>{{ "✨"|ico }} {{ ui.nav.aitr }}</b><small>{{ ui.nav.aitr_s }}</small></a>
           <a class="mega-foot" href="{{ link('all-in-one-messenger') }}"><b>{{ "🧩"|ico }} {{ ui.nav.all_in_one }}</b><small>{{ ui.nav.all_in_one_s }}</small></a>
@@ -149,6 +150,7 @@
     <a href="{{ link('discord-translator') }}">{{ ui.nav.dc }}</a>
     <a href="{{ link('band-translator') }}">{{ ui.nav.bd }}</a>
     <a href="{{ link('threads-translator') }}">{{ ui.nav.th }}</a>
+    {%- if lang in ('zh', 'zh-hant') %}<a href="{{ link('tiktok-translator') }}">{{ ui.nav.tt }}</a>{% endif %}
     <a href="{{ link('ai-chat-translator') }}">{{ "✨"|ico }} {{ ui.nav.aitr }}</a>
     <span class="mnav-h">{{ ui.nav.usecases }}</span>
 {%- for s in industries %}
@@ -177,7 +179,7 @@
       <p>{{ ui.footer.tagline }}</p>
       <div class="foot-apps" aria-label="{{ ui.apps_label }}">
         <span class="appchip wa">{{ icons.wa|safe }}WhatsApp</span><span class="appchip tgc">{{ icons.tg|safe }}Telegram</span>
-        <span class="appchip ms">{{ icons.ms|safe }}Messenger</span><span class="appchip ig">{{ icons.ig|safe }}Instagram</span><span class="appchip dc">{{ icons.dc|safe }}Discord</span><span class="appchip">BAND</span><span class="appchip">Threads</span>
+        <span class="appchip ms">{{ icons.ms|safe }}Messenger</span><span class="appchip ig">{{ icons.ig|safe }}Instagram</span><span class="appchip dc">{{ icons.dc|safe }}Discord</span><span class="appchip">BAND</span><span class="appchip">Threads</span><span class="appchip">{{ icons.tt|safe }}TikTok</span>
       </div>
       <a class="btn tg sm" data-tg="general" data-place="footer" href="{{ tg }}" target="_blank" rel="noopener">{{ icon_tg|safe }}<span>@{{ cfg.TELEGRAM_USER }}</span></a>
       {%- if cfg.EMAIL %}
@@ -196,6 +198,7 @@
       <a href="{{ link('discord-translator') }}">{{ ui.nav.dc }}</a>
       <a href="{{ link('band-translator') }}">{{ ui.nav.bd }}</a>
       <a href="{{ link('threads-translator') }}">{{ ui.nav.th }}</a>
+      {%- if lang in ('zh', 'zh-hant') %}<a href="{{ link('tiktok-translator') }}">{{ ui.nav.tt }}</a>{% endif %}
       <a href="{{ link('ai-chat-translator') }}">{{ ui.nav.aitr }}</a>
       <a href="{{ link('all-in-one-messenger') }}">{{ ui.nav.all_in_one }}</a>
       <a href="{{ link('pricing') }}">{{ ui.nav.pricing }}</a>

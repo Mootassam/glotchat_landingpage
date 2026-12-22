@@ -26,7 +26,7 @@ ui:
     tg_accounts_s: 多個 Telegram 帳號並排使用
     more_apps: 更多應用
     all_in_one: 聚合聊天軟體
-    all_in_one_s: 7 個應用一個視窗，全部翻譯
+    all_in_one_s: 8 個應用一個視窗，全部翻譯
     ms: Messenger 翻譯器
     ms_s: Facebook 聊天，任何語言
     ig: Instagram 私信翻譯
@@ -37,8 +37,10 @@ ui:
     bd_s: "BAND 聊天，任何語言"
     th: "Threads 翻譯"
     th_s: "Threads 私信，任何語言"
+    tt: "TikTok 私信翻譯"
+    tt_s: "TikTok 私信，多帳號 + 翻譯"
     aitr: "AI 聊天翻譯"
-    aitr_s: "本地離線 AI 翻譯 + 一鍵改錯"
+    aitr_s: "Claude、ChatGPT、Qwen 頂級 AI 翻譯 + 一鍵改錯"
     alt: "Rambox 替代軟體"
     buy: "購買方法"
     safe: "安全嗎？"
@@ -126,7 +128,7 @@ ui:
     h: "由頂級 AI 翻譯"
     all: "所有套餐都免費使用——免費試用也包含"
     extra: "專業版和企業版"
-    ai_pc: "電腦本機 AI"
+    ai_pc: "Gemini"
     own_key: "自己的金鑰 · 付費套餐"
   cheaper:
     h: "比其他聊天翻譯軟體最多便宜 5 倍"
@@ -137,20 +139,20 @@ ui:
     p: "很多聊天翻譯軟體給最便宜的套餐配弱翻譯引擎。GlotChat 人人都用 Claude、ChatGPT 和 Qwen —— 免費試用也一樣。"
     every: "所有套餐 · 免費試用也有"
     pro: "專業版和企業版"
-    pc_name: "免費離線 AI（電腦本機）"
+    pc_name: "Gemini"
     own_key: "自己的金鑰 · 所有付費套餐"
     tag:
       claude: "譯文自然流暢，像真人寫的一樣 —— 我們的首選。"
       openai: "快速可靠的日常翻譯，支援所有主流語言。"
       qwen: "阿里巴巴的 AI，主流語言翻譯快速可靠。"
       deepl: "歐洲語言的高階翻譯，使用你自己的 DeepL 金鑰。"
-      pc: "在你自己的電腦上翻譯 —— 不用聯網，不限字元。16 GB 記憶體的電腦效果最佳。"
+      pc: "Google 的 AI，速度快，主流語言翻譯穩定。"
     points: ["1 秒內出譯文", "支援所有主流語言", "訊息從不儲存", "一鍵切換翻譯引擎"]
     cta: "免費試用 —— 送 5 萬字元"
     p2: "免費試用也能用。"
     s_every: "所有套餐"
     s_key: "自帶金鑰"
-    s_pc: "離線 AI"
+    s_pc: "Gemini"
   vs_others:
     k: "對比"
     h: "同樣的 AI，<span class=\"grad\">價格只要零頭</span>"
@@ -162,15 +164,15 @@ ui:
     - ["GPT 級別翻譯", "$48 買 150 萬字元", "每月 $15，200 萬字元"]
     - ["500 萬字元", "450 萬字元要 $128–188", "每月 $29"]
     - ["DeepL", "只有 $70 的套餐才有", "所有付費套餐都能用自己的 DeepL 金鑰"]
-    - ["電腦本機離線 AI", "套餐裡沒有", "專業版和企業版包含"]
+    - ["每月字元用完", "要升級到更貴的套餐", "可單獨加購字元包"]
     note: "「其他聊天翻譯軟體」：一款面向賣家的熱門聊天翻譯軟體的公開價格，2026 年 12 月查詢。"
     cta: "免費換過來 —— 送 5 萬字元"
   plan_f:
     apps_all: "包含所有應用"
     translate: 文字、語音和圖片翻譯
     engines: "Claude、ChatGPT 和 Qwen 翻譯"
-    extras: "+ 本機 AI（離線）"
-    no_extras: "不含本機 AI"
+    extras: "+ 更多每月字元"
+    no_extras: "標準字元額度"
     templates: 快捷回覆 · 簡體中文、英文、俄文介面
     updates: 包含所有更新
     apps: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads
@@ -184,7 +186,7 @@ ui:
   guarantee: "14 天退款保證 —— 放心購買，無需任何理由。"
   final:
     h: 你的下一位海外客戶，正在輸入訊息。
-    p: 下載 GlotChat，點選「開始免費試用」，新增你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
+    p: 下載 GlotChat，點選「開始免費試用」，新增你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
     k: 免費送 5 萬字元
     tg: 在 Telegram 上聯絡我們
     points:
@@ -206,22 +208,22 @@ ui:
     'no': 不用了，謝謝
     tg: 或者問我們一個問題
   footer:
-    tagline: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 集中在一個視窗，每位客戶都用他的語言溝通。專為跨境生意打造。
+    tagline: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 集中在一個視窗，每位客戶都用他的語言溝通。專為跨境生意打造。
     product: 產品
     resources: 資源
     privacy: 隱私政策（英文）
     terms: 使用條款（英文）
     refund: 退款政策
-    trademark: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 是其各自所有者的商標。GlotChat 是獨立產品，與上述公司沒有任何隸屬、認可或贊助關係。
+    trademark: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 是其各自所有者的商標。GlotChat 是獨立產品，與上述公司沒有任何隸屬、認可或贊助關係。
   og_kicker: "多合一聚合聊天軟體 · 自動翻譯（電腦版）"
-  og_sub: 文字、語音和圖片在你的電腦上離線翻譯。
+  og_sub: 文字、語音和圖片都能翻譯，頂級 AI，傳送前可核對。
   og_chips:
-  - 7 個應用一個視窗
+  - 8 個應用一個視窗
   - 全球主流語言
   - 免費送 5 萬字元
-  app_description: "多合一聚合聊天軟體（Windows 桌面版）：在一個視窗中執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 帳號（每個帳號獨立隔離，可單獨設定通知和代理），在電腦上離線翻譯聊天，支援全球主流語言（WhatsApp 和 Telegram 還可翻譯語音和圖片文字），傳送前可核對譯文。"
+  app_description: "多合一聚合聊天軟體（Windows 桌面版）：在一個視窗中執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號（每個帳號獨立隔離，可單獨設定通知和代理），用 Claude、ChatGPT、Qwen 等頂級 AI 翻譯聊天，支援全球主流語言（WhatsApp 和 Telegram 還可翻譯語音和圖片文字），傳送前可核對譯文。"
   feature_list:
-  - 一個視窗執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 帳號
+  - 一個視窗執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號
   - 每個帳號獨立會話，可單獨設定代理
   - 按帳號顯示通知
   - 全球主流語言雙向聊天翻譯
@@ -231,7 +233,7 @@ ui:
   - 圖片文字識別並翻譯（OCR）
   - 品牌名「不翻譯」列表
   - 快捷回覆模板
-  - 在電腦上離線翻譯
+  - Claude、ChatGPT、Qwen、Gemini 頂級 AI 翻譯（訊息不儲存）
   - 簡體中文、英文和俄文介面
   msg:
     general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多開 + 翻譯），可以介紹一下嗎？
@@ -294,7 +296,7 @@ pages:
     - type: hero_home
       eyebrow: "7 款聊天應用 · Claude、ChatGPT、Qwen 翻譯 · 全球主流語言"
       h1: "多合一聊天軟體，<span class=\"grad\">AI 自動翻譯</span>"
-      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads —— 每個應用想開多少帳號都行 —— 全部在電腦上的一個視窗裡。客戶的訊息用中文閱讀，回覆用客戶的語言發出，傳送前就知道對方會讀到什麼。"
+      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok —— 每個應用想開多少帳號都行 —— 全部在電腦上的一個視窗裡。客戶的訊息用中文閱讀，回覆用客戶的語言發出，傳送前就知道對方會讀到什麼。"
       points:
       - {v: "7 合 1", t: "聊天應用，一個視窗"}
       - {v: "AI", t: "自動翻譯每條訊息"}
@@ -309,7 +311,7 @@ pages:
       - id: apps
         icon: 🧩
         label: 所有應用
-        cap: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 並排執行 —— 一鍵切換，每個聊天都翻譯。
+        cap: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 並排執行 —— 一鍵切換，每個聊天都翻譯。
       - id: accounts
         icon: 👥
         label: 新增帳號
@@ -364,7 +366,7 @@ pages:
       lean: true
       k: 價格
       h: 簡單透明的套餐，先免費試用
-      p: 每個套餐都包含全部 7 個應用、Claude、ChatGPT 和 Qwen 翻譯以及全部更新。先免費用 5 萬字元 —— 滿意再付款。
+      p: 每個套餐都包含全部 8 個應用、Claude、ChatGPT 和 Qwen 翻譯以及全部更新。先免費用 5 萬字元 —— 滿意再付款。
       more: 檢視套餐詳細對比
       soft: false
     - type: faq
@@ -374,13 +376,13 @@ pages:
       - - 有免費試用嗎？
         - 有。下載 GlotChat，開啟後點選「開始免費試用」，立即獲得 5 萬字元 AI 翻譯和不限數量的帳號，無需付款，不限時間。滿意的話購買套餐，所有帳號和設定都會保留。
       - - 支援哪些應用？
-        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads —— 每個應用都可以新增多個帳號，全部在一個視窗裡。所有應用的聊天都雙向翻譯；語音和圖片翻譯在 WhatsApp 和 Telegram 中可用。
+        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND、Threads 和 TikTok —— 每個應用都可以新增多個帳號，全部在一個視窗裡。所有應用的聊天都雙向翻譯；語音和圖片翻譯在 WhatsApp 和 Telegram 中可用。
       - - 我的帳號安全嗎？
         - GlotChat 為每個帳號開啟各應用的官方網頁版（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads），各自執行在獨立的會話中 —— 和瀏覽器一樣，只是更有條理。它不會自動傳送任何訊息，所有訊息都由你傳送。和使用任何聊天軟體一樣，請不要群發騷擾訊息。
       - - 翻譯質量怎麼樣？
         - 日常商務溝通（價格、訂單、預約、問題）非常好用。而且你不用猜：傳送前 GlotChat 會顯示客戶將讀到的內容、檢查每個數字，還能換幾種說法。合同或醫療用語，請讓專業人士核對。
       - - 翻譯需要聯網嗎？
-        - 不需要。翻譯、語音轉寫和圖片識別都在你的電腦上執行。每種語言包只需下載一次（英語內建）。WhatsApp 和 Telegram 本身當然需要聯網。
+        - 需要聯網。AI 翻譯透過 GlotChat 伺服器完成，訊息內容不儲存；語音轉文字和圖片識別在你的電腦上執行（首次使用時下載一次）。WhatsApp 和 Telegram 本身也需要聯網。
       - - 需要什麼樣的電腦？
         - Windows 10 或 11（64 位）。每個帳號約佔 300–450 MB 記憶體：8 GB 記憶體可執行約 10 個帳號，16 GB 及以上可執行 20–30 個。
       - - 怎麼付款和獲得軟體？
@@ -441,16 +443,16 @@ pages:
 
   whatsapp-translator:
     title: "WhatsApp 翻譯器電腦版 —— 聊天、語音、圖片自動雙向翻譯"
-    description: "在電腦上雙向翻譯 WhatsApp：客戶的訊息自動翻成中文，你用中文回覆、客戶收到他的語言。語音訊息和圖片文字也能翻譯，支援全球主流語言，AI 翻譯在你的電腦上執行，傳送前可核對譯文。免費送 5 萬字元。"
+    description: "在電腦上雙向翻譯 WhatsApp：客戶的訊息自動翻成中文，你用中文回覆、客戶收到他的語言。語音訊息和圖片文字也能翻譯，支援全球主流語言，頂級 AI 翻譯，傳送前可核對譯文。免費送 5 萬字元。"
     keywords: WhatsApp翻譯,WhatsApp翻譯軟體,WhatsApp自動翻譯,WhatsApp語音翻譯,WhatsApp電腦版翻譯,外貿WhatsApp翻譯
     short: WhatsApp 翻譯器
     icon: 🌐
-    og_heading: WhatsApp 翻譯器電腦版 —— 聊天、語音、圖片，離線翻譯
+    og_heading: WhatsApp 翻譯器電腦版 —— 聊天、語音、圖片，AI 翻譯
     blocks:
     - type: hero
       k: WhatsApp 翻譯器（電腦版）
       h1: 每個 WhatsApp 聊天都能翻譯 —— <span class="grad">雙向翻譯，就在 WhatsApp 裡</span>
-      lead: 客戶的訊息在原文下方顯示翻譯。你的回覆在傳送前翻譯 —— 並且你能看到客戶將讀到什麼。語音和圖片也一樣，全球主流語言，在你的電腦上離線完成。
+      lead: 客戶的訊息在原文下方顯示翻譯。你的回覆在傳送前翻譯 —— 並且你能看到客戶將讀到什麼。語音和圖片也一樣，全球主流語言，由 Claude、ChatGPT、Qwen 等頂級 AI 翻譯。
       media: video:chat
       media_alt: GlotChat 把西班牙語 WhatsApp 聊天翻譯成中文
     - type: ai_engines
@@ -489,7 +491,7 @@ pages:
         p: 價格、數量、日期、電話號碼和連結在每條譯文中都會檢查。品牌名稱不會被翻譯。
       - icon: 🛡
         h: 隱私優先
-        p: 翻譯在你的電腦上完成。客戶訊息不會傳送給 Google、DeepL 或任何 AI 服務。
+        p: 聊天記錄只儲存在你的電腦上。翻譯透過加密連線完成，GlotChat 伺服器不儲存訊息內容。
     - type: split
       k: 傳送前核對
       h: 不再傳送自己看不懂的譯文
@@ -526,9 +528,9 @@ pages:
       - - 怎麼知道翻譯對不對？
         - 傳送前，GlotChat 會把你的譯文再翻譯回中文（「對方將讀到」），同時檢查每個價格、日期和電話號碼，還能換幾種說法。
       - - 能翻譯 WhatsApp 語音嗎？
-        - 能。點選語音下方的「轉文字」：GlotChat 離線把它轉成文字並翻譯，支援約 100 種口語語言，長語音會顯示進度。
+        - 能。點選語音下方的「轉文字」：GlotChat 在你的電腦上把它轉成文字，再翻譯成中文，支援約 100 種口語語言，長語音會顯示進度。
       - - 翻譯需要聯網嗎？
-        - 只在下載語言包時需要一次。之後在電腦上離線翻譯。
+        - 需要。AI 翻譯需要聯網；語音轉文字和圖片識別在你的電腦上完成。
       - - 也能翻譯 Telegram 嗎？
         - 能 —— 同樣的翻譯功能適用於 Telegram 帳號。請看 Telegram 翻譯器頁面。
     - type: related
@@ -538,6 +540,7 @@ pages:
       - telegram-translator
       - guides/whatsapp-auto-translate-setup
       - pricing
+      - guides/translate-voice-messages-to-chinese
   multiple-whatsapp-accounts:
     title: WhatsApp 多開電腦版 —— 多個號碼一個視窗
     description: 在 Windows 上同時執行 2 個、10 個甚至更多 WhatsApp 帳號。獨立會話、每個帳號獨立代理和通知，內建翻譯。
@@ -668,12 +671,12 @@ pages:
       - pricing
   band-translator:
     title: "BAND 翻譯器 + BAND 多開（電腦版）| GlotChat"
-    description: "在 Windows 上翻譯 BAND 聊天，多個 BAND 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。全球主流語言，離線翻譯，免費送 5 萬字元。"
+    description: "在 Windows 上翻譯 BAND 聊天，多個 BAND 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。全球主流語言，AI 翻譯，免費送 5 萬字元。"
     keywords: "BAND 翻譯, BAND 多開, BAND 電腦版, BAND 聊天翻譯, band.us 翻譯, BAND 多帳號"
     short: "BAND 翻譯"
     icon: "👥"
     og_heading: "BAND 翻譯器 —— 每個 BAND 聊天都用你的語言"
-    og_sub: "電腦上多個 BAND 帳號，每個聊天離線翻譯。"
+    og_sub: "電腦上多個 BAND 帳號，每個聊天自動翻譯。"
     blocks:
       - type: hero
         k: "BAND 翻譯器（電腦版）"
@@ -703,12 +706,12 @@ pages:
         k: "你能得到"
         h: "適合在 BAND 上溝通的團隊、群組和合作伙伴"
         items:
-          - {icon: "🌐", h: "每個聊天都翻譯", p: "收到的 BAND 聊天訊息自動翻譯成中文 —— 全球主流語言，在你的電腦上離線完成。"}
+          - {icon: "🌐", h: "每個聊天都翻譯", p: "收到的 BAND 聊天訊息自動翻譯成中文 —— 全球主流語言，頂級 AI 翻譯。"}
           - {icon: "↩", h: "「對方將讀到」檢查", p: "傳送前先看回譯，價格和數字也會核對。"}
           - {icon: "🗂", h: "多個 BAND 帳號", p: "每個帳號獨立，有自己的登入和通知 —— 數量按你的套餐。"}
           - {icon: "⚡", h: "快捷模板", p: "每天要寫的回覆儲存一次，一鍵插入。"}
           - {icon: "🖱", h: "帖子和評論也能翻譯", p: "在 BAND 上選中任意文字 —— 帖子、評論、公告 —— 一鍵翻譯。"}
-          - {icon: "💬", h: "所有應用在一起", p: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在同一個視窗。", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "所有應用在一起", p: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗。", link: "all-in-one-messenger"}
       - type: faq
         k: "常見問題"
         h: "BAND 翻譯 —— 常見問題"
@@ -724,7 +727,7 @@ pages:
 
   threads-translator:
     title: "Threads 翻譯 — 電腦上翻譯 Threads 私信"
-    description: "在 Windows 上翻譯 Threads 私信，多個 Threads 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。AI 或離線翻譯，免費送 5 萬字元。"
+    description: "在 Windows 上翻譯 Threads 私信，多個 Threads 帳號同時線上，和 WhatsApp、Telegram 在同一個視窗。頂級 AI 翻譯，免費送 5 萬字元。"
     keywords: "threads 翻譯, threads 私信翻譯, threads 電腦版, threads 多開, threads 多帳號, threads 外貿, threads 自動翻譯, threads 聊天翻譯"
     short: "Threads 翻譯"
     icon: "🧵"
@@ -759,7 +762,7 @@ pages:
         k: "功能"
         h: "為 Threads 上的品牌和賣家打造"
         items:
-          - {icon: "🌐", h: "每條私信都翻譯", p: "收到的 Threads 訊息自動翻譯成你的語言 —— 用 GlotChat AI 或經典離線翻譯，在你的電腦上完成。"}
+          - {icon: "🌐", h: "每條私信都翻譯", p: "收到的 Threads 訊息自動翻譯成你的語言 —— 由 Claude、ChatGPT、Qwen 等頂級 AI 翻譯。"}
           - {icon: "↩", h: "「對方會讀到」核對", p: "傳送前看到回覆的回譯，價格和數字都會檢查。"}
           - {icon: "✨", h: "一鍵改錯", p: "一鍵修正你寫的拼寫和語法，再翻譯傳送。", link: "ai-chat-translator"}
           - {icon: "⚡", h: "快捷回覆", p: "儲存每天都要寫的回覆，一鍵插入 —— 同樣自動翻譯。"}
@@ -779,18 +782,18 @@ pages:
         h: "相關頁面"
         items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
   ai-chat-translator:
-    title: "AI 聊天翻譯軟體 — 本地離線、隱私安全、免費"
+    title: "AI 聊天翻譯軟體 — Claude、ChatGPT、Qwen 翻譯，免費試用"
     description: "GlotChat AI 用執行在你電腦上的 AI 模型翻譯 WhatsApp、Telegram、Instagram 等聊天：措辭自然，一鍵改錯，不上雲，無 API 費用。"
-    keywords: "AI 聊天翻譯, AI 翻譯軟體, 離線 AI 翻譯, WhatsApp AI 翻譯, 外貿 AI 翻譯, 本地 AI 翻譯, 跨境電商翻譯軟體, 聊天翻譯外掛, 一鍵改錯, AI 改語法"
+    keywords: "AI 聊天翻譯, AI 翻譯軟體, Claude 翻譯, ChatGPT 翻譯, WhatsApp AI 翻譯, 外貿 AI 翻譯, Qwen 翻譯, 跨境電商翻譯軟體, 聊天翻譯外掛, 一鍵改錯, AI 改語法"
     short: "AI 聊天翻譯"
     icon: "✨"
     og_heading: "在你電腦上執行的 AI 聊天翻譯"
-    og_sub: "翻譯自然，一鍵改錯 —— 離線、私密、免費。"
+    og_sub: "翻譯自然，一鍵改錯 —— 頂級 AI，訊息不儲存。"
     blocks:
       - type: hero
         k: "GlotChat AI"
-        h1: "每個聊天都用 AI 翻譯 —— <span class=\"grad\">在你的電腦上執行</span>"
-        lead: "GlotChat AI 用安裝在你自己電腦上的 AI 模型，翻譯你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 聊天。它看得懂口語、電商用語、優惠和價格 —— 而且從不把客戶的訊息發到雲端。"
+        h1: "每個聊天都用 AI 翻譯 —— <span class=\"grad\">全球頂級 AI</span>"
+        lead: "GlotChat AI 用 Claude、ChatGPT、Qwen 和 Gemini，翻譯你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 聊天。它看得懂口語、電商用語、優惠和價格 —— 翻譯完成後訊息內容不儲存。"
       - type: ai_engines
         soft: true
       - type: steps
@@ -798,9 +801,9 @@ pages:
         k: "使用方法"
         h: "三步開啟 AI 翻譯"
         items:
-          - ["選擇 AI 翻譯", "在 GlotChat 開啟「語言」頁面，選擇 ✨ AI 翻譯。"]
-          - ["下載一次", "點選「下載 AI」（約 1.6 GB，只需一次）。下載時可以繼續聊天 —— 網路斷開會暫停，恢復後從斷點繼續。"]
-          - ["用任何語言聊天", "之後每個聊天都由你電腦上的 AI 翻譯 —— 36 種語言已就緒，無需再下載。"]
+          - ["開啟「語言」頁面", "在 GlotChat 開啟「語言」頁面，確認你的語言是中文。"]
+          - ["選擇 AI 引擎", "Claude（預設）、ChatGPT、Qwen 或 Gemini，一鍵切換，不用下載，也不需要金鑰。"]
+          - ["用任何語言聊天", "之後每個聊天都自動翻譯 —— 客戶用他的語言寫，你用中文讀和回覆。"]
       - type: split
         k: "為什麼用 AI"
         h: "翻譯讀起來像真人寫的"
@@ -815,22 +818,22 @@ pages:
         k: "功能"
         h: "為你的聊天服務的 AI"
         items:
-          - {icon: "🔒", h: "天生私密", p: "AI 在你的電腦上執行，客戶訊息從不上傳給任何 AI 公司。"}
+          - {icon: "🔒", h: "天生私密", p: "聊天記錄只在你的電腦上；翻譯透過加密連線完成，GlotChat 不儲存訊息內容。"}
           - {icon: "✨", h: "一鍵改錯", p: "一鍵修正你寫的拼寫和語法（可撤銷），再翻譯傳送。"}
           - {icon: "↻", h: "重新翻譯", p: "對譯文不滿意？一鍵讓 AI 再翻一次。"}
-          - {icon: "💸", h: "沒有 API 費用", p: "不需要 ChatGPT 或 DeepL 訂閱，不需要金鑰，沒有按字計費。GlotChat 已包含。"}
-          - {icon: "📴", h: "離線可用", p: "下載一次之後，沒有網路也能繼續翻譯。"}
-          - {icon: "🔀", h: "翻譯方式由你選", p: "更喜歡經典離線翻譯（全球主流語言）或自己的 DeepL 金鑰？隨時在「語言」頁面切換。"}
+          - {icon: "💸", h: "沒有 API 費用", p: "不需要 ChatGPT 或 DeepL 訂閱，不需要金鑰。每個套餐都已包含 AI 翻譯字元。"}
+          - {icon: "⚡", h: "1 秒出譯文", p: "AI 翻譯通常 1 秒內完成，長訊息也很快。"}
+          - {icon: "🔀", h: "翻譯方式由你選", p: "Claude、ChatGPT、Qwen、Gemini，或填入自己的 DeepL 金鑰——隨時在「語言」頁面切換。"}
       - type: faq
         k: "常見問題"
         h: "GlotChat AI —— 常見問題"
         items:
-          - ["GlotChat AI 免費嗎？", "免費。所有 GlotChat 套餐和免費試用都包含 AI 翻譯，不需要 API 金鑰，也沒有按條計費。"]
-          - ["AI 會把我的訊息發到雲端嗎？", "不會。AI 模型下載一次後在你自己的電腦上執行，聊天內容留在你的電腦裡。"]
-          - ["需要什麼配置的電腦？", "Windows 10 或 11，8 GB 或以上記憶體效果最好，約 2 GB 可用磁碟空間。普通筆記本每條訊息需要幾秒鐘。"]
-          - ["AI 支援哪些語言？", "36 種語言，包括英語、中文（簡體和繁體）、西班牙語、阿拉伯語、葡萄牙語、俄語、法語、德語、日語、韓語、土耳其語、越南語、印尼語、泰語和印地語。"]
+          - ["GlotChat AI 免費嗎？", "所有 GlotChat 套餐都包含 AI 翻譯（每月 200 萬字元起），免費試用送 5 萬字元，不需要 API 金鑰，也不按條計費。"]
+          - ["AI 會把我的訊息發到雲端嗎？", "翻譯時文字透過加密連線傳送給 AI 翻譯，翻譯完成後不儲存。聊天記錄只儲存在你的電腦上。"]
+          - ["需要什麼配置的電腦？", "Windows 10 或 11 即可。AI 翻譯線上完成，普通筆記本也通常 1 秒內出譯文。"]
+          - ["AI 支援哪些語言？", "全球主流語言，包括英語、中文（簡體和繁體）、西班牙語、阿拉伯語、葡萄牙語、俄語、法語、德語、日語、韓語、土耳其語、越南語、印尼語、泰語和印地語。"]
           - ["一鍵改錯會改變我的意思嗎？", "不會。它只修正你自己文字裡的拼寫、語法和標點，一鍵即可撤銷。"]
-          - ["需要哪個版本？", "GlotChat 1.6 或更新版本。GlotChat 會自動更新 —— 聯網開啟即可安裝最新版。"]
+          - ["需要哪個版本？", "GlotChat 1.7 或更新版本。GlotChat 會自動更新 —— 聯網開啟即可安裝最新版。"]
       - type: related
         k: "繼續瞭解"
         h: "相關頁面"
@@ -910,7 +913,7 @@ pages:
         - ✓
         - ✕ 一般走雲端
         - ~ 視情況
-        - ✓ 離線
+        - ✓
       - - 一般費用
         - 免費
         - 免費
@@ -935,14 +938,14 @@ pages:
         p: 瀏覽器多使用者或多開軟體都能隔離會話。用瀏覽器多使用者會有很多視窗，不好管理。
       - icon: 🌍
         h: 多個帳號、客戶說外語
-        p: 這正是 GlotChat 的用途：WhatsApp 和 Telegram 一個視窗，聊天、語音、圖片全部翻譯，每條回覆都可核對，不經過雲端。
+        p: 這正是 GlotChat 的用途：WhatsApp 和 Telegram 一個視窗，聊天、語音、圖片全部翻譯，每條回覆都可核對，聊天記錄留在你的電腦上。
         link: pricing
     - type: faq
       k: 常見問題
       h: 對比常見問題
       items:
       - - GlotChat 比翻譯外掛好在哪裡？
-        - 一個帳號、偶爾翻譯，外掛可能就夠了。GlotChat 多了：多個 WhatsApp 和 Telegram 帳號一個視窗、語音和圖片翻譯、傳送前核對回覆，而且在電腦上離線翻譯，不會把聊天傳送到網頁服務。
+        - 一個帳號、偶爾翻譯，外掛可能就夠了。GlotChat 多了：多個 WhatsApp 和 Telegram 帳號一個視窗、語音和圖片翻譯、傳送前核對回覆，而且用 Claude、ChatGPT 等頂級 AI 翻譯。
       - - WhatsApp 網頁版和 Telegram 桌面版都免費，為什麼要付費？
         - 它們一次只顯示一個帳號，也不翻譯你的回覆。號碼多、客戶說外語時，來回切換和複製貼上浪費的時間，很快就超過 GlotChat 的價格。
       - - 可以先試用再決定嗎？
@@ -965,7 +968,7 @@ pages:
       - type: hero
         k: "Rambox 替代軟體"
         h1: "會說客戶語言的 <span class=\"grad\">Rambox 替代軟體</span>"
-        lead: "Rambox、Ferdium、Franz 和 Wavebox 能把聊天應用放進一個視窗。GlotChat 也能 —— 而且每條訊息都雙向翻譯，在你的電腦上離線完成。專為和海外客戶打交道的人設計。"
+        lead: "Rambox、Ferdium、Franz 和 Wavebox 能把聊天應用放進一個視窗。GlotChat 也能 —— 而且每條訊息都雙向翻譯，由頂級 AI 翻譯。專為和海外客戶打交道的人設計。"
         cta2: ["#compare", "檢視對比表"]
       - type: table
         id: compare
@@ -1000,8 +1003,8 @@ pages:
           - {icon: "🌐", h: "翻譯顯示在原文下方", p: "每條收到的訊息下方都顯示翻譯，支援全球主流語言。"}
           - {icon: "↩", h: "傳送前檢查", p: "用中文輸入，傳送前先看客戶將讀到的回譯。"}
           - {icon: "🎙", h: "語音和圖片", p: "WhatsApp 和 Telegram 的語音轉文字並翻譯，圖片中的文字也能翻譯。"}
-          - {icon: "🗂", h: "按應用計算帳號", p: "所有套餐每個應用都不限帳號 —— WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads。"}
-          - {icon: "🔒", h: "離線翻譯", p: "翻譯在你的電腦上完成，聊天內容不會發到雲端翻譯（除非你開啟 DeepL）。"}
+          - {icon: "🗂", h: "按應用計算帳號", p: "所有套餐每個應用都不限帳號 —— WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok。"}
+          - {icon: "🔒", h: "隱私保護", p: "聊天記錄只在你的電腦上；翻譯透過加密連線完成，訊息內容不儲存。"}
           - {icon: "⚡", h: "快捷模板", p: "常用回覆儲存一次，在每個應用裡一鍵插入。"}
       - type: faq
         k: "常見問題"
@@ -1011,7 +1014,7 @@ pages:
           - ["有免費又帶翻譯的 Rambox 替代軟體嗎？", "Ferdium 免費但不翻譯。GlotChat 免費送 5 萬字元翻譯，之後每年 $150 起 —— 比按月付費的 Rambox Pro 還便宜。"]
           - ["怎麼從 Rambox 或 Ferdium 換到 GlotChat？", "不需要匯入任何東西。安裝 GlotChat，點選「新增帳號」，選擇應用，掃碼或登入即可。每個帳號大約一分鐘。"]
           - ["GlotChat 支援 Mac 或 Linux 嗎？", "暫時不支援 —— GlotChat 執行在 Windows 10 和 11 上。"]
-          - ["GlotChat 支援哪些應用？", "WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads —— 每個應用都可以多開。"]
+          - ["GlotChat 支援哪些應用？", "WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND、Threads 和 TikTok —— 每個應用都可以多開。"]
       - type: related
         k: "詳細瞭解"
         h: "繼續看看"
@@ -1121,7 +1124,7 @@ pages:
         p: 儲存價格、看房、付款方式等常用回覆，為每位買家自動翻譯。
       - icon: 🛡
         h: 客戶資料保密
-        p: 翻譯在你的電腦上完成——買家的訊息不會傳送給線上翻譯。
+        p: 聊天記錄只儲存在你的電腦上，翻譯完成後訊息內容不儲存。
     - type: faq
       k: 常見問題
       h: 房產中介常見問題
@@ -1141,7 +1144,7 @@ pages:
       - pricing
   for/clinics:
     title: "診所和醫療旅遊 WhatsApp 翻譯 – 用患者的語言回覆"
-    description: "在 WhatsApp 上用國際患者的語言回覆：每位顧問的號碼集中在一個視窗，訊息、語音和圖片在你的電腦上翻譯，患者資料不上傳第三方翻譯網站。免費送 5 萬字元。"
+    description: "在 WhatsApp 上用國際患者的語言回覆：每位顧問的號碼集中在一個視窗，訊息、語音和圖片都能翻譯，聊天記錄只儲存在你的電腦上。免費送 5 萬字元。"
     keywords: 醫療旅遊WhatsApp,診所WhatsApp翻譯,國際患者溝通,WhatsApp多開
     short: 診所和醫療旅遊
     nav_sub: 國際患者，每位顧問
@@ -1151,7 +1154,7 @@ pages:
     - type: hero
       k: 診所和醫療旅遊適用
       h1: 用國際患者<span class="grad">自己的語言</span>回覆
-      lead: 植髮、牙科、整形和治療類診所的大部分諮詢都來自 WhatsApp——英語、德語、阿拉伯語、俄語等。GlotChat 把每位顧問的號碼放進一個視窗，並離線翻譯每條訊息。
+      lead: 植髮、牙科、整形和治療類診所的大部分諮詢都來自 WhatsApp——英語、德語、阿拉伯語、俄語等。GlotChat 把每位顧問的號碼放進一個視窗，並自動翻譯每條訊息。
       media: video:voice
       media_alt: 一條患者語音被轉寫並翻譯
     - type: cards
@@ -1166,7 +1169,7 @@ pages:
         p: 有了翻譯，任何一位顧問都能回覆德語、阿拉伯語或俄語患者。
       - icon: 🔒
         h: 健康資訊很敏感
-        p: 把患者訊息貼上到線上翻譯，等於傳送給第三方。GlotChat 在你的電腦上翻譯。
+        p: 把患者訊息複製到翻譯網站，記錄可能被儲存。GlotChat 翻譯完成後不儲存訊息內容，聊天記錄留在你的電腦上。
     - type: cards
       soft: true
       k: 使用 GlotChat
@@ -1188,7 +1191,7 @@ pages:
         h: 不漏掉任何諮詢
         p: 通知會顯示訊息發到了哪位顧問的號碼。
       - icon: 🛡
-        h: 離線翻譯
+        h: 隱私保護
         p: 患者訊息不會傳送給谷歌、DeepL 或 AI 服務。
     - type: faq
       k: 常見問題
@@ -1197,7 +1200,7 @@ pages:
       - - 翻譯用於醫療話題夠準確嗎？
         - 日常患者溝通很可靠——諮詢、預約、價格、行程。診斷、知情同意書或醫囑等內容，最終措辭請由專業人員核對。
       - - 患者訊息會被髮送到伺服器嗎？
-        - 不會。翻譯、語音轉寫和圖片識別都在你自己的電腦上執行。WhatsApp 本身照常使用。
+        - 不會儲存。翻譯透過加密連線完成，訊息內容不儲存；語音轉文字和圖片識別在你的電腦上執行，聊天記錄也只在你的電腦上。
       - - 可以在多台電腦上使用嗎？
         - 企業版包含最多 3 台電腦。團隊更大可以獲取定製報價。
     - type: related
@@ -1219,7 +1222,7 @@ pages:
     - type: hero
       k: 外貿、貿易商和批發商適用
       h1: 用買家的語言和他們溝通——<span class="grad">你只需用中文寫</span>
-      lead: 報價、樣品、付款條件和物流更新都在 WhatsApp 上進行。GlotChat 把所有銷售號碼放進一個視窗，離線翻譯每條訊息、語音和訂單照片。
+      lead: 報價、樣品、付款條件和物流更新都在 WhatsApp 上進行。GlotChat 把所有銷售號碼放進一個視窗，自動翻譯每條訊息、語音和訂單照片。
       media: video:photo
       media_alt: 在 GlotChat 中翻譯的一張訂單截圖
     - type: cards
@@ -1327,7 +1330,6 @@ pages:
       k: 教學
       h1: 實用的 WhatsApp 教學，<span class="grad">專為跨境業務</span>
       lead: 一步步教你在電腦上執行多個 WhatsApp 號碼，以及和說其他語言的客戶溝通。
-      no_cta: true
     - type: guides_list
   guides/translate-telegram-messages-on-pc:
     single: true
@@ -1345,7 +1347,6 @@ pages:
         k: 指南
         h1: 如何在電腦上翻譯 Telegram 訊息
         lead: 在 Windows 上用另一種語言閱讀和回覆 Telegram 聊天的三種方法——複製貼上、翻譯機器人，或在聊天裡雙向翻譯的軟體——附步驟、限制和隱私對比。
-        no_cta: true
       - type: prose
         toc: true
         md: |
@@ -1378,9 +1379,9 @@ pages:
           1. 在 Windows 10 或 11 上安裝 GlotChat，新增你的 Telegram 帳號（登入或掃碼）。
           2. 選一次你的語言。收到的訊息會翻譯後顯示在原文下方。
           3. 用你自己的語言打回復——傳送前，GlotChat 會先給你看**對方將讀到的內容**，核對每個數字，並給出其他措辭。
-          4. 語音和圖片裡的文字也會翻譯，而且翻譯在**你自己的電腦上**執行，聊天不會被髮到雲端。
+          4. 語音和圖片裡的文字也會翻譯，聊天記錄儲存在**你自己的電腦上**，翻譯完成後訊息內容不儲存。
 
-          **適合：** 真正的對話、用其他語言寫字的客戶，以及同時還用 WhatsApp 的人——GlotChat 可以在同一個視窗裡執行 WhatsApp 帳號。它支援全球主流語言離線翻譯。
+          **適合：** 真正的對話、用其他語言寫字的客戶，以及同時還用 WhatsApp 的人——GlotChat 可以在同一個視窗裡執行 WhatsApp 帳號。它用頂級 AI 翻譯全球主流語言。
 
           ## 該選哪種方法？
 
@@ -1394,7 +1395,7 @@ pages:
 
           ## 關於隱私
 
-          複製貼上和機器人都會把你的文字發到別人的伺服器。對於私人、商務或財務聊天，這很重要。在**你自己電腦上離線翻譯**的軟體，會把對話留在本機——只有你主動開啟線上引擎時才會聯網。
+          複製貼上和機器人都會把你的文字發到別人的伺服器。對於私人、商務或財務聊天，這很重要。選擇**不儲存訊息內容**、聊天記錄留在你電腦上的軟體更安全。
 
           ## 用另一種語言聊 Telegram 的小技巧
 
@@ -1408,7 +1409,7 @@ pages:
         h: 快速解答
         items:
           - ["可以在電腦上自動翻譯 Telegram 訊息嗎？", "可以。像 GlotChat 這樣的軟體會把 Telegram 放在自己的視窗裡，自動翻譯收到的訊息，並在你傳送前翻譯好你的回覆。"]
-          - ["我的 Telegram 聊天會被髮到線上翻譯嗎？", "用複製貼上或機器人會。GlotChat 在你自己的電腦上離線翻譯，所以除非你開啟可選的線上引擎，聊天都留在本機。"]
+          - ["我的 Telegram 聊天會被髮到線上翻譯嗎？", "複製貼上到翻譯網站或用機器人，文字可能被儲存。GlotChat 翻譯時透過加密連線傳送文字，翻譯完成後不儲存；聊天記錄只在你的電腦上。"]
           - ["可以翻譯 Telegram 語音嗎？", "可以。除了普通訊息，GlotChat 還能轉寫並翻譯語音，以及讀取圖片裡的文字。"]
       - type: related
         k: 繼續閱讀
@@ -1431,7 +1432,6 @@ pages:
         k: 指南
         h1: 如何同時在兩部手機上使用 WhatsApp
         lead: 想在第二部手機上用同一個 WhatsApp、在一部手機上用兩個號碼，還是在電腦上同時開啟所有號碼？這裡是 2026 年可行的方法，附步驟和限制。
-        no_cta: true
       - type: prose
         toc: true
         md: |
@@ -1507,8 +1507,8 @@ pages:
     blocks:
     - type: hero
       k: 教學
-      h1: 如何在一台電腦上使用多個 WhatsApp 帳號
-      lead: 2026 年仍然有效的三種方法——從免費的雙開技巧到在一個視窗執行幾十個號碼——包括步驟、限制和注意事項。
+      h1: 電腦如何同時登入多個 WhatsApp 帳號？3 種多開方法
+      lead: 2026 年仍然有效的三種方法：免費雙開、瀏覽器多配置，以及最快的方法——用 GlotChat 在一個視窗同時登入幾十個號碼，聊天自動翻譯成中文。下面有詳細步驟、限制和防封建議。
       media: video:accounts
       media_alt: "GlotChat：一台電腦、一個視窗同時開啟 8 個 WhatsApp 帳號，聊天自動翻譯"
     - type: showcase
@@ -1525,12 +1525,12 @@ pages:
         - "每個帳號獨立名稱、顏色和代理"
         - "支援 WhatsApp 和 WhatsApp Business"
       - media: video:chat
-        tag: "電腦本機 AI"
+        tag: "頂級 AI 翻譯"
         h: "每個聊天自動翻譯"
         p: "客戶用他的語言寫，你看到的是中文；你用中文回覆，客戶收到他的語言。傳送前還能看到客戶將讀到的內容。"
         ticks:
-        - "AI 翻譯在你的電腦上離線執行：隱私安全，不上傳雲端"
-        - "不按條收費，不限字元"
+        - "Claude、ChatGPT、Qwen 翻譯，訊息內容不儲存"
+        - "每月 200 萬字元起（約 2 萬條訊息）"
         - "自動核對價格、日期和電話號碼"
       - media: video:notify
         h: "再也不會用錯號碼回覆"
@@ -1548,39 +1548,39 @@ pages:
         - "WhatsApp 和 Telegram 都能用"
       extras:
       - "✈️ Telegram 帳號也在同一個視窗"
-      - "💬 還支援 Messenger、Instagram、Discord、BAND 和 Threads"
+      - "💬 還支援 Messenger、Instagram、Discord、BAND、Threads 和 TikTok"
       - "🀄 簡體中文、English 和 Русский 介面"
       - "💻 Windows 10 / 11 桌上型電腦或筆記本"
     - type: promise
       id: private
       k: "為什麼客戶選擇 GlotChat"
-      h: "翻譯<span class=\"grad\">私密、離線、不限量</span>"
-      p: "大多數聊天翻譯軟體會把每條訊息發到雲端，並按字元收費。GlotChat 的 AI 直接在你自己的電腦上翻譯。"
+      h: "翻譯<span class=\"grad\">自然、私密、實惠</span>"
+      p: "很多聊天翻譯軟體最便宜的套餐只用普通翻譯引擎，字元還很貴。GlotChat 每個套餐都用頂級 AI，價格只要零頭。"
       items:
       - icon: "🔒"
         h: "100% 隱私"
-        p: "客戶的訊息、報價和電話號碼不會離開你的電腦，不上傳到任何翻譯伺服器。"
+        p: "聊天記錄只儲存在你的電腦上；翻譯透過加密連線完成，GlotChat 伺服器不儲存訊息內容。"
       - icon: "📴"
-        h: "離線也能翻譯"
-        p: "AI 模型只需下載一次，之後翻譯不需要聯網。"
+        h: "頂級 AI"
+        p: "Claude、ChatGPT、Qwen、Gemini，每個套餐都能用，譯文自然。"
       - icon: "♾️"
-        h: "不限字元"
-        p: "長訊息照樣翻，全天、每個帳號都能用。沒有額度，不用買翻譯字元包。"
+        h: "字元充足"
+        p: "每月 200 萬到 1200 萬字元，一般團隊用不完；不夠還能加購字元包。"
       - icon: "💸"
         h: "不另收翻譯費"
         p: "每個套餐都包含 AI 翻譯：不需要 API 金鑰，不按條收費，沒有意外帳單。"
-      bad_h: "常見的雲端翻譯軟體"
+      bad_h: "常見的聊天翻譯軟體"
       bad:
-      - "訊息上傳到雲端伺服器"
+      - "便宜套餐用普通翻譯引擎"
       - "按字元或條數收費"
-      - "斷網就不能翻譯"
-      - "每月字元上限"
+      - "450 萬字元要 $128–188"
+      - "試用字元少"
       good_h: "GlotChat AI"
       good:
-      - "在你的電腦上翻譯"
+      - "每個套餐都用頂級 AI"
       - "不按條收費"
-      - "離線也能用"
-      - "不限字元"
+      - "$29 每月 500 萬字元"
+      - "免費送 5 萬字元"
       note: "可選的 DeepL 只有在你開啟時才會聯網。"
     - type: prose
       toc: true
@@ -1689,6 +1689,7 @@ pages:
       - guides/whatsapp-ban-prevention
       - guides/translate-whatsapp-messages-on-pc
       - multiple-whatsapp-accounts
+      - guides/tiktok-multiple-accounts-on-pc
   guides/translate-whatsapp-messages-on-pc:
     title: "WhatsApp 電腦版怎麼翻譯？網頁版訊息、語音、圖片翻譯方法（2026）"
     description: "WhatsApp 電腦版和網頁版怎麼翻譯聊天？複製貼上、翻譯外掛，或在聊天裡自動雙向翻譯：客戶的外語訊息自動翻成中文，你用中文回覆，客戶收到他的語言。語音、圖片和截圖文字也能翻譯。"
@@ -1704,13 +1705,12 @@ pages:
       k: 教學
       h1: 如何在電腦上翻譯 WhatsApp 訊息——文字、語音和圖片
       lead: 從免費手動到全自動的各種方法，每種方法如何處理客戶的訊息，以及讓客戶信任的翻譯技巧。
-      no_cta: true
     - type: prose
       toc: true
       md: |
         當客戶用你不會的語言寫訊息，每一條都變成一個小專案。下面是在電腦上翻譯 WhatsApp 的幾種方法，從最簡單到最快。
 
-        > **簡短回答：**偶爾幾條訊息，複製到線上翻譯即可。每天都要和外國客戶溝通，就用內建在 WhatsApp 裡的翻譯——最好也能處理語音和圖片，並且在你的電腦上翻譯，保護聊天隱私。
+        > **簡短回答：**偶爾幾條訊息，複製到線上翻譯即可。每天都要和外國客戶溝通，就用內建在 WhatsApp 裡的翻譯——最好也能處理語音和圖片，並且不儲存聊天內容。
 
         ## 方法一：複製貼上到線上翻譯（免費，手動）
 
@@ -1735,7 +1735,7 @@ pages:
         3. **語音訊息：**點選*轉文字*，把語音轉成文字並翻譯。
         4. **圖片：**點選*識別文字*，識別並翻譯發票、價目表或截圖。
 
-        翻譯**在你的電腦上執行**，支援全球主流語言：GlotChat 1.6 起內建 **AI 翻譯**（只需下載一次，措辭更自然），也可以用經典離線翻譯，或填入自己的 DeepL 金鑰。預設情況下，訊息不會傳送給任何線上翻譯或線上 AI 服務。
+        翻譯由 **Claude、ChatGPT、Qwen、Gemini** 等頂級 AI 完成，支援全球主流語言，措辭自然；也可以填入自己的 DeepL 金鑰。翻譯透過加密連線完成，GlotChat 伺服器不儲存訊息內容，聊天記錄只在你的電腦上。
 
         ## WhatsApp 網頁版和電腦版怎麼自動翻譯？
 
@@ -1781,13 +1781,13 @@ pages:
       - - WhatsApp 網頁版能翻譯訊息嗎？
         - WhatsApp 網頁版沒有內建翻譯。你需要把訊息複製到翻譯工具、使用外掛，或使用內建翻譯的桌面軟體，比如 GlotChat。
       - - 如何在電腦上翻譯 WhatsApp 語音訊息？
-        - 先把語音轉成文字，再翻譯。GlotChat 一鍵完成兩步，離線執行，支援約 100 種語言。
+        - 先把語音轉成文字，再翻譯。GlotChat 一鍵完成兩步：語音在你的電腦上轉成文字，再用 AI 翻譯，支援約 100 種語言。
       - - 把客戶訊息貼上到線上翻譯安全嗎？
-        - 這會把文字傳送給第三方。涉及個人、醫療或財務資訊時，請使用在你自己電腦上離線執行的翻譯工具。
+        - 這會把文字傳送給第三方。涉及個人、醫療或財務資訊時，請選擇不儲存訊息內容的翻譯工具。
       - - WhatsApp 電腦版能自動翻譯嗎？
         - WhatsApp 電腦版沒有自帶翻譯。用 GlotChat 開啟你的 WhatsApp 帳號後，收到的訊息自動翻成中文，你用中文回覆，客戶收到他的語言。
       - - 翻譯 WhatsApp 要按字數收費嗎？
-        - 線上翻譯介面通常按字元收費。GlotChat 的翻譯在你的電腦上執行，套餐內不按條、不按字數收費。
+        - 線上翻譯介面通常按字元收費，價格不低。GlotChat 每個套餐都包含頂級 AI 翻譯：每月 $15 起 200 萬字元，不需要自己的 API 金鑰。
     - type: related
       k: 繼續閱讀
       h: 下一篇
@@ -1795,9 +1795,10 @@ pages:
       - guides/multiple-whatsapp-accounts-on-pc
       - whatsapp-translator
       - pricing
+      - guides/translate-voice-messages-to-chinese
   download:
     title: 下載 GlotChat Windows 版 —— WhatsApp 和 Telegram 翻譯軟體
-    description: 免費下載 GlotChat（Windows 10 和 11）：WhatsApp 和 Telegram 帳號一個視窗，離線翻譯。免費送 5 萬字元，無需付款。
+    description: 免費下載 GlotChat（Windows 10 和 11）：WhatsApp 和 Telegram 帳號一個視窗，頂級 AI 翻譯。免費送 5 萬字元，無需付款。
     keywords: GlotChat下載,WhatsApp翻譯軟體下載,WhatsApp多開軟體下載,Telegram翻譯軟體下載
     short: 下載
     icon: ⬇️
@@ -1806,7 +1807,7 @@ pages:
     - type: dl_hero
       k: 免費下載 · Windows 10 和 11
       h1: 下載 GlotChat <span class="grad">Windows 版</span>
-      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 一個視窗搞定，每條訊息在你的電腦上翻譯。大約 1 分鐘裝好，5 萬字元 AI 翻譯免費用。"
+      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 一個視窗搞定，每條訊息自動翻譯。大約 1 分鐘裝好，5 萬字元 AI 翻譯免費用。"
       card:
       - "7 個聊天應用，多個帳號"
       - 文字、語音、圖片翻譯
@@ -1844,7 +1845,7 @@ pages:
       - - 磁碟空間
         - 2 GB
       - - 網路
-        - 聊天軟體需要聯網（翻譯離線）
+        - 需要聯網
       - - 管理員許可權
         - 不需要
       - - 安裝包
@@ -1886,7 +1887,7 @@ pages:
   guides/whatsapp-auto-translate-setup:
     single: true
     title: WhatsApp 自動翻譯怎麼設定？電腦版即時翻譯教學（2026）
-    description: 手把手設定 WhatsApp 自動翻譯：收到的訊息自動翻成中文，你用中文回覆、客戶收到他的語言。文字、語音、圖片都能翻譯，離線保護隱私，5 分鐘搞定。
+    description: 手把手設定 WhatsApp 自動翻譯：收到的訊息自動翻成中文，你用中文回覆、客戶收到他的語言。文字、語音、圖片都能翻譯，訊息內容不儲存，5 分鐘搞定。
     keywords: WhatsApp自動翻譯怎麼設定,WhatsApp即時翻譯,WhatsApp翻譯設定,WhatsApp中文翻譯,WS自動翻譯,WhatsApp聊天翻譯教學
     short: WhatsApp 自動翻譯設定
     icon: 🌐
@@ -1899,7 +1900,6 @@ pages:
       k: 教學
       h1: WhatsApp 自動翻譯怎麼設定？電腦版即時翻譯教學
       lead: 收到的每條訊息自動翻成中文，你用中文寫、客戶收到他自己的語言。按下面 6 步，5 分鐘就能在電腦上用起來。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -1932,11 +1932,11 @@ pages:
 
         掃碼後，這個號碼就在電腦上執行了，之後手機不用一直開著。有多個號碼就重複第 2、3 步，每個號碼都在自己獨立的空間裡，互不影響。
 
-        ## 第 4 步：下載語言包（只需一次）
+        ## 第 4 步：選擇翻譯引擎（不用下載）
 
-        開啟 **「語言」** 頁面。介面是中文時，GlotChat 會提示 **「請先下載中文」**——先下載中文，再下載你的客戶常用的語言，比如阿拉伯語、西班牙語、俄語、葡萄牙語。英語已內建。
+        開啟 **「語言」** 頁面，確認你的語言是 **中文**，再選一個翻譯引擎：**Claude**（預設，譯文最自然）、**ChatGPT**、**Qwen** 或 **Gemini**。不需要下載語言包，也不需要自己的 API 金鑰；如果你有 DeepL 金鑰，也可以填進去使用。
 
-        每個語言包約 100–150 MB，**下載一次後完全離線翻譯**：聊天內容不會傳送到任何翻譯網站，客戶資料更安全。已下載的任意兩種語言之間都能互相翻譯。
+        翻譯透過加密連線完成，GlotChat 伺服器**不儲存訊息內容**，只統計字元數；聊天記錄只儲存在你的電腦上。
 
         ## 第 5 步：收到的訊息自動翻成中文
 
@@ -1959,7 +1959,7 @@ pages:
         - **語音訊息**：點選語音下方的 **「🎤 轉文字」**，先轉成文字再翻譯成中文。客戶發來的西班牙語、阿拉伯語語音，一眼看懂。
         - **圖片中的文字**：價格表、截圖、單據，點選 **「🔤 識別文字」**，識別圖片裡的文字並翻譯。
 
-        語音和圖片同樣在你的電腦上離線處理，不會上傳。
+        語音轉文字和圖片識別在你的電腦上完成，識別出的文字再用 AI 翻譯。
 
         ## 提高效率的 3 個小技巧
 
@@ -1975,7 +1975,7 @@ pages:
       - - WhatsApp 自帶自動翻譯嗎？
         - 目前 WhatsApp 沒有內建的聊天自動翻譯。在電腦上可以用 GlotChat 這樣的軟體，收到的訊息自動顯示譯文，發出的訊息自動翻譯成客戶的語言。
       - - 翻譯需要聯網嗎？會洩露聊天內容嗎？
-        - 語言包下載一次後，翻譯完全在你的電腦上離線完成，聊天、語音和圖片都不會傳送到任何翻譯服務。WhatsApp 本身收發訊息仍然需要聯網。
+        - 翻譯透過加密連線完成，訊息內容不儲存；語音和圖片在你的電腦上識別，聊天記錄只儲存在你的電腦上。
       - - 支援哪些語言？
         - GlotChat 支援全球主流語言，包括中文、英語、阿拉伯語、西班牙語、俄語、葡萄牙語、法語、土耳其語、越南語、泰語、印尼語等。
       - - 不知道客戶說什麼語言怎麼辦？
@@ -2005,7 +2005,6 @@ pages:
       k: 選購指南
       h1: WhatsApp 多開軟體哪個好？選擇前看這 8 點
       lead: 多開軟體很多，但號碼安全、翻譯質量和電腦能不能帶得動，差別很大。下面 8 個標準，幫你少走彎路。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -2032,7 +2031,7 @@ pages:
         做外貿，語言往往比號碼數量更難。能在 WhatsApp 裡直接翻譯的多開軟體，可以省掉大量複製貼上：收到的訊息自動翻成中文，你用中文回覆，客戶收到他的語言。還要看：
 
         - **支援多少種語言**——阿拉伯語、西班牙語、俄語、葡萄牙語是外貿常見需求。
-        - **翻譯是否離線**——線上翻譯會把聊天內容傳送到第三方伺服器；離線翻譯更保護客戶隱私。
+        - **是否儲存聊天內容**——選擇翻譯後不儲存訊息、聊天記錄留在你電腦上的軟體，更保護客戶隱私。
 
         ## 5. 語音和圖片能不能處理
 
@@ -2063,7 +2062,7 @@ pages:
         | 帳號安全 | 官方 WhatsApp 網頁版 | ✓ 官方網頁版，絕不自動傳送訊息 |
         | 會話隔離 | 每個號碼獨立登入和儲存 | ✓ |
         | 通知 | 標明帳號，點選直達 | ✓ |
-        | 翻譯 | 雙向、語言多、離線 | ✓ 全球主流語言，離線翻譯 |
+        | 翻譯 | 雙向、語言多、譯文自然 | ✓ 全球主流語言，頂級 AI 翻譯 |
         | 語音 / 圖片 | 語音轉文字、圖片識字 | ✓ 都能翻譯 |
         | 電腦配置 | 分批啟動、休眠、自動恢復 | ✓ 多帳號穩定執行 |
         | 中文 | 簡體中文介面 | ✓ |
@@ -2091,6 +2090,7 @@ pages:
       - guides/multiple-whatsapp-accounts-on-pc
       - guides/whatsapp-auto-translate-setup
       - compare
+      - guides/whatsapp-customer-service-team
   guides/foreign-trade-whatsapp-tips:
     single: true
     title: 外貿 WhatsApp 開發客戶：用中文和海外買家溝通的 10 個技巧
@@ -2107,7 +2107,6 @@ pages:
       k: 外貿乾貨
       h1: 外貿 WhatsApp 開發客戶：用中文和海外買家溝通的 10 個技巧
       lead: WhatsApp 是中東、拉美、非洲、東南亞買家最常用的溝通工具。這 10 個技巧，幫你回覆更快、成交更多。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -2176,9 +2175,10 @@ pages:
       - for/exporters
       - guides/whatsapp-auto-translate-setup
       - guides/best-whatsapp-multi-account-software
+      - guides/whatsapp-quick-replies-multilingual
   telegram-translator:
     title: Telegram 翻譯器電腦版 —— 每個聊天自動翻譯
-    description: 在 Windows 上雙向翻譯 Telegram：收到的訊息在原文下方顯示翻譯，回覆在傳送前翻譯。全球主流語言，離線翻譯。免費送 5 萬字元。
+    description: 在 Windows 上雙向翻譯 Telegram：收到的訊息在原文下方顯示翻譯，回覆在傳送前翻譯。全球主流語言，頂級 AI 翻譯。免費送 5 萬字元。
     keywords: Telegram翻譯,TG翻譯,Telegram翻譯軟體,Telegram自動翻譯,電報翻譯,Telegram電腦版翻譯
     short: Telegram 翻譯器
     icon: ✈️
@@ -2187,7 +2187,7 @@ pages:
     - type: hero
       k: Telegram 翻譯器（電腦版）
       h1: 用客戶的語言，<span class="grad">和每位 Telegram 客戶溝通</span>
-      lead: 開啟聊天，每條訊息都已經在原文下方翻譯好。用中文寫回復 —— GlotChat 翻譯、顯示客戶將讀到的內容，然後傳送。全球主流語言，在你的電腦上離線完成。
+      lead: 開啟聊天，每條訊息都已經在原文下方翻譯好。用中文寫回復 —— GlotChat 翻譯、顯示客戶將讀到的內容，然後傳送。全球主流語言，頂級 AI 翻譯。
       media: video:telegram
       media_alt: GlotChat 把俄語 Telegram 聊天翻譯成中文
     - type: ai_engines
@@ -2226,8 +2226,8 @@ pages:
         h: WhatsApp 在同一個視窗
         p: WhatsApp 號碼就在 Telegram 帳號旁邊。一個視窗，一種工作方式。
       - icon: 🛡
-        h: 離線、私密
-        p: 翻譯在你的電腦上完成，Telegram 聊天不會傳送到線上翻譯或 AI 服務。
+        h: 私密
+        p: 聊天記錄只儲存在你的電腦上；翻譯透過加密連線完成，訊息內容不儲存。
     - type: split
       k: 為什麼不用 Telegram 自帶的翻譯？
       h: 專為銷售打造，不只是閱讀
@@ -2235,7 +2235,7 @@ pages:
       ticks:
       - 翻譯你的回覆，不只是收到的訊息
       - 每個帳號都一樣 —— 不需要每個帳號訂閱
-      - 翻譯在你的電腦上完成，不經過伺服器
+      - 翻譯後訊息內容不儲存
       mock:
         top: <span>以 <b>俄語</b> 傳送</span><span>原文：中文</span>
         main: Да, мы можем отправить заказ завтра. Оплата при получении.
@@ -2373,20 +2373,20 @@ pages:
       - multiple-whatsapp-accounts
       - pricing
   all-in-one-messenger:
-    title: 聚合聊天軟體（電腦版）：7 個應用一個視窗 + 翻譯 | GlotChat
-    description: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在 Windows 上一個視窗執行。每個應用多個帳號，彼此隔離，所有聊天都翻譯。免費試用。
+    title: 聚合聊天軟體（電腦版）：8 個應用一個視窗 + 翻譯 | GlotChat
+    description: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在 Windows 上一個視窗執行。每個應用多個帳號，彼此隔離，所有聊天都翻譯。免費試用。
     keywords: 聚合聊天軟體,多平台聊天管理,WhatsApp Telegram Messenger 聚合,社交帳號多開,聚合聊天翻譯軟體,電腦版聊天聚合
     short: 聚合聊天軟體
     icon: 🧩
     og_heading: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads —— 一個視窗
-    og_sub: 所有聊天在你的電腦上離線翻譯 —— 傳送前可核對。
+    og_sub: 所有聊天自動翻譯 —— 傳送前可核對。
     blocks:
     - type: hero
       k: 電腦版聚合聊天軟體
       h1: 所有聊天應用、所有帳號 —— <span class="grad">一個視窗，用你的語言</span>
-      lead: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在電腦上並排執行。每個應用新增多個帳號，一鍵切換，用中文閱讀和回覆每一位客戶 —— 離線翻譯，傳送前核對。
+      lead: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在電腦上並排執行。每個應用新增多個帳號，一鍵切換，用中文閱讀和回覆每一位客戶 —— AI 翻譯，傳送前核對。
       media: video:apps
-      media_alt: 在 GlotChat 中切換 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，每個聊天都已翻譯
+      media_alt: 在 GlotChat 中切換 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，每個聊天都已翻譯
     - type: ai_engines
       soft: true
     - type: facts
@@ -2500,7 +2500,7 @@ pages:
         p: 每個應用、每個帳號都顯示未讀數，每條通知都標明帳號。點選通知直接開啟對應聊天。
       - icon: 🌐
         h: 每個聊天都翻譯
-        p: 收到的訊息在原文下方顯示翻譯；你的回覆在傳送前翻譯 —— 7 個應用都可以。
+        p: 收到的訊息在原文下方顯示翻譯；你的回覆在傳送前翻譯 —— 8 個應用都可以。
       - icon: ↩
         h: 傳送前核對
         p: 看到客戶將讀到的內容（回譯成中文）。不滿意？換個說法。
@@ -2508,8 +2508,8 @@ pages:
         h: 每個帳號單獨代理
         p: 可以給任何帳號設定獨立的 HTTP 或 SOCKS5 代理 —— 適合在多個國家做生意。
       - icon: 🛡
-        h: 離線、私密
-        p: 翻譯在你的電腦上完成，聊天內容不會傳送到任何線上翻譯或 AI 服務。
+        h: 私密
+        p: 聊天記錄只儲存在你的電腦上；翻譯透過加密連線完成，訊息內容不儲存。
     - type: steps
       k: 使用方法
       h: 幾分鐘新增你的所有應用
@@ -2527,14 +2527,14 @@ pages:
       h: 聚合聊天軟體 —— 常見問題
       items:
       - - GlotChat 支援哪些應用？
-        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND 和 Threads。所有套餐都包含全部應用。
+        - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND、Threads 和 TikTok。所有套餐都包含全部應用。
       - - 同一個應用可以新增多個帳號嗎？
         - 可以。在套餐允許的範圍內隨意新增 —— 比如 3 個 WhatsApp 號碼、2 個 Telegram 帳號和 2 個 Instagram 帳號。每個帳號彼此隔離。
       - - 套餐裡的帳號數量怎麼計算？
-        - "沒有帳號數量限制：所有套餐每個應用都不限帳號。套餐的區別在於每月 AI 翻譯字元數、本機 AI 和電腦數量。"
+        - "沒有帳號數量限制：所有套餐每個應用都不限帳號。套餐的區別在於每月 AI 翻譯字元數和電腦數量。"
       - - 每個應用都能翻譯語音和圖片嗎？
-        - 語音和圖片文字翻譯在 WhatsApp 和 Telegram 中可用。在 Messenger、Instagram、Discord、BAND 和 Threads 中，文字訊息雙向翻譯。
-      - - 是官方的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 嗎？
+        - 語音和圖片文字翻譯在 WhatsApp 和 Telegram 中可用，TikTok 私信也能識別圖片文字。在 Messenger、Instagram、Discord、BAND 和 Threads 中，文字訊息雙向翻譯。
+      - - 是官方的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 嗎？
         - 是的。GlotChat 為每個帳號開啟各應用的官方網頁版，執行在獨立會話中 —— 和瀏覽器一樣，只是更有條理，並且帶翻譯。它不會自動傳送任何訊息。
       - - 支援 Mac 或手機嗎？
         - GlotChat 是 Windows 10 / 11 桌面軟體。你的手機照常使用。
@@ -2545,14 +2545,15 @@ pages:
       - messenger-translator
       - instagram-dm-translator
       - discord-translator
+      - tiktok-translator
   messenger-translator:
     title: Facebook Messenger 翻譯器 + Messenger 多開（電腦版）
-    description: 在 Windows 上雙向翻譯 Facebook Messenger 聊天，多個 Messenger 帳號並排執行。全球主流語言，離線翻譯。免費送 5 萬字元。
+    description: 在 Windows 上雙向翻譯 Facebook Messenger 聊天，多個 Messenger 帳號並排執行。全球主流語言，頂級 AI 翻譯。免費送 5 萬字元。
     keywords: Messenger翻譯,Facebook Messenger翻譯,Messenger多開,Facebook多開,Messenger自動翻譯,Facebook外貿翻譯
     short: Messenger 翻譯器
     icon: 💬
     og_heading: Facebook Messenger 翻譯器 —— 多帳號，任何語言
-    og_sub: 所有聊天在你的電腦上離線翻譯 —— 傳送前可核對。
+    og_sub: 所有聊天自動翻譯 —— 傳送前可核對。
     blocks:
     - type: hero
       k: 電腦版 Messenger 翻譯器
@@ -2595,7 +2596,7 @@ pages:
         p: 需要的話，可以給每個 Messenger 帳號設定獨立的 HTTP 或 SOCKS5 代理。
       - icon: 💬
         h: 所有應用在一起
-        p: WhatsApp、Telegram、Instagram、Discord、BAND 和 Threads 在同一個視窗，同樣翻譯。
+        p: WhatsApp、Telegram、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗，同樣翻譯。
         link: all-in-one-messenger
     - type: split
       k: Messenger 多開
@@ -2634,12 +2635,12 @@ pages:
       - whatsapp-translator
   instagram-dm-translator:
     title: Instagram 私信翻譯器 + Instagram 多開（電腦版）
-    description: 在 Windows 上雙向翻譯 Instagram 私信，多個 Instagram 帳號並排執行。全球主流語言，離線翻譯。免費送 5 萬字元。
+    description: 在 Windows 上雙向翻譯 Instagram 私信，多個 Instagram 帳號並排執行。全球主流語言，頂級 AI 翻譯。免費送 5 萬字元。
     keywords: Instagram私信翻譯,Instagram翻譯,Instagram多開,Instagram電腦版,ins私信翻譯,Instagram外貿
     short: Instagram 私信翻譯
     icon: 📸
     og_heading: Instagram 私信翻譯器 —— 每個帳號，任何語言
-    og_sub: 所有聊天在你的電腦上離線翻譯 —— 傳送前可核對。
+    og_sub: 所有聊天自動翻譯 —— 傳送前可核對。
     blocks:
     - type: hero
       k: 電腦版 Instagram 私信翻譯器
@@ -2721,12 +2722,12 @@ pages:
       - whatsapp-translator
   discord-translator:
     title: Discord 翻譯器 + Discord 多開（電腦版）
-    description: 在 Windows 上翻譯 Discord 伺服器和私信中的訊息，多個 Discord 帳號並排執行。全球主流語言，離線翻譯。免費送 5 萬字元。
+    description: 在 Windows 上翻譯 Discord 伺服器和私信中的訊息，多個 Discord 帳號並排執行。全球主流語言，頂級 AI 翻譯。免費送 5 萬字元。
     keywords: Discord翻譯,Discord翻譯器,Discord自動翻譯,Discord多開,Discord電腦版多帳號
     short: Discord 翻譯器
     icon: 🎮
     og_heading: Discord 翻譯器 —— 伺服器和私信，任何語言
-    og_sub: 所有聊天在你的電腦上離線翻譯 —— 傳送前可核對。
+    og_sub: 所有聊天自動翻譯 —— 傳送前可核對。
     blocks:
     - type: hero
       k: 電腦版 Discord 翻譯器
@@ -2821,7 +2822,6 @@ pages:
         k: "指南"
         h1: "聚合聊天軟體哪個好？5 款電腦版對比（2026）"
         lead: "五款能把 WhatsApp、Telegram、Messenger、Instagram 等放進一個視窗的軟體 —— 各自擅長什麼、多少錢、適合誰。"
-        no_cta: true
       - type: prose
         toc: true
         md: |
@@ -2837,7 +2837,7 @@ pages:
 
           ## 1. GlotChat —— 最適合和外國客戶聊天
 
-          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads** 放進一個視窗，每個應用都能多開。最大的不同：每個聊天都**雙向翻譯**，支援全球主流語言。收到的訊息在原文下方顯示翻譯，你的回覆在傳送前翻譯 —— 還會先顯示客戶將讀到的內容。在 WhatsApp 和 Telegram 上，語音和圖片中的文字也能翻譯。翻譯在電腦上離線完成。
+          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok** 放進一個視窗，每個應用都能多開。最大的不同：每個聊天都**雙向翻譯**，支援全球主流語言。收到的訊息在原文下方顯示翻譯，你的回覆在傳送前翻譯 —— 還會先顯示客戶將讀到的內容。在 WhatsApp 和 Telegram 上，語音和圖片中的文字也能翻譯。翻譯由 Claude、ChatGPT、Qwen 等頂級 AI 完成。
 
           - **適合：** 外貿、跨境電商、代理公司和麵向海外客戶的客服團隊。
           - **不適合：** Mac 使用者，或者需要 Slack、郵箱等辦公應用的人。
@@ -2900,7 +2900,7 @@ pages:
         h: "快速回答"
         items:
           - ["聚合聊天軟體哪個好？", "看你的需要。客戶說外語，選 GlotChat —— 這裡只有它能雙向翻譯聊天。需要大量辦公應用，選 Rambox 或 Wavebox。想要免費開源，選 Ferdium。"]
-          - ["哪款聚合聊天軟體能翻譯訊息？", "GlotChat 能翻譯 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 的每個聊天，雙向翻譯，全球主流語言，在電腦上離線完成。"]
+          - ["哪款聚合聊天軟體能翻譯訊息？", "GlotChat 能翻譯 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 的每個聊天，雙向翻譯，全球主流語言，頂級 AI 翻譯。"]
           - ["一個軟體能登入多個 WhatsApp 嗎？", "可以。名單裡的五款都能並排開啟多個 WhatsApp 帳號。"]
           - ["有免費的聚合聊天軟體嗎？", "Ferdium 免費。Rambox、Franz 和 Wavebox 有功能有限的免費版。GlotChat 免費送 5 萬字元翻譯，帳號不限。"]
       - type: related
@@ -2923,7 +2923,6 @@ pages:
         k: "指南"
         h1: "WhatsApp 翻譯外掛 vs 聚合聊天軟體：外貿該選哪個？"
         lead: "很多外貿人從一個瀏覽器翻譯外掛開始。號碼一多、平台一多，問題就來了。這篇講清楚兩者的區別，以及什麼時候該換。"
-        no_cta: true
       - type: prose
         toc: true
         md: |
@@ -2936,16 +2935,16 @@ pages:
           WhatsApp 翻譯外掛裝在瀏覽器裡，在 WhatsApp Web 頁面上翻譯訊息。好的外掛可以自動翻譯收到的訊息，也能翻譯你要發出的回覆。
 
           - **優點：** 安裝快，很多有免費額度。
-          - **缺點：** 一個瀏覽器只能登入一個 WhatsApp；多數只支援 WhatsApp Web；訊息通常發到雲端翻譯；語音訊息一般不能翻譯。
+          - **缺點：** 一個瀏覽器只能登入一個 WhatsApp；多數只支援 WhatsApp Web；翻譯引擎一般；語音訊息一般不能翻譯。
 
           ## 聚合聊天軟體能做什麼
 
           聚合聊天軟體是電腦上的獨立軟體，把多個平台、多個帳號放進一個視窗。GlotChat 這樣的軟體還**自帶翻譯**：
 
-          - WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads 在同一個視窗，**每個應用都能多開**。
+          - WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗，**每個應用都能多開**。
           - 每個聊天**雙向翻譯**，全球主流語言，傳送前先顯示客戶將讀到的內容。
           - WhatsApp 和 Telegram 的**語音轉文字並翻譯**，圖片裡的文字也能翻譯。
-          - 翻譯在電腦上**離線**完成，聊天內容不發到雲端。
+          - 用 **Claude、ChatGPT、Qwen** 等頂級 AI 翻譯，訊息內容不儲存。
 
           ## 對比表
 
@@ -2957,7 +2956,7 @@ pages:
           | 回覆傳送前翻譯 | 部分支援 | 支援，並顯示客戶將讀到的內容 |
           | 語音訊息翻譯 | 一般不支援 | 支援（WhatsApp、Telegram） |
           | 圖片文字翻譯 | 一般不支援 | 支援 |
-          | 訊息去哪裡翻譯 | 通常是雲端 | 你的電腦上（離線） |
+          | 翻譯引擎 | 一般是普通機器翻譯 | Claude、ChatGPT、Qwen 等頂級 AI |
           | 價格 | 免費額度 / 按月付費 | 免費 5 萬字元，每月 $15 起 |
 
           ## 什麼時候該從外掛換到聚合聊天軟體
@@ -2965,7 +2964,7 @@ pages:
           1. **號碼超過 2 個。** 開多個瀏覽器、來回切換，很容易漏回訊息。
           2. **客戶分散在多個平台。** WhatsApp、Telegram、Instagram 的客戶都要回。
           3. **客戶常發語音。** 中東、拉美、非洲的客戶特別愛發語音，外掛聽不懂。
-          4. **在意隱私。** 客戶資料和報價不想發到第三方雲端。
+          4. **在意隱私。** 聊天記錄要留在自己的電腦上。
           5. **團隊一起用。** 每個業務員的帳號清楚命名、分開通知。
 
           ## 會不會封號？
@@ -3085,7 +3084,7 @@ pages:
           - {icon: "🔗", h: "官方連結方式", p: "WhatsApp 帳號透過 WhatsApp 自己的「連結裝置」功能，用手機掃碼連結。"}
           - {icon: "🤚", h: "絕不自動傳送", p: "GlotChat 只傳送你寫好並確認的內容。沒有機器人、沒有群發、沒有自動回覆。"}
           - {icon: "💻", h: "聊天留在你的電腦上", p: "訊息、聯絡人和媒體只儲存在你的電腦上。我們永遠收不到。"}
-          - {icon: "🔒", h: "離線翻譯", p: "翻譯、語音轉文字和圖片識別都在你的電腦上完成，不經過雲端服務（除非你開啟 DeepL）。"}
+          - {icon: "🔒", h: "隱私保護", p: "聊天記錄、語音轉文字和圖片識別都在你的電腦上；翻譯透過加密連線完成，訊息內容不儲存。"}
           - {icon: "🧱", h: "每個帳號獨立", p: "每個帳號有獨立的會話和儲存，還可以單獨設定代理 —— 登入資訊絕不混在一起。"}
       - type: prose
         md: |
@@ -3116,7 +3115,7 @@ pages:
         items:
           - ["GlotChat 安全嗎？", "安全。GlotChat 在獨立會話中顯示各應用的官方網頁版，絕不自己傳送任何訊息，聊天內容儲存在你的電腦上。"]
           - ["一台電腦登入多個 WhatsApp 會被封號嗎？", "單憑這一點不會。連結裝置是 WhatsApp 的官方功能。封號來自垃圾訊息、群發、被舉報和修改版應用 —— 而不是在電腦上開啟帳號。"]
-          - ["GlotChat 能看到我的訊息嗎？", "不能。你的訊息只儲存在你的電腦上，也在電腦上翻譯。我們永遠收不到。授權只用到你的授權碼和機器碼。"]
+          - ["GlotChat 能看到我的訊息嗎？", "不會儲存。你的聊天記錄只儲存在你的電腦上。翻譯時文字透過加密連線發給 AI 翻譯，完成後不儲存，我們只統計字元數。授權只用到你的授權碼和機器碼。"]
           - ["客戶會知道我在用翻譯嗎？", "不會。他們只是收到用他們語言寫的訊息，聊天裡不會多出任何內容。"]
           - ["GlotChat 會自動發訊息嗎？", "絕不會。每條訊息都由你自己寫並確認。"]
       - type: related
@@ -3178,10 +3177,10 @@ pages:
       - type: related
         k: "繼續瞭解"
         h: "相關"
-        items: ["multiple-whatsapp-accounts", "whatsapp-translator", "is-it-safe"]
+        items: ["multiple-whatsapp-accounts", "whatsapp-translator", "is-it-safe", "guides/whatsapp-customer-service-team"]
   translate/chinese-english:
     title: "WhatsApp 中英互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和英語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和英語之間自動雙向翻譯，頂級 AI，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中英翻譯, WhatsApp 英語翻譯, 外貿 英語 聊天翻譯, Telegram 英語翻譯, 中文英語互譯"
     short: "中文 ↔ 英語"
     icon: "🌐"
@@ -3190,7 +3189,7 @@ pages:
       - type: hero
         k: "中文 ↔ 英語"
         h1: "中文 ↔ 英語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用英語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的英語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在電腦上離線完成。"
+        lead: "客戶用英語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的英語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "英語客戶"
         h: "用中文讀，用英語回"
@@ -3205,7 +3204,7 @@ pages:
         k: "專為此設計"
         h: "用英語做生意需要的都有"
         items:
-          - {icon: "🎙", h: "英語語音", p: "在 WhatsApp 或 Telegram 的英語語音下點選「轉文字」：轉成文字並翻譯 —— 離線完成。"}
+          - {icon: "🎙", h: "英語語音", p: "在 WhatsApp 或 Telegram 的英語語音下點選「轉文字」：在電腦上轉成文字並翻譯成中文。"}
           - {icon: "🖼", h: "圖片和截圖", p: "圖片裡的文字 —— 價目表、標籤、單據 —— 從英語識別並翻譯。"}
           - {icon: "🔢", h: "數字核對", p: "回覆中的每個價格、數量、日期和電話號碼，傳送前都會核對。"}
           - {icon: "🗂", h: "多個帳號", p: "多個 WhatsApp 和 Telegram 帳號並排執行 —— 每個都同樣翻譯。"}
@@ -3216,8 +3215,8 @@ pages:
         items:
           - ["WhatsApp 的英語訊息能自動翻譯成中文嗎？", "可以。GlotChat 把每條收到的英語訊息翻譯成中文，顯示在原文下方，所有聊天、所有帳號都可以。"]
           - ["不會英語也能用英語回覆嗎？", "可以。用中文寫好按 Enter：GlotChat 把回覆翻譯成英語，並在傳送前顯示客戶將讀到的內容。"]
-          - ["能翻譯英語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把英語語音轉成文字並翻譯，在電腦上離線完成。"]
-          - ["聊天內容會發到線上翻譯嗎？", "不會。翻譯在你的電腦上離線完成。只有你開啟可選的 DeepL 引擎時，文字才會傳送到 DeepL。"]
+          - ["能翻譯英語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把英語語音在你的電腦上轉成文字，再翻譯成中文。"]
+          - ["聊天內容會發到線上翻譯嗎？", "翻譯時文字透過加密連線發給 AI 翻譯，完成後不儲存。聊天記錄只儲存在你的電腦上。"]
       - type: related
         k: "繼續瞭解"
         h: "相關"
@@ -3225,7 +3224,7 @@ pages:
   translate/chinese-spanish:
     single: true
     title: "WhatsApp 中西互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和西班牙語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和西班牙語之間自動雙向翻譯，頂級 AI，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中西翻譯, WhatsApp 西班牙語翻譯, 外貿 西班牙語 聊天翻譯, Telegram 西班牙語翻譯, 中文西班牙語互譯"
     short: "中文 ↔ 西班牙語"
     icon: "🌐"
@@ -3234,7 +3233,7 @@ pages:
       - type: hero
         k: "中文 ↔ 西班牙語"
         h1: "中文 ↔ 西班牙語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用西班牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的西班牙語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在電腦上離線完成。"
+        lead: "客戶用西班牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的西班牙語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "西班牙語客戶"
         h: "用中文讀，用西班牙語回"
@@ -3249,7 +3248,7 @@ pages:
         k: "專為此設計"
         h: "用西班牙語做生意需要的都有"
         items:
-          - {icon: "🎙", h: "西班牙語語音", p: "在 WhatsApp 或 Telegram 的西班牙語語音下點選「轉文字」：轉成文字並翻譯 —— 離線完成。"}
+          - {icon: "🎙", h: "西班牙語語音", p: "在 WhatsApp 或 Telegram 的西班牙語語音下點選「轉文字」：在電腦上轉成文字並翻譯成中文。"}
           - {icon: "🖼", h: "圖片和截圖", p: "圖片裡的文字 —— 價目表、標籤、單據 —— 從西班牙語識別並翻譯。"}
           - {icon: "🔢", h: "數字核對", p: "回覆中的每個價格、數量、日期和電話號碼，傳送前都會核對。"}
           - {icon: "🗂", h: "多個帳號", p: "多個 WhatsApp 和 Telegram 帳號並排執行 —— 每個都同樣翻譯。"}
@@ -3260,8 +3259,8 @@ pages:
         items:
           - ["WhatsApp 的西班牙語訊息能自動翻譯成中文嗎？", "可以。GlotChat 把每條收到的西班牙語訊息翻譯成中文，顯示在原文下方，所有聊天、所有帳號都可以。"]
           - ["不會西班牙語也能用西班牙語回覆嗎？", "可以。用中文寫好按 Enter：GlotChat 把回覆翻譯成西班牙語，並在傳送前顯示客戶將讀到的內容。"]
-          - ["能翻譯西班牙語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把西班牙語語音轉成文字並翻譯，在電腦上離線完成。"]
-          - ["聊天內容會發到線上翻譯嗎？", "不會。翻譯在你的電腦上離線完成。只有你開啟可選的 DeepL 引擎時，文字才會傳送到 DeepL。"]
+          - ["能翻譯西班牙語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把西班牙語語音在你的電腦上轉成文字，再翻譯成中文。"]
+          - ["聊天內容會發到線上翻譯嗎？", "翻譯時文字透過加密連線發給 AI 翻譯，完成後不儲存。聊天記錄只儲存在你的電腦上。"]
       - type: related
         k: "繼續瞭解"
         h: "相關"
@@ -3269,7 +3268,7 @@ pages:
   translate/chinese-arabic:
     single: true
     title: "WhatsApp 中阿互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和阿拉伯語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和阿拉伯語之間自動雙向翻譯，頂級 AI，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中阿翻譯, WhatsApp 阿拉伯語翻譯, 外貿 阿拉伯語 聊天翻譯, Telegram 阿拉伯語翻譯, 中文阿拉伯語互譯"
     short: "中文 ↔ 阿拉伯語"
     icon: "🌐"
@@ -3278,7 +3277,7 @@ pages:
       - type: hero
         k: "中文 ↔ 阿拉伯語"
         h1: "中文 ↔ 阿拉伯語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用阿拉伯語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的阿拉伯語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在電腦上離線完成。"
+        lead: "客戶用阿拉伯語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的阿拉伯語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "阿拉伯語客戶"
         h: "用中文讀，用阿拉伯語回"
@@ -3293,7 +3292,7 @@ pages:
         k: "專為此設計"
         h: "用阿拉伯語做生意需要的都有"
         items:
-          - {icon: "🎙", h: "阿拉伯語語音", p: "在 WhatsApp 或 Telegram 的阿拉伯語語音下點選「轉文字」：轉成文字並翻譯 —— 離線完成。"}
+          - {icon: "🎙", h: "阿拉伯語語音", p: "在 WhatsApp 或 Telegram 的阿拉伯語語音下點選「轉文字」：在電腦上轉成文字並翻譯成中文。"}
           - {icon: "🖼", h: "圖片和截圖", p: "圖片裡的文字 —— 價目表、標籤、單據 —— 從阿拉伯語識別並翻譯。"}
           - {icon: "🔢", h: "數字核對", p: "回覆中的每個價格、數量、日期和電話號碼，傳送前都會核對。"}
           - {icon: "🗂", h: "多個帳號", p: "多個 WhatsApp 和 Telegram 帳號並排執行 —— 每個都同樣翻譯。"}
@@ -3304,8 +3303,8 @@ pages:
         items:
           - ["WhatsApp 的阿拉伯語訊息能自動翻譯成中文嗎？", "可以。GlotChat 把每條收到的阿拉伯語訊息翻譯成中文，顯示在原文下方，所有聊天、所有帳號都可以。"]
           - ["不會阿拉伯語也能用阿拉伯語回覆嗎？", "可以。用中文寫好按 Enter：GlotChat 把回覆翻譯成阿拉伯語，並在傳送前顯示客戶將讀到的內容。"]
-          - ["能翻譯阿拉伯語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把阿拉伯語語音轉成文字並翻譯，在電腦上離線完成。"]
-          - ["聊天內容會發到線上翻譯嗎？", "不會。翻譯在你的電腦上離線完成。只有你開啟可選的 DeepL 引擎時，文字才會傳送到 DeepL。"]
+          - ["能翻譯阿拉伯語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把阿拉伯語語音在你的電腦上轉成文字，再翻譯成中文。"]
+          - ["聊天內容會發到線上翻譯嗎？", "翻譯時文字透過加密連線發給 AI 翻譯，完成後不儲存。聊天記錄只儲存在你的電腦上。"]
       - type: related
         k: "繼續瞭解"
         h: "相關"
@@ -3313,7 +3312,7 @@ pages:
   translate/chinese-russian:
     single: true
     title: "WhatsApp 中俄互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和俄語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和俄語之間自動雙向翻譯，頂級 AI，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中俄翻譯, WhatsApp 俄語翻譯, 外貿 俄語 聊天翻譯, Telegram 俄語翻譯, 中文俄語互譯"
     short: "中文 ↔ 俄語"
     icon: "🌐"
@@ -3322,7 +3321,7 @@ pages:
       - type: hero
         k: "中文 ↔ 俄語"
         h1: "中文 ↔ 俄語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用俄語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的俄語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在電腦上離線完成。"
+        lead: "客戶用俄語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的俄語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "俄語客戶"
         h: "用中文讀，用俄語回"
@@ -3337,7 +3336,7 @@ pages:
         k: "專為此設計"
         h: "用俄語做生意需要的都有"
         items:
-          - {icon: "🎙", h: "俄語語音", p: "在 WhatsApp 或 Telegram 的俄語語音下點選「轉文字」：轉成文字並翻譯 —— 離線完成。"}
+          - {icon: "🎙", h: "俄語語音", p: "在 WhatsApp 或 Telegram 的俄語語音下點選「轉文字」：在電腦上轉成文字並翻譯成中文。"}
           - {icon: "🖼", h: "圖片和截圖", p: "圖片裡的文字 —— 價目表、標籤、單據 —— 從俄語識別並翻譯。"}
           - {icon: "🔢", h: "數字核對", p: "回覆中的每個價格、數量、日期和電話號碼，傳送前都會核對。"}
           - {icon: "🗂", h: "多個帳號", p: "多個 WhatsApp 和 Telegram 帳號並排執行 —— 每個都同樣翻譯。"}
@@ -3348,8 +3347,8 @@ pages:
         items:
           - ["WhatsApp 的俄語訊息能自動翻譯成中文嗎？", "可以。GlotChat 把每條收到的俄語訊息翻譯成中文，顯示在原文下方，所有聊天、所有帳號都可以。"]
           - ["不會俄語也能用俄語回覆嗎？", "可以。用中文寫好按 Enter：GlotChat 把回覆翻譯成俄語，並在傳送前顯示客戶將讀到的內容。"]
-          - ["能翻譯俄語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把俄語語音轉成文字並翻譯，在電腦上離線完成。"]
-          - ["聊天內容會發到線上翻譯嗎？", "不會。翻譯在你的電腦上離線完成。只有你開啟可選的 DeepL 引擎時，文字才會傳送到 DeepL。"]
+          - ["能翻譯俄語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把俄語語音在你的電腦上轉成文字，再翻譯成中文。"]
+          - ["聊天內容會發到線上翻譯嗎？", "翻譯時文字透過加密連線發給 AI 翻譯，完成後不儲存。聊天記錄只儲存在你的電腦上。"]
       - type: related
         k: "繼續瞭解"
         h: "相關"
@@ -3357,7 +3356,7 @@ pages:
   translate/chinese-portuguese:
     single: true
     title: "WhatsApp 中葡互譯軟體（電腦版）| GlotChat"
-    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和葡萄牙語之間自動雙向翻譯，離線完成，語音和圖片也能翻譯。免費送 5 萬字元。"
+    description: "在電腦上把 WhatsApp、Telegram 等聊天在中文和葡萄牙語之間自動雙向翻譯，頂級 AI，語音和圖片也能翻譯。免費送 5 萬字元。"
     keywords: "WhatsApp 中葡翻譯, WhatsApp 葡萄牙語翻譯, 外貿 葡萄牙語 聊天翻譯, Telegram 葡萄牙語翻譯, 中文葡萄牙語互譯"
     short: "中文 ↔ 葡萄牙語"
     icon: "🌐"
@@ -3366,7 +3365,7 @@ pages:
       - type: hero
         k: "中文 ↔ 葡萄牙語"
         h1: "中文 ↔ 葡萄牙語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用葡萄牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的葡萄牙語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，在電腦上離線完成。"
+        lead: "客戶用葡萄牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的葡萄牙語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "葡萄牙語客戶"
         h: "用中文讀，用葡萄牙語回"
@@ -3381,7 +3380,7 @@ pages:
         k: "專為此設計"
         h: "用葡萄牙語做生意需要的都有"
         items:
-          - {icon: "🎙", h: "葡萄牙語語音", p: "在 WhatsApp 或 Telegram 的葡萄牙語語音下點選「轉文字」：轉成文字並翻譯 —— 離線完成。"}
+          - {icon: "🎙", h: "葡萄牙語語音", p: "在 WhatsApp 或 Telegram 的葡萄牙語語音下點選「轉文字」：在電腦上轉成文字並翻譯成中文。"}
           - {icon: "🖼", h: "圖片和截圖", p: "圖片裡的文字 —— 價目表、標籤、單據 —— 從葡萄牙語識別並翻譯。"}
           - {icon: "🔢", h: "數字核對", p: "回覆中的每個價格、數量、日期和電話號碼，傳送前都會核對。"}
           - {icon: "🗂", h: "多個帳號", p: "多個 WhatsApp 和 Telegram 帳號並排執行 —— 每個都同樣翻譯。"}
@@ -3392,8 +3391,8 @@ pages:
         items:
           - ["WhatsApp 的葡萄牙語訊息能自動翻譯成中文嗎？", "可以。GlotChat 把每條收到的葡萄牙語訊息翻譯成中文，顯示在原文下方，所有聊天、所有帳號都可以。"]
           - ["不會葡萄牙語也能用葡萄牙語回覆嗎？", "可以。用中文寫好按 Enter：GlotChat 把回覆翻譯成葡萄牙語，並在傳送前顯示客戶將讀到的內容。"]
-          - ["能翻譯葡萄牙語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把葡萄牙語語音轉成文字並翻譯，在電腦上離線完成。"]
-          - ["聊天內容會發到線上翻譯嗎？", "不會。翻譯在你的電腦上離線完成。只有你開啟可選的 DeepL 引擎時，文字才會傳送到 DeepL。"]
+          - ["能翻譯葡萄牙語語音嗎？", "能，WhatsApp 和 Telegram 都支援。在語音下點選「轉文字」：GlotChat 把葡萄牙語語音在你的電腦上轉成文字，再翻譯成中文。"]
+          - ["聊天內容會發到線上翻譯嗎？", "翻譯時文字透過加密連線發給 AI 翻譯，完成後不儲存。聊天記錄只儲存在你的電腦上。"]
       - type: related
         k: "繼續瞭解"
         h: "相關"
@@ -3415,7 +3414,6 @@ pages:
       k: 教學
       h1: WhatsApp 防封指南：多開、養號、群發前必看的 12 條
       lead: 封號幾乎都和「行為」有關，而不是和你用幾個號碼、用什麼電腦有關。下面是外貿和跨境團隊最需要知道的規則。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -3502,7 +3500,6 @@ pages:
       k: 教學
       h1: WhatsApp 截圖和圖片怎麼翻譯？3 種方法
       lead: 價格表、發票、聊天截圖、產品說明……客戶發來的圖片裡全是外語？下面三種方法，從免費到一鍵完成。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -3534,7 +3531,7 @@ pages:
         2. 識別結果直接翻譯成中文，顯示在圖片下方。
         3. 你用中文回覆，客戶收到他自己的語言。
 
-        支援拉丁字母、阿拉伯文、西里爾文、中文、韓文、泰文等多種文字。識別和翻譯都在你自己的電腦上完成，圖片不會上傳到翻譯網站。
+        支援拉丁字母、阿拉伯文、西里爾文、中文、韓文、泰文等多種文字。圖片文字在你自己的電腦上識別，圖片不會上傳，識別出的文字再用 AI 翻譯。
 
         ## 語音訊息怎麼翻譯？
 
@@ -3564,7 +3561,7 @@ pages:
       - - WhatsApp 能直接翻譯圖片嗎？
         - WhatsApp 本身不能翻譯圖片。可以用手機相機翻譯、Windows 截圖工具識別文字，或者在 GlotChat 裡點選「識別文字」一鍵識別並翻譯。
       - - 圖片翻譯會上傳我的圖片嗎？
-        - 手機翻譯 App 和翻譯網站通常會把圖片或文字傳送到線上服務。GlotChat 的識別和翻譯在你自己的電腦上完成。
+        - 手機翻譯 App 和翻譯網站通常會把圖片或文字傳送到線上服務。GlotChat 在你自己的電腦上識別圖片文字，圖片不上傳，只把識別出的文字發去翻譯，而且不儲存。
       - - 能識別哪些語言的文字？
         - GlotChat 能識別拉丁字母（英語、西班牙語、葡萄牙語等）、阿拉伯文、西里爾文（俄語）、中文、韓文、泰文等多種文字，並翻譯成中文。
     - type: related
@@ -3577,7 +3574,7 @@ pages:
   guides/whatsapp-translation-software-buying-guide:
     single: true
     title: "WhatsApp 翻譯軟體哪個好？2026 選購指南（8 個問題問清楚）"
-    description: "ChatKnow、翻譯星、拓譯、CC翻譯、WADesk、GlotChat……WhatsApp 翻譯軟體怎麼選？按字元收費還是不限量、雲端還是本機翻譯、多開數量、語音圖片、隱私和試用，8 個問題幫你選對。"
+    description: "ChatKnow、翻譯星、拓譯、CC翻譯、WADesk、GlotChat……WhatsApp 翻譯軟體怎麼選？字元價格、翻譯引擎、隱私、多開數量、語音圖片、隱私和試用，8 個問題幫你選對。"
     keywords: WhatsApp翻譯軟體哪個好,WhatsApp翻譯軟體推薦,外貿翻譯軟體,聊天翻譯軟體,ChatKnow替代,翻譯星替代,WhatsApp雙向翻譯軟體
     short: WhatsApp 翻譯軟體怎麼選
     icon: 🧭
@@ -3590,29 +3587,28 @@ pages:
       k: 選購指南
       h1: WhatsApp 翻譯軟體哪個好？選購前問清楚這 8 個問題
       lead: 外貿翻譯軟體越來越多，功能看起來都差不多，真正的區別在收費方式、翻譯在哪裡進行、能開多少號。下面這份清單幫你比較任何一款軟體。
-      no_cta: true
     - type: prose
       toc: true
       md: |
         在知乎、百度上搜尋「WhatsApp 翻譯軟體」，你會看到 ChatKnow、翻譯星（Transtar）、拓譯、CC翻譯、WADesk 等很多選擇。各家的功能和價格經常調整，**請以各自官網為準**。與其比較廣告，不如用下面 8 個問題逐一問清楚——包括問我們。
 
-        > **簡短回答：**先確認三件事：**是否按字元或條數額外收費**、**翻譯在雲端還是在你的電腦上**、**一個套餐能開多少個號碼和哪些應用**。這三點決定了長期成本和客戶資料的安全。
+        > **簡短回答：**先確認三件事：**是否按字元或條數額外收費**、**用什麼翻譯引擎、是否儲存聊天內容**、**一個套餐能開多少個號碼和哪些應用**。這三點決定了長期成本和客戶資料的安全。
 
-        ## 1. 翻譯是按字元收費，還是不限量？
+        ## 1. 每月多少字元？多少錢？
 
         很多翻譯軟體呼叫線上翻譯介面，介面按字元計費，所以軟體會按字元數、條數或「翻譯額度」收費。聊天量一大，費用會明顯上漲。
 
-        **要問：**套餐裡翻譯是否不限量？超出後怎麼收費？
+        **要問：**套餐每月包含多少字元？用完後怎麼辦？
 
-        **GlotChat：**翻譯在你的電腦上執行，**不按條、不按字元收費**，套餐內翻譯不限量。
+        **GlotChat：**每月 **$15 起 200 萬字元**、$29 500 萬字元，比常見的同類軟體便宜很多；用完可以加購字元包。
 
-        ## 2. 翻譯在雲端還是在你的電腦上？
+        ## 2. 用什麼翻譯引擎？會儲存聊天內容嗎？
 
-        雲端翻譯意味著客戶的每條訊息都會傳送到第三方伺服器。報價、地址、電話、付款資訊都在裡面。
+        很多軟體最便宜的套餐只用普通機器翻譯；也要問清楚聊天內容會不會被儲存。報價、地址、電話、付款資訊都在裡面。
 
         **要問：**聊天內容會被髮送到哪裡？是否儲存？
 
-        **GlotChat：**AI 翻譯和經典翻譯引擎都在你的電腦上執行，聊天、語音和圖片都不上傳。（如果你自己選擇使用 DeepL 金鑰，那部分翻譯由 DeepL 完成。）
+        **GlotChat：**每個套餐都用 Claude、ChatGPT、Qwen、Gemini 等頂級 AI 翻譯，訊息內容不儲存；聊天記錄、語音轉文字和圖片識別都在你的電腦上。（也可以填入自己的 DeepL 金鑰。）
 
         ## 3. 是雙向翻譯嗎？傳送前能核對嗎？
 
@@ -3650,8 +3646,8 @@ pages:
 
         | 問題 | 選購時要確認 | GlotChat |
         |---|---|---|
-        | 收費方式 | 是否按字元/條數額外收費 | 不按條收費，套餐內不限量 |
-        | 翻譯位置 | 雲端還是本機 | 本機執行，不上傳 |
+        | 收費方式 | 是否按字元/條數額外收費 | 每月 $15 起 200 萬字元 |
+        | 翻譯引擎和隱私 | 用什麼引擎、是否儲存聊天 | 頂級 AI，訊息不儲存 |
         | 雙向翻譯 | 回覆是否自動翻譯、能否預覽 | 是，傳送前可核對 |
         | 語音和圖片 | 是否支援 | 是 |
         | 多開數量 | 每個套餐幾個號 | 10 / 30 / 不限 |
@@ -3670,8 +3666,8 @@ pages:
       items:
       - - 免費的 WhatsApp 翻譯外掛夠用嗎？
         - 偶爾翻譯幾條夠用。但免費外掛通常只支援一個帳號、只翻譯文字，而且大多把訊息傳送到線上翻譯服務。每天和外國客戶聊天，建議用支援多開、語音圖片和雙向翻譯的軟體。
-      - - 本機翻譯的質量比線上翻譯差嗎？
-        - GlotChat 的 AI 翻譯在你的電腦上執行，日常商務聊天措辭自然。對質量要求特別高時，也可以填入自己的 DeepL 金鑰。
+      - - GlotChat 的翻譯質量怎麼樣？
+        - GlotChat 用 Claude、ChatGPT、Qwen 等頂級 AI 翻譯，日常商務聊天措辭自然。也可以填入自己的 DeepL 金鑰。
       - - GlotChat 和其他翻譯軟體可以同時用嗎？
         - 可以。建議先用免費試用（5 萬字元），在真實聊天裡和你正在用的軟體對比。
     - type: related
@@ -3697,7 +3693,6 @@ pages:
       k: 海外華人
       h1: 海外華人做生意：用中文聊天，客戶收到當地語言
       lead: 不管你在迪拜、聖保羅、拉各斯、雅加達還是米蘭，客戶都在 WhatsApp 上找你。下面是每個地區的語言、常用軟體和溝通方法。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -3736,7 +3731,7 @@ pages:
 
         ## 語音和圖片也能看懂
 
-        海外客戶很喜歡發語音和圖片。在 GlotChat 裡，語音訊息點 **轉文字**，圖片點 **識別文字**，都會翻譯成中文。翻譯在你自己的電腦上進行，客戶資料不上傳。
+        海外客戶很喜歡發語音和圖片。在 GlotChat 裡，語音訊息點 **轉文字**，圖片點 **識別文字**，都會翻譯成中文。語音和圖片在你自己的電腦上識別，翻譯後訊息內容不儲存。
 
         ## 常見語言組合
 
@@ -3766,6 +3761,7 @@ pages:
       - guides/chinese-business-middle-east
       - guides/chinese-business-latin-america
       - guides/chinese-business-africa
+      - guides/cross-border-customer-service-tools
   guides/chinese-business-middle-east:
     single: true
     title: "華人在中東做生意：WhatsApp 阿拉伯語翻譯和溝通技巧（迪拜、沙特）"
@@ -3782,7 +3778,6 @@ pages:
       k: 海外華人 · 中東
       h1: 華人在中東做生意：用中文和阿拉伯語客戶聊天
       lead: 迪拜的貿易城、沙特的批發市場、埃及和伊拉克的進口商——生意都在 WhatsApp 上談。看不懂阿拉伯語也能報價、跟單、做售後。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -3865,7 +3860,6 @@ pages:
       k: 海外華人 · 拉美
       h1: 華人在拉美做生意：用中文和西班牙語、葡萄牙語客戶聊天
       lead: 在拉美，幾乎所有生意都在 WhatsApp 上完成：詢價、下單、付款確認、送貨。看不懂西語和葡語，也能做好每一單。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -3936,7 +3930,6 @@ pages:
       k: 海外華人 · 非洲
       h1: 華人在非洲做生意：用中文和英語、法語、葡萄牙語客戶聊天
       lead: 非洲的批發商、零售客戶和代理商都在 WhatsApp 上下單。不同國家說不同的語言——一個視窗、自動翻譯，全部搞定。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -3981,7 +3974,7 @@ pages:
       - - 法語客戶的訊息能翻譯嗎？
         - 能。法語、英語、葡萄牙語、阿拉伯語都支援，客戶語言設為「自動檢測」即可。
       - - 非洲網路不穩定，翻譯會受影響嗎？
-        - GlotChat 的翻譯在你的電腦上執行，不依賴線上翻譯服務。WhatsApp 本身收發訊息仍需要網路。
+        - GlotChat 的 AI 翻譯需要聯網，網速一般也沒問題，通常 1 秒內出譯文。WhatsApp 本身收發訊息也需要網路。
       - - 客戶夾雜當地語言怎麼辦？
         - 常見的商務語言能自動翻譯；夾雜的當地詞語可以請客戶用英語或法語再說明一下。
     - type: related
@@ -4007,7 +4000,6 @@ pages:
       k: 海外華人 · 東南亞
       h1: 華人在東南亞做生意：用中文和當地客戶聊天
       lead: 泰語、越南語、印尼語、馬來語、英語……東南亞語言多、聊天軟體也多。下面告訴你各國常用什麼，以及怎麼用中文高效溝通。
-      no_cta: true
     - type: prose
       toc: true
       md: |
@@ -4027,7 +4019,7 @@ pages:
         | 越南 | 越南語 | Zalo、Messenger、WhatsApp |
         | 柬埔寨 | 高棉語、英語、中文 | Telegram、WhatsApp |
 
-        **說明：**GlotChat 目前支援 WhatsApp、WhatsApp Business、Telegram、Messenger、Instagram、Discord、BAND 和 Threads，暫不支援 LINE 和 Zalo。
+        **說明：**GlotChat 目前支援 WhatsApp、WhatsApp Business、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，暫不支援 LINE 和 Zalo。
 
         ## 東南亞客戶的溝通特點
 
@@ -4054,7 +4046,7 @@ pages:
       - - 支援泰語和越南語翻譯嗎？
         - 支援。泰語、越南語、印尼語、馬來語、他加祿語和英語都能和中文互譯。
       - - 支援 LINE 和 Zalo 嗎？
-        - 目前不支援。GlotChat 支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads。
+        - 目前不支援。GlotChat 支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok。
       - - 馬來西亞客戶混用英語和馬來語，能翻譯嗎？
         - 自動檢測會識別訊息的主要語言並翻譯；夾雜的少量英語單詞通常也能正確處理。
     - type: related
@@ -4080,13 +4072,12 @@ pages:
       k: 海外華人 · 歐洲
       h1: 華人在歐洲做生意：用中文和歐洲客戶聊天
       lead: 義大利的服裝批發、西班牙和葡萄牙的百貨、法國和德國的進口商——客戶和供應商都在 WhatsApp 上。語言不同，溝通方式也不同。
-      no_cta: true
     - type: prose
       toc: true
       md: |
         歐洲華人遍佈批發、零售、餐飲、服裝和外貿行業。客戶說 **義大利語、西班牙語、法語、德語、葡萄牙語**，WhatsApp 是最常用的聊天工具。
 
-        > **簡短回答：**把店鋪、批發和業務員的號碼放在一個視窗，開啟雙向翻譯：客戶的訊息自動翻成中文，你用中文回覆，客戶收到他的語言。翻譯在你的電腦上執行，更符合歐洲對個人資料的要求。
+        > **簡短回答：**把店鋪、批發和業務員的號碼放在一個視窗，開啟雙向翻譯：客戶的訊息自動翻成中文，你用中文回覆，客戶收到他的語言。聊天記錄只儲存在你的電腦上，翻譯後訊息內容不儲存。
 
         ## 各國語言
 
@@ -4106,9 +4097,9 @@ pages:
         - **工作時間分明**：週末和晚上不一定回覆，重要事情儘量在工作時間溝通。
         - **語氣禮貌、正式**：特別是德語和法語客戶，第一次聯絡時用正式的稱呼更合適。
 
-        ## 為什麼本機翻譯更適合歐洲
+        ## 歐洲客戶在意隱私
 
-        GlotChat 的翻譯在你自己的電腦上執行，客戶的訊息、語音和圖片不會傳送到線上翻譯服務。對需要保護客戶資料的商家來說，這比複製貼上到翻譯網站更安全。
+        GlotChat 的聊天記錄只儲存在你的電腦上，語音和圖片也在本機識別；翻譯透過加密連線完成，訊息內容不儲存。對需要保護客戶資料的商家來說，這比複製貼上到翻譯網站更安全。
 
         ## 用中文回覆，客戶收到他的語言
 
@@ -4124,8 +4115,8 @@ pages:
       items:
       - - 支援義大利語和德語嗎？
         - 支援。義大利語、西班牙語、法語、德語、葡萄牙語、荷蘭語、波蘭語、希臘語等歐洲主流語言都能和中文互譯。
-      - - 翻譯會把客戶資料上傳嗎？
-        - 不會。GlotChat 的翻譯在你的電腦上執行，聊天、語音和圖片不上傳到翻譯服務。
+      - - 翻譯會儲存客戶資料嗎？
+        - 不會。翻譯完成後訊息內容不儲存；聊天記錄只在你的電腦上，語音和圖片也在本機識別。
       - - 店裡有幾位員工，可以各自用自己的號碼嗎？
         - 可以。每個號碼都是獨立帳號，在一個視窗裡分開顯示，各自有獨立通知。
     - type: related
@@ -4135,3 +4126,448 @@ pages:
       - guides/overseas-chinese-whatsapp
       - translate/chinese-spanish
       - is-it-safe
+  tiktok-translator:
+    single: true
+    title: "TikTok 私信翻譯電腦版 —— 多個 TikTok 帳號，自動翻譯"
+    description: "在 Windows 電腦上翻譯 TikTok 私信：客戶的訊息自動翻成中文，你用中文回覆、客戶收到他的語言。多個 TikTok 帳號一個視窗，圖片文字也能翻譯，和 WhatsApp、Telegram 一起用。免費送 5 萬字元。"
+    keywords: TikTok私信翻譯,TikTok翻譯,TikTok翻譯軟體,TikTok電腦版翻譯,TikTok多帳號,TikTok多開,抖音國際版翻譯,TikTok客服翻譯
+    short: TikTok 私信翻譯
+    icon: 🎵
+    og_heading: TikTok 私信翻譯電腦版 —— 用中文和海外客戶聊天
+    blocks:
+    - type: hero
+      k: TikTok 私信翻譯（電腦版）
+      h1: 用中文回覆，<span class="grad">海外 TikTok 客戶收到他的語言</span>
+      lead: TikTok 上的詢盤越來越多，但客戶說英語、西班牙語、阿拉伯語、印尼語……GlotChat 在電腦上開啟你的 TikTok 私信，收到的訊息自動翻成中文，你的中文回覆在傳送前翻成客戶的語言。
+    - type: ai_engines
+      soft: true
+    - type: steps
+      id: how
+      soft: false
+      k: 工作原理
+      h: 三步用中文處理 TikTok 私信
+      items:
+      - - 新增 TikTok 帳號
+        - 在 GlotChat 裡新增 TikTok，登入一次。之後一直保持登入，多個帳號各自獨立。
+      - - 用中文閱讀
+        - 開啟私信，客戶的每條訊息下方都顯示中文翻譯；每個聊天可以單獨設定客戶語言，也可以自動識別。
+      - - 用客戶的語言回覆
+        - 用中文寫好按 Enter，先看到譯文和「對方將讀到」的回譯，確認後傳送。
+    - type: cards
+      soft: true
+      k: 你能得到什麼
+      h: 專為 TikTok 賣家和客服設計
+      items:
+      - icon: 🌐
+        h: 雙向翻譯
+        p: 收到的私信自動翻成中文，你發出的訊息也會顯示中文翻譯，聊天記錄一眼看懂。
+      - icon: ↩
+        h: 傳送前核對
+        p: 傳送前把譯文再翻譯回中文，價格、數量和日期自動檢查，避免說錯話。
+      - icon: 🗂
+        h: 多個 TikTok 帳號
+        p: 店鋪號、引流號、各國家帳號並排登入，每個帳號獨立會話，可單獨設定代理。
+      - icon: 🔤
+        h: 圖片文字也能翻譯
+        p: 客戶發來的截圖、商品圖、價格表，一鍵識別圖片裡的文字並翻成中文。
+      - icon: ⚡
+        h: 圖片快捷回覆
+        p: 常用回覆和商品圖片儲存一次，一鍵傳送，文字自動翻成客戶的語言。
+      - icon: 💬
+        h: 和 WhatsApp、Telegram 一個視窗
+        p: 客戶從 TikTok 轉到 WhatsApp 或 Telegram 繼續聊，也在同一個視窗裡。
+    - type: split
+      k: 為什麼不用複製貼上？
+      h: 一天幾十個私信，複製貼上太慢
+      p: 把每條私信複製到翻譯網站、再把回覆複製回來，又慢又容易出錯。GlotChat 直接在 TikTok 私信裡翻譯，客戶等待的時間更短，成交更快。
+      ticks:
+      - 收到就翻譯，不用複製貼上
+      - 回覆傳送前可核對
+      - 多個帳號不用來回切換瀏覽器
+      mock:
+        top: <span>以 <b>英語</b> 傳送</span><span>原文：中文</span>
+        main: Yes, this dress is in stock. We can ship it tomorrow with free shipping.
+        notes:
+        - - back
+          - ↩ 對方將讀到：是的，這條裙子有現貨。我們明天就能發貨，包郵。
+    - type: faq
+      k: 常見問題
+      h: TikTok 私信翻譯常見問題
+      items:
+      - - 電腦上能自動翻譯 TikTok 私信嗎？
+        - 能。在 GlotChat 裡開啟 TikTok 私信，客戶的每條訊息都會自動翻譯成中文，你的中文回覆在傳送前翻成客戶的語言。
+      - - 支援 TikTok 企業號和 TikTok Shop 賣家中心嗎？
+        - 目前支援個人 TikTok 帳號的私信。企業號私信和 TikTok Shop 賣家中心的客服聊天暫不支援。
+      - - 能同時登入多個 TikTok 帳號嗎？
+        - 能。所有套餐都不限帳號數量，每個 TikTok 帳號在獨立的會話中執行，可以單獨設定代理。
+      - - 客戶會知道我在用翻譯嗎？
+        - 不會。客戶收到的是他自己語言的普通訊息。
+      - - 支援哪些語言？
+        - 英語、西班牙語、葡萄牙語、阿拉伯語、印尼語、泰語、越南語、俄語、日語、韓語等全球主流語言，都能和中文互譯。
+      - - 聊天內容會被儲存嗎？
+        - 聊天記錄只儲存在你的電腦上。翻譯透過加密連線完成，GlotChat 伺服器不儲存訊息內容。
+    - type: related
+      k: 繼續瞭解
+      h: 相關內容
+      items:
+      - guides/tiktok-multiple-accounts-on-pc
+      - guides/cross-border-customer-service-tools
+      - all-in-one-messenger
+  guides/tiktok-multiple-accounts-on-pc:
+    single: true
+    title: "電腦如何同時登入多個 TikTok 帳號？TikTok 多開 + 私信翻譯（2026）"
+    description: "一台電腦怎麼同時登入多個 TikTok 帳號？瀏覽器多配置、多個瀏覽器，或用 GlotChat 一個視窗多開 TikTok：每個帳號獨立會話、可設代理，私信自動翻譯成中文。附防連結建議。"
+    keywords: TikTok多開,TikTok多帳號,電腦登入多個TikTok,TikTok多帳號管理,TikTok帳號防連結,TikTok私信翻譯
+    short: TikTok 多開
+    icon: 🎵
+    article: true
+    published: '2026-12-21'
+    updated: '2026-12-21'
+    og_heading: 電腦如何同時登入多個 TikTok 帳號
+    blocks:
+    - type: hero
+      k: 教學 · TikTok
+      h1: 電腦如何同時登入多個 TikTok 帳號？
+      lead: 做 TikTok 的團隊通常有好幾個帳號：店鋪號、引流號、不同國家的帳號。下面是在一台電腦上同時登入、同時回覆私信的三種方法。
+    - type: prose
+      toc: true
+      md: |
+        > **簡短回答：**兩三個帳號可以用瀏覽器的多個配置檔案；帳號多、還要用中文回覆海外客戶，就用 GlotChat 這樣的多開軟體：每個 TikTok 帳號獨立會話、可單獨設定代理，私信自動翻譯。
+
+        ## 方法 1：瀏覽器多配置檔案（免費）
+
+        Chrome 和 Edge 都可以新增多個「個人資料」，每個資料登入一個 TikTok 帳號。
+
+        1. 點瀏覽器右上角的頭像 → **新增** → 新建一個個人資料。
+        2. 在新視窗裡開啟 tiktok.com 並登入另一個帳號。
+        3. 每個帳號一個視窗。
+
+        **缺點：**視窗多了很亂，通知分散，看不懂的訊息還要複製到翻譯網站。
+
+        ## 方法 2：多個不同的瀏覽器
+
+        Chrome 登入一個、Edge 登入一個、Firefox 再登入一個。簡單，但最多也就三四個帳號，而且同樣沒有翻譯。
+
+        ## 方法 3：用 GlotChat 一個視窗多開 TikTok
+
+        GlotChat 是 Windows 上的多合一聊天軟體。新增 TikTok 後：
+
+        - **每個帳號獨立會話**：登入狀態、Cookie 互不干擾。
+        - **每個帳號可單獨設定代理**：不同國家的帳號用不同的網路環境。
+        - **私信自動翻譯**：客戶的訊息顯示中文翻譯，你用中文回覆，傳送前可核對。
+        - **圖片文字識別**：客戶發的截圖和商品圖也能翻譯。
+        - **和 WhatsApp、Telegram 在同一個視窗**：客戶轉到其他應用繼續聊也不用切換。
+
+        所有套餐都不限帳號數量。[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
+
+        ## 多帳號運營的注意事項
+
+        - **一個帳號一個固定的網路環境**：需要時為每個帳號設定穩定的代理，不要頻繁更換。
+        - **不要用同一段話群發私信**：TikTok 會限制大量重複的訊息。
+        - **遵守 TikTok 的社群規則**：多開軟體只是幫你管理自己的帳號，帳號安全最終取決於你的使用方式。
+
+        ## 目前的限制
+
+        GlotChat 支援個人 TikTok 帳號的私信。TikTok Shop 賣家中心和企業號私信暫不支援。
+    - type: faq
+      k: 常見問題
+      h: TikTok 多開常見問題
+      items:
+      - - 一台電腦最多能登入多少個 TikTok 帳號？
+        - GlotChat 不限帳號數量，實際取決於電腦記憶體：每個開啟的帳號約佔 300–450 MB，不常用的帳號可以休眠。
+      - - 多開 TikTok 會被封號嗎？
+        - 多開本身只是在一台電腦上登入多個帳號。封號風險主要來自群發、違規內容和頻繁更換網路環境。建議每個帳號使用穩定的網路環境。
+      - - 能在電腦上回復 TikTok 私信嗎？
+        - 能。GlotChat 開啟 TikTok 網頁版私信，可以閱讀、回覆、發圖片，並自動翻譯。
+    - type: related
+      k: 繼續閱讀
+      h: 相關
+      items:
+      - tiktok-translator
+      - guides/multiple-whatsapp-accounts-on-pc
+      - guides/cross-border-customer-service-tools
+  guides/cross-border-customer-service-tools:
+    single: true
+    title: "跨境電商客服聊天工具：WhatsApp、TikTok、Telegram 一個視窗，自動翻譯"
+    description: "跨境電商和外貿客服每天在 WhatsApp、TikTok、Telegram、Messenger、Instagram 回覆海外客戶。怎麼把所有帳號放進一個視窗、自動翻譯、快捷回覆、不回錯號碼？客服工具選擇要點和設定方法。"
+    keywords: 跨境電商客服工具,外貿客服軟體,跨境客服聊天翻譯,多平台客服軟體,WhatsApp客服工具,TikTok客服,聚合聊天客服
+    short: 跨境電商客服工具
+    icon: 🛒
+    article: true
+    published: '2026-12-21'
+    updated: '2026-12-21'
+    og_heading: 跨境電商客服：所有平台一個視窗，用中文回覆海外客戶
+    blocks:
+    - type: hero
+      k: 指南 · 跨境電商客服
+      h1: 跨境電商客服聊天工具：所有平台一個視窗
+      lead: 客戶在 WhatsApp 問價格，在 TikTok 問尺碼，在 Telegram 催物流——客服要在好幾個應用、好幾個帳號之間來回切換，還要看懂各種外語。下面講清楚怎麼選工具、怎麼設定。
+    - type: prose
+      toc: true
+      md: |
+        > **簡短回答：**選一個能把 **WhatsApp、TikTok、Telegram、Messenger、Instagram** 的多個帳號放進同一個視窗、並且**自動雙向翻譯**的電腦軟體。客服用中文閱讀和回覆，客戶收到他的語言。
+
+        ## 跨境客服最常見的 5 個問題
+
+        1. **帳號太多**：每個平台、每個國家、每個店鋪都有自己的帳號。
+        2. **語言看不懂**：英語、西班牙語、阿拉伯語、葡萄牙語、俄語……
+        3. **回錯號碼**：在一個帳號裡回覆了另一個客戶的訊息。
+        4. **重複打字**：價格、運費、付款方式每天要說幾十遍。
+        5. **回覆太慢**：客戶等不及就去找別家了。
+
+        ## 選客服工具要看的 6 點
+
+        | 要看什麼 | 為什麼重要 |
+        |---|---|
+        | 支援哪些平台 | 至少要有 WhatsApp，最好還有 TikTok、Telegram、Messenger、Instagram |
+        | 一個平台能開幾個帳號 | 帳號數量限制會讓你多花錢 |
+        | 翻譯是否雙向 | 只翻譯收到的訊息不夠，回覆也要自動翻譯 |
+        | 翻譯引擎 | 頂級 AI 翻譯更自然，電商用語不容易翻錯 |
+        | 快捷回覆 | 常用回覆和商品圖片一鍵傳送 |
+        | 隱私 | 聊天記錄最好只儲存在自己的電腦上 |
+
+        ## 用 GlotChat 搭建客服工作台
+
+        1. **新增所有帳號**：WhatsApp、WhatsApp Business、TikTok、Telegram、Messenger、Instagram、Discord、BAND、Threads，每個應用都不限帳號。
+        2. **給帳號起名字和顏色**：比如「美國店-WhatsApp」「TikTok-印尼」，一眼就知道在哪個帳號裡。
+        3. **開啟自動翻譯**：客戶的語言可以自動識別，也可以每個聊天單獨設定。
+        4. **儲存快捷回覆**：價格、運費、付款、售後，用中文寫一次，傳送時自動翻成客戶的語言，也可以帶圖片或影片。
+        5. **傳送前核對**：看「對方將讀到」的回譯，價格和數字自動檢查。
+        6. **按帳號顯示通知**：每條通知都顯示來自哪個帳號，點一下直接開啟對應的聊天。
+
+        ## 防止誤發中文
+
+        客服忙起來，很容易把中文直接發給外國客戶。GlotChat 可以在帳號設定裡開啟防止誤發中文：沒有翻譯的中文句子不會被發出去（和中文客戶的聊天不受影響）。
+
+        ## 多人客服怎麼辦？
+
+        企業版一個套餐可以用在 **3 台電腦** 上：用團隊碼讓同事的電腦加入，每個人管理自己負責的帳號。
+
+        [免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)，先用一個帳號試試效果。
+    - type: faq
+      k: 常見問題
+      h: 跨境電商客服工具常見問題
+      items:
+      - - 支援 TikTok Shop 賣家中心的客服訊息嗎？
+        - 暫不支援。目前支援個人 TikTok 帳號的私信，以及 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads。
+      - - 支援 LINE 和 Zalo 嗎？
+        - 目前不支援。
+      - - 翻譯要另外付費嗎？
+        - 不用另外買 API。每個套餐都包含 AI 翻譯字元：每月 $15 起 200 萬字元，免費試用送 5 萬字元。
+      - - 客服用的電腦需要什麼配置？
+        - Windows 10 或 11。每個開啟的帳號約佔 300–450 MB 記憶體，8 GB 記憶體約可同時執行 10 個帳號，不常用的帳號可以休眠。
+    - type: related
+      k: 繼續閱讀
+      h: 相關
+      items:
+      - guides/whatsapp-customer-service-team
+      - guides/whatsapp-quick-replies-multilingual
+      - tiktok-translator
+  guides/whatsapp-customer-service-team:
+    single: true
+    title: "外貿客服團隊怎麼管理多個 WhatsApp 號碼？多人多號 + 自動翻譯"
+    description: "外貿和跨境團隊有多個業務員、多個 WhatsApp 號碼，怎麼分工、不回錯客戶、統一快捷回覆、用中文回覆海外客戶？團隊管理方法、工具選擇和企業版 3 台電腦設定。"
+    keywords: 外貿客服團隊管理,WhatsApp團隊管理,多個業務員WhatsApp,WhatsApp多號管理,外貿團隊聊天工具,業務員WhatsApp管理
+    short: 外貿客服團隊管理
+    icon: 👥
+    article: true
+    published: '2026-12-21'
+    updated: '2026-12-21'
+    og_heading: 外貿客服團隊：多個業務員、多個 WhatsApp 號碼怎麼管
+    blocks:
+    - type: hero
+      k: 指南 · 團隊
+      h1: 外貿客服團隊怎麼管理多個 WhatsApp 號碼？
+      lead: 業務員越來越多，號碼也越來越多：誰負責哪個號碼？常用話術怎麼統一？客戶說外語怎麼辦？下面是一套簡單可行的方法。
+    - type: prose
+      toc: true
+      md: |
+        > **簡短回答：**每個號碼有固定負責人，所有號碼在電腦上的一個視窗裡執行並自動翻譯；常用話術做成快捷回覆；需要多台電腦時，用企業版的團隊碼把同事的電腦加進來。
+
+        ## 1. 號碼分工：一個號碼一個負責人
+
+        - 按國家、店鋪或產品線分號碼，例如「中東-1」「拉美-2」。
+        - 每個號碼在 GlotChat 裡起名字、設顏色，誰負責一目瞭然。
+        - 業務員離職時，號碼留在公司電腦上，客戶不會跟著人走。
+
+        ## 2. 所有號碼在一個視窗
+
+        不用再準備一堆手機。GlotChat 在電腦上為每個號碼開啟官方 WhatsApp 網頁版，每個號碼獨立會話、獨立通知，可以單獨設定代理。
+
+        ## 3. 統一話術：快捷回覆
+
+        把報價、交期、付款方式、售後政策寫成中文快捷回覆，團隊每個人都用同一套話術。傳送時自動翻譯成客戶的語言，可以附帶產品圖片或影片。
+
+        ## 4. 語言不再是門檻
+
+        新來的業務員不會外語也能上手：客戶的訊息自動翻成中文，中文回覆傳送前翻成客戶的語言，並顯示「對方將讀到」的回譯，價格和數字自動檢查。
+
+        ## 5. 多台電腦：企業版團隊碼
+
+        GlotChat 企業版一個套餐可以用在 **3 台電腦** 上。購買後會得到團隊碼，同事在自己的電腦上輸入團隊碼即可加入，續費時一起續。
+
+        ## 6. 避免封號的團隊習慣
+
+        - 不要用新號碼大量群發。
+        - 每個號碼使用穩定的網路環境。
+        - 回覆客戶要及時，少發重複內容。
+
+        更多細節見 [WhatsApp 防封指南](/zh-hant/guides/whatsapp-ban-prevention/)。[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
+    - type: faq
+      k: 常見問題
+      h: 外貿團隊常見問題
+      items:
+      - - 幾個業務員能共用一個 WhatsApp 號碼嗎？
+        - WhatsApp 一個號碼可以連結多台裝置，但多人同時回覆同一個號碼容易混亂。更推薦每個號碼固定一個負責人。
+      - - 企業版能用在幾台電腦上？
+        - 3 台。每台電腦各自新增自己負責的號碼，帳號數量不限。
+      - - 業務員不會外語能用嗎？
+        - 能。客戶的訊息自動翻成中文，業務員用中文回覆，客戶收到他的語言。
+    - type: related
+      k: 繼續閱讀
+      h: 相關
+      items:
+      - guides/cross-border-customer-service-tools
+      - guides/whatsapp-quick-replies-multilingual
+      - multiple-whatsapp-business-accounts
+  guides/translate-voice-messages-to-chinese:
+    single: true
+    title: "外語語音訊息怎麼翻譯成中文？WhatsApp、Telegram 語音轉文字翻譯"
+    description: "客戶發來英語、阿拉伯語、西班牙語、俄語語音聽不懂？在電腦上把 WhatsApp 和 Telegram 語音訊息一鍵轉成文字，再翻譯成中文。支援約 100 種口語語言，長語音顯示進度。"
+    keywords: WhatsApp語音翻譯,語音訊息翻譯成中文,外語語音翻譯,Telegram語音翻譯,語音轉文字翻譯,阿拉伯語語音翻譯
+    short: 語音訊息翻譯
+    icon: 🎙
+    article: true
+    published: '2026-12-21'
+    updated: '2026-12-21'
+    og_heading: 外語語音訊息一鍵翻譯成中文
+    blocks:
+    - type: hero
+      k: 教學 · 語音翻譯
+      h1: 外語語音訊息怎麼翻譯成中文？
+      lead: 中東、拉美、俄語區的客戶特別喜歡發語音。聽不懂怎麼辦？下面是在電腦上把語音訊息變成中文文字的方法。
+    - type: prose
+      toc: true
+      md: |
+        > **簡短回答：**在 GlotChat 裡，WhatsApp 或 Telegram 語音訊息下方點 **「轉文字」**：語音先在你的電腦上轉成文字，再翻譯成中文。支援約 100 種口語語言。
+
+        ## 為什麼語音訊息難處理
+
+        - 語音不能直接複製到翻譯網站。
+        - 口音重、語速快，反覆聽也聽不懂。
+        - 客戶一連發好幾條語音，越積越多。
+
+        ## 常見的幾種辦法
+
+        | 辦法 | 缺點 |
+        |---|---|
+        | 請客戶改發文字 | 客戶不一定願意，體驗不好 |
+        | 手機錄音再用翻譯 App 識別 | 步驟多，安靜環境才準 |
+        | WhatsApp 自帶的語音轉文字 | 只支援部分語言，不會翻譯成中文 |
+        | GlotChat 一鍵轉文字 + 翻譯 | 在電腦上完成，直接顯示中文 |
+
+        ## 用 GlotChat 翻譯語音訊息
+
+        1. 在 GlotChat 裡開啟 WhatsApp 或 Telegram 聊天。
+        2. 在語音訊息下方點 **「轉文字」**（第一次使用時會下載一次語音識別元件）。
+        3. 語音在你的電腦上轉成文字，長語音會顯示進度。
+        4. 識別出的文字自動翻譯成中文，顯示在語音下方。
+
+        回覆時直接用中文寫，GlotChat 會翻成客戶的語言再傳送。
+
+        ## 支援哪些語言
+
+        英語、阿拉伯語、西班牙語、葡萄牙語、俄語、土耳其語、法語、德語、印地語、印尼語、越南語、泰語等約 100 種口語語言。
+
+        ## 隱私
+
+        語音轉文字在你自己的電腦上完成，語音檔案不上傳；轉出來的文字再用 AI 翻譯，翻譯後不儲存。
+
+        [免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
+    - type: faq
+      k: 常見問題
+      h: 語音翻譯常見問題
+      items:
+      - - 能翻譯 WhatsApp 語音訊息嗎？
+        - 能。點語音下方的「轉文字」，轉成文字後自動翻譯成中文。Telegram 語音也一樣。
+      - - 阿拉伯語語音能識別嗎？
+        - 能。阿拉伯語、俄語、西班牙語、葡萄牙語、土耳其語等主流口語語言都能識別。
+      - - 語音會上傳嗎？
+        - 不會。語音在你的電腦上轉成文字，只有轉出來的文字會發去翻譯，而且翻譯後不儲存。
+      - - 電腦配置低能用嗎？
+        - 能用，長語音會慢一些，轉文字時會顯示進度。
+    - type: related
+      k: 繼續閱讀
+      h: 相關
+      items:
+      - guides/translate-whatsapp-messages-on-pc
+      - guides/translate-whatsapp-screenshots
+      - whatsapp-translator
+  guides/whatsapp-quick-replies-multilingual:
+    single: true
+    title: "WhatsApp 快捷回覆怎麼設定？中文寫一次，自動翻譯成客戶的語言"
+    description: "外貿客服每天重複回答價格、運費、付款和售後。用中文寫好快捷回覆，傳送時自動翻譯成每位客戶的語言，還能帶產品圖片和影片。WhatsApp、Telegram、TikTok 都能用。"
+    keywords: WhatsApp快捷回覆,WhatsApp快捷回覆設定,多語言快捷回覆,外貿快捷回覆,WhatsApp話術模板,客服快捷回覆
+    short: 多語言快捷回覆
+    icon: ⚡
+    article: true
+    published: '2026-12-21'
+    updated: '2026-12-21'
+    og_heading: WhatsApp 快捷回覆：中文寫一次，自動翻譯成客戶的語言
+    blocks:
+    - type: hero
+      k: 教學 · 快捷回覆
+      h1: WhatsApp 快捷回覆：中文寫一次，自動翻成客戶的語言
+      lead: 「價格多少？」「多久到貨？」「怎麼付款？」——這些問題每天要回答幾十遍。把答案做成快捷回覆，一鍵傳送，還會自動翻譯。
+    - type: prose
+      toc: true
+      md: |
+        > **簡短回答：**WhatsApp Business 自帶的快捷回覆只能發固定的一種語言。在 GlotChat 裡用中文儲存快捷回覆，傳送時自動翻譯成當前客戶的語言，可以附帶圖片或影片。
+
+        ## WhatsApp Business 自帶快捷回覆的限制
+
+        - 只在 WhatsApp Business 裡有，普通 WhatsApp 沒有。
+        - 每條只有一種語言：客戶說西班牙語，你就得再寫一份西班牙語。
+        - 換一個號碼要重新設定一遍。
+
+        ## 用 GlotChat 設定多語言快捷回覆
+
+        1. 開啟 GlotChat 的 **快捷回覆**，用中文寫好常用回覆，例如報價、運費、付款方式、售後政策。
+        2. 需要的話附上一張產品圖片或一段影片。
+        3. 在任意聊天裡插入快捷回覆：文字自動翻譯成這位客戶的語言，傳送前可以核對。
+
+        同一套快捷回覆，**所有號碼、所有客戶都能用**：阿拉伯客戶收到阿拉伯語，巴西客戶收到葡萄牙語。
+
+        ## 外貿常用快捷回覆示例
+
+        | 場景 | 中文快捷回覆 |
+        |---|---|
+        | 問候 | 您好，歡迎諮詢！請問您需要什麼產品？ |
+        | 報價 | 這款產品單價 12 美元，100 件起訂，批次價格可以再談。 |
+        | 交期 | 現貨 3 天內發貨，定製產品需要 15–20 天。 |
+        | 付款 | 我們支援銀行轉帳和 USDT 付款。 |
+        | 物流 | 發貨後會把物流單號發給您，可以隨時查詢。 |
+        | 售後 | 收到貨有任何問題請拍照發給我們，我們馬上處理。 |
+
+        ## 哪些應用能用
+
+        WhatsApp、WhatsApp Business 和 Telegram 都支援帶圖片或影片的快捷回覆，TikTok 私信支援帶圖片的快捷回覆。
+
+        [免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
+    - type: faq
+      k: 常見問題
+      h: 快捷回覆常見問題
+      items:
+      - - 普通 WhatsApp 能用快捷回覆嗎？
+        - WhatsApp 自帶的快捷回覆只有 Business 版有。在 GlotChat 裡，普通 WhatsApp 和 Business 版都能用快捷回覆。
+      - - 快捷回覆會自動翻譯嗎？
+        - 會。用中文儲存一次，傳送時自動翻譯成當前客戶的語言。
+      - - 能帶圖片嗎？
+        - 能。一條快捷回覆可以帶一張圖片或一段影片，再加一段文字說明。
+    - type: related
+      k: 繼續閱讀
+      h: 相關
+      items:
+      - guides/cross-border-customer-service-tools
+      - guides/whatsapp-customer-service-team
+      - guides/foreign-trade-whatsapp-tips

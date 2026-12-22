@@ -1,18 +1,19 @@
 # GlotChat
 
-> All-in-one messenger for Windows that runs many WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads accounts in one window — each isolated, with its own notifications and proxy — and translates chats offline in every major language (plus voice notes and photos on WhatsApp and Telegram), with a check of every translation before it is sent.
+> All-in-one messenger for Windows (Chinese name: GlotChat 聚合聊天翻译软件) that runs many WhatsApp, WhatsApp Business, Telegram, Messenger, Instagram, Discord, BAND, Threads and TikTok accounts in one window — each isolated, with its own notifications and proxy — and translates every chat both ways with top AI (Claude, ChatGPT, Qwen, Gemini), plus voice notes and text in photos, with a check of every translation before it is sent.
 
-GlotChat is a Windows desktop app — an all-in-one messenger for business. It opens the official websites of WhatsApp, Telegram, Facebook Messenger, Instagram and Discord for each account in its own isolated session, several accounts per app, and adds offline two-way translation of messages in every app (plus voice notes and text in photos on WhatsApp and Telegram). Before a reply is sent, it shows the translation translated back into the writer's language and checks that prices, numbers and links are unchanged. It is an independent product, not affiliated with WhatsApp, Meta, Telegram or Discord.
+GlotChat is a Windows desktop app — an all-in-one messenger for business, popular with Chinese cross-border sellers, foreign-trade teams and overseas Chinese businesses. It opens the official websites of WhatsApp, Telegram, Facebook Messenger, Instagram, Discord, BAND, Threads and TikTok for each account in its own isolated session, unlimited accounts per app, and adds two-way translation of messages in every app: incoming messages appear translated under the original, replies written in the user's own language are translated before sending. Translation is done online by top AI models through GlotChat's server over an encrypted connection; message text is not stored (only character counts). Chat history stays on the user's PC, and voice-to-text and photo text recognition run on the PC. Before a reply is sent, it shows the translation translated back into the writer's language and checks that prices, numbers and links are unchanged. It is an independent product, not affiliated with WhatsApp, Meta, Telegram, TikTok or Discord.
 
 ## Key facts
 
 - Platform: Windows 10, Windows 11 (64-bit)
-- Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord (several accounts of each; all apps in every plan)
-- Accounts: tested with 27 accounts at the same time; each uses about 300–450 MB of memory
-- Translation: every major language — online AI translation (Claude, ChatGPT or Qwen) included in every plan; Pro and Business add an AI that runs on the user's own PC; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about 100 languages
+- Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND, Threads, TikTok direct messages (personal accounts; TikTok Shop seller center not supported); unlimited accounts of each in every plan. Not supported: LINE, Zalo, WeChat
+- Accounts: tested with 27 accounts at the same time; each uses about 300–450 MB of memory; unused accounts can sleep
+- Translation: every major language, both ways — online AI translation (Claude, ChatGPT, Qwen or Gemini) included in every plan, no API key needed; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about 100 languages (WhatsApp, Telegram); text in photos (WhatsApp, Telegram, TikTok)
+- Business tools: quick replies written once in your language and translated for each customer (with a photo or video), back-translation check before sending, per-account names, colours, notifications and proxy, optional block on sending untranslated Chinese by mistake, Business plan on 3 PCs with a team code
 - Free trial: 50,000 characters of AI translation (Claude, ChatGPT, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app ("Start my free trial"), one trial per computer
 - Download (Windows installer, version 1.7.9, 145 MB): https://download.glotchat.com/GlotChat-Setup-1.7.9.exe — install guide: https://www.glotchat.com/download/
-- Prices (paid in USDT TRC20 · BEP20 · ERC20, monthly or yearly): Starter 15 USDT a month or 150 USDT a year (unlimited accounts per app, 2 million characters of AI translation a month, 1 PC), Pro 29 USDT a month or 290 USDT a year (unlimited accounts per app, 5 million characters of AI translation a month, 1 PC), Business 59 USDT a month or 590 USDT a year (unlimited accounts per app, 12 million characters of AI translation a month, 3 PCs)
+- Prices (paid in USDT TRC20 · BEP20 · ERC20, monthly or yearly): Starter 15 USDT a month or 150 USDT a year (unlimited accounts per app, 2 million characters of AI translation a month, 1 PC), Pro 29 USDT a month or 290 USDT a year (unlimited accounts per app, 5 million characters of AI translation a month, 1 PC), Business 59 USDT a month or 590 USDT a year (unlimited accounts per app, 12 million characters of AI translation a month, 3 PCs); extra character packs can be bought; 14-day full refund
 - Contact / purchase: Telegram https://t.me/GlotChat
 - Website languages: English, 简体中文, 繁體中文, العربية, Türkçe, Español, Português, Русский
 
@@ -20,24 +21,24 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 
 - [Home](https://www.glotchat.com/): All-in-one messenger for PC: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND & Threads in one window, every chat translated by AI. Free trial.
 - [Pricing](https://www.glotchat.com/pricing/): GlotChat plans: Starter $15, Pro $29, Business $59 a month — or $150, $290, $590 a year (save up to 17%). AI translation, 50,000 characters free, pay in USDT.
-- [WhatsApp translator](https://www.glotchat.com/whatsapp-translator/): Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, in every major language, offline — with a check before you send. Free trial.
-- [Telegram translator](https://www.glotchat.com/telegram-translator/): Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. Every major language, offline. Free trial.
+- [WhatsApp translator](https://www.glotchat.com/whatsapp-translator/): Translate WhatsApp chats both ways on your PC: messages, voice notes and text in photos, every major language, top AI — checked before you send. Free trial.
+- [Telegram translator](https://www.glotchat.com/telegram-translator/): Translate Telegram chats both ways on Windows: incoming messages under the original, your replies before you send. Every major language, top AI. Free trial.
 - [Multiple WhatsApp accounts](https://www.glotchat.com/multiple-whatsapp-accounts/): Run 2, 10 or more WhatsApp accounts side by side on Windows. Isolated sessions, a proxy per account, notifications per account, built-in translation.
 - [Multiple Telegram accounts](https://www.glotchat.com/multiple-telegram-accounts/): Use many Telegram accounts at once on Windows — each isolated, with its own notifications and proxy, plus built-in translation. Beyond Telegram's 3-account limit.
 - [All-in-one messenger](https://www.glotchat.com/all-in-one-messenger/): WhatsApp, Telegram, Messenger, Instagram, Discord, BAND and Threads in one window on Windows. Many accounts per app, every chat translated. Free trial.
-- [Messenger translator](https://www.glotchat.com/messenger-translator/): Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. Every major language, offline. Free trial.
-- [Instagram DM translator](https://www.glotchat.com/instagram-dm-translator/): Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. Every major language, offline. Free trial.
-- [Discord translator](https://www.glotchat.com/discord-translator/): Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. Every major language, offline. Free trial.
-- [BAND translator](https://www.glotchat.com/band-translator/): Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. Every major language, offline. Free trial.
-- [Threads translator](https://www.glotchat.com/threads-translator/): Translate Threads direct messages on Windows and keep several Threads profiles open side by side, next to WhatsApp and Telegram. AI or offline. Free trial.
+- [Messenger translator](https://www.glotchat.com/messenger-translator/): Translate Facebook Messenger chats both ways on Windows and keep several Messenger accounts open side by side. Every major language, top AI. Free trial.
+- [Instagram DM translator](https://www.glotchat.com/instagram-dm-translator/): Translate Instagram Direct messages both ways on Windows and keep several Instagram accounts open side by side. Every major language, top AI. Free trial.
+- [Discord translator](https://www.glotchat.com/discord-translator/): Translate Discord messages in servers and DMs on Windows, and keep several Discord accounts open side by side. Every major language, top AI. Free trial.
+- [BAND translator](https://www.glotchat.com/band-translator/): Translate BAND chats on Windows and keep several BAND accounts open side by side, next to WhatsApp and Telegram. Every major language, top AI. Free trial.
+- [Threads translator](https://www.glotchat.com/threads-translator/): Translate Threads direct messages on Windows and keep several Threads profiles open side by side, next to WhatsApp and Telegram. Top AI translation. Free trial.
 - [AI chat translator](https://www.glotchat.com/ai-chat-translator/): GlotChat AI translates WhatsApp, Telegram, Instagram and more with an AI model that runs on your own PC: natural wording, Fix mistakes, no cloud, no API fee.
 - [Compare](https://www.glotchat.com/compare/): WhatsApp Web, Telegram Desktop, browser profiles, translator extensions or a multi-account app? An honest comparison for teams selling across borders.
 - [Rambox alternative](https://www.glotchat.com/rambox-alternative/): Looking for a Rambox, Ferdium or Franz alternative? GlotChat puts WhatsApp, Telegram, Instagram and more in one window — and translates every chat.
 - [Marketing & agencies](https://www.glotchat.com/for/marketing/): Manage the Instagram, Messenger, WhatsApp and Telegram chats of every brand you run in one window, and reply to leads from any country in their language.
 - [Real estate](https://www.glotchat.com/for/real-estate/): Handle every agent's WhatsApp and Telegram in one window and answer foreign buyers in their language — chats, voice notes and documents translated.
-- [Clinics & medical tourism](https://www.glotchat.com/for/clinics/): Answer international patients on WhatsApp and Telegram in their language. Every coordinator's account in one window, voice notes and photos translated, offline.
+- [Clinics & medical tourism](https://www.glotchat.com/for/clinics/): Answer international patients on WhatsApp and Telegram in their language. Every coordinator's account in one window, voice notes and photos translated too.
 - [Exporters & wholesalers](https://www.glotchat.com/for/exporters/): Quote and negotiate with foreign buyers on WhatsApp and Telegram in Arabic, Spanish, Russian or Portuguese while you write in your language. One window.
-- [Travel & tourism](https://www.glotchat.com/for/travel/): Handle bookings and questions from tourists worldwide on WhatsApp and Telegram. Every booking account in one window, chats and voice notes translated offline.
+- [Travel & tourism](https://www.glotchat.com/for/travel/): Handle bookings and questions from tourists worldwide on WhatsApp and Telegram. Every booking account in one window, chats and voice notes translated.
 - [Guides](https://www.glotchat.com/guides/): Practical guides to using multiple WhatsApp and Telegram accounts on a PC and translating messages, voice notes and photos for international customers.
 - [Multiple WhatsApp accounts on one PC](https://www.glotchat.com/guides/multiple-whatsapp-accounts-on-pc/): Run 2 or more WhatsApp accounts on one Windows PC or laptop: WhatsApp Desktop + Web (free), Chrome profiles, or one app for every number. Easy steps + tips.
 - [Translate Telegram on PC](https://www.glotchat.com/guides/translate-telegram-messages-on-pc/): Translate Telegram chats on Windows both ways — messages, voice notes and photo text. Copy-paste, a bot, or an app that translates right in the chat.
@@ -49,18 +50,75 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business. It o
 - [How to buy](https://www.glotchat.com/how-to-buy/): Never paid with USDT? Here's how to buy a GlotChat plan step by step: get USDT on Binance or OKX, pick the right network, send it and receive your key.
 - [Is it safe?](https://www.glotchat.com/is-it-safe/): How GlotChat works, what stays on your PC, and what really gets WhatsApp and Telegram accounts banned — plus 7 tips to keep your numbers safe.
 - [WhatsApp Business accounts](https://www.glotchat.com/multiple-whatsapp-business-accounts/): Run several WhatsApp Business numbers on one PC in one window — each isolated, with labels, catalog and quick replies, and every chat translated. No API needed.
-- [Chinese ↔ English](https://www.glotchat.com/translate/chinese-english/): Translate WhatsApp and Telegram chats between Chinese and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Arabic ↔ English](https://www.glotchat.com/translate/arabic-english/): Translate WhatsApp and Telegram chats between Arabic and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Spanish ↔ English](https://www.glotchat.com/translate/spanish-english/): Translate WhatsApp and Telegram chats between Spanish and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Portuguese ↔ English](https://www.glotchat.com/translate/portuguese-english/): Translate WhatsApp and Telegram chats between Portuguese and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Russian ↔ English](https://www.glotchat.com/translate/russian-english/): Translate WhatsApp and Telegram chats between Russian and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Turkish ↔ English](https://www.glotchat.com/translate/turkish-english/): Translate WhatsApp and Telegram chats between Turkish and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [French ↔ English](https://www.glotchat.com/translate/french-english/): Translate WhatsApp and Telegram chats between French and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Korean ↔ English](https://www.glotchat.com/translate/korean-english/): Translate WhatsApp and Telegram chats between Korean and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Vietnamese ↔ English](https://www.glotchat.com/translate/vietnamese-english/): Translate WhatsApp and Telegram chats between Vietnamese and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Indonesian ↔ English](https://www.glotchat.com/translate/indonesian-english/): Translate WhatsApp and Telegram chats between Indonesian and English on your PC — automatically, both ways, offline. Voice notes and photos too. Free trial.
-- [Privacy policy](https://www.glotchat.com/privacy/): How GlotChat handles data: chats and translations stay on your PC, the site uses cookie-free analytics, and the trial and license use your email and Machine ID.
+- [Chinese ↔ English](https://www.glotchat.com/translate/chinese-english/): Translate WhatsApp and Telegram chats between Chinese and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Arabic ↔ English](https://www.glotchat.com/translate/arabic-english/): Translate WhatsApp and Telegram chats between Arabic and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Spanish ↔ English](https://www.glotchat.com/translate/spanish-english/): Translate WhatsApp and Telegram chats between Spanish and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Portuguese ↔ English](https://www.glotchat.com/translate/portuguese-english/): Translate WhatsApp and Telegram chats between Portuguese and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Russian ↔ English](https://www.glotchat.com/translate/russian-english/): Translate WhatsApp and Telegram chats between Russian and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Turkish ↔ English](https://www.glotchat.com/translate/turkish-english/): Translate WhatsApp and Telegram chats between Turkish and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [French ↔ English](https://www.glotchat.com/translate/french-english/): Translate WhatsApp and Telegram chats between French and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Korean ↔ English](https://www.glotchat.com/translate/korean-english/): Translate WhatsApp and Telegram chats between Korean and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Vietnamese ↔ English](https://www.glotchat.com/translate/vietnamese-english/): Translate WhatsApp and Telegram chats between Vietnamese and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Indonesian ↔ English](https://www.glotchat.com/translate/indonesian-english/): Translate WhatsApp and Telegram chats between Indonesian and English on your PC — automatically, both ways, with top AI. Voice notes and photos too. Free trial.
+- [Privacy policy](https://www.glotchat.com/privacy/): How GlotChat handles data: chats stay on your PC, translated text is not stored, and the trial and license use your email and Machine ID.
 - [Terms of use](https://www.glotchat.com/terms/): The terms for using the GlotChat app and website: licenses, free trial, payments, acceptable use and limits of liability.
 - [Refund policy](https://www.glotchat.com/refund/): GlotChat's 14-day money-back guarantee: how to get a refund for a card, PayPal or crypto payment, and how to cancel automatic renewal.
-- [Download](https://www.glotchat.com/download/): Download GlotChat free for Windows 10 & 11: WhatsApp and Telegram accounts in one window with offline translation. 50,000 characters free, no card.
+- [Download](https://www.glotchat.com/download/): Download GlotChat free for Windows 10 & 11: WhatsApp and Telegram accounts in one window with AI translation. 50,000 characters free, no card.
 - [Translate screenshots & photos](https://www.glotchat.com/guides/translate-whatsapp-screenshots/): Translate text in WhatsApp screenshots, price lists and photos: phone camera translation, the Windows Snipping Tool, or one click inside the chat.
+
+## 中文页面 (Chinese pages)
+
+- [首页](https://www.glotchat.com/zh/): GlotChat 是电脑版多合一聚合聊天软件：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多个账号在一个窗口，所有聊天自动翻译，支持全球主流语言，发送前可核对译文。免费送 5 万字符。
+- [价格](https://www.glotchat.com/zh/pricing/): GlotChat 套餐：Starter $15、Pro $29、Business $59/月，或按年 $150、$290、$590（最多省 17%）。含 AI 翻译，免费送 5 万字符，USDT 付款。
+- [WhatsApp 翻译器](https://www.glotchat.com/zh/whatsapp-translator/): 在电脑上双向翻译 WhatsApp：客户的消息自动翻成中文，你用中文回复、客户收到他的语言。语音消息和图片文字也能翻译，支持全球主流语言，顶级 AI 翻译，发送前可核对译文。免费送 5 万字符。
+- [WhatsApp 多开](https://www.glotchat.com/zh/multiple-whatsapp-accounts/): 在 Windows 上同时运行 2 个、10 个甚至更多 WhatsApp 账号。独立会话、每个账号独立代理和通知，内置翻译。
+- [BAND 翻译](https://www.glotchat.com/zh/band-translator/): 在 Windows 上翻译 BAND 聊天，多个 BAND 账号同时在线，和 WhatsApp、Telegram 在同一个窗口。全球主流语言，AI 翻译，免费送 5 万字符。
+- [Threads 翻译](https://www.glotchat.com/zh/threads-translator/): 在 Windows 上翻译 Threads 私信，多个 Threads 账号同时在线，和 WhatsApp、Telegram 在同一个窗口。顶级 AI 翻译，免费送 5 万字符。
+- [AI 聊天翻译](https://www.glotchat.com/zh/ai-chat-translator/): GlotChat AI 用运行在你电脑上的 AI 模型翻译 WhatsApp、Telegram、Instagram 等聊天：措辞自然，一键改错，不上云，无 API 费用。
+- [对比](https://www.glotchat.com/zh/compare/): WhatsApp 网页版、Telegram 桌面版、浏览器多用户、翻译插件，还是聚合聊天多开软件？从账号数量、通知、翻译、隐私和价格逐项对比，帮跨境电商和外贸团队选对方法。
+- [Rambox 替代软件](https://www.glotchat.com/zh/rambox-alternative/): 在找 Rambox、Ferdium 或 Franz 的替代软件？GlotChat 把 WhatsApp、Telegram、Instagram 等放在一个窗口 —— 而且每个聊天都自动翻译。
+- [营销与代理公司](https://www.glotchat.com/zh/for/marketing/): 在一个窗口管理你运营的每个品牌的 Instagram、Messenger、WhatsApp 和 Telegram 聊天，用对方的语言回复来自任何国家的潜在客户。
+- [房产中介](https://www.glotchat.com/zh/for/real-estate/): 所有经纪人的 WhatsApp 号码集中在一个窗口，用外国买家的语言回复：聊天、语音和证件照片都能翻译，每个号码独立通知，不错过任何询盘。免费送 5 万字符。
+- [诊所和医疗旅游](https://www.glotchat.com/zh/for/clinics/): 在 WhatsApp 上用国际患者的语言回复：每位顾问的号码集中在一个窗口，消息、语音和图片都能翻译，聊天记录只保存在你的电脑上。免费送 5 万字符。
+- [外贸和批发商](https://www.glotchat.com/zh/for/exporters/): 外贸人用中文写，海外买家收到阿拉伯语、西班牙语、俄语、葡萄牙语或英语。多个外贸 WhatsApp 号码一个窗口，订单照片和语音也能翻译，发送前核对价格和数字。免费送 5 万字符。
+- [旅游和旅行社](https://www.glotchat.com/zh/for/travel/): 在 WhatsApp 上处理来自世界各地游客的预订和咨询：所有预订号码集中在一个窗口，聊天、语音和图片自动翻译，用每位游客的语言快速回复。免费送 5 万字符。
+- [教程](https://www.glotchat.com/zh/guides/): 实用教程：电脑上如何同时登录多个 WhatsApp 和 Telegram 账号、怎么设置自动翻译、如何翻译语音和截图，以及海外华人和外贸人如何用客户的语言做生意。
+- [电脑上翻译 Telegram](https://www.glotchat.com/zh/guides/translate-telegram-messages-on-pc/): 在 Windows 上双向翻译 Telegram 聊天：对方的消息和你的回复，还有语音和图片里的文字。复制粘贴、翻译机器人，或在聊天里直接翻译的软件。
+- [两部手机用 WhatsApp](https://www.glotchat.com/zh/guides/whatsapp-on-two-phones/): 在两部手机上使用同一个 WhatsApp 账号，或在电脑上同时打开多个 WhatsApp 号码：关联设备、同机双账号和多开软件，附步骤和限制。
+- [电脑 WhatsApp 多开](https://www.glotchat.com/zh/guides/multiple-whatsapp-accounts-on-pc/): 电脑上怎么同时登录、同时打开多个 WhatsApp 账号？3 种 WhatsApp 多开方法：桌面版 + 网页版免费双开、浏览器多配置，或一个窗口管理所有号码并自动翻译。附详细步骤、限制和防封建议。
+- [电脑翻译 WhatsApp](https://www.glotchat.com/zh/guides/translate-whatsapp-messages-on-pc/): WhatsApp 电脑版和网页版怎么翻译聊天？复制粘贴、翻译插件，或在聊天里自动双向翻译：客户的外语消息自动翻成中文，你用中文回复，客户收到他的语言。语音、图片和截图文字也能翻译。
+- [下载](https://www.glotchat.com/zh/download/): 免费下载 GlotChat（Windows 10 和 11）：WhatsApp 和 Telegram 账号一个窗口，顶级 AI 翻译。免费送 5 万字符，无需付款。
+- [WhatsApp 自动翻译设置](https://www.glotchat.com/zh/guides/whatsapp-auto-translate-setup/): 手把手设置 WhatsApp 自动翻译：收到的消息自动翻成中文，你用中文回复、客户收到他的语言。文字、语音、图片都能翻译，消息内容不保存，5 分钟搞定。
+- [WhatsApp 多开软件怎么选](https://www.glotchat.com/zh/guides/best-whatsapp-multi-account-software/): WhatsApp 多开软件怎么选？从账号安全、会话隔离、独立通知、聊天翻译、语音图片、电脑配置到价格试用，8 个标准帮你挑到适合外贸团队的多开工具。
+- [外贸 WhatsApp 技巧](https://www.glotchat.com/zh/guides/foreign-trade-whatsapp-tips/): 外贸人用 WhatsApp 开发和维护海外客户的 10 个实用技巧：资料设置、首次联系、用买家的语言回复、语音和图片、时差、跟进与快捷回复，以及如何避免封号。
+- [Telegram 翻译器](https://www.glotchat.com/zh/telegram-translator/): 在 Windows 上双向翻译 Telegram：收到的消息在原文下方显示翻译，回复在发送前翻译。全球主流语言，顶级 AI 翻译。免费送 5 万字符。
+- [Telegram 多开](https://www.glotchat.com/zh/multiple-telegram-accounts/): 在 Windows 上同时使用多个 Telegram 账号 —— 每个账号独立，各自通知和代理，内置翻译。突破 Telegram 桌面版 3 个账号的限制。
+- [聚合聊天软件](https://www.glotchat.com/zh/all-in-one-messenger/): WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在 Windows 上一个窗口运行。每个应用多个账号，彼此隔离，所有聊天都翻译。免费试用。
+- [Messenger 翻译器](https://www.glotchat.com/zh/messenger-translator/): 在 Windows 上双向翻译 Facebook Messenger 聊天，多个 Messenger 账号并排运行。全球主流语言，顶级 AI 翻译。免费送 5 万字符。
+- [Instagram 私信翻译](https://www.glotchat.com/zh/instagram-dm-translator/): 在 Windows 上双向翻译 Instagram 私信，多个 Instagram 账号并排运行。全球主流语言，顶级 AI 翻译。免费送 5 万字符。
+- [Discord 翻译器](https://www.glotchat.com/zh/discord-translator/): 在 Windows 上翻译 Discord 服务器和私信中的消息，多个 Discord 账号并排运行。全球主流语言，顶级 AI 翻译。免费送 5 万字符。
+- [聚合聊天软件哪个好](https://www.glotchat.com/zh/guides/best-all-in-one-messenger-apps/): GlotChat、Rambox、Ferdium、Franz 和 Wavebox 对比：支持的应用、多开、翻译和价格。帮你选出合适的聚合聊天软件。
+- [翻译插件 vs 聚合聊天软件](https://www.glotchat.com/zh/guides/whatsapp-translation-plugin-vs-app/): 浏览器翻译插件和自带翻译的聚合聊天软件有什么区别？从多开、语音翻译、图片翻译、隐私和价格逐项对比，帮外贸人和跨境团队选对 WhatsApp 翻译工具。
+- [购买方法](https://www.glotchat.com/zh/how-to-buy/): 没用过 USDT？一步步教你购买 GlotChat：在币安或欧易买 USDT，选对网络（TRC20 / BEP20），转账付款，几分钟内收到授权码，激活全部功能。
+- [安全吗？](https://www.glotchat.com/zh/is-it-safe/): GlotChat 是怎么工作的、哪些数据留在你的电脑上、WhatsApp 和 Telegram 真正的封号原因 —— 以及 7 个保护号码的建议。
+- [WhatsApp Business 多开](https://www.glotchat.com/zh/multiple-whatsapp-business-accounts/): 一台电脑、一个窗口同时运行多个 WhatsApp Business 号码 —— 每个独立，标签、商品目录、快捷回复照常用，每个聊天都翻译。不需要 API。
+- [中文 ↔ 英语](https://www.glotchat.com/zh/translate/chinese-english/): 在电脑上把 WhatsApp、Telegram 等聊天在中文和英语之间自动双向翻译，顶级 AI，语音和图片也能翻译。免费送 5 万字符。
+- [中文 ↔ 西班牙语](https://www.glotchat.com/zh/translate/chinese-spanish/): 在电脑上把 WhatsApp、Telegram 等聊天在中文和西班牙语之间自动双向翻译，顶级 AI，语音和图片也能翻译。免费送 5 万字符。
+- [中文 ↔ 阿拉伯语](https://www.glotchat.com/zh/translate/chinese-arabic/): 在电脑上把 WhatsApp、Telegram 等聊天在中文和阿拉伯语之间自动双向翻译，顶级 AI，语音和图片也能翻译。免费送 5 万字符。
+- [中文 ↔ 俄语](https://www.glotchat.com/zh/translate/chinese-russian/): 在电脑上把 WhatsApp、Telegram 等聊天在中文和俄语之间自动双向翻译，顶级 AI，语音和图片也能翻译。免费送 5 万字符。
+- [中文 ↔ 葡萄牙语](https://www.glotchat.com/zh/translate/chinese-portuguese/): 在电脑上把 WhatsApp、Telegram 等聊天在中文和葡萄牙语之间自动双向翻译，顶级 AI，语音和图片也能翻译。免费送 5 万字符。
+- [WhatsApp 防封指南](https://www.glotchat.com/zh/guides/whatsapp-ban-prevention/): WhatsApp 为什么会封号？新号怎么养号、多个号码怎么防封、被封了怎么申诉。外贸和跨境团队实用的 12 条 WhatsApp 防封规则，以及电脑多开时需要注意什么。
+- [截图和图片翻译](https://www.glotchat.com/zh/guides/translate-whatsapp-screenshots/): 客户发来外语截图、价格表、单据照片怎么翻译？手机相机翻译、Windows 截图工具识别文字，或在 WhatsApp 聊天里一键识别图片文字并翻译成中文。附语音消息翻译方法。
+- [WhatsApp 翻译软件怎么选](https://www.glotchat.com/zh/guides/whatsapp-translation-software-buying-guide/): ChatKnow、翻译星、拓译、CC翻译、WADesk、GlotChat……WhatsApp 翻译软件怎么选？字符价格、翻译引擎、隐私、多开数量、语音图片、隐私和试用，8 个问题帮你选对。
+- [海外华人做生意](https://www.glotchat.com/zh/guides/overseas-chinese-whatsapp/): 在中东、拉美、非洲、东南亚、欧洲做生意的华人和外贸人，怎么用中文和当地客户聊天？各地区常用的聊天软件和语言、WhatsApp 多开和自动翻译方法，一篇讲清楚。
+- [中东做生意](https://www.glotchat.com/zh/guides/chinese-business-middle-east/): 在迪拜、沙特、埃及、伊拉克做生意的华人和外贸人：阿拉伯语客户怎么沟通？WhatsApp 阿拉伯语自动翻译、多个号码一个窗口、语音消息翻译，以及斋月、周末和报价的注意事项。
+- [拉美做生意](https://www.glotchat.com/zh/guides/chinese-business-latin-america/): 在巴西、墨西哥、哥伦比亚、秘鲁、智利、阿根廷、巴拿马做生意的华人：西班牙语和葡萄牙语客户怎么沟通？WhatsApp 自动翻译、语音翻译、多号码管理和时差安排。
+- [非洲做生意](https://www.glotchat.com/zh/guides/chinese-business-africa/): 在尼日利亚、加纳、肯尼亚、坦桑尼亚、安哥拉、莫桑比克、科特迪瓦、塞内加尔做生意的华人：非洲客户说什么语言？WhatsApp 多号码管理、自动翻译、语音翻译和沟通技巧。
+- [东南亚做生意](https://www.glotchat.com/zh/guides/chinese-business-southeast-asia/): 在泰国、越南、印尼、马来西亚、菲律宾、柬埔寨做生意的华人：当地客户用什么聊天软件和语言？WhatsApp 和 Telegram 多开、自动翻译、语音翻译，用中文和当地客户沟通。
+- [欧洲做生意](https://www.glotchat.com/zh/guides/chinese-business-europe/): 在意大利、西班牙、法国、德国、葡萄牙做生意的华人：批发、零售、餐饮和外贸怎么用中文和欧洲客户沟通？WhatsApp 多号码管理、自动翻译、隐私保护和沟通技巧。
+- [TikTok 私信翻译](https://www.glotchat.com/zh/tiktok-translator/): 在 Windows 电脑上翻译 TikTok 私信：客户的消息自动翻成中文，你用中文回复、客户收到他的语言。多个 TikTok 账号一个窗口，图片文字也能翻译，和 WhatsApp、Telegram 一起用。免费送 5 万字符。
+- [TikTok 多开](https://www.glotchat.com/zh/guides/tiktok-multiple-accounts-on-pc/): 一台电脑怎么同时登录多个 TikTok 账号？浏览器多配置、多个浏览器，或用 GlotChat 一个窗口多开 TikTok：每个账号独立会话、可设代理，私信自动翻译成中文。附防关联建议。
+- [跨境电商客服工具](https://www.glotchat.com/zh/guides/cross-border-customer-service-tools/): 跨境电商和外贸客服每天在 WhatsApp、TikTok、Telegram、Messenger、Instagram 回复海外客户。怎么把所有账号放进一个窗口、自动翻译、快捷回复、不回错号码？客服工具选择要点和设置方法。
+- [外贸客服团队管理](https://www.glotchat.com/zh/guides/whatsapp-customer-service-team/): 外贸和跨境团队有多个业务员、多个 WhatsApp 号码，怎么分工、不回错客户、统一快捷回复、用中文回复海外客户？团队管理方法、工具选择和企业版 3 台电脑设置。
+- [语音消息翻译](https://www.glotchat.com/zh/guides/translate-voice-messages-to-chinese/): 客户发来英语、阿拉伯语、西班牙语、俄语语音听不懂？在电脑上把 WhatsApp 和 Telegram 语音消息一键转成文字，再翻译成中文。支持约 100 种口语语言，长语音显示进度。
+- [多语言快捷回复](https://www.glotchat.com/zh/guides/whatsapp-quick-replies-multilingual/): 外贸客服每天重复回答价格、运费、付款和售后。用中文写好快捷回复，发送时自动翻译成每位客户的语言，还能带产品图片和视频。WhatsApp、Telegram、TikTok 都能用。

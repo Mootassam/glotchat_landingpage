@@ -42,6 +42,7 @@ BRAND = {
     "openai": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000000" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>',
     "qwen": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#6950EF" d="M23.919 14.545 20.817 9.17l1.47-2.544a.56.56 0 0 0 0-.566l-1.633-2.83a.57.57 0 0 0-.49-.283h-6.207L12.487.402a.57.57 0 0 0-.49-.284H8.732a.56.56 0 0 0-.49.284L5.139 5.775h-2.94a.56.56 0 0 0-.49.284L.077 8.887a.56.56 0 0 0 0 .567L3.18 14.83l-1.47 2.545a.56.56 0 0 0 0 .566l1.634 2.83a.57.57 0 0 0 .49.283h6.205l1.47 2.545a.57.57 0 0 0 .49.284h3.266a.57.57 0 0 0 .49-.284l3.104-5.375h2.94a.57.57 0 0 0 .49-.283l1.634-2.828a.55.55 0 0 0-.004-.568M8.733.686l1.634 2.828-1.634 2.828H21.8L20.164 9.17H7.425L5.63 6.06Zm1.306 19.801-6.205-.002 1.634-2.83h3.265L2.201 6.344h3.267q3.182 5.517 6.367 11.032zm10.124-5.66L18.53 12l-6.532 11.315-1.634-2.83c2.129-3.673 4.25-7.351 6.373-11.028h3.592l3.102 5.374z"/></svg>',
     "deepl": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0F2B46" d="M20.907 4.93953 12.68543.18573a1.3577 1.3577 0 0 0-1.3709 0L3.09298 4.9565a1.3766 1.3766 0 0 0-.68639 1.18233v9.52646a1.3766 1.3766 0 0 0 .68639 1.19363l8.22157 4.75946.06223.03583 4.04856 2.3458-.01131-2.06106.0075-1.1446.0038.01885v-.38467c0-.23006.1188-.43371.29605-.56005l.264-.15086.12633-.06977h-.0075l4.80283-2.7795a1.3803 1.3803 0 0 0 .68639-1.19551V6.13505a1.3803 1.3803 0 0 0-.68642-1.19552m-9.85269 9.68863a1.4275 1.4275 0 0 1-.39976 1.3841 1.4086 1.4086 0 0 1-1.97054 0 1.4199 1.4199 0 0 1 0-2.06294 1.4086 1.4086 0 0 1 2.0422.07543l3.32822-1.91585.6864.38656zm5.77019-2.41367a1.4086 1.4086 0 0 1-1.97054 0 1.4256 1.4256 0 0 1-.3696-1.47837l-.0132.0075-3.7525-2.1723-.05657.05656a1.4086 1.4086 0 0 1-1.97053 0 1.4199 1.4199 0 0 1 0-2.06293 1.4086 1.4086 0 0 1 1.97242 0c.3941.37713.52422.91832.39033 1.40672l3.7808 2.20059.01886-.01886a1.4086 1.4086 0 0 1 1.97242 0 1.42746 1.42746 0 0 1 0 2.06105z"/></svg>',
+    "gemini": '<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="gmg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4285F4"/><stop offset="1" stop-color="#9B72CB"/></linearGradient></defs><path fill="url(#gmg)" d="M12 1c.6 5.6 4.4 9.4 10 10v2c-5.6.6-9.4 4.4-10 10h-.1c-.6-5.6-4.4-9.4-10-10v-2c5.6-.6 9.4-4.4 10-10z"/></svg>',
     "pc": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8 21h8M12 17v4"/></svg>',
 }
 # the chat apps' marks (simple glyphs drawn here, not the companies' logo files)
@@ -52,6 +53,7 @@ ICONS = {
     "ms": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5C6.6 2.5 2.5 6.4 2.5 11.6c0 2.8 1.2 5.2 3.1 6.9v3.2l2.9-1.6c1.1.3 2.2.5 3.5.5 5.4 0 9.5-3.9 9.5-9S17.4 2.5 12 2.5zm1 12.2-2.4-2.6-4.7 2.6 5.2-5.5 2.5 2.6 4.6-2.6-5.2 5.5z"/></svg>',
     "ig": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>',
     "bd": '<img class="ai" src="/assets/img/app-band.png" width="18" height="18" alt="">',
+    "tt": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.4 1.3V6.5a4.5 4.5 0 0 1-4.4-4.5z"/></svg>',
     "th": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.9 11.1c-.1 0-.2-.1-.3-.1-.2-3-1.8-4.7-4.6-4.7-1.6 0-3 .7-3.8 2l1.5 1c.6-.9 1.6-1.1 2.3-1.1 1 0 1.7.3 2.1.8.3.4.5.9.6 1.6-.8-.1-1.7-.2-2.6-.1-2.6.1-4.2 1.7-4.1 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.7 2.8.7 1.4-.1 2.5-.6 3.2-1.6.6-.7.9-1.7 1-2.9.6.4 1.1.9 1.4 1.5.5 1.1.5 2.8-.9 4.2-1.2 1.2-2.7 1.7-4.9 1.7-2.5 0-4.4-.8-5.6-2.4C4.4 16.5 3.8 14.4 3.8 12s.6-4.5 1.8-6c1.2-1.6 3.1-2.4 5.6-2.4 2.5 0 4.4.8 5.7 2.4.6.8 1.1 1.7 1.4 2.9l1.8-.5c-.4-1.4-1-2.6-1.8-3.6C16.6 2.8 14.2 1.8 11.2 1.8 8.2 1.8 5.8 2.8 4.2 4.8 2.8 6.6 2 9 2 12s.8 5.4 2.2 7.2c1.6 2 4 3 7 3 2.7 0 4.6-.7 6.1-2.2 2-2 1.9-4.5 1.3-6-.5-1.1-1.4-2-2.7-2.9zm-4.6 4.4c-1.1.1-2.2-.4-2.3-1.4 0-.8.6-1.6 2.3-1.7h.6c.6 0 1.2.1 1.8.2-.2 2.4-1.3 2.8-2.4 2.9z"/></svg>',
     "aitr": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9zM5 15l.7 1.8 1.8.7-1.8.7L5 20l-.7-1.8-1.8-.7 1.8-.7z"/></svg>',
     "dc": '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.3 5.4A16.5 16.5 0 0 0 15.2 4l-.5 1a15 15 0 0 0-5.4 0l-.5-1a16.4 16.4 0 0 0-4.1 1.4C2.1 9.3 1.4 13.1 1.8 16.9a16.6 16.6 0 0 0 5 2.6l1.1-1.7a10.7 10.7 0 0 1-1.7-.8l.4-.3a11.8 11.8 0 0 0 10.2 0l.4.3-1.7.8 1.1 1.7a16.5 16.5 0 0 0 5-2.6c.5-4.4-.8-8.2-2.3-11.5zM8.5 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>',
@@ -378,7 +380,7 @@ def build(make_og=True):
     write_sitemap(sitemap, available, lastmod)
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write(f"User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /_tools/\n\nSitemap: {cfg.SITE}/sitemap.xml\n")
-    write_llms(content["en"], available)
+    write_llms(content["en"], available, content.get("zh"))
     with open(MANIFEST, "w", encoding="utf-8") as f:
         json.dump(sorted(generated), f, indent=0)
     if make_og:
@@ -543,25 +545,35 @@ def write_sitemap(entries, available, lastmod):
 REGIONS = {"zh": ("zh-CN", "zh-SG", "zh-MY"), "zh-hant": ("zh-HK", "zh-TW", "zh-MO")}
 
 
-def write_llms(en, available):
-    """llms.txt — a plain summary that AI assistants (ChatGPT, Perplexity, …) can read."""
+def write_llms(en, available, zh=None):
+    """llms.txt — a plain summary that AI assistants (ChatGPT, Perplexity, Copilot, …) can read."""
     S = cfg.SITE
     ui = en["ui"]
-    lines = [f"# GlotChat", "", f"> {ui['app_description']}", "",
-             "GlotChat is a Windows desktop app — an all-in-one messenger for business. It opens the official websites of WhatsApp, "
-             "Telegram, Facebook Messenger, Instagram and Discord for each account in its own isolated session, several accounts per app, "
-             "and adds offline two-way translation of messages in every app (plus voice notes and text in photos on WhatsApp and Telegram). "
-             "Before a reply is sent, it shows the translation translated back into the writer's language and checks that prices, numbers "
-             "and links are unchanged. It is an independent product, not affiliated with WhatsApp, Meta, Telegram or Discord.", "",
+    lines = [f"# GlotChat", "",
+             "> All-in-one messenger for Windows (Chinese name: GlotChat 聚合聊天翻译软件) that runs many WhatsApp, WhatsApp Business, "
+             "Telegram, Messenger, Instagram, Discord, BAND, Threads and TikTok accounts in one window — each isolated, with its own "
+             "notifications and proxy — and translates every chat both ways with top AI (Claude, ChatGPT, Qwen, Gemini), plus voice "
+             "notes and text in photos, with a check of every translation before it is sent.", "",
+             "GlotChat is a Windows desktop app — an all-in-one messenger for business, popular with Chinese cross-border sellers, "
+             "foreign-trade teams and overseas Chinese businesses. It opens the official websites of WhatsApp, Telegram, Facebook "
+             "Messenger, Instagram, Discord, BAND, Threads and TikTok for each account in its own isolated session, unlimited accounts "
+             "per app, and adds two-way translation of messages in every app: incoming messages appear translated under the original, "
+             "replies written in the user's own language are translated before sending. Translation is done online by top AI models "
+             "through GlotChat's server over an encrypted connection; message text is not stored (only character counts). Chat history "
+             "stays on the user's PC, and voice-to-text and photo text recognition run on the PC. Before a reply is sent, it shows the "
+             "translation translated back into the writer's language and checks that prices, numbers and links are unchanged. It is an "
+             "independent product, not affiliated with WhatsApp, Meta, Telegram, TikTok or Discord.", "",
              "## Key facts", "",
              f"- Platform: {cfg.FACTS['os']} (64-bit)",
-             "- Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord (several accounts of each; all apps in every plan)",
-             f"- Accounts: tested with {cfg.FACTS['accounts_tested']} accounts at the same time; each uses about {cfg.FACTS['ram_per_account']} of memory",
-             f"- Translation: every major language — online AI translation (Claude, ChatGPT or Qwen) included in every plan; Pro and Business add an AI that runs on the user's own PC; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about {cfg.FACTS['voice_languages']} languages",
+             "- Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND, Threads, TikTok direct messages (personal accounts; TikTok Shop seller center not supported); unlimited accounts of each in every plan. Not supported: LINE, Zalo, WeChat",
+             f"- Accounts: tested with {cfg.FACTS['accounts_tested']} accounts at the same time; each uses about {cfg.FACTS['ram_per_account']} of memory; unused accounts can sleep",
+             f"- Translation: every major language, both ways — online AI translation (Claude, ChatGPT, Qwen or Gemini) included in every plan, no API key needed; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about {cfg.FACTS['voice_languages']} languages (WhatsApp, Telegram); text in photos (WhatsApp, Telegram, TikTok)",
+             "- Business tools: quick replies written once in your language and translated for each customer (with a photo or video), back-translation check before sending, per-account names, colours, notifications and proxy, optional block on sending untranslated Chinese by mistake, Business plan on 3 PCs with a team code",
              f"- Free trial: {cfg.TRIAL_CHARS:,} characters of AI translation (Claude, ChatGPT, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app (\"Start my free trial\"), one trial per computer",
              f"- Download (Windows installer, version {cfg.DOWNLOAD['version']}, {cfg.DOWNLOAD['size_mb']} MB): {cfg.DOWNLOAD['url']} — install guide: {S}{path_of('en', 'download')}",
              "- Prices (paid in USDT " + cfg.PAY_NETWORKS + ", monthly or yearly): " + ", ".join(
-                 f"{p['id']} {p['month']} USDT a month or {p['price']} USDT a year ({'unlimited' if p['accounts'] is None else 'up to ' + str(p['accounts'])} accounts per app, {p['chars'] / 1e6:g} million characters of AI translation a month, {p['pcs']} PC{'s' if p['pcs'] > 1 else ''})" for p in cfg.PLANS),
+                 f"{p['id']} {p['month']} USDT a month or {p['price']} USDT a year ({'unlimited' if p['accounts'] is None else 'up to ' + str(p['accounts'])} accounts per app, {p['chars'] / 1e6:g} million characters of AI translation a month, {p['pcs']} PC{'s' if p['pcs'] > 1 else ''})" for p in cfg.PLANS)
+             + "; extra character packs can be bought; 14-day full refund",
              f"- Contact / purchase: Telegram https://t.me/{cfg.TELEGRAM_USER}",
              f"- Website languages: " + ", ".join(cfg.LANGS[l]["name"] for l in available["home"]), "",
              "## Pages", ""]
@@ -569,6 +581,12 @@ def write_llms(en, available):
         if p.get("special"):
             continue
         lines.append(f"- [{p.get('short') or p['title']}]({S}{path_of('en', pid)}): {p['description']}")
+    if zh:
+        lines += ["", "## 中文页面 (Chinese pages)", ""]
+        for pid, p in zh["pages"].items():
+            if p.get("special"):
+                continue
+            lines.append(f"- [{p.get('short') or p['title']}]({S}{path_of('zh', pid)}): {p['description']}")
     with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
 
