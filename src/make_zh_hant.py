@@ -32,6 +32,11 @@ FIXES = [
     ("介面也有中文版", "介面也有簡體中文版"),
     ("中文、英文、俄文介面", "簡體中文、英文、俄文介面"),
     ("中文、英文和俄文介面", "簡體中文、英文和俄文介面"),
+    # Taiwan / Hong Kong / Malaysia search 雙開 (two accounts) as much as 多開 (Google Search Console 2026-12-22)
+    ("電腦如何同時登入多個 WhatsApp 帳號？3 種多開方法", "電腦如何同時登入多個 WhatsApp 帳號？WhatsApp 雙開、多開 3 種方法"),
+    ("title: WhatsApp 多開電腦版 —— 多個號碼一個視窗", "title: WhatsApp 多開、雙開電腦版 —— 多個號碼一個視窗"),
+    ("WhatsApp 多開軟體哪個好？選擇前看這 8 點", "WhatsApp 多開、雙開軟體哪個好？選擇前看這 8 點"),
+    ("title: Telegram 多開電腦版 —— 多個帳號一個視窗", "title: Telegram 多開、雙開電腦版 —— 多個帳號一個視窗"),
 ]
 
 

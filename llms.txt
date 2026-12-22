@@ -122,3 +122,5 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business, popu
 - [外贸客服团队管理](https://www.glotchat.com/zh/guides/whatsapp-customer-service-team/): 外贸和跨境团队有多个业务员、多个 WhatsApp 号码，怎么分工、不回错客户、统一快捷回复、用中文回复海外客户？团队管理方法、工具选择和企业版 3 台电脑设置。
 - [语音消息翻译](https://www.glotchat.com/zh/guides/translate-voice-messages-to-chinese/): 客户发来英语、阿拉伯语、西班牙语、俄语语音听不懂？在电脑上把 WhatsApp 和 Telegram 语音消息一键转成文字，再翻译成中文。支持约 100 种口语语言，长语音显示进度。
 - [多语言快捷回复](https://www.glotchat.com/zh/guides/whatsapp-quick-replies-multilingual/): 外贸客服每天重复回答价格、运费、付款和售后。用中文写好快捷回复，发送时自动翻译成每位客户的语言，还能带产品图片和视频。WhatsApp、Telegram、TikTok 都能用。
+- [泰国做生意](https://www.glotchat.com/zh/guides/chinese-business-thailand/): 在泰国做生意、做跨境电商的华人：泰国客户用什么聊天软件？怎么用中文和泰国客户聊天？WhatsApp、Messenger、TikTok 多开 + 泰语自动翻译，语音和图片也能翻。免费送 5 万字符。
+- [马来西亚、新加坡](https://www.glotchat.com/zh/guides/chinese-business-malaysia-singapore/): 在马来西亚、新加坡做生意的华人：客户几乎都用 WhatsApp，说马来语、英语、中文混着来。WhatsApp 多开一个窗口，马来语、英语和中文自动互译，语音图片也能翻。免费送 5 万字符。
