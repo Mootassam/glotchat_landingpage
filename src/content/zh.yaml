@@ -1,5 +1,11 @@
 # GlotChat website — zh (structure follows en.yaml; updated with src/merge_content.py and src/apply_apps.py)
 ui:
+  ptop:      # the first full screen of the pricing page; the plans come right after it
+    a: 价格低至同行的 1/5
+    per: 每 100 万字符的价格
+    other: 一款热门聊天翻译软件
+    b: AI 翻译，账号不限
+    go: 查看价格，每月 {p} 起
   demo:      # the clickable GlotChat on the home page (chats: src/demo/zh.json)
     tag: 可点击演示
     chat: 示例聊天

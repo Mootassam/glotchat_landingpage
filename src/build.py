@@ -290,6 +290,7 @@ def build(make_og=True):
 
         if lang in MORE:
             ui["trustline"] = MORE[lang]["trust"]
+            ui["ptop"] = MORE[lang]["ptop"]
         gc = {"lang": lang, "vlang": L.get("media", lang), "tg": cfg.TELEGRAM_USER, "msg": ui["msg"], "plans": {k: v["name"] for k, v in ui["plans"].items()},
               "copied": ui["copied"], "langs": list(available["home"]), "default": cfg.DEFAULT_LANG, "mv": mv}
 
@@ -308,6 +309,10 @@ def build(make_og=True):
                 elif b["type"] == "html" and "md" in b:
                     b["html"], _ = render_md(b["md"])
                 blocks.append(b)
+            if pid == "pricing":                   # one short top (title + $29 next to the others' price), then the plans
+                assert [b["type"] for b in blocks] == ["hero", "plans", "table", "faq"]
+                punch = next(b for b in pages["home"]["blocks"] if b["type"] == "price_punch")
+                blocks = [dict(blocks[1], top=punch)] + blocks[2:]
             page["blocks"] = blocks
             if page.get("article"):
                 upd = str(page.get("updated") or today)

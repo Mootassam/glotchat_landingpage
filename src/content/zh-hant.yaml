@@ -1,6 +1,12 @@
 # GENERATED from zh.yaml by src/make_zh_hant.py: do not edit by hand.
 # GlotChat website — zh (structure follows en.yaml; updated with src/merge_content.py and src/apply_apps.py)
 ui:
+  ptop:      # the first full screen of the pricing page; the plans come right after it
+    a: 價格低至同行的 1/5
+    per: 每 100 萬字元的價格
+    other: 一款熱門聊天翻譯軟體
+    b: AI 翻譯，帳號不限
+    go: 檢視價格，每月 {p} 起
   demo:      # the clickable GlotChat on the home page (chats: src/demo/zh.json)
     tag: 可點選演示
     chat: 示例聊天

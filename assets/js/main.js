@@ -249,7 +249,7 @@
   if (PORT && PORT.addEventListener) PORT.addEventListener('change', function () { clips.forEach(function (v) { if (v.dataset.visible) { setSrc(v, v.dataset.scene); play(v); } }); });
 
   /* -------- sticky contact: after the hero, hidden over the final contact block -------- */
-  var fab = $('.fab'), mbar = $('.mbar'), hero = $('.hero') || $('.phero'), fin = $('.final') || $('.foot');
+  var fab = $('.fab'), mbar = $('.mbar'), hero = $('.hero') || $('.phero') || $('.ptop'), fin = $('.final') || $('.foot');
   var heroOut = false, finIn = false;
   function stick() { var on = heroOut && !finIn; if (fab) fab.classList.toggle('show', on); if (mbar) mbar.classList.toggle('show', on); }
   if ('IntersectionObserver' in window && hero) {

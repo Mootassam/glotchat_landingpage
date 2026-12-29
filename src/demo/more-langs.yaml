@@ -21,6 +21,7 @@ en:
     safe: [Official installer, No ads or extra software, No bank card, Uninstall anytime]
     started: {h: Download started, p: Usually at the top right of your browser, next: "Next: open the file and start free", again: "Didn't start? Download again", again_btn: Download started · click to download again}
     win: {"h": "Free for you", "list": ["50,000 free characters", "Two-way translation", "Unlimited accounts", "No time limit", "Your chats stay on your PC"]}
+  ptop: {"a": "Up to 5× cheaper", "b": "AI translation. Unlimited accounts.", "go": "See prices — from {p} a month", "per": "Price for 1 million characters", "other": "a popular chat translator"}
 ar:
   trust: [بدون بطاقة بنكية, محادثاتك تبقى على جهازك, يمكنك إزالته في أي وقت]
   peek: {live: محادثة تجريبية, mine: AR, go_h: جرّبه مع عملائك, go_p: "تحميل مجاني · 50,000 حرف", band_h: ترجم رسائل عملائك الآن, band_p: "50,000 حرف مجانًا، بدون بطاقة بنكية وبدون حد زمني.", band_btn: حمّل مجانًا}
@@ -33,6 +34,7 @@ ar:
     safe: [ملف التثبيت الرسمي, بدون إعلانات أو برامج إضافية, بدون بطاقة بنكية, يمكنك إزالته في أي وقت]
     started: {h: بدأ التحميل, p: تجده عادةً في أعلى المتصفح, next: "التالي: افتح الملف وابدأ مجانًا", again: "لم يبدأ؟ حمّل مرة أخرى", again_btn: "بدأ التحميل · اضغط للتحميل مرة أخرى"}
     win: {"h": "مجانًا لك", "list": ["50,000 حرف مجاني", "ترجمة في الاتجاهين", "حسابات بلا حدود", "بدون حد زمني", "محادثاتك تبقى على جهازك"]}
+  ptop: {"a": "أرخص حتى 5 مرات", "b": "ترجمة بالذكاء الاصطناعي. حسابات بلا حدود.", "go": "شاهد الأسعار — من {p} شهريًا", "per": "سعر مليون حرف", "other": "مترجم محادثات شهير"}
 tr:
   trust: [Banka kartı gerekmez, Sohbetler bilgisayarınızda kalır, İstediğiniz zaman kaldırın]
   peek: {live: Örnek sohbet, mine: TR, go_h: Kendi müşterilerinizle deneyin, go_p: "Ücretsiz indir · 50.000 karakter", band_h: Kendi müşterilerinizin mesajlarını çevirin, band_p: "50.000 karakter ücretsiz. Banka kartı yok, süre sınırı yok.", band_btn: Ücretsiz indir}
@@ -45,6 +47,7 @@ tr:
     safe: [Resmî kurulum dosyası, Reklam ve ek yazılım yok, Banka kartı gerekmez, İstediğiniz zaman kaldırın]
     started: {h: İndirme başladı, p: Genellikle tarayıcınızın sağ üst köşesinde, next: "Sırada: dosyayı açın ve ücretsiz başlayın", again: "Başlamadı mı? Yeniden indirin", again_btn: "İndirme başladı · yeniden indirmek için tıklayın"}
     win: {"h": "Size ücretsiz", "list": ["50.000 ücretsiz karakter", "Çift yönlü çeviri", "Sınırsız hesap", "Süre sınırı yok", "Sohbetleriniz bilgisayarınızda kalır"]}
+  ptop: {"a": "5 kata kadar daha ucuz", "b": "Yapay zekâ çevirisi. Sınırsız hesap.", "go": "Fiyatlar — ayda {p}’dan başlar", "per": "1 milyon karakterin fiyatı", "other": "popüler bir sohbet çevirmeni"}
 es:
   trust: [Sin tarjeta bancaria, Los chats se quedan en tu PC, Desinstálalo cuando quieras]
   peek: {live: Chat de ejemplo, mine: ES, go_h: Pruébalo con tus clientes, go_p: "Descarga gratis · 50.000 caracteres", band_h: Traduce los mensajes de tus propios clientes, band_p: "50.000 caracteres gratis. Sin tarjeta y sin límite de tiempo.", band_btn: Descargar gratis}
@@ -57,6 +60,7 @@ es:
     safe: [Instalador oficial, Sin anuncios ni programas extra, Sin tarjeta bancaria, Desinstálalo cuando quieras]
     started: {h: Descarga iniciada, p: Normalmente arriba a la derecha en tu navegador, next: "Ahora: abre el archivo y empieza gratis", again: "¿No empezó? Descargar de nuevo", again_btn: "Descarga iniciada · clic para descargar de nuevo"}
     win: {"h": "Gratis para ti", "list": ["50.000 caracteres gratis", "Traducción en ambos sentidos", "Cuentas ilimitadas", "Sin límite de tiempo", "Tus chats se quedan en tu PC"]}
+  ptop: {"a": "Hasta 5 veces más barato", "b": "Traducción con IA. Cuentas ilimitadas.", "go": "Ver precios — desde {p} al mes", "per": "Precio por 1 millón de caracteres", "other": "un traductor de chat popular"}
 pt:
   trust: [Sem cartão, As conversas ficam no seu PC, Desinstale quando quiser]
   peek: {live: Conversa de exemplo, mine: PT, go_h: Teste com os seus clientes, go_p: "Download grátis · 50 mil caracteres", band_h: Traduza as mensagens dos seus próprios clientes, band_p: "50 mil caracteres grátis. Sem cartão e sem limite de tempo.", band_btn: Baixar grátis}
@@ -69,6 +73,7 @@ pt:
     safe: [Instalador oficial, Sem anúncios nem programas extras, Sem cartão, Desinstale quando quiser]
     started: {h: Download iniciado, p: Normalmente no canto superior direito do navegador, next: "Agora: abra o arquivo e comece grátis", again: "Não começou? Baixar de novo", again_btn: "Download iniciado · clique para baixar de novo"}
     win: {"h": "Grátis para você", "list": ["50 mil caracteres grátis", "Tradução nos dois sentidos", "Contas ilimitadas", "Sem limite de tempo", "Suas conversas ficam no seu PC"]}
+  ptop: {"a": "Até 5 vezes mais barato", "b": "Tradução com IA. Contas ilimitadas.", "go": "Preços a partir de {p} por mês", "per": "Preço por 1 milhão de caracteres", "other": "um tradutor de conversas popular"}
 ru:
   trust: [Без банковской карты, Переписка остаётся на вашем ПК, Можно удалить в любой момент]
   peek: {live: Пример чата, mine: RU, go_h: Попробуйте со своими клиентами, go_p: "Скачать бесплатно · 50 000 символов", band_h: Переводите сообщения своих клиентов, band_p: "50 000 символов бесплатно. Без карты и ограничения по времени.", band_btn: Скачать бесплатно}
@@ -81,3 +86,4 @@ ru:
     safe: [Официальный установщик, Без рекламы и лишних программ, Без банковской карты, Можно удалить в любой момент]
     started: {h: Загрузка началась, p: Обычно вверху справа в браузере, next: "Дальше: откройте файл и начните бесплатно", again: "Не началась? Скачать ещё раз", again_btn: "Загрузка началась · нажмите, чтобы скачать ещё раз"}
     win: {"h": "Бесплатно для вас", "list": ["50 000 бесплатных символов", "Двусторонний перевод", "Аккаунты без ограничений", "Без ограничения по времени", "Переписка остаётся на вашем ПК"]}
+  ptop: {"a": "До 5 раз дешевле", "b": "ИИ-перевод. Аккаунты без ограничений.", "go": "Цены — от {p} в месяц", "per": "Цена за 1 млн символов", "other": "популярный переводчик чатов"}

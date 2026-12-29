@@ -224,7 +224,7 @@
 {%- elif t == 'hero' %}
 <section class="phero">
   <div class="mesh" aria-hidden="true"></div>
-  {%- set pk = peek and not b.media and not page.article and not b.no_cta %}
+  {%- set pk = peek and not b.media and not page.article and not b.no_cta and page_id != 'pricing' %}{# the pricing page keeps its old, calm top #}
   <div class="wrap{% if b.media or pk %} phero-in{% endif %}">
     <div class="phero-copy">
       {%- if crumbs|length > 1 %}
@@ -241,7 +241,7 @@
         {%- elif demo_link %}<a class="btn ghost lg demo-b" data-place="hero-demo-{{ page_id }}" href="{{ demo_link }}{{ peek.q if peek }}"><span class="play" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3 1.8v8.4L10 6z" fill="currentColor"/></svg></span><span>{{ ui.demo.hero_btn }}</span></a>
         {%- else %}{{ tgbtn('demo', 'hero2-' ~ page_id, ui.cta_live, 'btn tgo lg') }}{% endif %}
       </div>
-      <ul class="micro">{% for m in ui.trustline or ui.micro %}<li>{{ m }}</li>{% endfor %}</ul>
+      <ul class="micro">{% for m in (ui.micro if page_id == 'pricing' else ui.trustline or ui.micro) %}<li>{{ m }}</li>{% endfor %}</ul>
       {%- endif %}
     </div>
     {%- if b.media %}
@@ -434,10 +434,27 @@
 </section>
 
 {%- elif t == 'plans' %}
+{%- if b.top %}
+<section class="ptop">
+  <script>(function(d){var f=function(){var e=d.querySelector('.ptop');e&&e.style.setProperty('--above',Math.round(e.getBoundingClientRect().top+scrollY)+'px')};f();addEventListener('resize',f);addEventListener('load',f);d.fonts&&d.fonts.ready.then(f)})(document)</script>
+  <div class="wrap">
+    <h1><span class="grad">{{ ui.ptop.a }}</span> <span class="pt-2">{{ ui.ptop.b }}</span></h1>
+    <ul class="pt-ai">
+      {%- for key, name in [('openai', 'GPT-6'), ('deepseek', 'DeepSeek V4.1'), ('claude', 'Claude Haiku 5.5'), ('gemini', 'Gemini'), ('qwen', 'Qwen')] %}
+      <li>{{ brand[key]|safe }}<b dir="ltr">{{ name }}</b></li>
+      {%- endfor %}
+    </ul>
+    <p class="pt-all">✓ {{ ui.engines.all }}</p>
+    <a class="btn dl lg pt-go" href="#pricing"><span>{{ ui.ptop.go|replace('{p}', '<bdi>$' ~ cfg.PLANS[0].month ~ '</bdi>')|safe }}</span><i aria-hidden="true">↓</i></a>
+  </div>
+</section>
+{%- endif %}
 <section class="sec{% if b.soft is not defined or b.soft %} soft{% endif %}" id="pricing">
   <div class="wrap">
+    {%- if not b.top %}
     {{ head(b) }}
-    {%- if not b.lean %}
+    {%- endif %}
+    {%- if not b.lean and not b.top %}
     <div class="cheaper"><span class="cheaper-x" aria-hidden="true">5×</span><div><b>{{ ui.cheaper.h }}</b><p>{{ ui.cheaper.p }}</p></div></div>
     {%- endif %}
     {%- set ns = namespace(save=0) %}
@@ -479,6 +496,10 @@
       </article>
       {%- endfor %}
     </div>
+    {%- if b.top %}
+    <p class="pt-per">{{ ui.ptop.per }}: <b>GlotChat <bdi>$5.8</bdi></b> · {{ ui.ptop.other }} <bdi>$28.4</bdi></p>{# 29/5 and 128/4.5: update with the prices #}
+    <p class="pt-note">GlotChat <bdi>{{ b.top.us_price }}</bdi>{{ b.top.per }} ({{ b.top.us_note }}) · {{ b.top.them }} <bdi>{{ b.top.them_price }}</bdi>{{ b.top.per }} ({{ b.top.them_note }}). {{ b.top.note }}</p>
+    {%- endif %}
     {%- if not b.lean and b.engines is not sameas false %}
     <div class="engines" aria-label="{{ ui.engines.h }}">
       <p class="engines-h">{{ ui.engines.h }}</p>
