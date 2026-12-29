@@ -1,0 +1,83 @@
+# Languages without the clickable demo: the self-playing mini chat, the line under the buttons and the download page's first screen
+# (Chinese keeps these texts in zh.yaml). Read by src/build.py. chats: number in zh.json -> [customer's words, our reply, customer's 2nd message].
+en:
+  trust: [No bank card, Chats stay on your PC, Uninstall anytime]
+  peek: {live: Example chat, mine: EN, go_h: Try it with your customers, go_p: "Free download · 50,000 characters", band_h: Translate your own customers' messages, band_p: "50,000 characters free. No bank card, no time limit.", band_btn: Download free}
+  places: {0: Moscow, 1: Mexico City, 2: Dubai, 4: Istanbul, 6: Lyon, 7: São Paulo, 10: Seoul, 11: Osaka, 12: Hanoi, cn: Guangzhou, id: Jakarta}
+  chats:
+    0: ["Hello! Are these sneakers still in stock?", "Hello, yes, we have them in black and white.", "How much would 200 pairs cost, delivered to Moscow?"]
+    1: ["Hi, I received the sample and the quality is very good.", "Great! When are you planning to order?"]
+    2: ["Hello, can you print our logo on the packaging?", "Yes, we can. The minimum order is 300 pieces."]
+    4: ["Hello, do you have this bag in brown?", "Yes, the brown one arrived today."]
+    6: ["Hello, could you send me the catalogue of the new collection?", "Hello, one moment please, I'll send it right away."]
+    7: ["Hi! Do you deliver to Brazil?", "Yes, it takes about 10 to 15 days.", "And the tax? Is it already included in the price?"]
+    10: ["Hello, is this cosmetics set still available?", "Yes, it is, and it's still on sale.", "My skin is rather sensitive. Would it be okay?"]
+    11: ["Hello! Can you ship the mug from your post to Japan?", "Yes, it arrives in about a week.", "Could you wrap it as a gift?"]
+    12: ["Hi, do you still have the one in the video in size S?", "Yes, only the last few in size S.", "I'm 1.58 m and 48 kg. Will size S fit me?"]
+    cn: ["Hello, are these shoes still in stock?", "Yes, we have them in black and white.", "How much is it if I order 200 pairs?"]
+    id: ["Hello, is this bag still available?", "Yes, it is. We can ship it today.", "How much is the shipping to Jakarta?"]
+  dl:
+    lead: 8 chat apps in one window. Every message is translated for you.
+    safe: [Official installer, No ads or extra software, No bank card, Uninstall anytime]
+    started: {h: Download started, p: Usually at the top right of your browser, next: "Next: open the file and start free", again: "Didn't start? Download again", again_btn: Download started · click to download again}
+    win: {"h": "Free for you", "list": ["50,000 free characters", "Two-way translation", "Unlimited accounts", "No time limit", "Your chats stay on your PC"]}
+ar:
+  trust: [بدون بطاقة بنكية, محادثاتك تبقى على جهازك, يمكنك إزالته في أي وقت]
+  peek: {live: محادثة تجريبية, mine: AR, go_h: جرّبه مع عملائك, go_p: "تحميل مجاني · 50,000 حرف", band_h: ترجم رسائل عملائك الآن, band_p: "50,000 حرف مجانًا، بدون بطاقة بنكية وبدون حد زمني.", band_btn: حمّل مجانًا}
+  places: {0: موسكو, 3: لندن}
+  chats:
+    0: ["مرحبًا! هل ما زالت هذه الأحذية الرياضية متوفرة؟", "مرحبًا، نعم، متوفرة بالأسود والأبيض.", "كم سعر 200 زوج مع التوصيل إلى موسكو؟"]
+    3: ["مرحبًا! طلبت فستانًا الأسبوع الماضي ولم يُشحن بعد. ماذا يحدث؟", "مرحبًا، سأتحقق من ذلك حالًا."]
+  dl:
+    lead: 8 تطبيقات دردشة في نافذة واحدة، وكل رسالة تُترجم لك.
+    safe: [ملف التثبيت الرسمي, بدون إعلانات أو برامج إضافية, بدون بطاقة بنكية, يمكنك إزالته في أي وقت]
+    started: {h: بدأ التحميل, p: تجده عادةً في أعلى المتصفح, next: "التالي: افتح الملف وابدأ مجانًا", again: "لم يبدأ؟ حمّل مرة أخرى", again_btn: "بدأ التحميل · اضغط للتحميل مرة أخرى"}
+    win: {"h": "مجانًا لك", "list": ["50,000 حرف مجاني", "ترجمة في الاتجاهين", "حسابات بلا حدود", "بدون حد زمني", "محادثاتك تبقى على جهازك"]}
+tr:
+  trust: [Banka kartı gerekmez, Sohbetler bilgisayarınızda kalır, İstediğiniz zaman kaldırın]
+  peek: {live: Örnek sohbet, mine: TR, go_h: Kendi müşterilerinizle deneyin, go_p: "Ücretsiz indir · 50.000 karakter", band_h: Kendi müşterilerinizin mesajlarını çevirin, band_p: "50.000 karakter ücretsiz. Banka kartı yok, süre sınırı yok.", band_btn: Ücretsiz indir}
+  places: {0: Moskova, 3: Londra}
+  chats:
+    0: ["Merhaba! Bu spor ayakkabılar hâlâ stokta mı?", "Merhaba, evet, siyahı da beyazı da var.", "Moskova'ya teslim 200 çift ne kadar olur?"]
+    3: ["Merhaba! Geçen hafta bir elbise sipariş ettim ama hâlâ kargolanmadı. Ne oluyor?", "Merhaba, hemen kontrol ediyorum."]
+  dl:
+    lead: 8 sohbet uygulaması tek pencerede. Her mesaj sizin için çevrilir.
+    safe: [Resmî kurulum dosyası, Reklam ve ek yazılım yok, Banka kartı gerekmez, İstediğiniz zaman kaldırın]
+    started: {h: İndirme başladı, p: Genellikle tarayıcınızın sağ üst köşesinde, next: "Sırada: dosyayı açın ve ücretsiz başlayın", again: "Başlamadı mı? Yeniden indirin", again_btn: "İndirme başladı · yeniden indirmek için tıklayın"}
+    win: {"h": "Size ücretsiz", "list": ["50.000 ücretsiz karakter", "Çift yönlü çeviri", "Sınırsız hesap", "Süre sınırı yok", "Sohbetleriniz bilgisayarınızda kalır"]}
+es:
+  trust: [Sin tarjeta bancaria, Los chats se quedan en tu PC, Desinstálalo cuando quieras]
+  peek: {live: Chat de ejemplo, mine: ES, go_h: Pruébalo con tus clientes, go_p: "Descarga gratis · 50.000 caracteres", band_h: Traduce los mensajes de tus propios clientes, band_p: "50.000 caracteres gratis. Sin tarjeta y sin límite de tiempo.", band_btn: Descargar gratis}
+  places: {0: Moscú, 3: Londres}
+  chats:
+    0: ["¡Hola! ¿Todavía tienen estas zapatillas?", "Hola, sí, las tenemos en negro y en blanco.", "¿Cuánto costarían 200 pares con envío a Moscú?"]
+    3: ["¡Hola! Pedí un vestido la semana pasada y todavía no lo han enviado. ¿Qué pasa?", "Hola, lo reviso ahora mismo."]
+  dl:
+    lead: 8 apps de chat en una ventana. Cada mensaje se traduce para ti.
+    safe: [Instalador oficial, Sin anuncios ni programas extra, Sin tarjeta bancaria, Desinstálalo cuando quieras]
+    started: {h: Descarga iniciada, p: Normalmente arriba a la derecha en tu navegador, next: "Ahora: abre el archivo y empieza gratis", again: "¿No empezó? Descargar de nuevo", again_btn: "Descarga iniciada · clic para descargar de nuevo"}
+    win: {"h": "Gratis para ti", "list": ["50.000 caracteres gratis", "Traducción en ambos sentidos", "Cuentas ilimitadas", "Sin límite de tiempo", "Tus chats se quedan en tu PC"]}
+pt:
+  trust: [Sem cartão, As conversas ficam no seu PC, Desinstale quando quiser]
+  peek: {live: Conversa de exemplo, mine: PT, go_h: Teste com os seus clientes, go_p: "Download grátis · 50 mil caracteres", band_h: Traduza as mensagens dos seus próprios clientes, band_p: "50 mil caracteres grátis. Sem cartão e sem limite de tempo.", band_btn: Baixar grátis}
+  places: {0: Moscou, 3: Londres}
+  chats:
+    0: ["Olá! Esses tênis ainda estão disponíveis?", "Olá, sim, temos em preto e em branco.", "Quanto custam 200 pares com entrega em Moscou?"]
+    3: ["Oi! Pedi um vestido na semana passada e ele ainda não foi enviado. O que está acontecendo?", "Olá, vou verificar agora mesmo."]
+  dl:
+    lead: 8 apps de conversa em uma janela. Cada mensagem é traduzida para você.
+    safe: [Instalador oficial, Sem anúncios nem programas extras, Sem cartão, Desinstale quando quiser]
+    started: {h: Download iniciado, p: Normalmente no canto superior direito do navegador, next: "Agora: abra o arquivo e comece grátis", again: "Não começou? Baixar de novo", again_btn: "Download iniciado · clique para baixar de novo"}
+    win: {"h": "Grátis para você", "list": ["50 mil caracteres grátis", "Tradução nos dois sentidos", "Contas ilimitadas", "Sem limite de tempo", "Suas conversas ficam no seu PC"]}
+ru:
+  trust: [Без банковской карты, Переписка остаётся на вашем ПК, Можно удалить в любой момент]
+  peek: {live: Пример чата, mine: RU, go_h: Попробуйте со своими клиентами, go_p: "Скачать бесплатно · 50 000 символов", band_h: Переводите сообщения своих клиентов, band_p: "50 000 символов бесплатно. Без карты и ограничения по времени.", band_btn: Скачать бесплатно}
+  places: {7: Сан-Паулу, 3: Лондон}
+  chats:
+    7: ["Привет! Вы доставляете в Бразилию?", "Да, доставка занимает примерно 10–15 дней.", "А налог? Он уже включён в цену?"]
+    3: ["Здравствуйте! Я заказала платье на прошлой неделе, но его ещё не отправили. Что случилось?", "Здравствуйте, сейчас проверю."]
+  dl:
+    lead: 8 мессенджеров в одном окне. Каждое сообщение переводится для вас.
+    safe: [Официальный установщик, Без рекламы и лишних программ, Без банковской карты, Можно удалить в любой момент]
+    started: {h: Загрузка началась, p: Обычно вверху справа в браузере, next: "Дальше: откройте файл и начните бесплатно", again: "Не началась? Скачать ещё раз", again_btn: "Загрузка началась · нажмите, чтобы скачать ещё раз"}
+    win: {"h": "Бесплатно для вас", "list": ["50 000 бесплатных символов", "Двусторонний перевод", "Аккаунты без ограничений", "Без ограничения по времени", "Переписка остаётся на вашем ПК"]}

@@ -13,6 +13,34 @@
 <a class="{{ cls }}" href="{{ dl.url }}" download data-dl="{{ place }}" rel="nofollow">{{ icons.dl|safe }}<span><span>{{ label or ui.dl.btn }}</span>{% if 'xl' in cls %}<small>{{ dl.file }} · {{ dl.size_mb }} MB</small>{% endif %}</span></a>
 {%- endmacro %}
 
+{% macro trustline() -%}
+{%- if ui.trustline %}<ul class="tline">{% for x in ui.trustline %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+{%- endmacro %}
+
+{#- a small GlotChat that plays one prepared chat by itself (CSS only); a click opens the demo in the same app -#}
+{% macro peekbox(place) -%}
+<a class="peek" data-app="{{ peek.app }}" data-place="peek-{{ place }}" href="{{ peek.href }}">
+  <span class="pk-win" aria-hidden="true">
+    <span class="pk-bar"><i></i><i></i><i></i><b>GlotChat</b><em>{{ peek.live }}</em></span>
+    <span class="pk-body">
+      <span class="pk-rail">{% for k, i in peek.rail %}<i class="mi {{ i }}{{ ' on' if k == peek.app }}">{{ icons[i]|safe }}</i>{% endfor %}</span>
+      <span class="pk-chat">
+        <span class="pk-top"><i>{{ peek.name[0] }}</i><b dir="auto">{{ peek.name }}</b><small>{{ peek.place }}</small><em>{{ peek.code }} ⇄ {{ peek.mine }}</em></span>
+        <span class="pk-m in"><span dir="auto">{{ peek.t }}</span><span class="tr">{{ brand.deepseek|safe }}<span dir="auto">{{ peek.x }}</span></span></span>
+        <span class="pk-m out"><span dir="auto">{{ peek.out }}</span><small dir="auto">{{ peek.draft }}</small></span>
+        {%- if peek.more %}<span class="pk-m in b"><span dir="auto">{{ peek.more }}</span><span class="tr">{{ brand.deepseek|safe }}<span dir="auto">{{ peek.more_x }}</span></span></span>{% endif %}
+        <span class="pk-box"><span dir="auto">{{ peek.draft }}</span><i><svg viewBox="0 0 24 24"><path d="M3 11.5 21 3l-6.500 18-3.700-7.800z"/></svg></i></span>
+      </span>
+    </span>
+  </span>
+  <span class="pk-go">{% if demo_link %}<span class="play" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3 1.8v8.4L10 6z" fill="currentColor"/></svg></span>{% else %}<span class="play" aria-hidden="true">{{ icons.dl|safe }}</span>{% endif %}<span><b>{{ peek.go_h }}</b><small>{{ peek.go_p }}</small></span></span>
+</a>
+{%- endmacro %}
+
+{% macro demoband(place) -%}
+<a class="dband" data-place="band-{{ place }}" href="{{ peek.href }}"><span class="t"><b>{{ peek.band_h }}</b><small>{{ peek.band_p }}</small></span><span class="btn dlo">{{ peek.band_btn }} →</span></a>
+{%- endmacro %}
+
 {% macro screen(name, alt='', eager=False, player=False) -%}
 <div class="screen">
   <picture class="poster"><source media="(max-width: 700px)" srcset="/assets/media/{{ name }}-{{ vlang }}-port.webp?v={{ mv }}"><img src="/assets/media/{{ name }}-{{ vlang }}-land.webp?v={{ mv }}" alt="{{ alt }}" width="1600" height="1000" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async"></picture>
@@ -57,9 +85,7 @@
   <li class="app"><a href="{{ link('discord-translator') }}"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#5865f2"/><path fill="#fff" transform="translate(11 11) scale(1.0833)" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span>Discord</span></a></li>
   <li class="app"><a href="{{ link('band-translator') }}"><img class="logo" src="/assets/img/app-band.png" width="48" height="48" alt=""><span>BAND</span></a></li>
   <li class="app"><a href="{{ link('threads-translator') }}"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#000"/><path fill="#fff" transform="translate(10 10) scale(1.1667)" d="M15.9 11.1c-.1 0-.2-.1-.3-.1-.2-3-1.8-4.7-4.6-4.7-1.6 0-3 .7-3.8 2l1.5 1c.6-.9 1.6-1.1 2.3-1.1 1 0 1.7.3 2.1.8.3.4.5.9.6 1.6-.8-.1-1.7-.2-2.6-.1-2.6.1-4.2 1.7-4.1 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.7 2.8.7 1.4-.1 2.5-.6 3.2-1.6.6-.7.9-1.7 1-2.9.6.4 1.1.9 1.4 1.5.5 1.1.5 2.8-.9 4.2-1.2 1.2-2.7 1.7-4.9 1.7-2.5 0-4.4-.8-5.6-2.4C4.4 16.5 3.8 14.4 3.8 12s.6-4.5 1.8-6c1.2-1.6 3.1-2.4 5.6-2.4 2.5 0 4.4.8 5.7 2.4.6.8 1.1 1.7 1.4 2.9l1.8-.5c-.4-1.4-1-2.6-1.8-3.6C16.6 2.8 14.2 1.8 11.2 1.8 8.2 1.8 5.8 2.8 4.2 4.8 2.8 6.6 2 9 2 12s.8 5.4 2.2 7.2c1.6 2 4 3 7 3 2.7 0 4.6-.7 6.1-2.2 2-2 1.9-4.5 1.3-6-.5-1.1-1.4-2-2.7-2.9zm-4.6 4.4c-1.1.1-2.2-.4-2.3-1.4 0-.8.6-1.6 2.3-1.7h.6c.6 0 1.2.1 1.8.2-.2 2.4-1.3 2.8-2.4 2.9z"/></svg><span>Threads</span></a></li>
-  {%- if lang in ('zh', 'zh-hant') %}
-  <li class="app"><a href="{{ link('tiktok-translator') }}"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#000"/><path fill="#fff" transform="translate(12 12)" d="M16.6 2h-3.4v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.4 1.3V6.5a4.5 4.5 0 0 1-4.4-4.5z"/></svg><span>TikTok</span></a></li>
-  {%- endif %}
+  <li class="app"><a href="{{ link('tiktok-translator' if lang in ('zh', 'zh-hant') else 'all-in-one-messenger') }}"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#000"/><path fill="#fff" transform="translate(12 12)" d="M16.6 2h-3.4v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.4 1.3V6.5a4.5 4.5 0 0 1-4.4-4.5z"/></svg><span>TikTok</span></a></li>
 </ul>
 {%- endmacro %}
 
@@ -114,6 +140,9 @@
       </div>
       <p class="cap" aria-live="polite">{{ b.chapters[0].cap }}</p>
     </div>
+    {%- if demo_url %}
+    <a class="trycta" data-place="home-demo" href="{{ demo_url }}"><span class="t"><b>{{ ui.demo.home_h }}</b><small>{{ ui.demo.home_p }}</small></span><span class="btn dl lg">{{ ui.demo.home_btn }} →</span></a>
+    {%- endif %}
   </div>
   <div class="wrap"><ul class="trust">{% for x in ui.trust %}<li><span aria-hidden="true">{{ ['🛡', '💻', '⚡', '🌍'][loop.index0 % 4]|ico }}</span>{{ x }}</li>{% endfor %}</ul></div>
 </section>
@@ -168,7 +197,7 @@
     </article>
     {%- endfor %}
     {%- if b.extras %}<ul class="extras">{% for x in b.extras %}<li>{{ x|lead_ico }}</li>{% endfor %}</ul>{% endif %}
-    {%- if not b.no_cta %}<div class="center-cta">{{ tgbtn('trial', 'showcase', ui.cta_trial, 'btn dl lg') }}</div>{% endif %}
+    {%- if not b.no_cta %}<div class="center-cta">{{ tgbtn('trial', 'showcase', ui.cta_trial, 'btn dl lg') }}{{ trustline() }}</div>{% endif %}
   </div>
 </section>
 
@@ -188,14 +217,15 @@
       </article>
       {%- endfor %}
     </div>
-    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'trust-' ~ page_id, b.cta, 'btn dl lg') }}</div>{% endif %}
+    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'trust-' ~ page_id, b.cta, 'btn dl lg') }}{{ trustline() }}</div>{% endif %}
   </div>
 </section>
 
 {%- elif t == 'hero' %}
 <section class="phero">
   <div class="mesh" aria-hidden="true"></div>
-  <div class="wrap{% if b.media %} phero-in{% endif %}">
+  {%- set pk = peek and not b.media and not page.article and not b.no_cta %}
+  <div class="wrap{% if b.media or pk %} phero-in{% endif %}">
     <div class="phero-copy">
       {%- if crumbs|length > 1 %}
       <nav class="crumbs" aria-label="{{ ui.breadcrumb }}"><ol>{% for c in crumbs %}<li>{% if not loop.last %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span aria-current="page">{{ c.name }}</span>{% endif %}</li>{% endfor %}</ol></nav>
@@ -208,13 +238,16 @@
       <div class="hero-cta">
         {{ tgbtn('trial', 'hero-' ~ page_id, b.cta or ui.cta_trial, 'btn dl lg') }}
         {%- if b.cta2 %}<a class="btn ghost lg" href="{{ link(b.cta2[0]) if not b.cta2[0].startswith('#') else b.cta2[0] }}">{{ b.cta2[1] }}</a>
+        {%- elif demo_link %}<a class="btn ghost lg demo-b" data-place="hero-demo-{{ page_id }}" href="{{ demo_link }}{{ peek.q if peek }}"><span class="play" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3 1.8v8.4L10 6z" fill="currentColor"/></svg></span><span>{{ ui.demo.hero_btn }}</span></a>
         {%- else %}{{ tgbtn('demo', 'hero2-' ~ page_id, ui.cta_live, 'btn tgo lg') }}{% endif %}
       </div>
-      <ul class="micro">{% for m in ui.micro %}<li>{{ m }}</li>{% endfor %}</ul>
+      <ul class="micro">{% for m in ui.trustline or ui.micro %}<li>{{ m }}</li>{% endfor %}</ul>
       {%- endif %}
     </div>
     {%- if b.media %}
     <div class="phero-media">{{ media(b.media, b.media_alt or b.h1|striptags, True) }}</div>
+    {%- elif pk %}
+    <div class="phero-media">{{ peekbox(page_id) }}</div>
     {%- endif %}
   </div>
 </section>
@@ -258,7 +291,7 @@
     </div>
     {%- endif %}
     {%- if b.note %}<p class="pnote">{{ b.note }}</p>{% endif %}
-    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'promise-' ~ page_id, b.cta, 'btn dl lg') }}</div>{% endif %}
+    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'promise-' ~ page_id, b.cta, 'btn dl lg') }}{{ trustline() }}</div>{% endif %}
   </div>
 </section>
 
@@ -272,11 +305,11 @@
       <p class="muted">{{ A.p2 }}</p>
     </div>
     <ul class="ai-row">
-      {%- for key, name, lab, cls in [('claude', 'Claude', A.s_every, ''), ('openai', 'ChatGPT', A.s_every, ''), ('qwen', 'Qwen', A.s_every, ''), ('gemini', 'Gemini', A.s_every, ''), ('deepl', 'DeepL', A.s_key, 'key')] %}
+      {%- for key, name, lab, cls in [('deepseek', 'DeepSeek', A.s_every, ''), ('openai', 'ChatGPT', A.s_every, ''), ('gemini', 'Gemini', A.s_every, ''), ('claude', 'Claude', A.s_every, ''), ('qwen', 'Qwen', A.s_every, ''), ('deepl', 'DeepL', A.s_key, 'key')] %}
       <li class="ai-tile {{ cls }}"><span class="ai-logo">{{ brand[key]|safe }}</span><b>{{ name }}</b><span class="ai-badge">{{ lab }}</span></li>
       {%- endfor %}
     </ul>
-    {%- if not b.no_cta %}<div class="center-cta">{{ tgbtn('trial', 'ai-' ~ page_id, A.cta, 'btn dl lg') }}</div>{% endif %}
+    {%- if not b.no_cta %}<div class="center-cta">{{ tgbtn('trial', 'ai-' ~ page_id, A.cta, 'btn dl lg') }}{{ trustline() }}</div>{% endif %}
   </div>
 </section>
 
@@ -296,7 +329,7 @@
       {%- endfor %}
     </div>
     <p class="vo-note">{{ V.note }}</p>
-    <div class="center-cta">{{ tgbtn('trial', 'vs-' ~ page_id, V.cta, 'btn dl lg') }}</div>
+    <div class="center-cta">{{ tgbtn('trial', 'vs-' ~ page_id, V.cta, 'btn dl lg') }}{{ trustline() }}</div>
   </div>
 </section>
 
@@ -346,7 +379,7 @@
   <div class="wrap">
     {{ head(b) }}
     <ol class="steps">{% for h, p in b['items'] %}<li><span>{{ loop.index }}</span><h3>{{ h }}</h3><p>{{ p|safe }}</p></li>{% endfor %}</ol>
-    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'steps-' ~ page_id, b.cta, 'btn dl lg') }}</div>{% endif %}
+    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'steps-' ~ page_id, b.cta, 'btn dl lg') }}{{ trustline() }}</div>{% endif %}
   </div>
 </section>
 
@@ -376,7 +409,7 @@
       </table>
     </div>
     {%- if b.note %}<p class="tbl-note">{{ b.note|safe }}</p>{% endif %}
-    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'table-' ~ page_id, b.cta, 'btn dl lg') }}</div>{% endif %}
+    {%- if b.cta %}<div class="center-cta">{{ tgbtn('trial', 'table-' ~ page_id, b.cta, 'btn dl lg') }}{{ trustline() }}</div>{% endif %}
   </div>
 </section>
 
@@ -395,7 +428,7 @@
         <div><b data-o="days">0</b><span>{{ ui.calc.days }}</span></div>
       </div>
       <p class="calc-note">{{ ui.calc.note }}</p>
-      <div class="center-cta">{{ tgbtn('trial', 'calc', ui.calc.cta, 'btn dl lg') }}</div>
+      <div class="center-cta">{{ tgbtn('trial', 'calc', ui.calc.cta, 'btn dl lg') }}{{ trustline() }}</div>
     </div>
   </div>
 </section>
@@ -420,7 +453,7 @@
         <div class="price"><span class="cur">$</span><b class="amt">0</b></div>
         <p class="once">{{ ui.free_plan.note }}</p>
         <ul class="ticks">
-          <li class="chars">{{ ui.free_plan.chars|safe }}<small>Claude · ChatGPT · Qwen</small></li>
+          <li class="chars">{{ ui.free_plan.chars|safe }}<small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small></li>
           <li>{{ ui.free_plan.acc|safe }}</li>
         </ul>
         {{ dlbtn('planFree', 'btn dlo block', ui.free_plan.cta) }}
@@ -438,7 +471,7 @@
         <div class="price p-y"><span class="cur">$</span><b class="amt">{{ p.price }}</b><em>{{ ui.per_year }}</em>{% if lang in ('zh', 'zh-hant') %}<small class="cny">≈ ¥{{ (p.price * cfg.CNY_RATE)|round|int }}</small>{% endif %}</div>
         <p class="once p-y">{{ ui.eq_month|replace('{p}', '%.2f'|format(p.price / 12)) }}</p>
         <ul class="ticks">
-          <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>Claude · ChatGPT · Qwen</small></li>
+          <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small></li>
           <li>{{ (ui.unlimited_accounts if p.accounts is none else ui.up_to_accounts|replace('{n}', p.accounts|string))|safe }}</li>
           {%- if p.pcs > 1 %}<li>{{ pt.pcs }}</li>{% endif %}
         </ul>
@@ -450,10 +483,11 @@
     <div class="engines" aria-label="{{ ui.engines.h }}">
       <p class="engines-h">{{ ui.engines.h }}</p>
       <ul class="eng-row">
-        <li class="eng"><span class="eng-dot">{{ brand.claude|safe }}</span><b>Claude</b><small>Anthropic</small></li>
+        <li class="eng"><span class="eng-dot">{{ brand.deepseek|safe }}</span><b>DeepSeek</b><small>DeepSeek</small></li>
         <li class="eng"><span class="eng-dot">{{ brand.openai|safe }}</span><b>ChatGPT</b><small>OpenAI</small></li>
-        <li class="eng"><span class="eng-dot">{{ brand.qwen|safe }}</span><b>Qwen</b><small>Alibaba Cloud</small></li>
         <li class="eng"><span class="eng-dot">{{ brand.gemini|safe }}</span><b>Gemini</b><small>Google</small></li>
+        <li class="eng"><span class="eng-dot">{{ brand.claude|safe }}</span><b>Claude</b><small>Anthropic</small></li>
+        <li class="eng"><span class="eng-dot">{{ brand.qwen|safe }}</span><b>Qwen</b><small>Alibaba Cloud</small></li>
       </ul>
       <p class="eng-note">✓ {{ ui.engines.all }}</p>
       <ul class="eng-row extra">
@@ -501,7 +535,9 @@
     {%- if b.toc and toc %}
     <aside class="toc"><b>{{ ui.toc }}</b><ol>{% for id, title in toc %}<li><a href="#{{ id }}">{{ title }}</a></li>{% endfor %}</ol></aside>
     {%- endif %}
-    <div class="prose">{{ b.html|safe }}</div>
+    {#- the demo, once, after the first part of an article -#}
+    {%- set parts = b.html.split('<h2') %}
+    <div class="prose">{% if peek and parts|length > 3 %}{{ (parts[:3]|join('<h2'))|safe }}{{ demoband(page_id) }}{{ ('<h2' ~ parts[3:]|join('<h2'))|safe }}{% else %}{{ b.html|safe }}{% endif %}</div>
   </div>
 </section>
 
@@ -557,23 +593,43 @@
         <p>{{ ui.dl.phone_p }}</p>
         <button type="button" class="btn dl lg block" data-share="{{ url }}" data-copy="{{ url }}" data-place="dl-phone">{{ ui.dl.phone_send }}</button>
       </div>
-      <div class="dlbox">
+      <div class="dlbox"{% if b.started %} id="dlbox" data-again="{{ b.started.again_btn }}"{% endif %}>
         {{ dlbtn('hero', 'btn dl xl') }}
+        {%- if b.started %}
+        <div class="dlnow" role="status" aria-live="polite"><div hidden>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="m20 33 8.500 8.500L45 24"/></svg>
+          <span><b>{{ b.started.h }}</b><small>{{ b.started.p }} <i aria-hidden="true">↗</i></small></span>
+          <p>{{ b.started.next }}</p>
+          <a href="{{ dl.url }}" download data-dl="again" rel="nofollow">{{ b.started.again }}</a>
+        </div></div>
+        <ul class="tline">{% for x in b.safe %}<li>{{ x }}</li>{% endfor %}</ul>
+        {%- else %}
+        {{ trustline() }}
+        {%- endif %}
         <ul class="dlmeta">
           <li>{{ ui.dl.version }} <b>{{ dl.version }}</b> · {{ ui.dl.autoupdate }}</li>
           <li>{{ ui.dl.os_short }}</li>
           <li>{{ ui.dl.no_admin }}</li>
         </ul>
       </div>
+      {%- if not b.win %}
       <div class="dlfree"><b>{{ "🎁"|ico }} {{ ui.dl.free_h }}</b><ul>{% for x in ui.dl.free %}<li>{{ x }}</li>{% endfor %}</ul></div>
+      {%- endif %}
     </div>
     <div class="phero-media">
+      {%- if b.win %}
+      <div class="dlway">
+        <h2>{{ b.win.h }}</h2>
+        <ul>{% for x in b.win.list %}<li>{{ x }}</li>{% endfor %}</ul>
+      </div>
+      {%- else %}
       <div class="dlcard" aria-hidden="true">
         <img src="/assets/img/icon-512.png" alt="" width="96" height="96">
         <b>GlotChat</b>
         <span>{{ ui.dl.card_sub }}</span>
         <ul>{% for x in b.card %}<li>{{ x }}</li>{% endfor %}</ul>
       </div>
+      {%- endif %}
     </div>
   </div>
 </section>

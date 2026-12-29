@@ -38,6 +38,7 @@ DLI = ('<svg class="dli" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v1
        '2-2v-2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 # the AI engines' official marks (Simple Icons, CC0) in their brand colours, for the engines strip (2026-12)
 BRAND = {
+    "deepseek": '<svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#5786FE" d="M23.748 4.651c-.254-.124-.364.113-.512.233-.051.04-.094.09-.137.137-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.155-.708-.311-.955-.65-.172-.24-.219-.509-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.094.172.187.129.323-.082.28-.18.553-.266.833-.055.179-.137.218-.328.14a5.5 5.5 0 0 1-1.737-1.179c-.857-.828-1.631-1.743-2.597-2.46a12 12 0 0 0-.689-.47c-.985-.957.13-1.743.387-1.836.27-.098.094-.433-.778-.428-.872.003-1.67.295-2.687.685a3 3 0 0 1-.465.136 9.6 9.6 0 0 0-2.883-.101c-1.885.21-3.39 1.1-4.497 2.622C.082 8.776-.231 10.854.152 13.02c.403 2.284 1.568 4.175 3.36 5.653 1.857 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.132-.284 4.994-1.86.47.234.962.328 1.78.398.629.058 1.235-.031 1.705-.129.735-.155.684-.836.418-.961-2.155-1.004-1.682-.595-2.112-.926 1.095-1.295 2.768-3.598 3.284-6.733.05-.346.115-.834.108-1.114-.004-.171.035-.238.23-.257a4.2 4.2 0 0 0 1.545-.475c1.397-.763 1.96-2.016 2.093-3.517.02-.23-.004-.467-.247-.588M11.58 18.168c-2.088-1.642-3.101-2.183-3.52-2.16-.39.024-.32.472-.234.763.09.288.207.487.371.74.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.168-1.361-.801-2.5-1.86-3.301-3.306-.775-1.393-1.225-2.888-1.299-4.482-.02-.385.094-.522.477-.592a4.7 4.7 0 0 1 1.53-.038c2.131.311 3.946 1.264 5.467 2.774.868.86 1.525 1.887 2.202 2.89.72 1.066 1.494 2.082 2.48 2.915.348.291.626.513.892.677-.802.09-2.14.109-3.055-.615zm1.001-6.44a.306.306 0 0 1 .415-.287.3.3 0 0 1 .113.074.3.3 0 0 1 .086.214c0 .17-.136.307-.308.307a.303.303 0 0 1-.306-.307m3.11 1.596c-.2.081-.4.151-.591.16a1.25 1.25 0 0 1-.798-.254c-.274-.23-.47-.358-.551-.758a1.7 1.7 0 0 1 .015-.588c.07-.327-.007-.537-.238-.727-.188-.156-.426-.199-.689-.199a.6.6 0 0 1-.254-.078.253.253 0 0 1-.114-.358 1 1 0 0 1 .192-.21c.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.392.451.462.576.685.915.176.264.336.536.446.848.066.194-.02.353-.25.45"/></svg>',
     "claude": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>',
     "openai": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000000" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>',
     "qwen": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#6950EF" d="M23.919 14.545 20.817 9.17l1.47-2.544a.56.56 0 0 0 0-.566l-1.633-2.83a.57.57 0 0 0-.49-.283h-6.207L12.487.402a.57.57 0 0 0-.49-.284H8.732a.56.56 0 0 0-.49.284L5.139 5.775h-2.94a.56.56 0 0 0-.49.284L.077 8.887a.56.56 0 0 0 0 .567L3.18 14.83l-1.47 2.545a.56.56 0 0 0 0 .566l1.634 2.83a.57.57 0 0 0 .49.283h6.205l1.47 2.545a.57.57 0 0 0 .49.284h3.266a.57.57 0 0 0 .49-.284l3.104-5.375h2.94a.57.57 0 0 0 .49-.283l1.634-2.828a.55.55 0 0 0-.004-.568M8.733.686l1.634 2.828-1.634 2.828H21.8L20.164 9.17H7.425L5.63 6.06Zm1.306 19.801-6.205-.002 1.634-2.83h3.265L2.201 6.344h3.267q3.182 5.517 6.367 11.032zm10.124-5.66L18.53 12l-6.532 11.315-1.634-2.83c2.129-3.673 4.25-7.351 6.373-11.028h3.592l3.102 5.374z"/></svg>',
@@ -233,7 +234,7 @@ def build(make_og=True):
 
     def asset_hash():
         h = hashlib.sha1()
-        for p in ("assets/css/style.css", "assets/js/main.js"):
+        for p in ("assets/css/style.css", "assets/js/main.js", "assets/js/demo.js", "assets/js/try.js"):
             with open(os.path.join(ROOT, p), "rb") as f:
                 h.update(f.read())
         return h.hexdigest()[:8]
@@ -287,6 +288,8 @@ def build(make_og=True):
         if cfg.EMAIL:
             contacts.append({"label": cfg.EMAIL, "href": f"mailto:{cfg.EMAIL}"})
 
+        if lang in MORE:
+            ui["trustline"] = MORE[lang]["trust"]
         gc = {"lang": lang, "vlang": L.get("media", lang), "tg": cfg.TELEGRAM_USER, "msg": ui["msg"], "plans": {k: v["name"] for k, v in ui["plans"].items()},
               "copied": ui["copied"], "langs": list(available["home"]), "default": cfg.DEFAULT_LANG, "mv": mv}
 
@@ -297,6 +300,8 @@ def build(make_og=True):
             toc = []
             for b in page["blocks"]:
                 b = dict(b)
+                if b["type"] == "dl_hero" and lang in MORE:
+                    b.update(MORE[lang]["dl"])
                 if b["type"] == "prose":
                     b["html"], t = render_md(b["md"])
                     toc += t
@@ -341,6 +346,7 @@ def build(make_og=True):
             jsonld = ld(make_jsonld(lang, pid, page, url, crumbs, ui, og_rel, blocks))
             vlang = L.get("media", lang)      # demo videos exist per website language (繁體 uses 简体)
             preload = None                    # (desktop image, phone image) of the first big picture
+            demo_url = f"/{lang}/demo/" if load_demo(lang, ui) else None
             if blocks and blocks[0]["type"] == "hero_home":
                 first = blocks[0]["chapters"][0]["id"]
                 preload = (f"/assets/media/{first}-{vlang}-land.webp?v={mv}", f"/assets/media/{first}-{vlang}-port.webp?v={mv}")
@@ -357,7 +363,8 @@ def build(make_og=True):
                 icon_tg=ICON_TG, icons=ICONS, brand=BRAND, industries=industries, guides=guides, registry=registry, crumbs=crumbs,
                 og_image=cfg.SITE + og_rel, jsonld=jsonld,
                 gc=ld(dict(gc, alts={l: path_of(l, pid) for l in available.get(pid, [])})), v=version, vlang=vlang, images=IMAGES,
-                toc=toc, contacts=contacts, preload=preload, mv=mv, arr='←' if L['dir'] == 'rtl' else '→')
+                toc=toc, contacts=contacts, preload=preload, mv=mv, arr='←' if L['dir'] == 'rtl' else '→', demo_url=demo_url,
+                demo_link=DEMO_LINKS.get(lang), peek=peek_of(lang, pid, ui))
             html = re.sub(r"\n\s*\n+", "\n", html)
             dest = os.path.join(ROOT, "404.html") if pid == "404" else out_file(lang, pid)
             os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -367,6 +374,9 @@ def build(make_og=True):
             generated.append(rel)
             touch_lastmod(lastmod, rel, html, today)
             stats[lang] = stats.get(lang, 0) + 1
+            if pid == "home" and demo_url:
+                generated.append(write_try(env, lang, L, ui, link, version, gc, cfg.SITE + og_rel))
+                stats[lang] += 1
             if not page.get("special") and "noindex" not in (page.get("robots") or ""):
                 sitemap.append((pid, lang, rel))
 
@@ -386,6 +396,112 @@ def build(make_og=True):
     if make_og:
         render_og(og_jobs)
     print(f"built {len(generated)} pages for {cfg.SITE}: " + ", ".join(f"{k} {v}" for k, v in stats.items()))
+
+
+DEMO_LINKS = {"zh": "/zh/demo/", "zh-hant": "/zh/demo/"}      # 繁體 pages open the 简体 demo (like the app itself)
+PEEK_APPS = [("telegram", 5), ("messenger", 7), ("instagram", 8), ("discord", 9), ("band", 10), ("threads", 11), ("tiktok", 12),
+             ("english", 3), ("spanish", 1), ("arabic", 2), ("russian", 0), ("portuguese", 7), ("middle-east", 2), ("latin", 1), ("europe", 6)]
+
+
+with open(os.path.join(HERE, "demo", "more-langs.yaml"), encoding="utf-8") as _f:
+    MORE = yaml.safe_load(_f)
+OWN_CHATS = {                                      # two customers the demo does not have
+    "cn": {"name": "陈晓", "code": "ZH", "items": [{"t": "你好，这款鞋还有货吗？"}, {"x": "有的，黑色和白色都有。"}, {"t": "如果我订 200 双，多少钱？"}]},
+    "id": {"name": "Dewi", "code": "ID", "items": [{"t": "Halo, tas ini masih ada?"}, {"x": "Masih ada. Bisa kami kirim hari ini."}, {"t": "Ongkos kirim ke Jakarta berapa?"}]}}
+
+
+def peek_of(lang, pid, ui):
+    """The demo chat a page shows and opens: Telegram's page a Telegram chat, the Arabic page an Arabic customer…"""
+    if pid in ("404", "download"):
+        return None
+    with open(os.path.join(HERE, "demo", "zh.json"), encoding="utf-8") as f:
+        chats = json.load(f)["chats"]
+    rail = [("wa", "wa"), ("tg", "tg"), ("ms", "ms"), ("ig", "ig"), ("dc", "dc"), ("band", "bd"), ("th", "th"), ("tt", "tt")]
+    if lang not in DEMO_LINKS:                     # no clickable demo in this language: the box leads to the download page
+        W = MORE[lang]
+        app = "band" if "band" in pid else "th" if "threads" in pid else "tg" if "telegram" in pid else "wa"
+        want = {"en": [("chinese-", "cn"), ("indonesian", "id"), ("turkish", 4), ("french", 6), ("korean", 10), ("vietnamese", 12), ("arabic", 2), ("spanish", 1), ("portuguese", 7), ("band", 10), ("threads", 11)]}.get(lang, [("translate/", 3)])
+        n = next((i for word, i in want if word in pid), 7 if lang == "ru" else 0)
+        c, w = {**OWN_CHATS, **dict(enumerate(chats))}[n], W["chats"][n]
+        s = dict(W["peek"], app=app, name=c["name"], place=W["places"][n], code=c["code"], t=c["items"][0]["t"], out=c["items"][1]["x"], x=w[0], draft=w[1], more=None, rail=rail, href=path_of(lang, "download"))
+        if len(w) > 2:
+            s["more"], s["more_x"] = c["items"][2]["t"], w[2]
+        return s
+    n = next((i for word, i in PEEK_APPS if word in pid), 0)
+    c = chats[n]
+    m = c["items"][0]                              # always a plain text message
+    out = c["items"][1]                            # what was really answered to it
+    s = {"app": c["app"], "name": c["name"], "place": c["place"], "code": c["code"], "t": m["t"], "x": m["x"]["d"], "draft": out["t"], "out": out["x"],
+         "q": f"?chat={n}" if n else "", "more": None, "rail": rail}
+    u = ui["demo"]
+    s.update(href=DEMO_LINKS[lang] + s["q"], live=u["peek_live"], mine=u["mine"], go_h=u["peek_h"], go_p=u["peek_p"], band_h=u["band_h"], band_p=u["band_p"], band_btn=u["band_btn"])
+    last = c["items"][2]
+    if last["k"] == "in" and "\n" not in last["t"] and len(last["t"]) < 60:
+        s["more"], s["more_x"] = last["t"], last["x"]["d"]
+    if lang == "zh-hant":
+        from make_zh_hant import convert
+        for k in [k for k in ("place", "x", "draft", "more_x") if k in s]:
+            s[k] = convert(s[k]).split("\n", 1)[1]
+    return s
+
+
+def load_demo(lang, ui):
+    """The clickable GlotChat on the home page: prepared chats with every AI's saved answer (src/demo/<lang>.json, made by
+    glotchat-license scripts/demo-translate.mjs). A language without this file keeps the demo video."""
+    p = os.path.join(HERE, "demo", lang + ".json")
+    if not os.path.exists(p) or "demo" not in ui:
+        return None
+    with open(p, encoding="utf-8") as f:
+        chats = json.load(f)["chats"]
+    u = ui["demo"]
+    apps = [("wa", "WhatsApp", "wa"), ("tg", "Telegram", "tg"), ("ms", "Messenger", "ms"), ("ig", "Instagram", "ig"),
+            ("dc", "Discord", "dc"), ("band", "BAND", "bd"), ("th", "Threads", "th"), ("tt", "TikTok", "tt")]
+    engines = [("d", "DeepSeek", "deepseek"), ("g", "ChatGPT", "openai"), ("m", "Gemini", "gemini"), ("c", "Claude", "claude"), ("q", "Qwen", "qwen")]
+    for c in chats:                                # a missing answer must never reach the page
+        for m in c["items"] + [c["draft"], c["reply"]]:
+            ok = m["x"] if isinstance(m["x"], str) else all(m["x"].get(e[0]) for e in engines)
+            assert ok, f"demo/{lang}: no translation for {m['t']}"
+        assert all(c["draft"].get("b", {}).get(e[0]) for e in engines), f"demo/{lang}: no back-translation for {c['draft']['t']}"
+    return ld({"ui": u, "chats": chats, "apps": [{"k": k, "name": n, "icon": ICONS[i], "accounts": u["accounts"].get(k, [u["account"]])} for k, n, i in apps],
+               "engines": [{"k": k, "name": n} for k, n, _ in engines], "marks": dict({k: BRAND[b] for k, _, b in engines}, tr=ICONS["aitr"])})
+
+
+def write_try(env, lang, L, ui, link, version, gc, og_image):
+    """/zh/demo/: GlotChat's real screens as a full page (assets/demo-app, made by make_demo_app.py), and its frame /demo-app/."""
+    d = json.loads(load_demo(lang, ui))
+    with open(os.path.join(HERE, "demo", lang + ".json"), encoding="utf-8") as f:
+        templates = json.load(f)["templates"]
+    for t in templates:                            # a missing answer must never reach the page
+        for code, a in t["l"].items():
+            assert all(a["x"].get(e["k"]) and a["b"].get(e["k"]) for e in d["engines"]), f"demo/{lang}: {t['title']} {code} is not translated by every AI"
+    src = lambda f: os.path.join(HERE, "demo", "app", f)
+    with open(src("from-app.json"), encoding="utf-8") as f:
+        app = json.load(f)
+    with open(src("state.json"), encoding="utf-8") as f:
+        state = json.load(f)
+    data = dict(d, templates=templates, state=state, version=app["version"], changelog=app["changelog"],
+                proxy="socks5://demo:demo123@203.0.113.25:1080", proxyIp="203.0.113.25")      # an address reserved for examples (RFC 5737)
+    folder = os.path.join(ROOT, "assets", "demo-app")
+    with open(os.path.join(folder, "data.js"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("window.GD=" + ld(data) + ";")
+    h = hashlib.sha1()
+    for fn in sorted(os.listdir(folder)):
+        if os.path.isfile(os.path.join(folder, fn)):
+            with open(os.path.join(folder, fn), "rb") as f:
+                h.update(f.read())
+    with open(src("index.html"), encoding="utf-8") as f:
+        frame = f.read().replace("{BODY}", app["body"]).replace("{A}", "/assets/demo-app/").replace("{V}", h.hexdigest()[:8])
+    os.makedirs(os.path.join(ROOT, "demo-app"), exist_ok=True)
+    with open(os.path.join(ROOT, "demo-app", "index.html"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(frame)
+    url = f"/{lang}/demo/"
+    html = env.get_template("try.html").render(cfg=cfg, L=L, lang=lang, ui=ui, link=link, v=version, url=cfg.SITE + url, og_image=og_image, demo=load_demo(lang, ui), dl=cfg.DOWNLOAD,
+                                               gc=ld(dict(gc, alts={lang: url})), gct=ld({"app": "/demo-app/", "phone": "/assets/js/demo.js?v=" + version, "dl": link("download"), "home": link("home"), "why": ui["demo"]["why"]}))
+    rel = f"{lang}/demo/index.html"
+    os.makedirs(os.path.join(ROOT, lang, "demo"), exist_ok=True)
+    with open(os.path.join(ROOT, rel), "w", encoding="utf-8", newline="\n") as f:
+        f.write(html)
+    return rel
 
 
 def make_jsonld(lang, pid, page, url, crumbs, ui, og_rel, blocks):
@@ -552,7 +668,7 @@ def write_llms(en, available, zh=None):
     lines = [f"# GlotChat", "",
              "> All-in-one messenger for Windows (Chinese name: GlotChat 聚合聊天翻译软件) that runs many WhatsApp, WhatsApp Business, "
              "Telegram, Messenger, Instagram, Discord, BAND, Threads and TikTok accounts in one window — each isolated, with its own "
-             "notifications and proxy — and translates every chat both ways with top AI (Claude, ChatGPT, Qwen, Gemini), plus voice "
+             "notifications and proxy — and translates every chat both ways with top AI (DeepSeek, ChatGPT, Gemini, Claude, Qwen), plus voice "
              "notes and text in photos, with a check of every translation before it is sent.", "",
              "GlotChat is a Windows desktop app — an all-in-one messenger for business, popular with Chinese cross-border sellers, "
              "foreign-trade teams and overseas Chinese businesses. It opens the official websites of WhatsApp, Telegram, Facebook "
@@ -567,9 +683,9 @@ def write_llms(en, available, zh=None):
              f"- Platform: {cfg.FACTS['os']} (64-bit)",
              "- Apps: WhatsApp, WhatsApp Business, Telegram, Facebook Messenger, Instagram Direct, Discord, BAND, Threads, TikTok direct messages (personal accounts; TikTok Shop seller center not supported); unlimited accounts of each in every plan. Not supported: LINE, Zalo, WeChat",
              f"- Accounts: tested with {cfg.FACTS['accounts_tested']} accounts at the same time; each uses about {cfg.FACTS['ram_per_account']} of memory; unused accounts can sleep",
-             f"- Translation: every major language, both ways — online AI translation (Claude, ChatGPT, Qwen or Gemini) included in every plan, no API key needed; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about {cfg.FACTS['voice_languages']} languages (WhatsApp, Telegram); text in photos (WhatsApp, Telegram, TikTok)",
+             f"- Translation: every major language, both ways — online AI translation (DeepSeek, ChatGPT, Gemini, Claude or Qwen) included in every plan, no API key needed; DeepL with the user's own DeepL key on every paid plan; voice notes recognised in about {cfg.FACTS['voice_languages']} languages (WhatsApp, Telegram); text in photos (WhatsApp, Telegram, TikTok)",
              "- Business tools: quick replies written once in your language and translated for each customer (with a photo or video), back-translation check before sending, per-account names, colours, notifications and proxy, optional block on sending untranslated Chinese by mistake, Business plan on 3 PCs with a team code",
-             f"- Free trial: {cfg.TRIAL_CHARS:,} characters of AI translation (Claude, ChatGPT, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app (\"Start my free trial\"), one trial per computer",
+             f"- Free trial: {cfg.TRIAL_CHARS:,} characters of AI translation (DeepSeek, ChatGPT, Gemini, Claude, Qwen), unlimited accounts, no time limit, no payment — starts with one click in the app (\"Start my free trial\"), one trial per computer",
              f"- Download (Windows installer, version {cfg.DOWNLOAD['version']}, {cfg.DOWNLOAD['size_mb']} MB): {cfg.DOWNLOAD['url']} — install guide: {S}{path_of('en', 'download')}",
              "- Prices (paid in USDT " + cfg.PAY_NETWORKS + ", monthly or yearly): " + ", ".join(
                  f"{p['id']} {p['month']} USDT a month or {p['price']} USDT a year ({'unlimited' if p['accounts'] is None else 'up to ' + str(p['accounts'])} accounts per app, {p['chars'] / 1e6:g} million characters of AI translation a month, {p['pcs']} PC{'s' if p['pcs'] > 1 else ''})" for p in cfg.PLANS)

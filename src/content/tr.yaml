@@ -25,7 +25,7 @@ ui:
     tg_accounts_s: Tüm Telegram hesaplarınız yan yana
     more_apps: Diğer uygulamalar
     all_in_one: Hepsi bir arada mesajlaşma
-    all_in_one_s: 7 uygulama tek pencerede, hepsi çevrilmiş
+    all_in_one_s: 8 uygulama tek pencerede, hepsi çevrilmiş
     ms: Messenger çevirmeni
     ms_s: Facebook sohbetleri her dilde
     ig: Instagram DM çevirmeni
@@ -37,7 +37,7 @@ ui:
     th: "Threads çevirmeni"
     th_s: "Threads mesajları her dilde"
     aitr: "Yapay zekâ sohbet çevirmeni"
-    aitr_s: "Claude, ChatGPT ve Qwen çevirisi + Hataları düzelt"
+    aitr_s: "DeepSeek, ChatGPT ve Gemini çevirisi + Hataları düzelt"
     alt: "Rambox alternatifi"
     buy: "Nasıl satın alınır"
     safe: "Güvenli mi?"
@@ -133,7 +133,7 @@ ui:
   ai_sec:
     k: "Yapay zekâ çevirisi"
     h: "Dünyanın en iyi yapay zekâsı çevirir — <span class=\"grad\">her pakette</span>"
-    p: "Çoğu sohbet çevirmeni en ucuz pakete zayıf bir motor verir. GlotChat'te herkes Claude, ChatGPT ve Qwen kullanır — ücretsiz denemede bile."
+    p: "Çoğu sohbet çevirmeni en ucuz pakete zayıf bir motor verir. GlotChat'te herkes DeepSeek, ChatGPT, Gemini, Claude ve Qwen kullanır — ücretsiz denemede bile."
     every: "Tüm paketler · ücretsiz deneme de"
     pro: "Pro ve Business"
     pc_name: "Gemini"
@@ -157,7 +157,7 @@ ui:
     them: "Diğer sohbet çevirmenleri"
     rows:
     - ["Ücretsiz deneme", "20.000 karakter", "50.000 karakter"]
-    - ["En ucuz paketin çeviri motoru", "Youdao", "Claude, ChatGPT ve Qwen"]
+    - ["En ucuz paketin çeviri motoru", "Youdao", "DeepSeek, ChatGPT, Gemini, Claude ve Qwen"]
     - ["GPT düzeyinde çeviri", "1,5 milyon karakter için $48", "Ayda $15'a 2 milyon karakter"]
     - ["5 milyon karakter", "4,5 milyon için $128–188", "Ayda $29"]
     - ["DeepL", "Yalnızca $70'lık planda", "Her ücretli planda, kendi DeepL anahtarınızla"]
@@ -167,12 +167,12 @@ ui:
   plan_f:
     apps_all: "Tüm uygulamalar dahil"
     translate: Metin, ses ve fotoğraf çevirisi
-    engines: "Claude, ChatGPT ve Qwen çevirisi"
+    engines: "DeepSeek, ChatGPT, Gemini, Claude ve Qwen çevirisi"
     extras: "+ Her ay daha fazla karakter"
     no_extras: "Standart karakter miktarı"
     templates: Hızlı yanıtlar · EN / 中文 / RU arayüz
     updates: Tüm güncellemeler dahil
-    apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads
+    apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads, TikTok
   buy: '{plan} paketini Telegram''dan alın'
   try: veya ücretsiz deneyin — 50.000 karakter
   start_free: "Ücretsiz başla — 50.000 karakter"
@@ -183,7 +183,7 @@ ui:
   guarantee: "14 gün para iade garantisi — içiniz rahat alın, hiçbir soru sorulmaz."
   final:
     h: Bir sonraki yabancı müşteriniz şu an yazıyor.
-    p: GlotChat'i indirin, “Ücretsiz denememi başlat”a tıklayın ve WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesaplarınızı ekleyin. Önce konuşmak mı istersiniz? Bize yazın — GlotChat'i canlı gösterelim ya da sorularınızı yanıtlayalım.
+    p: GlotChat'i indirin, ücretsiz denemenizi başlatın ve WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok hesaplarınızı ekleyin. Önce konuşmak mı istersiniz? Bize yazın — GlotChat'i canlı gösterelim ya da sorularınızı yanıtlayalım.
     k: 50.000 karakter ücretsiz
     tg: Telegram'dan bize yazın
     points:
@@ -200,27 +200,27 @@ ui:
   mbar: Yaz
   leave:
     h: Gitmeden önce — ücretsiz deneyin
-    p: "GlotChat'i indirin ve ücretsiz denemenizi başlatın: 50.000 karakter yapay zekâ çevirisi ve sınırsız hesap — uygulamada tek tık, ödeme yok, süre sınırı yok."
+    p: "GlotChat'i indirin ve ücretsiz denemenizi başlatın: 50.000 karakter yapay zekâ çevirisi ve sınırsız hesap — ödeme yok, süre sınırı yok."
     btn: İndir ve ücretsiz dene
     'no': Hayır, teşekkürler
     tg: Ya da bize bir soru sorun
   footer:
-    tagline: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads tek pencerede, her müşteri kendi dilinde. Sınır ötesi satış yapan işletmeler için.
+    tagline: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok tek pencerede, her müşteri kendi dilinde. Sınır ötesi satış yapan işletmeler için.
     product: Ürün
     resources: Kaynaklar
     privacy: Gizlilik politikası (İngilizce)
     terms: Kullanım koşulları (İngilizce)
     refund: İade politikası
-    trademark: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads ilgili sahiplerinin ticari markalarıdır. GlotChat bağımsız bir üründür; hiçbiriyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir.
+    trademark: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok ilgili sahiplerinin ticari markalarıdır. GlotChat bağımsız bir üründür; hiçbiriyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir.
   og_kicker: "PC için çeviri özellikli hepsi bir arada mesajlaşma"
   og_sub: Metin, sesli notlar ve fotoğraflar en iyi yapay zekâyla çevrilir.
   og_chips:
-  - 7 uygulama, tek pencere
+  - 8 uygulama, tek pencere
   - Tüm yaygın diller
   - 50.000 karakter ücretsiz
-  app_description: "Birçok WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesabını tek pencerede çalıştıran hepsi bir arada Windows mesajlaşma uygulaması — her hesap yalıtılmış, kendi bildirimleri ve proxy'si ile — sohbetleri tüm yaygın dillerde en iyi yapay zekâyla çevirir (WhatsApp ve Telegram'da sesli mesajlar ve fotoğraflar da), her çeviriyi göndermeden önce kontrol eder."
+  app_description: "Birçok WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok hesabını tek pencerede çalıştıran hepsi bir arada Windows mesajlaşma uygulaması — her hesap yalıtılmış, kendi bildirimleri ve proxy'si ile — sohbetleri tüm yaygın dillerde en iyi yapay zekâyla çevirir (WhatsApp ve Telegram'da sesli mesajlar ve fotoğraflar da), her çeviriyi göndermeden önce kontrol eder."
   feature_list:
-  - Birden fazla WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesabı tek pencerede
+  - Birden fazla WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok hesabı tek pencerede
   - Hesap başına yalıtılmış oturum ve isteğe bağlı proxy
   - Hesap başına bildirimler
   - Tüm yaygın dillerde çift yönlü sohbet çevirisi
@@ -230,12 +230,12 @@ ui:
   - Fotoğraftaki metni çevirme (OCR)
   - Marka adları için çevrilmeyecekler listesi
   - Hızlı yanıt şablonları
-  - En iyi yapay zekâ çevirisi (Claude, ChatGPT, Qwen, Gemini)
+  - En iyi yapay zekâ çevirisi (DeepSeek, ChatGPT, Gemini, Claude, Qwen)
   - İngilizce, Çince ve Rusça arayüz
   msg:
-    general: Merhaba! GlotChat ile ilgileniyorum (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads + çeviri). Biraz bilgi verebilir misiniz?
+    general: Merhaba! GlotChat ile ilgileniyorum (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads, TikTok + çeviri). Biraz bilgi verebilir misiniz?
     demo: Merhaba! GlotChat'i bana canlı gösterebilir misiniz?
-    trial: Merhaba! GlotChat'i denemek istiyorum. Yaklaşık __ hesabım var (WhatsApp / Telegram / Messenger / Instagram / Discord / BAND / Threads).
+    trial: Merhaba! GlotChat'i denemek istiyorum. Yaklaşık __ hesabım var (WhatsApp / Telegram / Messenger / Instagram / Discord / BAND / Threads / TikTok).
     usecase: 'Merhaba! GlotChat''i denemek istiyorum. İşim: __ · Müşterilerimin dili: __'
     finder: Merhaba! Bir uygulamada {n} hesap kullanıyorum. GlotChat {plan} bana uygun mu?
     planTrial: Merhaba! Önce GlotChat {plan} paketini denemek istiyorum.
@@ -250,7 +250,7 @@ ui:
     os_short: Windows 10 ve 11 (64 bit)
     no_admin: Yönetici izni gerekmez
     alt_html: 'İndirme sorunu mu var? Dosyayı Telegram''dan gönderelim:'
-    card_sub: PC için WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads çevirmeni
+    card_sub: PC için WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok çevirmeni
     sha: SHA-256 sağlama toplamı
     copy_sha: Sağlama toplamını kopyala
     phone_h: Telefondan mı bakıyorsunuz?
@@ -273,7 +273,7 @@ ui:
       act_title: Welcome to GlotChat
       act_sub: "Try GlotChat free: 50,000 characters of AI translation (about 500 messages) and unlimited accounts. No card, no time limit."
       act_trial: Start my free trial
-      act_mid: Starts instantly · Claude, ChatGPT and Qwen · unlimited accounts · one free trial per PC
+      act_mid: Starts instantly · DeepSeek, ChatGPT, Gemini, Claude and Qwen · unlimited accounts · one free trial per PC
       act_btn: I already have a license key
     autoupdate: kendini en yeni sürüme günceller
   apps_label: Desteklenenler
@@ -283,7 +283,7 @@ ui:
 pages:
   home:
     title: "GlotChat – PC için Çeviri Özellikli Hepsi Bir Arada Mesajlaşma"
-    description: "PC için hepsi bir arada mesajlaşma: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads tek pencerede, her sohbet çevrilir. Ücretsiz deneme."
+    description: "PC için hepsi bir arada mesajlaşma: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok tek pencerede, her sohbet çevrilir. Ücretsiz deneme."
     keywords: "hepsi bir arada mesajlaşma uygulaması, all in one messenger, GlotChat, whatsapp çevirmen, telegram çevirmen, whatsapp çoklu hesap, telegram çoklu hesap, messenger çevirmen, instagram dm çeviri, discord çevirmen, hepsi bir arada mesajlaşma"
     og_title: "GlotChat – hepsi bir arada mesajlaşma: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads tek pencerede, her sohbet çevrilmiş"
     og_heading: "Hepsi bir arada mesajlaşma. Her uygulama, her hesap, her dil."
@@ -291,11 +291,11 @@ pages:
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "7 sohbet uygulaması · Claude, ChatGPT ve Qwen çevirisi · Tüm önemli diller"
+      eyebrow: "8 sohbet uygulaması · DeepSeek, ChatGPT ve Gemini çevirisi · Tüm önemli diller"
       h1: "Hepsi bir arada sohbet uygulaması, <span class=\"grad\">yapay zekâ çevirili</span>"
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads — her birinden istediğiniz kadar hesap — bilgisayarınızda tek pencerede. Her müşteriyi Türkçe okuyun, onun dilinde yanıtlayın ve ne okuyacağını tam olarak bilin."
+      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok — her birinden istediğiniz kadar hesap — bilgisayarınızda tek pencerede. Her müşteriyi Türkçe okuyun, onun dilinde yanıtlayın ve ne okuyacağını tam olarak bilin."
       points:
-      - {v: "7'si 1 arada", t: "sohbet uygulaması, tek pencere"}
+      - {v: "8'i 1 arada", t: "sohbet uygulaması, tek pencere"}
       - {v: "AI", t: "her mesajı çevirir"}
       - {v: "Sınırsız", t: "hesap"}
       - {v: "5×", t: "rakiplerden ucuz"}
@@ -354,8 +354,8 @@ pages:
       items:
       - - GlotChat'i indirin
         - Windows kurulum dosyasını sitemizden alın ve yaklaşık bir dakikada kurun — yönetici yetkisi gerekmez.
-      - - Ücretsiz denemenizi tek tıkla başlatın
-        - GlotChat'i açın ve “Ücretsiz denememi başlat”a tıklayın. 50.000 karakter yapay zekâ çevirisi hemen sizin — ödeme yok, mesaj yok.
+      - - Ücretsiz denemenizi başlatın
+        - GlotChat'i açın ve “Ücretsiz denememi başlat”a tıklayın. 50.000 karakter yapay zekâ çevirisi sizin — ödeme yok.
       - - Beğendiniz mi? Devam edin.
         - USDT ile ödeyin ve lisans anahtarınızı alın. Hesaplarınız ve ayarlarınız olduğu gibi kalır — yeniden kurulum yok.
       cta: Ücretsiz indir — 50.000 karakter
@@ -363,7 +363,7 @@ pages:
       lean: true
       k: Fiyatlar
       h: Basit paketler. Önce ücretsiz deneyin.
-      p: Her paket 7 uygulamanın hepsini, Claude, ChatGPT ve Qwen çevirisini ve tüm güncellemeleri içerir. 50.000 ücretsiz karakterle başlayın — sadece beğenirseniz ödeyin.
+      p: Her paket 8 uygulamanın hepsini, DeepSeek, ChatGPT, Gemini, Claude ve Qwen çevirisini ve tüm güncellemeleri içerir. 50.000 ücretsiz karakterle başlayın — sadece beğenirseniz ödeyin.
       more: Paketleri ayrıntılı karşılaştırın
       soft: false
     - type: faq
@@ -371,15 +371,15 @@ pages:
       h: Sorular ve yanıtlar
       items:
       - - Ücretsiz deneme var mı?
-        - Evet. GlotChat'i indirin, açın ve “Ücretsiz denememi başlat”a tıklayın — 50.000 karakter yapay zekâ çevirisi ve sınırsız hesap hemen sizin, ödeme yok, süre sınırı yok. Beğenirseniz bir paket alır, tüm hesaplarınızı ve ayarlarınızı korursunuz.
+        - Evet. GlotChat'i indirin, açın ve “Ücretsiz denememi başlat”a tıklayın — 50.000 karakter yapay zekâ çevirisi ve sınırsız hesap sizin, ödeme yok, süre sınırı yok. Beğenirseniz bir paket alır, tüm hesaplarınızı ve ayarlarınızı korursunuz.
       - - Hangi uygulamalarla çalışıyor?
-        - WhatsApp ve WhatsApp Business, Telegram, Facebook Messenger, Instagram DM, Discord, BAND ve Threads — her birinden birden fazla hesap, tek pencerede. Sohbetler her uygulamada iki yönlü çevrilir; sesli mesajlar ve fotoğraflar WhatsApp ve Telegram'da çevrilir.
+        - WhatsApp ve WhatsApp Business, Telegram, Facebook Messenger, Instagram DM, Discord, BAND, Threads ve TikTok — her birinden birden fazla hesap, tek pencerede. Sohbetler her uygulamada iki yönlü çevrilir; sesli mesajlar ve fotoğraflar WhatsApp ve Telegram'da çevrilir.
       - - Hesaplarım için güvenli mi?
-        - 'GlotChat her hesap için uygulamanın resmi web sitesini (WhatsApp Web, Telegram Web, Messenger, Instagram, Discord, BAND, Threads) kendi yalıtılmış oturumunda açar — tıpkı bir tarayıcı gibi, sadece düzenli. Kendi başına mesaj göndermez: her şeyi siz gönderirsiniz. Her mesajlaşma uygulamasında olduğu gibi spam ve toplu istenmeyen mesajlardan kaçının.'
+        - 'GlotChat her hesap için uygulamanın resmi web sitesini (WhatsApp Web, Telegram Web, Messenger, Instagram, Discord, BAND, Threads, TikTok) kendi yalıtılmış oturumunda açar — tıpkı bir tarayıcı gibi, sadece düzenli. Kendi başına mesaj göndermez: her şeyi siz gönderirsiniz. Her mesajlaşma uygulamasında olduğu gibi spam ve toplu istenmeyen mesajlardan kaçının.'
       - - Çeviri ne kadar iyi?
         - 'Günlük iş yazışmaları için çok iyi — fiyatlar, siparişler, randevular, sorular. Üstelik tahmin etmeniz gerekmez: göndermeden önce GlotChat müşterinin ne okuyacağını gösterir, her rakamı kontrol eder ve başka ifadeler sunar. Sözleşme veya tıbbi metinleri bir uzmana kontrol ettirin.'
       - - Çeviri internet gerektirir mi?
-        - Evet. Çeviriyi en iyi yapay zekâ (Claude, ChatGPT, Qwen, Gemini) şifreli bağlantıyla çevrimiçi yapar ve mesaj metni saklanmaz. Sesli mesaj dökümü ve fotoğraf okuma bilgisayarınızda çalışır, sohbet geçmişiniz de orada kalır.
+        - Evet. Çeviriyi en iyi yapay zekâ (DeepSeek, ChatGPT, Gemini, Claude, Qwen) şifreli bağlantıyla çevrimiçi yapar ve mesaj metni saklanmaz. Sesli mesaj dökümü ve fotoğraf okuma bilgisayarınızda çalışır, sohbet geçmişiniz de orada kalır.
       - - Nasıl bir bilgisayar gerekir?
         - 'Windows 10 veya 11 (64-bit). Her hesap yaklaşık 300–450 MB bellek kullanır: 8 GB RAM yaklaşık 10 hesap, 16 GB ve üzeri 20–30 hesap için yeterlidir.'
       - - Nasıl öderim ve programı nasıl alırım?
@@ -395,15 +395,15 @@ pages:
       - instagram-dm-translator
   pricing:
     title: GlotChat Fiyatları – Ayda $15'dan, Ücretsiz Deneme
-    description: "GlotChat paketleri: Starter $15, Pro $29, Business $59/ay ya da yılda $150, $290, $590 (%17'ya kadar tasarruf). Yapay zekâ çevirisi, 50.000 karakter ücretsiz."
+    description: "GlotChat paketleri: Starter $15, Pro $29, Business $59/ay ya da yılda $150, $290, $590 (%17'ye kadar tasarruf). Yapay zekâ çevirisi, 50.000 karakter ücretsiz."
     short: Fiyatlar
     icon: 💳
-    og_heading: Aylık veya yıllık paketler. Her pakette Claude ve ChatGPT. 50.000 karakter ücretsiz.
+    og_heading: Aylık veya yıllık paketler. Her pakette DeepSeek ve ChatGPT. 50.000 karakter ücretsiz.
     blocks:
     - type: hero
       k: Fiyatlar
       h1: Aylık veya yıllık. <span class="grad">Önce ücretsiz deneyin.</span>
-      lead: Aylık $15'dan başlayın ya da yıllık ödeyip %17'ya kadar tasarruf edin. Her pakette Claude, ChatGPT ve Qwen, tüm uygulamalar ve güncellemeler. 50.000 ücretsiz karakterle başlayın — kart yok, süre sınırı yok, iptal edilecek bir şey yok.
+      lead: Aylık $15'dan başlayın ya da yıllık ödeyip %17'ye kadar tasarruf edin. Her pakette DeepSeek, ChatGPT, Gemini, Claude ve Qwen, tüm uygulamalar ve güncellemeler. 50.000 ücretsiz karakterle başlayın — kart yok, süre sınırı yok, iptal edilecek bir şey yok.
       cta2:
       - '#pricing'
       - Paketleri görün
@@ -411,7 +411,7 @@ pages:
       engines: false
       soft: false
       k: Paketler
-      h: Kullandığınız hesap sayısına göre seçin
+      h: Aylık çeviri miktarınıza göre seçin
       p: "Her planda her uygulamada sınırsız hesap var: WhatsApp, Telegram, Instagram ve diğerleri."
     - type: table
       k: Paketleri karşılaştırın
@@ -425,14 +425,14 @@ pages:
       rows:
       - ["Aylık fiyat", "$15", "$29", "$59"]
       - ["Yıllık fiyat", "$150", "$290", "$590"]
-      - ["Yapay zekâ çevirisi (aylık)<br><small>Claude · ChatGPT · Qwen</small>", "2 milyon karakter", "5 milyon karakter", "12 milyon karakter"]
+      - ["Yapay zekâ çevirisi (aylık)<br><small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small>", "2 milyon karakter", "5 milyon karakter", "12 milyon karakter"]
       - ["Uygulama başına hesap", "Sınırsız", "Sınırsız", "Sınırsız"]
       - ["Bilgisayar", "1", "1", "3'e kadar"]
     - type: faq
       k: Ödeme soruları
       h: Ödeme, yenileme ve yükseltme
       items:
-        - ["Ücretsiz deneme nasıl çalışır?", "GlotChat'i indirip kurun, ardından uygulamada “Ücretsiz denememi başlat”a tıklayın. Deneme hemen başlar: 50.000 karakter yapay zekâ çevirisi (yaklaşık 500 mesaj) ve sınırsız hesap, süre sınırı yok. Ödeme bilgisi gerekmez; bilgisayar başına bir ücretsiz deneme vardır."]
+        - ["Ücretsiz deneme nasıl çalışır?", "GlotChat'i indirip kurun, ardından uygulamada “Ücretsiz denememi başlat”a tıklayın. Size verilen: 50.000 karakter yapay zekâ çevirisi (yaklaşık 500 mesaj) ve sınırsız hesap, süre sınırı yok. Ödeme bilgisi gerekmez; bilgisayar başına bir ücretsiz deneme vardır."]
         - ["Nasıl öderim?", "TRC20, BEP20 veya ERC20 ağında USDT ile, aylık veya yıllık. Ödeme adresini Telegram'dan göndeririz, ödeme gelir gelmez anahtarınızı iletiriz."]
         - ["Ayım veya yılım bitince ne olur?", "Aynı fiyattan yenilersiniz — yeni süre paketinize eklenir, hiç gün kaybetmezsiniz. Hesaplarınız, sohbetleriniz ve ayarlarınız her zaman bilgisayarınızda kalır."]
         - ["Yükseltme veya bilgisayar ekleme yapabilir miyim?", "Evet, istediğiniz zaman. Sadece paketinizin kalan süresi için farkı ödersiniz. Daha fazla bilgisayar veya ömür boyu lisans için özel teklif isteyin."]
@@ -706,7 +706,7 @@ pages:
           - {icon: "🗂", h: "Çok sayıda BAND hesabı", p: "Her hesap yalıtılmış, kendi girişi ve bildirimleriyle — paketiniz kadar."}
           - {icon: "⚡", h: "Şablonlar", p: "Her gün yazdığınız yanıtları kaydedin, tek tıkla ekleyin."}
           - {icon: "🖱", h: "Gönderiler ve yorumlar da", p: "BAND'da herhangi bir metni — gönderi, yorum, duyuru — seçin ve tek tıkla çevirin."}
-          - {icon: "💬", h: "Tüm uygulamalarınız bir arada", p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads aynı pencerede.", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "Tüm uygulamalarınız bir arada", p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok aynı pencerede.", link: "all-in-one-messenger"}
       - type: faq
         k: "SSS"
         h: "BAND çevirmeni — sorular"
@@ -757,7 +757,7 @@ pages:
         k: "Neler var"
         h: "Threads'teki markalar ve satıcılar için"
         items:
-          - {icon: "🌐", h: "Her mesaj çevrilir", p: "Gelen Threads mesajları otomatik olarak dilinize çevrilir — Claude, ChatGPT, Qwen veya Gemini ile."}
+          - {icon: "🌐", h: "Her mesaj çevrilir", p: "Gelen Threads mesajları otomatik olarak dilinize çevrilir — DeepSeek, ChatGPT, Gemini, Claude veya Qwen ile."}
           - {icon: "↩", h: "“Ne okuyacaklar” kontrolü", p: "Yanıtınızın geri çevirisini göndermeden önce görün. Fiyatlar ve sayılar kontrol edilir."}
           - {icon: "✨", h: "Hataları düzelt", p: "Tek tık, yazdıklarınızın yazım ve dilbilgisini çevirip göndermeden önce düzeltir.", link: "ai-chat-translator"}
           - {icon: "⚡", h: "Şablonlar", p: "Her gün yazdığınız yanıtları kaydedin, tek tıkla ekleyin — onlar da çevrilir."}
@@ -778,8 +778,8 @@ pages:
         items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
   ai-chat-translator:
     title: "PC için Yapay Zekâ Sohbet Çevirmeni — Claude, ChatGPT, Qwen, Ücretsiz Deneme"
-    description: "GlotChat AI; WhatsApp, Telegram, Instagram, TikTok ve diğer sohbetleri Claude, ChatGPT, Qwen ve Gemini ile çevirir: doğal ifade, tek tıkla Hataları düzelt, API anahtarı yok, mesajlar saklanmaz."
-    keywords: "yapay zeka sohbet çevirmeni, whatsapp ai çeviri, claude çeviri, chatgpt çeviri, pc ai çevirmen, göndermeden dilbilgisi düzeltme, qwen çeviri"
+    description: "GlotChat AI; WhatsApp, Telegram, Instagram, TikTok ve diğer sohbetleri DeepSeek, ChatGPT ve daha fazlasıyla çevirir: doğal ifade, tek tıkla Hataları düzelt, API anahtarı yok, mesajlar saklanmaz."
+    keywords: "yapay zeka sohbet çevirmeni, whatsapp ai çeviri, claude çeviri, chatgpt çeviri, pc ai çevirmen, göndermeden dilbilgisi düzeltme, qwen çeviri, deepseek translator"
     short: "Yapay zekâ sohbet çevirmeni"
     icon: "✨"
     og_heading: "Dünyanın en iyi yapay zekâsıyla sohbet çevirisi"
@@ -788,7 +788,7 @@ pages:
       - type: hero
         k: "GlotChat AI"
         h1: "Her sohbet için yapay zekâ çevirisi — <span class=\"grad\">dünyanın en iyi yapay zekâsıyla</span>"
-        lead: "GlotChat AI; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok sohbetlerinizi Claude, ChatGPT, Qwen ve Gemini ile çevirir. Argoyu, alışveriş dilini, indirimleri ve fiyatları anlar — mesaj metni çeviriden sonra saklanmaz."
+        lead: "GlotChat AI; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok sohbetlerinizi DeepSeek, ChatGPT, Gemini, Claude ve Qwen ile çevirir. Argoyu, alışveriş dilini, indirimleri ve fiyatları anlar — mesaj metni çeviriden sonra saklanmaz."
       - type: ai_engines
         soft: true
       - type: steps
@@ -796,8 +796,8 @@ pages:
         k: "Nasıl çalışır"
         h: "Yapay zekâ çevirisini üç adımda açın"
         items:
-          - ["Diller sayfasını açın", "GlotChat'te Diller sayfasını açın ve kendi dilinizi kontrol edin."]
-          - ["Yapay zekâ motorunu seçin", "Claude (varsayılan), ChatGPT, Qwen veya Gemini. Tek tıkla değiştirin — indirme yok, anahtar gerekmez."]
+          - ["AI Translate sayfasını açın", "GlotChat'te AI Translate sayfasını açın ve kendi dilinizi kontrol edin."]
+          - ["Yapay zekâ motorunu seçin", "DeepSeek, ChatGPT, Gemini, Claude veya Qwen: müşteri mesajları için bir yapay zekâ, kendi mesajlarınız için başka biri. İndirme yok, anahtar gerekmez."]
           - ["Her dilde sohbet edin", "Artık her sohbet çevrilir: müşteriler kendi dillerinde yazar, siz kendi dilinizde okur ve yanıtlarsınız."]
       - type: split
         k: "Neden yapay zekâ"
@@ -818,7 +818,7 @@ pages:
           - {icon: "↻", h: "Yeniden çevir", p: "Çeviriyi beğenmediniz mi? Tek tıkla yapay zekâdan başka bir çeviri isteyin."}
           - {icon: "💸", h: "API ücreti yok", p: "ChatGPT veya DeepL aboneliği, anahtar gerekmez. Yapay zekâ çeviri karakterleri her pakete dahildir."}
           - {icon: "⚡", h: "1 saniyenin altında", p: "Yapay zekâ çevirisi genelde 1 saniyeden kısa sürede gelir, uzun mesajlarda bile."}
-          - {icon: "🔀", h: "Motoru siz seçin", p: "Claude, ChatGPT, Qwen, Gemini veya kendi DeepL anahtarınız — Diller sayfasından istediğiniz an değiştirin."}
+          - {icon: "🔀", h: "Motoru siz seçin", p: "DeepSeek, ChatGPT, Gemini, Claude, Qwen veya kendi DeepL anahtarınız. Çeviri yanlış mı görünüyor? Yapay zekânın adına tıklayıp başka birini deneyin."}
       - type: faq
         k: "SSS"
         h: "GlotChat AI — sorular"
@@ -998,7 +998,7 @@ pages:
           - {icon: "🌐", h: "Orijinalin altında çeviri", p: "Gelen her mesajın çevirisi hemen altında, tüm yaygın dillerde."}
           - {icon: "↩", h: "Göndermeden önce kontrol", p: "Kendi dilinizde yazın. Müşterinin ne okuyacağını geri çeviriyle göndermeden önce görün."}
           - {icon: "🎙", h: "Sesli mesajlar ve fotoğraflar", p: "WhatsApp ve Telegram'da sesli mesajlar metne dönüşür, fotoğraftaki metin çevrilir."}
-          - {icon: "🗂", h: "Uygulama başına hesap", p: "Her planda her uygulamadan sınırsız hesap — WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads."}
+          - {icon: "🗂", h: "Uygulama başına hesap", p: "Her planda her uygulamadan sınırsız hesap — WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok."}
           - {icon: "🔒", h: "Gizli çeviri", p: "Mesaj metni çeviriden sonra saklanmaz, sohbet geçmişiniz PC'nizde kalır."}
           - {icon: "⚡", h: "Şablonlar", p: "Günlük yanıtlarınız bir kez kaydedilir, her uygulamada tek tıkla eklenir."}
       - type: faq
@@ -1009,7 +1009,7 @@ pages:
           - ["Çevirili ücretsiz bir Rambox alternatifi var mı?", "Ferdium ücretsiz ama çeviri yapmıyor. GlotChat 50.000 karakteri ücretsiz veriyor, sonra yılda $150'dan başlıyor — aylık ödenen Rambox Pro'dan daha ucuz."]
           - ["Rambox veya Ferdium'dan GlotChat'e nasıl geçerim?", "İçe aktarılacak bir şey yok. GlotChat'i kurun, Hesap ekle'ye tıklayın, uygulamayı seçin ve QR kodu okutun ya da giriş yapın. Hesap başına yaklaşık bir dakika."]
           - ["GlotChat Mac veya Linux'ta çalışıyor mu?", "Henüz değil — GlotChat Windows 10 ve 11'de çalışır."]
-          - ["GlotChat hangi uygulamaları destekliyor?", "WhatsApp ve WhatsApp Business, Telegram, Facebook Messenger, Instagram DM, Discord, BAND ve Threads — her birinden birden fazla hesap."]
+          - ["GlotChat hangi uygulamaları destekliyor?", "WhatsApp ve WhatsApp Business, Telegram, Facebook Messenger, Instagram DM, Discord, BAND, Threads ve TikTok — her birinden birden fazla hesap."]
       - type: related
         k: "Ayrıntılar"
         h: "Daha yakından bakın"
@@ -1356,7 +1356,7 @@ pages:
         h: "Her sohbet otomatik çevrilir"
         p: "Müşteriler kendi dillerinde yazar, siz kendi dilinizde okursunuz. Kendi dilinizde yanıtlarsınız, müşteri kendi dilinde alır; göndermeden önce ne okuyacağını görürsünüz."
         ticks:
-        - "Claude, ChatGPT, Qwen ve Gemini: doğal, gizli, mesajlar saklanmaz"
+        - "DeepSeek, ChatGPT, Gemini, Claude ve Qwen: doğal, gizli, mesajlar saklanmaz"
         - "Mesaj başına ücret yok: karakterler her pakete dahil"
         - "Fiyatlar, tarihler ve telefon numaraları kontrol edilir"
       - media: video:notify
@@ -1375,7 +1375,7 @@ pages:
         - "WhatsApp ve Telegram'da çalışır"
       extras:
       - "✈️ Telegram hesapları aynı pencerede"
-      - "💬 Messenger, Instagram, Discord, BAND ve Threads da"
+      - "💬 Messenger, Instagram, Discord, BAND, Threads ve TikTok da"
       - "🀄 English, 中文 ve Русский arayüz"
       - "💻 Windows 10 ve 11, masaüstü veya dizüstü"
     - type: promise
@@ -1389,7 +1389,7 @@ pages:
         p: "Mesaj metni çeviriden sonra saklanmaz. Sohbet geçmişiniz, sesli notlar ve fotoğraflar bilgisayarınızda kalır."
       - icon: "✨"
         h: "En iyi yapay zekâ"
-        p: "Her pakette, ücretsiz denemede bile Claude, ChatGPT, Qwen ve Gemini. Çeviriler bir insan yazmış gibi okunur."
+        p: "Her pakette, ücretsiz denemede bile DeepSeek, ChatGPT, Gemini, Claude ve Qwen. Çeviriler bir insan yazmış gibi okunur."
       - icon: "📦"
         h: "Bol karakter"
         p: "Ayda 2, 5 veya 12 milyon karakter; daha fazlası gerekirse karakter paketleri. Mesaj başına ücret yok."
@@ -1544,7 +1544,7 @@ pages:
         3. **Sesli notlar:** bir sesli mesajı metne dönüştürüp çevirmek için *Yazıya dök*'e tıklayın.
         4. **Fotoğraflar:** faturaları, fiyat listelerini veya ekran görüntülerini okuyup çevirmek için *Metni oku*'ya tıklayın.
 
-        Çeviriyi tüm yaygın dillerde **en iyi yapay zekâ** (Claude, ChatGPT, Qwen, Gemini) yapar ve metin çeviriden sonra saklanmaz.
+        Çeviriyi tüm yaygın dillerde **en iyi yapay zekâ** (DeepSeek, ChatGPT, Gemini, Claude, Qwen) yapar ve metin çeviriden sonra saklanmaz.
 
         ## WhatsApp sesli mesajları nasıl çevrilir
 
@@ -1601,7 +1601,7 @@ pages:
     - type: dl_hero
       k: Ücretsiz indirme · Windows 10 ve 11
       h1: GlotChat'i <span class="grad">Windows için indirin</span>
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads tek pencerede, her mesaj en iyi yapay zekâyla çevrilir. Yaklaşık bir dakikada kurulur — sonra 50.000 karakter yapay zekâ çevirisi ücretsiz sizin."
+      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok tek pencerede, her mesaj en iyi yapay zekâyla çevrilir. Yaklaşık bir dakikada kurulur — sonra 50.000 karakter yapay zekâ çevirisi ücretsiz sizin."
       card:
       - "6 sohbet uygulaması, çok hesap"
       - Metin, ses ve fotoğraf çevirisi
@@ -1620,8 +1620,8 @@ pages:
         p: Dosyaya çift tıklayıp kurulumu izleyin (yaklaşık 1 dakika, yönetici yetkisi gerekmez). Mavi bir pencere <b>“Windows bilgisayarınızı korudu”</b> derse <b>Ek bilgi</b>'ye, ardından <b>Yine de çalıştır</b>'a tıklayın.
         tip: 'Yeni yazılımlarda bu normaldir: Windows SmartScreen GlotChat''i henüz çok görmedi. Dosya güvenlidir — SHA-256 sağlama değerini aşağıda kontrol edebilirsiniz.'
         mock: smartscreen
-      - h: Ücretsiz denemenizi tek tıkla başlatın
-        p: GlotChat'i açın ve <b>Ücretsiz denememi başlat</b>'a tıklayın. 50.000 karakter yapay zekâ çevirisi hemen sizin ve GlotChat bir dakika içinde kendini en yeni sürüme günceller.
+      - h: Ücretsiz denemenizi başlatın
+        p: GlotChat'i açın ve <b>Ücretsiz denememi başlat</b>'a tıklayın. 50.000 karakter yapay zekâ çevirisi sizin olur ve GlotChat bir dakika içinde kendini en yeni sürüme günceller.
         tip: Bilgisayar başına bir ücretsiz deneme. Kart yok, ödeme yok, iptal edilecek bir şey yok.
         mock: activate
       - h: WhatsApp ve Telegram hesaplarınızı ekleyin
@@ -1664,7 +1664,7 @@ pages:
       - - Kurulum dosyasının sürümü neden en yeni GlotChat'ten eski?
         - Kurulum dosyası Windows'un zaten güvendiği bir sürümde kalır, böylece her yerde sorunsuz kurulur. GlotChat'i başlattıktan bir dakika sonra kendini en yeni sürüme günceller (Telegram ve tüm yeni özelliklerle).
       - - Lisans anahtarı gerekir mi?
-        - 'Deneme için gerekmez: uygulamada <b>Ücretsiz denememi başlat</b>''a tıklayın, hemen başlar. Paket satın aldığınızda yıllık anahtarı Telegram''dan göndeririz — <b>Zaten bir lisans anahtarım var</b> bölümüne yapıştırın.'
+        - 'Deneme için gerekmez: uygulamada <b>Ücretsiz denememi başlat</b>''a tıklayın. Paket satın aldığınızda (aylık veya yıllık) anahtarı Telegram''dan göndeririz — <b>Zaten bir lisans anahtarım var</b> bölümüne yapıştırın.'
       - - Mac, Android veya iPhone sürümü var mı?
         - Şu an yok. GlotChat, Windows 10 ve 11 için bir masaüstü uygulamasıdır. Hesaplarınız telefonlarınızda kalır — GlotChat onları WhatsApp Web gibi bilgisayarınıza bağlar.
       - - GlotChat'i nasıl kaldırırım?
@@ -1876,17 +1876,17 @@ pages:
       - pricing
   all-in-one-messenger:
     title: PC için Çeviri Özellikli Hepsi Bir Arada Mesajlaşma | GlotChat
-    description: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads Windows'ta tek pencerede. Uygulama başına çok hesap, her sohbet çevrilmiş.
+    description: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok Windows'ta tek pencerede. Uygulama başına çok hesap, her sohbet çevrilmiş.
     keywords: hepsi bir arada mesajlaşma uygulaması, tüm mesajlaşma uygulamaları tek yerde, çoklu mesajlaşma programı, sosyal medya hesaplarını tek yerden yönetme, whatsapp telegram messenger tek pencere
     short: Hepsi bir arada mesajlaşma
     icon: 🧩
-    og_heading: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads — tek pencere
+    og_heading: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok — tek pencere
     og_sub: Her sohbet en iyi yapay zekâyla çevrilir — göndermeden önce kontrol edilir.
     blocks:
     - type: hero
       k: PC için hepsi bir arada mesajlaşma
       h1: Her uygulama, her hesap — <span class="grad">tek pencerede, kendi dilinizde</span>
-      lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads bilgisayarınızda yan yana. Her uygulamadan birden fazla hesap ekleyin, tek tıkla geçin, her müşteriyi kendi dilinde okuyup yanıtlayın — en iyi yapay zekâ çevirisi, göndermeden önce kontrol.
+      lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok bilgisayarınızda yan yana. Her uygulamadan birden fazla hesap ekleyin, tek tıkla geçin, her müşteriyi kendi dilinde okuyup yanıtlayın — en iyi yapay zekâ çevirisi, göndermeden önce kontrol.
       media: video:apps
       media_alt: GlotChat'te WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads arasında geçiş, her sohbet çevrilmiş
     - type: ai_engines
@@ -1894,7 +1894,7 @@ pages:
     - type: facts
       label: Temel bilgiler
       items:
-      - - '5'
+      - - '8'
         - mesajlaşma uygulaması tek pencerede
       - - "∞"
         - "ayrı hesap, yan yana"
@@ -1915,8 +1915,10 @@ pages:
       - Discord
       - BAND
       - Threads
+      - TikTok
       rows:
       - - Birden fazla hesap yan yana
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -1932,7 +1934,9 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
       - - Yanıtınız göndermeden önce çevrilir
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -1948,7 +1952,9 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
       - - Bildirimler hesabın adını gösterir
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -1964,9 +1970,11 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
       - - Sesli mesaj → metin
         - ✓
         - ✓
+        - ✕
         - ✕
         - ✕
         - ✕
@@ -1980,7 +1988,9 @@ pages:
         - ✕
         - ✕
         - ✕
+        - ✓
       - - Hazır yanıt şablonları
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -1991,7 +2001,7 @@ pages:
       note: Her uygulamada herhangi bir metni seçip tek tıkla çevirebilirsiniz.
     - type: cards
       soft: true
-      k: Yedi yerine tek pencere
+      k: Sekiz yerine tek pencere
       h: Uygulamalar, sekmeler ve telefonlar arasında gidip gelmeyi bırakın
       items:
       - icon: 🔒
@@ -2002,7 +2012,7 @@ pages:
         p: Her uygulama ve her hesap için okunmamış sayısı; her bildirim hesabın adını gösterir. Tıklayın, doğru sohbet açılsın.
       - icon: 🌐
         h: Her sohbet çevrilir
-        p: Gelen mesajlar orijinalin altında çevrilir; yanıtlarınız göndermeden önce çevrilir — yedi uygulamanın hepsinde.
+        p: Gelen mesajlar orijinalin altında çevrilir; yanıtlarınız göndermeden önce çevrilir — sekiz uygulamanın hepsinde.
       - icon: ↩
         h: Göndermeden önce kontrol
         p: Müşterinin ne okuyacağını Türkçeye geri çevrilmiş olarak görün. Beğenmediniz mi? Başka bir ifade seçin.
@@ -2017,9 +2027,9 @@ pages:
       h: Uygulamalarınızı birkaç dakikada ekleyin
       items:
       - - Hesap ekleyin
-        - 'Hesap ekle''ye tıklayın ve uygulamayı seçin: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND veya Threads. Bir ad ve dilinizi verin.'
+        - 'Hesap ekle''ye tıklayın ve uygulamayı seçin: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads veya TikTok. Bir ad ve dilinizi verin.'
       - - Bir kez giriş yapın
-        - QR kodu okutun (WhatsApp, Telegram) ya da her zamanki kullanıcı adı ve şifrenizle girin (Messenger, Instagram, Discord, BAND, Threads). Oturum açık kalır.
+        - QR kodu okutun (WhatsApp, Telegram) ya da her zamanki kullanıcı adı ve şifrenizle girin (Messenger, Instagram, Discord, BAND, Threads, TikTok). Oturum açık kalır.
       - - Her dilde sohbet edin
         - 'Bir sohbet açın: mesajlar zaten Türkçe. Siz Türkçe yazın — müşteri kendi dilinde okusun.'
       cta: İndirin ve tüm uygulamaları ücretsiz deneyin
@@ -2029,14 +2039,14 @@ pages:
       h: Hepsi bir arada mesajlaşma — sorular
       items:
       - - GlotChat hangi uygulamaları destekliyor?
-        - WhatsApp ve WhatsApp Business, Telegram, Facebook Messenger, Instagram DM, Discord, BAND ve Threads. Hepsi her pakete dahildir.
+        - WhatsApp ve WhatsApp Business, Telegram, Facebook Messenger, Instagram DM, Discord, BAND, Threads ve TikTok. Hepsi her pakete dahildir.
       - - Aynı uygulamadan birden fazla hesap ekleyebilir miyim?
         - Evet. Paketinizin izin verdiği kadar hesap ekleyin — örneğin 3 WhatsApp numarası, 2 Telegram ve 2 Instagram hesabı. Her biri yalıtılmıştır.
       - - Paketlerde hesaplar nasıl sayılır?
         - "Hesap sınırı yok: her plan her uygulamada sınırsız hesap içerir. Planlar aylık yapay zekâ çeviri karakteri, kendi bilgisayarınızda yapay zekâ ve bilgisayar sayısıyla ayrılır."
       - - Sesli mesajlar ve fotoğraflar her uygulamada çevriliyor mu?
-        - Sesli mesajlar ve fotoğraflardaki metin WhatsApp ve Telegram'da çevrilir. Messenger, Instagram, Discord, BAND ve Threads'da metin mesajları iki yönlü çevrilir.
-      - - Resmi WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads mu?
+        - Sesli mesajlar ve fotoğraflardaki metin WhatsApp ve Telegram'da çevrilir; fotoğraftaki metin TikTok'ta da çevrilir. Messenger, Instagram, Discord, BAND, Threads ve TikTok'ta metin mesajları iki yönlü çevrilir.
+      - - Resmi WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok mu?
         - Evet. GlotChat her uygulamanın resmi web sitesini kendi yalıtılmış oturumunda açar — bir tarayıcı gibi, sadece düzenli ve çevrilmiş. Kendi başına hiçbir şey göndermez.
       - - Mac'te veya telefonda çalışır mı?
         - GlotChat, Windows 10 / 11 için bir masaüstü uygulamasıdır. Telefonlarınız normal şekilde çalışmaya devam eder.
@@ -2097,7 +2107,7 @@ pages:
         p: Gerekirse her Messenger hesabına kendi HTTP veya SOCKS5 proxy'sini verin.
       - icon: 💬
         h: Tüm uygulamalarınız bir arada
-        p: WhatsApp, Telegram, Instagram, Discord, BAND ve Threads aynı pencerede, aynı şekilde çevrilir.
+        p: WhatsApp, Telegram, Instagram, Discord, BAND, Threads ve TikTok aynı pencerede, aynı şekilde çevrilir.
         link: all-in-one-messenger
     - type: split
       k: Birden fazla Messenger hesabı
@@ -2339,7 +2349,7 @@ pages:
 
           ## 1. GlotChat — başka dillerdeki müşteriler için en iyisi
 
-          GlotChat, Windows'ta **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads**'ı tek pencerede, her uygulamadan birden fazla hesapla çalıştırır. Farkı: her sohbet tüm yaygın dillerde **iki yönlü çevrilir**. Gelen mesajların çevirisi orijinalin altında görünür, yanıtınız göndermeden önce çevrilir — müşterinin ne okuyacağı önce gösterilir. WhatsApp ve Telegram'da sesli mesajlar ve fotoğraftaki metinler de çevrilir. Çeviriyi en iyi yapay zekâ yapar, metin saklanmaz.
+          GlotChat, Windows'ta **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok**'u tek pencerede, her uygulamadan birden fazla hesapla çalıştırır. Farkı: her sohbet tüm yaygın dillerde **iki yönlü çevrilir**. Gelen mesajların çevirisi orijinalin altında görünür, yanıtınız göndermeden önce çevrilir — müşterinin ne okuyacağı önce gösterilir. WhatsApp ve Telegram'da sesli mesajlar ve fotoğraftaki metinler de çevrilir. Çeviriyi en iyi yapay zekâ yapar, metin saklanmaz.
 
           - **Kimler için:** yurt dışı müşterisi olan satıcılar, ihracatçılar, ajanslar ve destek ekipleri.
           - **Kimler için değil:** Mac kullanıcıları ve Slack, e-posta gibi iş uygulamalarına ihtiyaç duyanlar.
@@ -2402,7 +2412,7 @@ pages:
         h: "Kısa cevaplar"
         items:
           - ["En iyi hepsi bir arada mesajlaşma uygulaması hangisi?", "İhtiyacınıza bağlı. Başka dillerdeki müşteriler için GlotChat: listede sohbetleri iki yönlü çeviren tek uygulama. Çok sayıda iş uygulaması için Rambox veya Wavebox. Ücretsiz ve açık kaynak için Ferdium."]
-          - ["Hangi hepsi bir arada mesajlaşma uygulaması mesajları çeviriyor?", "GlotChat; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads'daki her sohbeti iki yönlü, tüm yaygın dillerde, en iyi yapay zekâyla çevirir."]
+          - ["Hangi hepsi bir arada mesajlaşma uygulaması mesajları çeviriyor?", "GlotChat; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok'taki her sohbeti iki yönlü, tüm yaygın dillerde, en iyi yapay zekâyla çevirir."]
           - ["Tek uygulamada birden fazla WhatsApp hesabı kullanabilir miyim?", "Evet. Bu listedeki beş uygulamanın hepsi birden fazla WhatsApp hesabını yan yana açabilir."]
           - ["Ücretsiz bir hepsi bir arada mesajlaşma uygulaması var mı?", "Ferdium ücretsiz. Rambox, Franz ve Wavebox'ın sınırlı ücretsiz paketleri var. GlotChat 50.000 karakteri ücretsiz veriyor, sınırsız hesapla."]
       - type: related
@@ -2506,7 +2516,7 @@ pages:
         k: "GlotChat nasıl çalışır"
         h: "Resmi uygulamalar, sadece düzenli — gizli hiçbir şey yok"
         items:
-          - {icon: "✅", h: "Resmi web sürümleri", p: "Her hesap resmi WhatsApp Web, Telegram Web, Messenger, Instagram, Discord, BAND veya Threads sitesini açar — tarayıcınızda gördüğünüzün aynısı."}
+          - {icon: "✅", h: "Resmi web sürümleri", p: "Her hesap resmi WhatsApp Web, Telegram Web, Messenger, Instagram, Discord, BAND, Threads veya TikTok sitesini açar — tarayıcınızda gördüğünüzün aynısı."}
           - {icon: "🔗", h: "Resmi bağlama", p: "WhatsApp hesapları, WhatsApp'ın kendi Bağlı cihazlar özelliğiyle, telefonunuzla QR kodu okutarak bağlanır."}
           - {icon: "🤚", h: "Kendi başına asla göndermez", p: "GlotChat yalnızca sizin yazıp onayladığınızı gönderir. Bot yok, toplu mesaj yok, otomatik yanıt yok."}
           - {icon: "💻", h: "Sohbetler PC'nizde kalır", p: "Mesajlar, kişiler ve medya yalnızca bilgisayarınızda saklanır. Çevrilecek metin yapay zekâya iletilir ve saklanmaz."}
@@ -2615,7 +2625,7 @@ pages:
       - type: hero
         k: "Türkçe ↔ İngilizce"
         h1: "Türkçe ↔ İngilizce çevirmen <span class=\"grad\">WhatsApp ve Telegram için</span>"
-        lead: "Müşterileriniz İngilizce mi yazıyor? GlotChat her mesajı orijinalin altında Türkçeye çevirir — Türkçe yanıtınızı da göndermeden önce doğal bir İngilizceye dönüştürür. WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads'da, en iyi yapay zekâyla."
+        lead: "Müşterileriniz İngilizce mi yazıyor? GlotChat her mesajı orijinalin altında Türkçeye çevirir — Türkçe yanıtınızı da göndermeden önce doğal bir İngilizceye dönüştürür. WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok'ta, en iyi yapay zekâyla."
       - type: split
         k: "İngilizce konuşan müşteriler"
         h: "Türkçe okuyun, İngilizce yanıtlayın"

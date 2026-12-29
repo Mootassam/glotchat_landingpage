@@ -322,6 +322,7 @@
     });
     leave.addEventListener('click', function (e) { if (e.target === leave || (e.target.closest && e.target.closest('[data-close]'))) closeLeave(); });
   }
+
   document.addEventListener('click', function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
@@ -329,12 +330,25 @@
     if (a) { contacted = true; closeLeave(); track('telegram_click', { place: a.getAttribute('data-place') || '', plan: a.getAttribute('data-plan') || '', lang: lang }); return; }
     // real installer file grabbed (the true download conversion)
     var dl = t.closest('[data-dl]');
-    if (dl) { track('download', { place: dl.getAttribute('data-dl') || '', lang: lang }); return; }
+    if (dl) {
+      contacted = true; closeLeave(); track('download', { place: dl.getAttribute('data-dl') || '', lang: lang });
+      // the download page says so where the button was (after this click has started the file)
+      var bx = $('#dlbox');
+      if (bx) setTimeout(function () {
+        document.body.classList.add('dl-on'); $('.dlnow > div', bx).hidden = false;
+        $$('[data-dl]').forEach(function (x) { if (!bx.contains(x)) $('span > span', x).textContent = bx.dataset.again; });
+      }, 60);
+      return;
+    }
     // clicked a button that leads to the download page (download intent)
-    var cta = t.closest('a.dl[href]');
+    var dm = t.closest('.peek, .dband, .trycta, .demo-b, [data-place="exit-demo"]');
+    if (dm && !/\/download\//.test(dm.getAttribute('href') || '')) { contacted = true; track('demo_chapter', { ch: 'open-' + (dm.getAttribute('data-place') || '') }); return; }
+    var cta = t.closest('a.dl[href], a.dlo[href], a.peek, a.dband, a.promo');
     if (cta && /\/download\/?([?#]|$)/.test(cta.getAttribute('href') || '')) track('download_cta', { place: cta.getAttribute('data-place') || '', lang: lang });
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeLeave(); closeDd(); } });
+
+  window.gcTrack = track;                                          // the clickable demo (demo.js) counts its clicks too
 
   /* -------- copy buttons -------- */
   var toast = $('#toast');

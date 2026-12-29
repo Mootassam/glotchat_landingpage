@@ -240,10 +240,22 @@
   <div class="modal-box">
     <button class="modal-x" type="button" data-close aria-label="{{ ui.close }}">×</button>
     <span class="gift big" aria-hidden="true">{{ "🎁"|ico }}</span>
+{%- if page_id == 'download' %}
+    <h2 id="leaveH">{{ ui.leave.h }}</h2>
+    <p>{{ ui.leave.p }}</p>
+    <a class="btn dl lg block" href="{{ dl.url }}" download data-dl="exit" rel="nofollow">{{ icons.dl|safe }}<span><span>{{ ui.leave.btn }}</span></span></a>
+    <a class="btn tgo block" data-tg="general" data-place="exit-popup-tg" href="{{ tg }}" target="_blank" rel="noopener">{{ icon_tg|safe }}<span>{{ ui.leave.tg }}</span></a>
+{%- elif demo_link and ui.leave.demo_h %}
+    <h2 id="leaveH">{{ ui.leave.demo_h }}</h2>
+    <p>{{ ui.leave.demo_p }}</p>
+    <a class="btn dl lg block" data-place="exit-demo" href="{{ demo_link }}{{ peek.q if peek }}">{{ ui.leave.demo_btn }} →</a>
+    <a class="btn dlo block" data-place="exit-popup" href="{{ link('download') }}">{{ icons.dl|safe }}<span>{{ ui.leave.demo_dl }}</span></a>
+{%- else %}
     <h2 id="leaveH">{{ ui.leave.h }}</h2>
     <p>{{ ui.leave.p }}</p>
     <a class="btn dl lg block" data-place="exit-popup" href="{{ link('download') }}">{{ icons.dl|safe }}<span>{{ ui.leave.btn }}</span></a>
     <a class="btn tgo block" data-tg="demo" data-place="exit-popup-tg" href="{{ tg }}" target="_blank" rel="noopener">{{ icon_tg|safe }}<span>{{ ui.leave.tg }}</span></a>
+{%- endif %}
     <button class="modal-no" type="button" data-close>{{ ui.leave.no }}</button>
   </div>
 </div>

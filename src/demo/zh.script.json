@@ -1,0 +1,570 @@
+{
+ "chats": [
+  {
+   "app": "wa",
+   "acc": 0,
+   "name": "Дмитрий",
+   "place": "莫斯科",
+   "code": "RU",
+   "lang": "Russian",
+   "ln": "俄语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Здравствуйте! Эти кроссовки ещё есть в наличии?",
+     "c": "您好！这款运动鞋还有货吗？"
+    },
+    {
+     "k": "out",
+     "t": "您好，有货的，黑色和白色都有。"
+    },
+    {
+     "k": "in",
+     "t": "А сколько будет стоить 200 пар с доставкой до Москвы?",
+     "c": "200 双送到莫斯科，一共要多少钱？"
+    }
+   ],
+   "draft": {
+    "t": "200 双给您每双 12 美元，包邮到莫斯科，今天付款明天就发货。",
+    "c": "За 200 пар сделаем по 12 долларов за пару, доставка до Москвы бесплатная. Оплатите сегодня — отправим завтра.",
+    "cb": "200 双按每双 12 美元给您，免费送到莫斯科。今天付款，明天就发货。"
+   },
+   "reply": {
+    "t": "Отлично, цена подходит! Присылайте счёт.",
+    "c": "太好了，价格可以！把账单发过来吧。"
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 0,
+   "name": "Carlos",
+   "place": "墨西哥城",
+   "code": "ES",
+   "lang": "Spanish",
+   "ln": "西班牙语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Hola, ya recibí la muestra y la calidad está muy buena.",
+     "c": "你好，样品我已经收到了，质量非常好。"
+    },
+    {
+     "k": "out",
+     "t": "太好了！您打算什么时候下单？"
+    },
+    {
+     "k": "voice",
+     "len": "0:05",
+     "t": "Quiero pedir quinientas unidades, pero necesito que lleguen antes del quince de marzo.",
+     "c": "我想订 500 件，不过需要在 3 月 15 日之前到货。",
+     "a": "/assets/media/demo-voice-es.mp3"
+    }
+   ],
+   "draft": {
+    "t": "没问题，这周就安排生产，3 月 10 日左右能到。",
+    "c": "Sin problema, empezamos la producción esta semana y le llegará alrededor del 10 de marzo.",
+    "cb": "没问题，我们这周就开始生产，大约 3 月 10 日能到您那里。"
+   },
+   "reply": {
+    "t": "¡Perfecto! Mándame el contrato y hago el depósito hoy mismo.",
+    "c": "太好了！把合同发给我，我今天就付定金。"
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 0,
+   "name": "عائشة",
+   "place": "迪拜",
+   "code": "AR",
+   "lang": "Arabic",
+   "ln": "阿拉伯语",
+   "items": [
+    {
+     "k": "in",
+     "t": "السلام عليكم، هل يمكن طباعة شعارنا على العبوة؟",
+     "c": "您好，包装上可以印我们的标志吗？"
+    },
+    {
+     "k": "out",
+     "t": "可以的，300 件起订。"
+    },
+    {
+     "k": "photo",
+     "t": "تفاصيل الطلب\nعلب صغيرة: 300\nعلب كبيرة: 200",
+     "c": "订单明细\n小盒：300 个\n大盒：200 个"
+    }
+   ],
+   "draft": {
+    "t": "收到，小盒 300 个，大盒 200 个。两天内给您看设计图。",
+    "c": "وصلني طلبك: 300 علبة صغيرة و200 علبة كبيرة. سنرسل لك التصميم خلال يومين.",
+    "cb": "收到您的订单：300 个小盒，200 个大盒。我们两天内把设计图发给您。"
+   },
+   "reply": {
+    "t": "ممتاز، شكرًا لك!",
+    "c": "太好了，谢谢你！"
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 1,
+   "name": "Emma",
+   "place": "伦敦",
+   "code": "EN",
+   "lang": "English",
+   "ln": "英语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Hi! I ordered a dress last week but it still hasn't shipped. What's going on?",
+     "c": "你好！我上周订了一条裙子，到现在还没发货，怎么回事？"
+    },
+    {
+     "k": "out",
+     "t": "您好，我马上帮您查一下。"
+    },
+    {
+     "k": "photo",
+     "t": "Order No. 1042\nBlue dress, size M\nPaid: December 20",
+     "c": "订单号 1042\n蓝色连衣裙，M 码\n付款日期：12 月 20 日"
+    },
+    {
+     "k": "in",
+     "t": "Thanks. I need it for a wedding on Saturday, so I'm getting a bit nervous.",
+     "c": "谢谢。我周六参加婚礼要穿，所以有点着急。"
+    }
+   ],
+   "draft": {
+    "t": "亲，已经帮您改成加急快递了，周四就能到，运费我们来出。",
+    "c": "Hi dear, we've upgraded your order to express shipping. It will arrive on Thursday, and the shipping is on us.",
+    "cb": "亲，我们已经把您的订单升级为加急快递，周四就会送到，运费由我们承担。"
+   },
+   "reply": {
+    "t": "Oh wow, you're a lifesaver! Thank you so much!",
+    "c": "哇，你真是帮了我大忙！太感谢了！"
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 1,
+   "name": "Mehmet",
+   "place": "伊斯坦布尔",
+   "code": "TR",
+   "lang": "Turkish",
+   "ln": "土耳其语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Merhaba, bu çantanın kahverengisi var mı?",
+     "c": "你好，这款包有棕色的吗？"
+    },
+    {
+     "k": "out",
+     "t": "有的，棕色今天刚到货。"
+    },
+    {
+     "k": "voice",
+     "t": "Harika. İki tane alırsam indirim olur mu?",
+     "c": "太好了。买两个有优惠吗？",
+     "len": "0:04",
+     "a": "/assets/media/demo-voice-tr.mp3"
+    }
+   ],
+   "draft": {
+    "t": "两个给您打九折，再送一个小钱包。",
+    "c": "İki tane alırsanız yüzde 10 indirim yapıyoruz, yanında küçük bir cüzdan da hediye.",
+    "cb": "买两个给您打九折，另外还送一个小钱包。"
+   },
+   "reply": {
+    "t": "Tamam, anlaştık! Adresimi yazıyorum.",
+    "c": "好，成交！我把地址发给你。"
+   }
+  },
+  {
+   "app": "tg",
+   "acc": 0,
+   "name": "Алина",
+   "place": "喀山",
+   "code": "RU",
+   "lang": "Russian",
+   "ln": "俄语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Добрый день! Вы работаете с дропшиппингом?",
+     "c": "您好！你们支持一件代发吗？"
+    },
+    {
+     "k": "out",
+     "t": "支持的，一件也可以发。"
+    },
+    {
+     "k": "voice",
+     "t": "Супер. А можно без вашего логотипа на посылке?",
+     "c": "太好了。包裹上可以不印你们的标志吗？",
+     "len": "0:04",
+     "a": "/assets/media/demo-voice-ru.mp3"
+    }
+   ],
+   "draft": {
+    "t": "可以，我们用普通包装，不放广告，也不放价格单。",
+    "c": "Да, отправляем в обычной упаковке, без рекламы и без ценников.",
+    "cb": "可以，我们用普通包装发货，不放广告，也不放价格标签。"
+   },
+   "reply": {
+    "t": "То что нужно. Давайте начнём с десяти заказов.",
+    "c": "正合我意。那就先从 10 单开始吧。"
+   }
+  },
+  {
+   "app": "tg",
+   "acc": 0,
+   "name": "Camille",
+   "place": "里昂",
+   "code": "FR",
+   "lang": "French",
+   "ln": "法语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Bonjour, vous pouvez m'envoyer le catalogue de la nouvelle collection ?",
+     "c": "您好，能把新系列的产品目录发给我吗？"
+    },
+    {
+     "k": "out",
+     "t": "您好，稍等，马上发给您。"
+    },
+    {
+     "k": "voice",
+     "t": "Merci ! On cherche surtout des sacs en cuir pour notre boutique.",
+     "c": "谢谢！我们主要想给店里找皮包。",
+     "len": "0:04",
+     "a": "/assets/media/demo-voice-fr.mp3"
+    },
+    {
+     "k": "photo",
+     "t": "Liste pour la boutique\n10 sacs noirs\n5 sacs marron",
+     "c": "店铺采购清单\n黑色包 10 个\n棕色包 5 个"
+    }
+   ],
+   "draft": {
+    "t": "真皮包有 30 多款，您先选几款，我给您寄样品。",
+    "c": "Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous envoie des échantillons.",
+    "cb": "我们有 30 多款真皮包。您先选几款，我给您寄样品。"
+   },
+   "reply": {
+    "t": "Très bien, je regarde ça ce soir et je vous dis.",
+    "c": "好的，我今晚看一下再告诉您。"
+   }
+  },
+  {
+   "app": "ms",
+   "acc": 0,
+   "name": "João",
+   "place": "圣保罗",
+   "code": "PT",
+   "lang": "Portuguese",
+   "ln": "葡萄牙语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Oi! Vocês entregam no Brasil?",
+     "c": "嗨！你们能送到巴西吗？"
+    },
+    {
+     "k": "out",
+     "t": "可以的，大概 10 到 15 天。"
+    },
+    {
+     "k": "in",
+     "t": "E o imposto? Já está incluso no preço?",
+     "c": "那税呢？价格里已经包含了吗？"
+    }
+   ],
+   "draft": {
+    "t": "价格已经包税了，收货时不用再付任何费用。",
+    "c": "O preço já inclui os impostos, você não paga mais nada na entrega.",
+    "cb": "价格已经包含税费，收货时您不用再付任何费用。"
+   },
+   "reply": {
+    "t": "Aí sim! Vou querer três.",
+    "c": "这就对了！我要三个。"
+   }
+  },
+  {
+   "app": "ig",
+   "acc": 0,
+   "name": "Sofia",
+   "place": "米兰",
+   "code": "IT",
+   "lang": "Italian",
+   "ln": "意大利语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Ciao! Adoro questa felpa, posso ordinarla per il mio negozio?",
+     "c": "你好！我超喜欢这款卫衣，可以给我的店订货吗？"
+    },
+    {
+     "k": "out",
+     "t": "当然可以，请把需要的尺码发给我。"
+    },
+    {
+     "k": "in",
+     "t": "Ordine felpe\nTaglia M, nero: 20 pezzi\nTaglia L, bianco: 15 pezzi",
+     "c": "卫衣订单\nM 码，黑色：20 件\nL 码，白色：15 件"
+    }
+   ],
+   "draft": {
+    "t": "收到，M 码黑色 20 件，L 码白色 15 件，明天就可以发货。",
+    "c": "Ricevuto: 20 pezzi taglia M in nero e 15 pezzi taglia L in bianco. Possiamo spedire già domani.",
+    "cb": "收到：M 码黑色 20 件，L 码白色 15 件。我们明天就可以发货。"
+   },
+   "reply": {
+    "t": "Perfetto, grazie mille!",
+    "c": "太好了，非常感谢！"
+   }
+  },
+  {
+   "app": "dc",
+   "acc": 0,
+   "name": "Leon",
+   "place": "柏林",
+   "code": "DE",
+   "lang": "German",
+   "ln": "德语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Hey, gibt es die schwarze Mütze auch mit Logo vorne?",
+     "c": "嘿，那款黑色帽子有前面带标志的吗？"
+    },
+    {
+     "k": "out",
+     "t": "有的，前面和侧面都可以绣。"
+    },
+    {
+     "k": "in",
+     "t": "Nice. Wir bräuchten 40 Stück für unser Team. Geht da was beim Preis?",
+     "c": "不错。我们团队需要 40 顶，价格能优惠点吗？"
+    }
+   ],
+   "draft": {
+    "t": "40 顶给您打八折，绣标志免费。",
+    "c": "Bei 40 Stück bekommt ihr 20 % Rabatt, und das Logo sticken wir kostenlos.",
+    "cb": "40 顶给你们打八折，标志我们免费绣。"
+   },
+   "reply": {
+    "t": "Top, so machen wir das!",
+    "c": "太棒了，就这么定了！"
+   }
+  },
+  {
+   "app": "band",
+   "acc": 0,
+   "name": "지민",
+   "place": "首尔",
+   "code": "KO",
+   "lang": "Korean",
+   "ln": "韩语",
+   "items": [
+    {
+     "k": "in",
+     "t": "안녕하세요, 이 화장품 세트 아직 구매할 수 있나요?",
+     "c": "您好，这个化妆品套装还能买吗？"
+    },
+    {
+     "k": "out",
+     "t": "可以的，现在还有活动价。"
+    },
+    {
+     "k": "in",
+     "t": "피부가 예민한 편인데 괜찮을까요?",
+     "c": "我皮肤比较敏感，可以用吗？"
+    }
+   ],
+   "draft": {
+    "t": "建议先在手腕上试用一下，没问题再用到脸上。",
+    "c": "먼저 손목에 테스트해 보시고, 괜찮으면 얼굴에 사용하시는 걸 추천드려요.",
+    "cb": "建议您先在手腕上试一下，没问题再用到脸上。"
+   },
+   "reply": {
+    "t": "친절한 답변 감사합니다. 두 세트 주문할게요!",
+    "c": "谢谢您的耐心解答，我要订两套！"
+   }
+  },
+  {
+   "app": "th",
+   "acc": 0,
+   "name": "ゆい",
+   "place": "大阪",
+   "code": "JA",
+   "lang": "Japanese",
+   "ln": "日语",
+   "items": [
+    {
+     "k": "in",
+     "t": "はじめまして。投稿で見たマグカップ、日本にも発送できますか？",
+     "c": "您好，初次联系。在帖子里看到的马克杯，可以寄到日本吗？"
+    },
+    {
+     "k": "out",
+     "t": "可以的，大约一周送到。"
+    },
+    {
+     "k": "in",
+     "t": "プレゼント用に包んでもらうことはできますか？",
+     "c": "可以包装成礼物吗？"
+    }
+   ],
+   "draft": {
+    "t": "可以免费做礼品包装，还能附上一张手写卡片。",
+    "c": "無料でギフト包装いたします。手書きのメッセージカードもお付けできます。",
+    "cb": "我们免费为您做礼品包装，还可以附上手写的留言卡片。"
+   },
+   "reply": {
+    "t": "嬉しいです！ぜひお願いします。",
+    "c": "太开心了！那就拜托您了。"
+   }
+  },
+  {
+   "app": "tt",
+   "acc": 0,
+   "name": "Linh",
+   "place": "河内",
+   "code": "VI",
+   "lang": "Vietnamese",
+   "ln": "越南语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Shop ơi, mẫu trong video còn size S không ạ?",
+     "c": "老板，视频里那款还有 S 码吗？"
+    },
+    {
+     "k": "out",
+     "t": "有的，S 码还剩最后几件。"
+    },
+    {
+     "k": "in",
+     "t": "Em cao 1m58, nặng 48kg thì mặc size S vừa không ạ?",
+     "c": "我身高 158，体重 48 公斤，穿 S 码合适吗？"
+    },
+    {
+     "k": "photo",
+     "t": "Bảng size S\nCao: 155–160 cm\nNặng: 45–50 kg",
+     "c": "S 码尺码表\n身高：155–160 厘米\n体重：45–50 公斤"
+    }
+   ],
+   "draft": {
+    "t": "正合适，如果不合身，七天内可以换货。",
+    "c": "Vừa đẹp luôn ạ! Nếu mặc không vừa, bạn có thể đổi hàng trong vòng 7 ngày nhé.",
+    "cb": "正合适！如果穿着不合身，您可以在 7 天内换货。"
+   },
+   "reply": {
+    "t": "Dạ vậy chốt cho em một cái nha shop!",
+    "c": "好的，那我要一件，老板！"
+   }
+  }
+ ],
+ "templates": [
+  {
+   "cat": "物流",
+   "title": "发货时间",
+   "t": "您好，付款后 24 小时内发货，发货后我会把物流单号发给您。",
+   "c": {
+    "Russian": "Здравствуйте! Отправляем в течение 24 часов после оплаты, а трек-номер я сразу вам пришлю.",
+    "Spanish": "¡Hola! Enviamos en las 24 horas siguientes al pago y después le paso el número de seguimiento.",
+    "Arabic": "مرحبًا، نشحن الطلب خلال 24 ساعة من الدفع، ثم أرسل لك رقم التتبع.",
+    "English": "Hi! We ship within 24 hours of payment, and I'll send you the tracking number once it's on its way.",
+    "Turkish": "Merhaba, ödemeden sonra 24 saat içinde kargoya veriyoruz, ardından takip numarasını size gönderirim.",
+    "French": "Bonjour, nous expédions dans les 24 heures après le paiement, puis je vous envoie le numéro de suivi.",
+    "Portuguese": "Olá! Enviamos em até 24 horas após o pagamento e depois te passo o código de rastreio.",
+    "Italian": "Ciao! Spediamo entro 24 ore dal pagamento, poi ti mando il numero di tracciamento.",
+    "German": "Hallo! Wir versenden innerhalb von 24 Stunden nach Zahlungseingang, danach schicke ich dir die Sendungsnummer.",
+    "Korean": "안녕하세요, 결제 후 24시간 이내에 발송되며, 발송되면 운송장 번호를 보내드릴게요.",
+    "Japanese": "こんにちは。お支払い後24時間以内に発送し、発送後に追跡番号をお送りします。",
+    "Vietnamese": "Chào bạn, bên mình gửi hàng trong vòng 24 giờ sau khi thanh toán, gửi xong mình sẽ nhắn mã vận đơn cho bạn."
+   },
+   "cb": {
+    "Russian": "您好！付款后 24 小时内发货，物流单号我会马上发给您。",
+    "Spanish": "您好！付款后 24 小时内发货，之后我把物流单号发给您。",
+    "Arabic": "您好，付款后 24 小时内发货，然后我把物流单号发给您。",
+    "English": "您好！我们在付款后 24 小时内发货，寄出后我会把物流单号发给您。",
+    "Turkish": "您好，付款后 24 小时内发货，随后我把物流单号发给您。",
+    "French": "您好，付款后 24 小时内发货，然后我把物流单号发给您。",
+    "Portuguese": "您好！付款后 24 小时内发货，之后我把物流单号发给您。",
+    "Italian": "你好！付款后 24 小时内发货，之后我把物流单号发给你。",
+    "German": "你好！收到付款后 24 小时内发货，之后我把物流单号发给你。",
+    "Korean": "您好，付款后 24 小时内发货，发货后我会把运单号发给您。",
+    "Japanese": "您好。付款后 24 小时内发货，发货后把追踪号码发给您。",
+    "Vietnamese": "您好，付款后 24 小时内发货，寄出后我把运单号发给您。"
+   }
+  },
+  {
+   "cat": "付款",
+   "title": "付款方式",
+   "t": "支持银行转账、PayPal 和 USDT，您方便用哪种？",
+   "c": {
+    "Russian": "Принимаем банковский перевод, PayPal и USDT. Как вам удобнее?",
+    "Spanish": "Aceptamos transferencia bancaria, PayPal y USDT. ¿Cuál le viene mejor?",
+    "Arabic": "نقبل التحويل البنكي وPayPal وUSDT، أيّها أنسب لك؟",
+    "English": "We accept bank transfer, PayPal and USDT. Which works best for you?",
+    "Turkish": "Banka havalesi, PayPal ve USDT kabul ediyoruz. Hangisi sizin için daha uygun?",
+    "French": "Nous acceptons le virement bancaire, PayPal et l'USDT. Qu'est-ce qui vous arrange le mieux ?",
+    "Portuguese": "Aceitamos transferência bancária, PayPal e USDT. Qual fica melhor para você?",
+    "Italian": "Accettiamo bonifico, PayPal e USDT. Quale preferisci?",
+    "German": "Wir akzeptieren Überweisung, PayPal und USDT. Was passt dir am besten?",
+    "Korean": "계좌이체, PayPal, USDT 모두 가능합니다. 어떤 방법이 편하세요?",
+    "Japanese": "銀行振込、PayPal、USDTに対応しています。どちらがご都合よろしいですか？",
+    "Vietnamese": "Bên mình nhận chuyển khoản ngân hàng, PayPal và USDT. Bạn tiện dùng cách nào ạ?"
+   },
+   "cb": {
+    "Russian": "我们支持银行转账、PayPal 和 USDT，您怎么付更方便？",
+    "Spanish": "我们接受银行转账、PayPal 和 USDT，哪种对您更方便？",
+    "Arabic": "我们接受银行转账、PayPal 和 USDT，哪种最适合您？",
+    "English": "我们接受银行转账、PayPal 和 USDT，哪种对您最方便？",
+    "Turkish": "我们接受银行转账、PayPal 和 USDT，哪种对您更合适？",
+    "French": "我们接受银行转账、PayPal 和 USDT，哪种对您最方便？",
+    "Portuguese": "我们接受银行转账、PayPal 和 USDT，哪种对您更方便？",
+    "Italian": "我们接受银行转账、PayPal 和 USDT，你想用哪种？",
+    "German": "我们接受银行转账、PayPal 和 USDT，哪种最适合你？",
+    "Korean": "银行转账、PayPal、USDT 都可以，您用哪种方便？",
+    "Japanese": "支持银行转账、PayPal 和 USDT，您用哪种方便？",
+    "Vietnamese": "我们接受银行转账、PayPal 和 USDT，您方便用哪种？"
+   }
+  },
+  {
+   "cat": "售后",
+   "title": "换货保障",
+   "t": "收到货后 7 天内有任何问题，我们免费换货。",
+   "c": {
+    "Russian": "Если в течение 7 дней после получения возникнут любые проблемы, обменяем товар бесплатно.",
+    "Spanish": "Si hay cualquier problema en los 7 días después de recibirlo, se lo cambiamos gratis.",
+    "Arabic": "إذا ظهرت أي مشكلة خلال 7 أيام من الاستلام، نستبدل المنتج مجانًا.",
+    "English": "If there's any problem within 7 days of delivery, we'll exchange it for free.",
+    "Turkish": "Ürünü aldıktan sonra 7 gün içinde bir sorun olursa ücretsiz değiştiriyoruz.",
+    "French": "Au moindre problème dans les 7 jours après la réception, nous échangeons l'article gratuitement.",
+    "Portuguese": "Se tiver qualquer problema em até 7 dias após receber, trocamos de graça.",
+    "Italian": "Per qualsiasi problema entro 7 giorni dalla consegna, il cambio è gratuito.",
+    "German": "Falls innerhalb von 7 Tagen nach Erhalt etwas nicht stimmt, tauschen wir kostenlos um.",
+    "Korean": "상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다.",
+    "Japanese": "商品到着後7日以内に何か問題があれば、無料で交換いたします。",
+    "Vietnamese": "Trong vòng 7 ngày sau khi nhận hàng, nếu có vấn đề gì bên mình đổi hàng miễn phí."
+   },
+   "cb": {
+    "Russian": "收到货后 7 天内如有任何问题，我们免费换货。",
+    "Spanish": "收到货后 7 天内有任何问题，我们免费给您换货。",
+    "Arabic": "收货后 7 天内出现任何问题，我们免费更换产品。",
+    "English": "收货后 7 天内有任何问题，我们免费换货。",
+    "Turkish": "收到货后 7 天内如果有问题，我们免费换货。",
+    "French": "收货后 7 天内有任何问题，我们免费换货。",
+    "Portuguese": "收到货后 7 天内有任何问题，我们免费换货。",
+    "Italian": "收货后 7 天内有任何问题，免费换货。",
+    "German": "收到货后 7 天内如有问题，我们免费换货。",
+    "Korean": "收到商品后 7 天内有问题，我们免费换货。",
+    "Japanese": "收到商品后 7 天内如有任何问题，我们免费换货。",
+    "Vietnamese": "收到货后 7 天内有任何问题，我们免费换货。"
+   }
+  }
+ ]
+}

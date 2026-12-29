@@ -1,6 +1,70 @@
 # GENERATED from zh.yaml by src/make_zh_hant.py: do not edit by hand.
 # GlotChat website — zh (structure follows en.yaml; updated with src/merge_content.py and src/apply_apps.py)
 ui:
+  demo:      # the clickable GlotChat on the home page (chats: src/demo/zh.json)
+    tag: 可點選演示
+    chat: 示例聊天
+    cap: 點一點試試：切換應用、帳號、聊天和 AI。這裡是示例對話，不會真的發出訊息。
+    account: 我的帳號
+    accounts: {wa: [外貿客戶, 零售客戶], tg: [海外代理], ms: [店鋪客服], ig: [品牌號], dc: [社群], band: [韓國客戶], th: [日本客戶], tt: [直播間]}
+    add: 新增帳號
+    online: 線上
+    typing: 正在輸入…
+    today: 今天
+    mine: 中文
+    photo: "[圖片]"
+    voice: "[語音]"
+    play: 播放語音
+    pause: 暫停
+    tr_voice: 翻譯語音
+    tr_photo: 翻譯圖片
+    orig: 原文
+    back: 回譯
+    change: 換一個 AI
+    send_as: "以{l}傳送"
+    send: 傳送
+    close: 關閉
+    write: 輸入訊息…
+    end: 現在翻譯您自己的客戶訊息
+    end_p: 免費送 5 萬字元，無需信用卡
+    peek_h: 點一下，親自試試
+    peek_p: 線上體驗，無需下載
+    peek_live: 示例對話
+    hero_btn: 先線上體驗，無需下載
+    band_h: 還沒決定？先在網頁上點一點，馬上就明白
+    band_p: 和真實軟體一樣的介面，示例對話，不用註冊。
+    band_btn: 免費線上體驗
+    get: 免費下載
+    h_send: 點選傳送
+    h_ai: 點這裡換 AI
+    h_go: 滿意就傳送
+    h_tr: 點這裡
+    h_voice: 看看語音怎麼翻譯
+    h_photo: 再看看圖片
+    h_app: 現在自己試試其他應用
+    guide: 新手引導
+    skip: 跳過
+    pop_h: 下載 GlotChat，翻譯您自己的訊息
+    pop_p: 免費送 5 萬字元，無需信用卡。
+    later: 繼續看演示
+    # the full page /zh/demo/ (the real screens) and its button on the home page
+    home_h: 不用下載，先在網頁上體驗 GlotChat
+    home_p: 和真實軟體一樣的介面：切換應用和帳號，試試 AI 翻譯、快捷回覆、世界時鐘和代理設定。
+    home_btn: 免費線上體驗
+    page_title: GlotChat 線上體驗：無需下載，直接點選試用
+    page_desc: 在瀏覽器裡體驗 GlotChat 的真實介面：WhatsApp、Telegram 等 8 款應用、多帳號、AI 翻譯、語音和圖片翻譯、快捷回覆。示例對話，無需註冊。
+    tag2: 線上演示 · 示例對話
+    clocks: 世界時鐘
+    clock_list: [[ru, Europe/Moscow, 莫斯科], [mx, America/Mexico_City, 墨西哥城], [ae, Asia/Dubai, 迪拜], [gb, Europe/London, 倫敦]]
+    min: 最小化
+    max: 全屏
+    reopen: 開啟 GlotChat
+    chats: 聊天
+    quick: 快捷回覆
+    need: 下載後可用
+    login_h: 下載後就可以登入您的帳號
+    login_p: 每個帳號都有獨立空間，互不影響。演示頁面不能登入真實帳號。
+    why: {app: 下載 GlotChat 後可用, type: 下載 GlotChat，翻譯您自己的訊息, lang: 下載後可以選擇任何語言, plan: 先免費試用，滿意再買, proxy: 下載後可以使用您自己的代理}
   skip: 跳到正文
   nav_label: 主導航
   menu: 選單
@@ -40,7 +104,7 @@ ui:
     tt: "TikTok 私信翻譯"
     tt_s: "TikTok 私信，多帳號 + 翻譯"
     aitr: "AI 聊天翻譯"
-    aitr_s: "Claude、ChatGPT、Qwen 頂級 AI 翻譯 + 一鍵改錯"
+    aitr_s: "DeepSeek、ChatGPT、Gemini 頂級 AI 翻譯 + 一鍵改錯"
     alt: "Rambox 替代軟體"
     buy: "購買方法"
     safe: "安全嗎？"
@@ -136,7 +200,7 @@ ui:
   ai_sec:
     k: "AI 翻譯"
     h: "全球頂級 AI 為你翻譯 —— <span class=\"grad\">每個套餐都有</span>"
-    p: "很多聊天翻譯軟體給最便宜的套餐配弱翻譯引擎。GlotChat 人人都用 Claude、ChatGPT 和 Qwen —— 免費試用也一樣。"
+    p: "很多聊天翻譯軟體給最便宜的套餐配弱翻譯引擎。GlotChat 人人都用 DeepSeek、ChatGPT、Gemini、Claude 和 Qwen —— 免費試用也一樣。"
     every: "所有套餐 · 免費試用也有"
     pro: "專業版和企業版"
     pc_name: "Gemini"
@@ -160,7 +224,7 @@ ui:
     them: "其他聊天翻譯軟體"
     rows:
     - ["免費試用", "2 萬字元", "5 萬字元"]
-    - ["最便宜套餐的翻譯引擎", "有道", "Claude、ChatGPT 和 Qwen"]
+    - ["最便宜套餐的翻譯引擎", "有道", "DeepSeek、ChatGPT、Gemini、Claude 和 Qwen"]
     - ["GPT 級別翻譯", "$48 買 150 萬字元", "每月 $15，200 萬字元"]
     - ["500 萬字元", "450 萬字元要 $128–188", "每月 $29"]
     - ["DeepL", "只有 $70 的套餐才有", "所有付費套餐都能用自己的 DeepL 金鑰"]
@@ -170,7 +234,7 @@ ui:
   plan_f:
     apps_all: "包含所有應用"
     translate: 文字、語音和圖片翻譯
-    engines: "Claude、ChatGPT 和 Qwen 翻譯"
+    engines: "DeepSeek、ChatGPT、Gemini、Claude 和 Qwen 翻譯"
     extras: "+ 更多每月字元"
     no_extras: "標準字元額度"
     templates: 快捷回覆 · 簡體中文、英文、俄文介面
@@ -186,7 +250,7 @@ ui:
   guarantee: "14 天退款保證 —— 放心購買，無需任何理由。"
   final:
     h: 你的下一位海外客戶，正在輸入訊息。
-    p: 下載 GlotChat，點選「開始免費試用」，新增你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
+    p: 下載 GlotChat，開始免費試用，新增你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
     k: 免費送 5 萬字元
     tg: 在 Telegram 上聯絡我們
     points:
@@ -201,10 +265,15 @@ ui:
   qr_alt: 開啟 Telegram @GlotChat 的 QR Code
   fab: 有疑問？聯絡我們
   mbar: 諮詢
+  trustline: ["無需信用卡", "聊天記錄只在你的電腦上", "隨時可解除安裝"]
   leave:
     h: 先別走——免費試用一下
-    p: 下載 GlotChat，在軟體裡一鍵開始免費試用：送 5 萬字元 AI 翻譯，帳號不限 — 無需付款，不限時間。
+    p: 下載 GlotChat，免費送 5 萬字元 AI 翻譯，帳號不限 —— 無需付款，不限時間。
     btn: 下載並免費試用
+    demo_h: 還不想下載？先線上試 1 分鐘
+    demo_p: 不用下載，不用註冊。點一點，看看俄語、阿拉伯語、西班牙語客戶的訊息怎麼變成中文。
+    demo_btn: 免費線上體驗
+    demo_dl: 直接下載 Windows 版
     'no': 不用了，謝謝
     tg: 或者問我們一個問題
   footer:
@@ -221,7 +290,7 @@ ui:
   - 8 個應用一個視窗
   - 全球主流語言
   - 免費送 5 萬字元
-  app_description: "多合一聚合聊天軟體（Windows 桌面版）：在一個視窗中執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號（每個帳號獨立隔離，可單獨設定通知和代理），用 Claude、ChatGPT、Qwen 等頂級 AI 翻譯聊天，支援全球主流語言（WhatsApp 和 Telegram 還可翻譯語音和圖片文字），傳送前可核對譯文。"
+  app_description: "多合一聚合聊天軟體（Windows 桌面版）：在一個視窗中執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號（每個帳號獨立隔離，可單獨設定通知和代理），用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯聊天，支援全球主流語言（WhatsApp 和 Telegram 還可翻譯語音和圖片文字），傳送前可核對譯文。"
   feature_list:
   - 一個視窗執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號
   - 每個帳號獨立會話，可單獨設定代理
@@ -233,7 +302,7 @@ ui:
   - 圖片文字識別並翻譯（OCR）
   - 品牌名「不翻譯」列表
   - 快捷回覆模板
-  - Claude、ChatGPT、Qwen、Gemini 頂級 AI 翻譯（訊息不儲存）
+  - DeepSeek、ChatGPT、Gemini、Claude、Qwen 頂級 AI 翻譯（訊息不儲存）
   - 簡體中文、英文和俄文介面
   msg:
     general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多開 + 翻譯），可以介紹一下嗎？
@@ -253,7 +322,7 @@ ui:
     os_short: Windows 10 和 11（64 位）
     no_admin: 無需管理員許可權
     alt_html: 下載遇到問題？我們可以在 Telegram 上直接傳送安裝檔案：
-    card_sub: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多開翻譯（電腦版）
+    card_sub: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads、TikTok 多開翻譯（電腦版）
     sha: SHA-256 校驗值
     copy_sha: 複製校驗值
     phone_h: 在手機上瀏覽？
@@ -276,7 +345,7 @@ ui:
       act_title: 歡迎使用 GlotChat
       act_sub: 免費試用 GlotChat：5 萬字元 AI 翻譯（約 500 條訊息），帳號不限。無需信用卡，不限時間。
       act_trial: 開始免費試用
-      act_mid: 立即開始 · Claude、ChatGPT 和 Qwen · 帳號不限 · 每台電腦可試用一次
+      act_mid: 立即開始 · DeepSeek、ChatGPT、Gemini、Claude 和 Qwen · 帳號不限 · 每台電腦可試用一次
       act_btn: 我已經有啟用碼
     autoupdate: 會自動更新到最新版本
   apps_label: 支援的應用
@@ -294,11 +363,11 @@ pages:
     icon: 🏠
     blocks:
     - type: hero_home
-      eyebrow: "7 款聊天應用 · Claude、ChatGPT、Qwen 翻譯 · 全球主流語言"
+      eyebrow: "8 款聊天應用 · DeepSeek、ChatGPT、Gemini 翻譯 · 全球主流語言"
       h1: "多合一聊天軟體，<span class=\"grad\">AI 自動翻譯</span>"
       lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok —— 每個應用想開多少帳號都行 —— 全部在電腦上的一個視窗裡。客戶的訊息用中文閱讀，回覆用客戶的語言發出，傳送前就知道對方會讀到什麼。"
       points:
-      - {v: "7 合 1", t: "聊天應用，一個視窗"}
+      - {v: "8 合 1", t: "聊天應用，一個視窗"}
       - {v: "AI", t: "自動翻譯每條訊息"}
       - {v: "不限", t: "帳號數量"}
       - {v: "5 倍", t: "比競爭對手便宜"}
@@ -357,8 +426,8 @@ pages:
       items:
       - - 下載 GlotChat
         - 從本網站下載 Windows 安裝包，大約 1 分鐘裝好 —— 不需要管理員許可權。
-      - - 一鍵開始免費試用
-        - 開啟 GlotChat，點選「開始免費試用」。立即獲得 5 萬字元 AI 翻譯 —— 無需付款，也不用發訊息。
+      - - 開始免費試用
+        - 開啟 GlotChat，點選「開始免費試用」，免費送 5 萬字元 AI 翻譯 —— 無需付款。
       - - 滿意再購買
         - 用 USDT 付款，獲得授權碼。帳號和設定全部保留 —— 不需要重新設定。
       cta: 免費下載 · 送 5 萬字元
@@ -366,7 +435,7 @@ pages:
       lean: true
       k: 價格
       h: 簡單透明的套餐，先免費試用
-      p: 每個套餐都包含全部 8 個應用、Claude、ChatGPT 和 Qwen 翻譯以及全部更新。先免費用 5 萬字元 —— 滿意再付款。
+      p: 每個套餐都包含全部 8 個應用、DeepSeek、ChatGPT、Gemini、Claude 和 Qwen 翻譯以及全部更新。先免費用 5 萬字元 —— 滿意再付款。
       more: 檢視套餐詳細對比
       soft: false
     - type: faq
@@ -374,7 +443,7 @@ pages:
       h: 常見問題解答
       items:
       - - 有免費試用嗎？
-        - 有。下載 GlotChat，開啟後點選「開始免費試用」，立即獲得 5 萬字元 AI 翻譯和不限數量的帳號，無需付款，不限時間。滿意的話購買套餐，所有帳號和設定都會保留。
+        - 有。下載 GlotChat，開啟後點選「開始免費試用」，就能獲得 5 萬字元 AI 翻譯和不限數量的帳號，無需付款，不限時間。滿意的話購買套餐，所有帳號和設定都會保留。
       - - 支援哪些應用？
         - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND、Threads 和 TikTok —— 每個應用都可以新增多個帳號，全部在一個視窗裡。所有應用的聊天都雙向翻譯；語音和圖片翻譯在 WhatsApp 和 Telegram 中可用。
       - - 我的帳號安全嗎？
@@ -402,12 +471,12 @@ pages:
     keywords: GlotChat價格,WhatsApp多開軟體價格,WhatsApp翻譯軟體價格,Telegram多開軟體
     short: 價格
     icon: 💳
-    og_heading: 按月或按年付費，每個套餐都有 Claude 和 ChatGPT，免費送 5 萬字元
+    og_heading: 按月或按年付費，每個套餐都有 DeepSeek 和 ChatGPT，免費送 5 萬字元
     blocks:
     - type: hero
       k: 價格
       h1: 按月或按年付費，<span class="grad">先免費試用</span>
-      lead: 按月付費 $15 起，按年付費最多省 17%。每個套餐都有 Claude、ChatGPT、Qwen 翻譯，全部應用、全部更新。先免費用 5 萬字元 —— 無需信用卡，不限時間，也不用取消。
+      lead: 按月付費 $15 起，按年付費最多省 17%。每個套餐都有 DeepSeek、ChatGPT、Gemini、Claude、Qwen 翻譯，全部應用、全部更新。先免費用 5 萬字元 —— 無需信用卡，不限時間，也不用取消。
       cta2:
       - '#pricing'
       - 檢視套餐
@@ -415,7 +484,7 @@ pages:
       engines: false
       soft: false
       k: 套餐
-      h: 按你使用的帳號數量選擇
+      h: 按你每月的翻譯量選擇
       p: 所有套餐每個應用都不限帳號：WhatsApp、Telegram、Instagram 等等。
     - type: table
       k: 套餐對比
@@ -429,14 +498,14 @@ pages:
       rows:
       - ["每月價格", "$15", "$29", "$59"]
       - ["每年價格", "$150", "$290", "$590"]
-      - ["AI 翻譯（每月）<br><small>Claude · ChatGPT · Qwen</small>", "200 萬字元", "500 萬字元", "1200 萬字元"]
+      - ["AI 翻譯（每月）<br><small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small>", "200 萬字元", "500 萬字元", "1200 萬字元"]
       - ["每個應用的帳號數量", "不限", "不限", "不限"]
       - ["電腦數量", "1", "1", "最多 3 台"]
     - type: faq
       k: 付款問題
       h: 付款、續費和升級
       items:
-        - ["免費試用怎麼用？", "下載並安裝 GlotChat，然後在軟體裡點選「開始免費試用」。試用立即開始：5 萬字元 AI 翻譯（約 500 條訊息），帳號不限，不限時間。不需要任何付款資訊，每台電腦可以免費試用一次。"]
+        - ["免費試用怎麼用？", "下載並安裝 GlotChat，然後在軟體裡點選「開始免費試用」。免費送：5 萬字元 AI 翻譯（約 500 條訊息），帳號不限，不限時間。不需要任何付款資訊，每台電腦可以免費試用一次。"]
         - ["怎麼付款？", "使用 USDT（TRC20、BEP20 或 ERC20），可按月或按年付費。我們在 Telegram 上發給你付款地址，收到付款後立即傳送授權碼。"]
         - ["一個月或一年到期後怎麼辦？", "按同樣的價格續費 —— 新的時間會加在當前套餐之後，一天也不會少。你的帳號、聊天和設定一直儲存在你的電腦上。"]
         - ["可以升級或增加電腦嗎？", "可以，隨時都行。只需補差價（按剩餘時間計算）。需要更多電腦或終身授權，可以向我們要定製報價。"]
@@ -452,7 +521,7 @@ pages:
     - type: hero
       k: WhatsApp 翻譯器（電腦版）
       h1: 每個 WhatsApp 聊天都能翻譯 —— <span class="grad">雙向翻譯，就在 WhatsApp 裡</span>
-      lead: 客戶的訊息在原文下方顯示翻譯。你的回覆在傳送前翻譯 —— 並且你能看到客戶將讀到什麼。語音和圖片也一樣，全球主流語言，由 Claude、ChatGPT、Qwen 等頂級 AI 翻譯。
+      lead: 客戶的訊息在原文下方顯示翻譯。你的回覆在傳送前翻譯 —— 並且你能看到客戶將讀到什麼。語音和圖片也一樣，全球主流語言，由 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯。
       media: video:chat
       media_alt: GlotChat 把西班牙語 WhatsApp 聊天翻譯成中文
     - type: ai_engines
@@ -762,7 +831,7 @@ pages:
         k: "功能"
         h: "為 Threads 上的品牌和賣家打造"
         items:
-          - {icon: "🌐", h: "每條私信都翻譯", p: "收到的 Threads 訊息自動翻譯成你的語言 —— 由 Claude、ChatGPT、Qwen 等頂級 AI 翻譯。"}
+          - {icon: "🌐", h: "每條私信都翻譯", p: "收到的 Threads 訊息自動翻譯成你的語言 —— 由 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯。"}
           - {icon: "↩", h: "「對方會讀到」核對", p: "傳送前看到回覆的回譯，價格和數字都會檢查。"}
           - {icon: "✨", h: "一鍵改錯", p: "一鍵修正你寫的拼寫和語法，再翻譯傳送。", link: "ai-chat-translator"}
           - {icon: "⚡", h: "快捷回覆", p: "儲存每天都要寫的回覆，一鍵插入 —— 同樣自動翻譯。"}
@@ -783,8 +852,8 @@ pages:
         items: ["instagram-dm-translator", "ai-chat-translator", "all-in-one-messenger"]
   ai-chat-translator:
     title: "AI 聊天翻譯軟體 — Claude、ChatGPT、Qwen 翻譯，免費試用"
-    description: "GlotChat AI 用 Claude、ChatGPT、Qwen、Gemini 翻譯 WhatsApp、Telegram、Instagram、TikTok 等聊天：措辭自然，一鍵改錯，不需要 API 金鑰，訊息內容不儲存。"
-    keywords: "AI 聊天翻譯, AI 翻譯軟體, Claude 翻譯, ChatGPT 翻譯, WhatsApp AI 翻譯, 外貿 AI 翻譯, Qwen 翻譯, 跨境電商翻譯軟體, 聊天翻譯外掛, 一鍵改錯, AI 改語法"
+    description: "GlotChat AI 用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 翻譯 WhatsApp、Telegram、Instagram、TikTok 等聊天：措辭自然，一鍵改錯，不需要 API 金鑰，訊息內容不儲存。"
+    keywords: "AI 聊天翻譯, AI 翻譯軟體, Claude 翻譯, ChatGPT 翻譯, WhatsApp AI 翻譯, 外貿 AI 翻譯, Qwen 翻譯, 跨境電商翻譯軟體, 聊天翻譯外掛, 一鍵改錯, AI 改語法, DeepSeek 翻譯"
     short: "AI 聊天翻譯"
     icon: "✨"
     og_heading: "全球頂級 AI 聊天翻譯"
@@ -793,7 +862,7 @@ pages:
       - type: hero
         k: "GlotChat AI"
         h1: "每個聊天都用 AI 翻譯 —— <span class=\"grad\">全球頂級 AI</span>"
-        lead: "GlotChat AI 用 Claude、ChatGPT、Qwen 和 Gemini，翻譯你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 聊天。它看得懂口語、電商用語、優惠和價格 —— 翻譯完成後訊息內容不儲存。"
+        lead: "GlotChat AI 用 DeepSeek、ChatGPT、Gemini、Claude 和 Qwen，翻譯你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 聊天。它看得懂口語、電商用語、優惠和價格 —— 翻譯完成後訊息內容不儲存。"
       - type: ai_engines
         soft: true
       - type: steps
@@ -801,8 +870,8 @@ pages:
         k: "使用方法"
         h: "三步開啟 AI 翻譯"
         items:
-          - ["開啟「語言」頁面", "在 GlotChat 開啟「語言」頁面，確認你的語言是中文。"]
-          - ["選擇 AI 引擎", "Claude（預設）、ChatGPT、Qwen 或 Gemini，一鍵切換，不用下載，也不需要金鑰。"]
+          - ["開啟「AI 翻譯」頁面", "在 GlotChat 開啟「AI 翻譯」頁面，確認你的語言是中文。"]
+          - ["選擇 AI 引擎", "DeepSeek、ChatGPT、Gemini、Claude 或 Qwen：客戶的訊息用一個 AI，自己發的訊息用另一個。不用下載，也不需要金鑰。"]
           - ["用任何語言聊天", "之後每個聊天都自動翻譯 —— 客戶用他的語言寫，你用中文讀和回覆。"]
       - type: split
         k: "為什麼用 AI"
@@ -823,7 +892,7 @@ pages:
           - {icon: "↻", h: "重新翻譯", p: "對譯文不滿意？一鍵讓 AI 再翻一次。"}
           - {icon: "💸", h: "沒有 API 費用", p: "不需要 ChatGPT 或 DeepL 訂閱，不需要金鑰。每個套餐都已包含 AI 翻譯字元。"}
           - {icon: "⚡", h: "1 秒出譯文", p: "AI 翻譯通常 1 秒內完成，長訊息也很快。"}
-          - {icon: "🔀", h: "翻譯方式由你選", p: "Claude、ChatGPT、Qwen、Gemini，或填入自己的 DeepL 金鑰——隨時在「語言」頁面切換。"}
+          - {icon: "🔀", h: "翻譯方式由你選", p: "DeepSeek、ChatGPT、Gemini、Claude、Qwen，或填入自己的 DeepL 金鑰。覺得哪句翻譯不對？點選 AI 名稱，換一個再試。"}
       - type: faq
         k: "常見問題"
         h: "GlotChat AI —— 常見問題"
@@ -945,7 +1014,7 @@ pages:
       h: 對比常見問題
       items:
       - - GlotChat 比翻譯外掛好在哪裡？
-        - 一個帳號、偶爾翻譯，外掛可能就夠了。GlotChat 多了：多個 WhatsApp 和 Telegram 帳號一個視窗、語音和圖片翻譯、傳送前核對回覆，而且用 Claude、ChatGPT 等頂級 AI 翻譯。
+        - 一個帳號、偶爾翻譯，外掛可能就夠了。GlotChat 多了：多個 WhatsApp 和 Telegram 帳號一個視窗、語音和圖片翻譯、傳送前核對回覆，而且用 DeepSeek、ChatGPT 等頂級 AI 翻譯。
       - - WhatsApp 網頁版和 Telegram 桌面版都免費，為什麼要付費？
         - 它們一次只顯示一個帳號，也不翻譯你的回覆。號碼多、客戶說外語時，來回切換和複製貼上浪費的時間，很快就超過 GlotChat 的價格。
       - - 可以先試用再決定嗎？
@@ -977,7 +1046,7 @@ pages:
         hl: 5
         cols: ["", "Rambox", "Ferdium", "Franz", "Wavebox", "GlotChat"]
         rows:
-          - ["多個聊天應用一個視窗", "✓", "✓", "✓", "✓", "✓ 7 個聊天應用"]
+          - ["多個聊天應用一個視窗", "✓", "✓", "✓", "✓", "✓ 8 個聊天應用"]
           - ["同一應用多個帳號", "✓", "✓", "✓", "✓", "✓"]
           - ["內建雙向聊天翻譯", "✕", "✕", "✕", "✕", "✓ 全球主流語言"]
           - ["傳送前檢視客戶將讀到的內容", "✕", "✕", "✕", "✕", "✓"]
@@ -1529,7 +1598,7 @@ pages:
         h: "每個聊天自動翻譯"
         p: "客戶用他的語言寫，你看到的是中文；你用中文回覆，客戶收到他的語言。傳送前還能看到客戶將讀到的內容。"
         ticks:
-        - "Claude、ChatGPT、Qwen 翻譯，訊息內容不儲存"
+        - "DeepSeek、ChatGPT、Gemini、Claude、Qwen 翻譯，訊息內容不儲存"
         - "每月 200 萬字元起（約 2 萬條訊息）"
         - "自動核對價格、日期和電話號碼"
       - media: video:notify
@@ -1562,7 +1631,7 @@ pages:
         p: "聊天記錄只儲存在你的電腦上；翻譯透過加密連線完成，GlotChat 伺服器不儲存訊息內容。"
       - icon: "📴"
         h: "頂級 AI"
-        p: "Claude、ChatGPT、Qwen、Gemini，每個套餐都能用，譯文自然。"
+        p: "DeepSeek、ChatGPT、Gemini、Claude、Qwen，每個套餐都能用，譯文自然。"
       - icon: "♾️"
         h: "字元充足"
         p: "每月 200 萬到 1200 萬字元，一般團隊用不完；不夠還能加購字元包。"
@@ -1581,7 +1650,6 @@ pages:
       - "不按條收費"
       - "$29 每月 500 萬字元"
       - "免費送 5 萬字元"
-      note: "可選的 DeepL 只有在你開啟時才會聯網。"
     - type: prose
       toc: true
       md: |
@@ -1735,7 +1803,7 @@ pages:
         3. **語音訊息：**點選*轉文字*，把語音轉成文字並翻譯。
         4. **圖片：**點選*識別文字*，識別並翻譯發票、價目表或截圖。
 
-        翻譯由 **Claude、ChatGPT、Qwen、Gemini** 等頂級 AI 完成，支援全球主流語言，措辭自然；也可以填入自己的 DeepL 金鑰。翻譯透過加密連線完成，GlotChat 伺服器不儲存訊息內容，聊天記錄只在你的電腦上。
+        翻譯由 **DeepSeek、ChatGPT、Gemini、Claude、Qwen** 等頂級 AI 完成，支援全球主流語言，措辭自然；也可以填入自己的 DeepL 金鑰。翻譯透過加密連線完成，GlotChat 伺服器不儲存訊息內容，聊天記錄只在你的電腦上。
 
         ## WhatsApp 網頁版和電腦版怎麼自動翻譯？
 
@@ -1807,9 +1875,19 @@ pages:
     - type: dl_hero
       k: 免費下載 · Windows 10 和 11
       h1: 下載 GlotChat <span class="grad">Windows 版</span>
-      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 一個視窗搞定，每條訊息自動翻譯。大約 1 分鐘裝好，5 萬字元 AI 翻譯免費用。"
+      lead: 8 個聊天應用一個視窗，客戶的訊息自動翻譯成中文。
+      safe: [官方安裝包, 無廣告、無捆綁軟體, 無需信用卡, 隨時可解除安裝]
+      started:      # the button after the click
+        h: 下載已開始
+        p: 通常在瀏覽器右上角的下載列表裡
+        next: "下一步：開啟安裝包，免費開始"
+        again: 沒有開始？重新下載
+        again_btn: 下載已開始 · 點這裡重新下載
+      win:
+        h: 免費送給你
+        list: [5 萬免費字元, 雙向翻譯, 帳號不限, 不限時間, 聊天記錄只在你的電腦上]
       card:
-      - "7 個聊天應用，多個帳號"
+      - "8 個聊天應用，多個帳號"
       - 文字、語音、圖片翻譯
       - 傳送前「對方將讀到」核對
       - 免費送 5 萬字元，無需付款
@@ -1826,8 +1904,8 @@ pages:
         p: 雙擊檔案，按提示安裝（約 1 分鐘，不需要管理員許可權）。如果出現藍色視窗「<b>Windows 已保護你的電腦</b>」，點選<b>其他資訊</b>，再點選<b>仍要執行</b>。
         tip: 新軟體都會這樣：Windows SmartScreen 只是還沒見過 GlotChat 很多次。檔案是安全的 —— 你可以在下方核對 SHA-256 校驗值。
         mock: smartscreen
-      - h: 一鍵開始免費試用
-        p: 開啟 GlotChat，點選<b>開始免費試用</b>。立即獲得 5 萬字元 AI 翻譯，一分鐘內 GlotChat 會自動更新到最新版本。
+      - h: 開始免費試用
+        p: 開啟 GlotChat，點選<b>開始免費試用</b>。免費送你 5 萬字元 AI 翻譯，一分鐘內 GlotChat 會自動更新到最新版本。
         tip: 每台電腦可免費試用一次。無需信用卡，無需付款，也不用取消。
         mock: activate
       - h: 新增 WhatsApp 和 Telegram 帳號
@@ -1870,7 +1948,7 @@ pages:
       - - 為什麼安裝包的版本比最新版舊？
         - 安裝包保持在 Windows 已經信任的版本，這樣在任何電腦上都能順利安裝。開啟 GlotChat 一分鐘後，它會自動更新到最新版本（包括 Telegram 和所有新功能）。
       - - 需要授權碼嗎？
-        - 試用不需要：在軟體中點選<b>開始免費試用</b>即可。購買套餐後，我們會在 Telegram 上發給你一年的授權碼 —— 貼上到<b>我已有授權碼</b>中。
+        - 試用不需要：在軟體中點選<b>開始免費試用</b>即可。購買套餐後，我們會在 Telegram 上發給你授權碼（按月或按年）—— 貼上到<b>我已有授權碼</b>中。
       - - 有 Mac、Android 或 iPhone 版嗎？
         - 目前沒有。GlotChat 是 Windows 10 和 11 電腦軟體。你的帳號仍在手機上 —— GlotChat 像 WhatsApp 網頁版一樣把它們連結到電腦。
       - - 怎麼解除安裝 GlotChat？
@@ -1934,7 +2012,7 @@ pages:
 
         ## 第 4 步：選擇翻譯引擎（不用下載）
 
-        開啟 **「語言」** 頁面，確認你的語言是 **中文**，再選一個翻譯引擎：**Claude**（預設，譯文最自然）、**ChatGPT**、**Qwen** 或 **Gemini**。不需要下載語言包，也不需要自己的 API 金鑰；如果你有 DeepL 金鑰，也可以填進去使用。
+        開啟 **「AI 翻譯」** 頁面，確認你的語言是 **中文**，再選擇翻譯用的 AI：**DeepSeek**、**ChatGPT**、**Gemini**、**Claude** 或 **Qwen**。客戶的訊息和自己發的訊息可以分別選擇（預設：客戶的訊息用 DeepSeek，自己發的用 ChatGPT）。不需要下載語言包，也不需要自己的 API 金鑰；如果你有 DeepL 金鑰，也可以填進去使用。
 
         翻譯透過加密連線完成，GlotChat 伺服器**不儲存訊息內容**，只統計字元數；聊天記錄只儲存在你的電腦上。
 
@@ -2392,7 +2470,7 @@ pages:
     - type: facts
       label: 關鍵資料
       items:
-      - - '5'
+      - - '8'
         - 個聊天應用，一個視窗
       - - "∞"
         - "多帳號互相隔離，並排使用"
@@ -2413,8 +2491,10 @@ pages:
       - Discord
       - BAND
       - Threads
+      - TikTok
       rows:
       - - 多個帳號並排執行
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2430,7 +2510,9 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
       - - 回覆在傳送前翻譯
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2446,7 +2528,9 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
       - - 通知顯示帳號名稱
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2462,9 +2546,11 @@ pages:
         - ✓
         - ✓
         - ✓
+        - ✓
       - - 語音轉文字
         - ✓
         - ✓
+        - ✕
         - ✕
         - ✕
         - ✕
@@ -2478,7 +2564,9 @@ pages:
         - ✕
         - ✕
         - ✕
+        - ✓
       - - 快捷回覆模板
+        - ✓
         - ✓
         - ✓
         - ✓
@@ -2489,7 +2577,7 @@ pages:
       note: 在所有應用中，你還可以選中任意文字，一鍵翻譯。
     - type: cards
       soft: true
-      k: 一個視窗代替七個
+      k: 一個視窗代替八個
       h: 不用再在應用、標籤頁和手機之間來回切換
       items:
       - icon: 🔒
@@ -2837,7 +2925,7 @@ pages:
 
           ## 1. GlotChat —— 最適合和外國客戶聊天
 
-          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok** 放進一個視窗，每個應用都能多開。最大的不同：每個聊天都**雙向翻譯**，支援全球主流語言。收到的訊息在原文下方顯示翻譯，你的回覆在傳送前翻譯 —— 還會先顯示客戶將讀到的內容。在 WhatsApp 和 Telegram 上，語音和圖片中的文字也能翻譯。翻譯由 Claude、ChatGPT、Qwen 等頂級 AI 完成。
+          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok** 放進一個視窗，每個應用都能多開。最大的不同：每個聊天都**雙向翻譯**，支援全球主流語言。收到的訊息在原文下方顯示翻譯，你的回覆在傳送前翻譯 —— 還會先顯示客戶將讀到的內容。在 WhatsApp 和 Telegram 上，語音和圖片中的文字也能翻譯。翻譯由 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 完成。
 
           - **適合：** 外貿、跨境電商、代理公司和麵向海外客戶的客服團隊。
           - **不適合：** Mac 使用者，或者需要 Slack、郵箱等辦公應用的人。
@@ -2944,7 +3032,7 @@ pages:
           - WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗，**每個應用都能多開**。
           - 每個聊天**雙向翻譯**，全球主流語言，傳送前先顯示客戶將讀到的內容。
           - WhatsApp 和 Telegram 的**語音轉文字並翻譯**，圖片裡的文字也能翻譯。
-          - 用 **Claude、ChatGPT、Qwen** 等頂級 AI 翻譯，訊息內容不儲存。
+          - 用 **DeepSeek、ChatGPT、Gemini、Claude、Qwen** 等頂級 AI 翻譯，訊息內容不儲存。
 
           ## 對比表
 
@@ -2956,7 +3044,7 @@ pages:
           | 回覆傳送前翻譯 | 部分支援 | 支援，並顯示客戶將讀到的內容 |
           | 語音訊息翻譯 | 一般不支援 | 支援（WhatsApp、Telegram） |
           | 圖片文字翻譯 | 一般不支援 | 支援 |
-          | 翻譯引擎 | 一般是普通機器翻譯 | Claude、ChatGPT、Qwen 等頂級 AI |
+          | 翻譯引擎 | 一般是普通機器翻譯 | DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI |
           | 價格 | 免費額度 / 按月付費 | 免費 5 萬字元，每月 $15 起 |
 
           ## 什麼時候該從外掛換到聚合聊天軟體
@@ -3003,7 +3091,7 @@ pages:
 
           ## 1. 先免費試用
 
-          [下載 GlotChat](/zh-hant/download/)，點選 **「開始免費試用」**。立即送 5 萬字元 AI 翻譯，不用付款。先新增你的帳號，確認 GlotChat 適合你再付款。
+          [下載 GlotChat](/zh-hant/download/)，點選 **「開始免費試用」**，就送 5 萬字元 AI 翻譯，不用付款。先新增你的帳號，確認 GlotChat 適合你再付款。
 
           ## 2. 選擇套餐
 
@@ -3608,7 +3696,7 @@ pages:
 
         **要問：**聊天內容會被髮送到哪裡？是否儲存？
 
-        **GlotChat：**每個套餐都用 Claude、ChatGPT、Qwen、Gemini 等頂級 AI 翻譯，訊息內容不儲存；聊天記錄、語音轉文字和圖片識別都在你的電腦上。（也可以填入自己的 DeepL 金鑰。）
+        **GlotChat：**每個套餐都用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯，訊息內容不儲存；聊天記錄、語音轉文字和圖片識別都在你的電腦上。（也可以填入自己的 DeepL 金鑰。）
 
         ## 3. 是雙向翻譯嗎？傳送前能核對嗎？
 
@@ -3651,7 +3739,7 @@ pages:
         | 雙向翻譯 | 回覆是否自動翻譯、能否預覽 | 是，傳送前可核對 |
         | 語音和圖片 | 是否支援 | 是 |
         | 多開數量 | 每個套餐幾個號 | 10 / 30 / 不限 |
-        | 應用 | 只支援 WhatsApp 嗎 | 7 個聊天應用 |
+        | 應用 | 只支援 WhatsApp 嗎 | 8 個聊天應用 |
         | 價格 | 月付/年付 | $15/月 或 $150/年 起 |
         | 試用 | 是否免費試用 | 免費 5 萬字元，14 天退款保證 |
 
@@ -3667,7 +3755,7 @@ pages:
       - - 免費的 WhatsApp 翻譯外掛夠用嗎？
         - 偶爾翻譯幾條夠用。但免費外掛通常只支援一個帳號、只翻譯文字，而且大多把訊息傳送到線上翻譯服務。每天和外國客戶聊天，建議用支援多開、語音圖片和雙向翻譯的軟體。
       - - GlotChat 的翻譯質量怎麼樣？
-        - GlotChat 用 Claude、ChatGPT、Qwen 等頂級 AI 翻譯，日常商務聊天措辭自然。也可以填入自己的 DeepL 金鑰。
+        - GlotChat 用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯，日常商務聊天措辭自然。也可以填入自己的 DeepL 金鑰。
       - - GlotChat 和其他翻譯軟體可以同時用嗎？
         - 可以。建議先用免費試用（5 萬字元），在真實聊天裡和你正在用的軟體對比。
     - type: related
@@ -4618,7 +4706,7 @@ pages:
         3. 客戶的泰語訊息下方直接顯示中文翻譯。
         4. 你用中文寫回復，傳送前先看泰語譯文和「對方將讀到」的中文回譯，確認後再發。
 
-        翻譯使用 Claude、ChatGPT、Qwen、Gemini 等頂級 AI，訊息內容不儲存；聊天記錄、語音轉文字和圖片識別都在你的電腦上。
+        翻譯使用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI，訊息內容不儲存；聊天記錄、語音轉文字和圖片識別都在你的電腦上。
 
         ## 一個視窗，所有店鋪和號碼
 
@@ -4630,7 +4718,7 @@ pages:
       h: 泰國做生意常見問題
       items:
       - - 泰語翻譯準確嗎？
-        - GlotChat 使用 Claude、ChatGPT、Qwen 等頂級 AI 翻譯，按聊天語氣自然翻譯，比逐字翻譯的工具更通順。傳送前還能看到回譯，確認意思沒錯。
+        - GlotChat 使用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯，按聊天語氣自然翻譯，比逐字翻譯的工具更通順。傳送前還能看到回譯，確認意思沒錯。
       - - 支援 LINE 嗎？
         - 目前不支援 LINE。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok。
       - - 泰語語音訊息能翻譯嗎？
@@ -4684,7 +4772,7 @@ pages:
 
         當地客戶常常寫 「Boss, barang ni ada stock tak? Can send tomorrow?」——馬來語和英語混在一句裡。客戶語言設為 **自動識別**，GlotChat 會識別訊息的主要語言並翻譯成中文；你用中文回覆，傳送前先看譯文和回譯。
 
-        翻譯使用 Claude、ChatGPT、Qwen、Gemini 等頂級 AI，訊息內容不儲存；聊天記錄、語音轉文字和圖片識別都在你的電腦上。
+        翻譯使用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI，訊息內容不儲存；聊天記錄、語音轉文字和圖片識別都在你的電腦上。
 
         ## 常用回答，一鍵傳送
 

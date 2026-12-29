@@ -1,0 +1,2051 @@
+{
+ "chats": [
+  {
+   "app": "wa",
+   "acc": 0,
+   "name": "Дмитрий",
+   "place": "莫斯科",
+   "code": "RU",
+   "ln": "俄语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Здравствуйте! Эти кроссовки ещё есть в наличии?",
+     "x": {
+      "d": "您好！这款运动鞋还有货吗？",
+      "g": "您好！这双运动鞋还有货吗？",
+      "m": "您好！这款运动鞋还有货吗？",
+      "c": "您好！这款运动鞋还有货吗？",
+      "q": "您好！这双运动鞋还有货吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "您好，有货的，黑色和白色都有。",
+     "x": "Здравствуйте, товар есть в наличии, есть и чёрный, и белый."
+    },
+    {
+     "k": "in",
+     "t": "А сколько будет стоить 200 пар с доставкой до Москвы?",
+     "x": {
+      "d": "200双送到莫斯科一共多少钱？",
+      "g": "200双送到莫斯科的话，总共多少钱？",
+      "m": "200双送到莫斯科要多少钱？",
+      "c": "200 双送到莫斯科，一共要多少钱？",
+      "q": "200双运到莫斯科要多少钱？"
+     }
+    }
+   ],
+   "draft": {
+    "t": "200 双给您每双 12 美元，包邮到莫斯科，今天付款明天就发货。",
+    "x": {
+     "d": "200 пар по $12 за пару, с бесплатной доставкой в Москву. Оплатите сегодня — отправим завтра.",
+     "g": "200 пар по 12 долларов за пару, доставка до Москвы бесплатная. Если оплатите сегодня, отправим завтра.",
+     "m": "200 пар по 12 долларов за пару, с бесплатной доставкой в Москву, оплата сегодня — отправка завтра.",
+     "c": "За 200 пар сделаем по 12 долларов за пару, доставка до Москвы бесплатная. Оплатите сегодня — отправим завтра.",
+     "q": "200 пар по 12 долларов за пару, доставка в Москву бесплатная. Оплатите сегодня — завтра отправим."
+    },
+    "b": {
+     "c": "200 双按每双 12 美元给您，免费送到莫斯科。今天付款，明天就发货。",
+     "d": "200双，每双$12，免费送货到莫斯科。今天付款，我们明天就发货。",
+     "g": "200双，每双12美元，送到莫斯科免运费。如果您今天付款，我们明天发货。",
+     "m": "200双，每双12美元，包邮送到莫斯科，今天付款明天发货。",
+     "q": "200双，每双12美元，免费送货至莫斯科。今天付款，明天发货。"
+    }
+   },
+   "reply": {
+    "t": "Отлично, цена подходит! Присылайте счёт.",
+    "x": {
+     "d": "太好了，价格合适！请发账单过来。",
+     "g": "太好了，价格合适！请把账单发给我。",
+     "m": "好的，价格合适！请发账单。",
+     "c": "太好了，价格可以！把账单发过来吧。",
+     "q": "太好了，价格合适！请发一下账单。"
+    }
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 0,
+   "name": "Carlos",
+   "place": "墨西哥城",
+   "code": "ES",
+   "ln": "西班牙语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Hola, ya recibí la muestra y la calidad está muy buena.",
+     "x": {
+      "d": "你好，样品我已经收到了，质量非常好。",
+      "g": "你好，我已经收到样品了，质量很好。",
+      "m": "你好，我收到了样品，质量非常好。",
+      "c": "你好，样品我已经收到了，质量非常好。",
+      "q": "你好，样品已收到，质量非常好。"
+     }
+    },
+    {
+     "k": "out",
+     "t": "太好了！您打算什么时候下单？",
+     "x": "¡Genial! ¿Cuándo tiene pensado hacer el pedido?"
+    },
+    {
+     "k": "voice",
+     "len": "0:05",
+     "a": "/assets/media/demo-voice-es.mp3",
+     "t": "Quiero pedir quinientas unidades, pero necesito que lleguen antes del quince de marzo.",
+     "x": {
+      "d": "我想订五百件，但需要它们在三月十五号之前到货。",
+      "g": "我想订购500件，但需要在3月15日之前送到。",
+      "m": "我想订五百件，但需要它们在三月十五号前送到。",
+      "c": "我想订 500 件，不过需要在 3 月 15 日之前到货。",
+      "q": "我想订购500件，但我需要它们在3月15日之前送达。"
+     }
+    }
+   ],
+   "draft": {
+    "t": "没问题，这周就安排生产，3 月 10 日左右能到。",
+    "x": {
+     "d": "Sin problema, esta semana lo programamos para producción y llegaría alrededor del 10 de marzo.",
+     "g": "No hay problema, programaremos la producción esta semana y debería llegar alrededor del 10 de marzo.",
+     "m": "No hay problema, programaremos la producción esta semana y llegará alrededor del 10 de marzo.",
+     "c": "Sin problema, empezamos la producción esta semana y le llegará alrededor del 10 de marzo.",
+     "q": "No hay problema, organizamos la producción esta semana y llegará alrededor del 10 de marzo."
+    },
+    "b": {
+     "c": "没问题，我们这周就开始生产，大约 3 月 10 日能到您那里。",
+     "d": "没问题，这周我们安排生产，大概3月10号左右到。",
+     "g": "没问题，我们会在本周安排生产，预计3月10日左右到货。",
+     "m": "没问题，我们这周安排生产，大概3月10号能到。",
+     "q": "没问题，我们这周安排生产，大约3月10日到达。"
+    }
+   },
+   "reply": {
+    "t": "¡Perfecto! Mándame el contrato y hago el depósito hoy mismo.",
+    "x": {
+     "d": "太好了！把合同发给我，我今天就付定金。",
+     "g": "太好了！把合同发给我，我今天就付定金。",
+     "m": "好的！请把合同发给我，我今天就付定金。",
+     "c": "太好了！把合同发给我，我今天就付定金。",
+     "q": "太好了！请把合同发给我，我今天就支付定金。"
+    }
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 0,
+   "name": "عائشة",
+   "place": "迪拜",
+   "code": "AR",
+   "ln": "阿拉伯语",
+   "items": [
+    {
+     "k": "in",
+     "t": "السلام عليكم، هل يمكن طباعة شعارنا على العبوة؟",
+     "x": {
+      "d": "您好，可以把我们的标志印在包装上吗？",
+      "g": "您好，可以在包装上印上我们的标志吗？",
+      "m": "您好，我们可以在包装上印制我们的标志吗？",
+      "c": "您好，包装上可以印我们的标志吗？",
+      "q": "您好，请问可以在包装上印我们公司的logo吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "可以的，300 件起订。",
+     "x": "نعم، يمكن ذلك، والحد الأدنى للطلب 300 قطعة."
+    },
+    {
+     "k": "photo",
+     "t": "تفاصيل الطلب\nعلب صغيرة: 300\nعلب كبيرة: 200",
+     "x": {
+      "d": "订单详情\n小盒：300\n大盒：200",
+      "g": "订单详情\n小盒：300\n大盒：200",
+      "m": "订单详情\n小盒子：300\n大盒子：200",
+      "c": "订单明细\n小盒：300 个\n大盒：200 个",
+      "q": "订单详情  \n小盒：300个  \n大盒：200个"
+     }
+    }
+   ],
+   "draft": {
+    "t": "收到，小盒 300 个，大盒 200 个。两天内给您看设计图。",
+    "x": {
+     "d": "تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سنعرض عليكم التصميم خلال يومين.",
+     "g": "تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سأعرض عليكم التصميم خلال يومين.",
+     "m": "تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سأرسل لك التصميم خلال يومين.",
+     "c": "وصلني طلبك: 300 علبة صغيرة و200 علبة كبيرة. سنرسل لك التصميم خلال يومين.",
+     "q": "تم الاستلام. ٣٠٠ علبة صغيرة و٢٠٠ علبة كبيرة. سنُرسل لك تصميم العلب خلال يومين."
+    },
+    "b": {
+     "c": "收到您的订单：300 个小盒，200 个大盒。我们两天内把设计图发给您。",
+     "d": "已收到，300个小盒和200个大盒。我们会在两天内给您看设计。",
+     "g": "已收到，300个小盒子和200个大盒子。我会在两天内给您看设计稿。",
+     "m": "已收到，小盒300个，大盒200个。我会在两天内发设计图给你。",
+     "q": "已收到。300个小盒子和200个大盒子。我们将在两天内把盒子的设计图发给你。"
+    }
+   },
+   "reply": {
+    "t": "ممتاز، شكرًا لك!",
+    "x": {
+     "d": "太好了，谢谢你！",
+     "g": "太好了，谢谢你！",
+     "m": "太棒了，谢谢你！",
+     "c": "太好了，谢谢你！",
+     "q": "太棒了，谢谢！"
+    }
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 1,
+   "name": "Emma",
+   "place": "伦敦",
+   "code": "EN",
+   "ln": "英语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Hi! I ordered a dress last week but it still hasn't shipped. What's going on?",
+     "x": {
+      "d": "你好！我上周订了一条裙子，但到现在还没发货。怎么回事？",
+      "g": "你好！我上周订了一条裙子，但到现在还没发货。怎么回事？",
+      "m": "您好！我上周订购了一条连衣裙，但它还没有发货。是怎么回事？",
+      "c": "你好！我上周订了一条裙子，到现在还没发货，怎么回事？",
+      "q": "你好！我上周订了一条裙子，但到现在还没发货。请问是怎么回事？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "您好，我马上帮您查一下。",
+     "x": "Hello, I’ll check that for you right away."
+    },
+    {
+     "k": "photo",
+     "t": "Order No. 1042\nBlue dress, size M\nPaid: December 20",
+     "x": {
+      "d": "订单号 1042\n蓝色连衣裙，M码\n付款时间：12月20日",
+      "g": "订单号：1042\n蓝色连衣裙，M码\n付款日期：12月20日",
+      "m": "订单号 1042\n蓝色连衣裙，M码\n付款日期：12月20日",
+      "c": "订单号 1042\n蓝色连衣裙，M 码\n付款日期：12 月 20 日",
+      "q": "订单号：1042  \n蓝色连衣裙，M码  \n付款日期：12月20日"
+     }
+    },
+    {
+     "k": "in",
+     "t": "Thanks. I need it for a wedding on Saturday, so I'm getting a bit nervous.",
+     "x": {
+      "d": "谢谢。我周六婚礼要用，所以有点紧张。",
+      "g": "谢谢。我周六要参加婚礼，需要用到它，所以有点紧张。",
+      "m": "谢谢。我周六要参加一个婚礼，所以有点紧张。",
+      "c": "谢谢。我周六参加婚礼要穿，所以有点着急。",
+      "q": "谢谢！我周六有一场婚礼要用，所以有点紧张。"
+     }
+    }
+   ],
+   "draft": {
+    "t": "亲，已经帮您改成加急快递了，周四就能到，运费我们来出。",
+    "x": {
+     "d": "Hi, I've already changed it to express shipping for you, it'll arrive on Thursday, and we'll cover the shipping cost.",
+     "g": "Hi, we’ve upgraded your shipment to express delivery. It should arrive by Thursday, and we’ll cover the shipping cost.",
+     "m": "Hi, I've already changed it to express shipping for you. It will arrive on Thursday, and we'll cover the shipping fee.",
+     "c": "Hi dear, we've upgraded your order to express shipping. It will arrive on Thursday, and the shipping is on us.",
+     "q": "Hi, we’ve upgraded your order to express shipping—it’ll arrive on Thursday, and we’ll cover the shipping cost."
+    },
+    "b": {
+     "c": "亲，我们已经把您的订单升级为加急快递，周四就会送到，运费由我们承担。",
+     "d": "您好，我已经帮您改成加急快递了，周四到，运费我们来承担。",
+     "g": "您好，我们已将您的包裹升级为加急快递。预计周四前送达，运费由我们承担。",
+     "m": "您好，我已经帮您改成加急快递了，周四能到，运费我们承担。",
+     "q": "您好，我们已将您的订单升级为加急快递，预计周四送达，运费由我们承担。"
+    }
+   },
+   "reply": {
+    "t": "Oh wow, you're a lifesaver! Thank you so much!",
+    "x": {
+     "d": "哇，你真是救星！太感谢你了！",
+     "g": "哇，您真是帮了我大忙！太感谢您了！",
+     "m": "哇，你真是救星！太感谢你了！",
+     "c": "哇，你真是帮了我大忙！太感谢了！",
+     "q": "哇哦，太感谢你了，你真是我的救星！"
+    }
+   }
+  },
+  {
+   "app": "wa",
+   "acc": 1,
+   "name": "Mehmet",
+   "place": "伊斯坦布尔",
+   "code": "TR",
+   "ln": "土耳其语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Merhaba, bu çantanın kahverengisi var mı?",
+     "x": {
+      "d": "你好，这个包有棕色的吗？",
+      "g": "你好，请问这款包有棕色的吗？",
+      "m": "你好，这个包有棕色的吗？",
+      "c": "你好，这款包有棕色的吗？",
+      "q": "你好，这款包有棕色的吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "有的，棕色今天刚到货。",
+     "x": "Evet, kahverengi bugün geldi."
+    },
+    {
+     "k": "voice",
+     "len": "0:04",
+     "a": "/assets/media/demo-voice-tr.mp3",
+     "t": "Harika. İki tane alırsam indirim olur mu?",
+     "x": {
+      "d": "太好了。如果我买两个的话能有折扣吗？",
+      "g": "太好了。如果我买两个，可以打折吗？",
+      "m": "太棒了。如果我买两个，会有折扣吗？",
+      "c": "太好了。买两个有优惠吗？",
+      "q": "太好了！如果我买两件，能打折吗？"
+     }
+    }
+   ],
+   "draft": {
+    "t": "两个给您打九折，再送一个小钱包。",
+    "x": {
+     "d": "İkisini size %10 indirimle veriyorum, bir de küçük bir cüzdan hediye ediyorum.",
+     "g": "İki tanesini size %10 indirimli verelim, yanında da küçük bir cüzdan hediye edelim.",
+     "m": "İkisini size %10 indirimle veririm, bir de küçük bir cüzdan hediye ederim.",
+     "c": "İki tane alırsanız yüzde 10 indirim yapıyoruz, yanında küçük bir cüzdan da hediye.",
+     "q": "İkisini alırsanız %10 indirim uyguluyoruz ve küçük bir cüzdan da hediye ediyoruz."
+    },
+    "b": {
+     "c": "买两个给您打九折，另外还送一个小钱包。",
+     "d": "两个都给您打九折，再送您一个小钱包。",
+     "g": "这两件给您打九折，再额外赠送一个小钱包。",
+     "m": "两件我给您打九折，再送您一个小钱包。",
+     "q": "如果您同时购买这两件商品，我们为您提供10%的折扣，并额外赠送一个小钱包。"
+    }
+   },
+   "reply": {
+    "t": "Tamam, anlaştık! Adresimi yazıyorum.",
+    "x": {
+     "d": "好的，说定了！我把地址写下来。",
+     "g": "好的，成交！我把地址发给你。",
+     "m": "好的，说定了！我写下我的地址。",
+     "c": "好，成交！我把地址发给你。",
+     "q": "好的，就这么说定了！我来写我的地址。"
+    }
+   }
+  },
+  {
+   "app": "tg",
+   "acc": 0,
+   "name": "Алина",
+   "place": "喀山",
+   "code": "RU",
+   "ln": "俄语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Добрый день! Вы работаете с дропшиппингом?",
+     "x": {
+      "d": "您好！你们做代发货吗？",
+      "g": "您好！您做一件代发吗？",
+      "m": "您好！你们做代发货吗？",
+      "c": "您好！你们支持一件代发吗？",
+      "q": "您好！您做代发货业务吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "支持的，一件也可以发。",
+     "x": "Да, можно отправить даже одну штуку."
+    },
+    {
+     "k": "voice",
+     "len": "0:04",
+     "a": "/assets/media/demo-voice-ru.mp3",
+     "t": "Супер. А можно без вашего логотипа на посылке?",
+     "x": {
+      "d": "太好了。包裹上可以不贴你们的logo吗？",
+      "g": "太好了。包裹上可以不印你们的标志吗？",
+      "m": "好的。可以麻烦在包裹上不要印你们的Logo吗？",
+      "c": "太好了。包裹上可以不印你们的标志吗？",
+      "q": "太棒了！请问包裹上可以不印你们的logo吗？"
+     }
+    }
+   ],
+   "draft": {
+    "t": "可以，我们用普通包装，不放广告，也不放价格单。",
+    "x": {
+     "d": "Хорошо, мы используем обычную упаковку, без рекламы и без прайс-листа.",
+     "g": "Хорошо, используем обычную упаковку, без рекламы и без прайс-листа.",
+     "m": "Хорошо, мы используем обычную упаковку, без рекламы и без ценников.",
+     "c": "Да, отправляем в обычной упаковке, без рекламы и без ценников.",
+     "q": "Да, мы используем обычную упаковку без рекламы и без ценника."
+    },
+    "b": {
+     "c": "可以，我们用普通包装发货，不放广告，也不放价格标签。",
+     "d": "好的，我们用普通包装，不放广告，也不放价格表。",
+     "g": "好的，我们使用普通包装，不放广告和价目表。",
+     "m": "好的，我们用普通包装，没有广告，也没有价签。",
+     "q": "是的，我们使用普通包装，不带广告和价格标签。"
+    }
+   },
+   "reply": {
+    "t": "То что нужно. Давайте начнём с десяти заказов.",
+    "x": {
+     "d": "正是我需要的。我们先从十个订单开始吧。",
+     "g": "正合我意。我们先从10个订单开始吧。",
+     "m": "正是我需要的。我们先从十个订单开始吧。",
+     "c": "正合我意。那就先从 10 单开始吧。",
+     "q": "正是我需要的。我们先从10个订单开始吧。"
+    }
+   }
+  },
+  {
+   "app": "tg",
+   "acc": 0,
+   "name": "Camille",
+   "place": "里昂",
+   "code": "FR",
+   "ln": "法语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Bonjour, vous pouvez m'envoyer le catalogue de la nouvelle collection ?",
+     "x": {
+      "d": "您好，可以给我发一下新系列的目录吗？",
+      "g": "您好，您可以把新系列的目录发给我吗？",
+      "m": "您好，可以发给我新系列的目录吗？",
+      "c": "您好，能把新系列的产品目录发给我吗？",
+      "q": "您好，您能给我发送一下新款系列的目录吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "您好，稍等，马上发给您。",
+     "x": "Bonjour, veuillez patienter un instant, je vous l’envoie tout de suite."
+    },
+    {
+     "k": "voice",
+     "len": "0:04",
+     "a": "/assets/media/demo-voice-fr.mp3",
+     "t": "Merci ! On cherche surtout des sacs en cuir pour notre boutique.",
+     "x": {
+      "d": "谢谢！我们主要在为我们的店找皮包。",
+      "g": "谢谢！我们主要在为店铺寻找皮包。",
+      "m": "谢谢！我们主要为我们的商店寻找皮包。",
+      "c": "谢谢！我们主要想给店里找皮包。",
+      "q": "谢谢！我们主要在为我们的店铺寻找皮革包。"
+     }
+    },
+    {
+     "k": "photo",
+     "t": "Liste pour la boutique\n10 sacs noirs\n5 sacs marron",
+     "x": {
+      "d": "店铺清单\n10个黑色包\n5个棕色包",
+      "g": "店铺清单\n10个黑色包\n5个棕色包",
+      "m": "商店清单\n10个黑色包\n5个棕色包",
+      "c": "店铺采购清单\n黑色包 10 个\n棕色包 5 个",
+      "q": "店铺清单  \n10个黑色包  \n5个棕色包"
+     }
+    }
+   ],
+   "draft": {
+    "t": "真皮包有 30 多款，您先选几款，我给您寄样品。",
+    "x": {
+     "d": "Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous envoie des échantillons.",
+     "g": "Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous enverrai des échantillons.",
+     "m": "Nous avons plus de 30 modèles de sacs en cuir véritable, choisissez-en quelques-uns d'abord et je vous enverrai des échantillons.",
+     "c": "Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous envoie des échantillons.",
+     "q": "Nous proposons plus de 30 modèles de sacs en cuir véritable. Veuillez d’abord en choisir quelques-uns, je vous enverrai des échantillons."
+    },
+    "b": {
+     "c": "我们有 30 多款真皮包。您先选几款，我给您寄样品。",
+     "d": "我们有30多款真皮包。您选几款，我给您寄样品。",
+     "g": "我们有30多款真皮包。您挑几款，我给您寄些样品。",
+     "m": "我们有30多款真皮包包，您先挑几款，我给您寄样品。",
+     "q": "我们提供30多种真皮包款式。请您先挑选几款，我将为您寄送样品。"
+    }
+   },
+   "reply": {
+    "t": "Très bien, je regarde ça ce soir et je vous dis.",
+    "x": {
+     "d": "好的，我今晚看一下，然后告诉您。",
+     "g": "好的，我今晚看看，然后告诉您。",
+     "m": "好的，我今晚看看然后回复您。",
+     "c": "好的，我今晚看一下再告诉您。",
+     "q": "好的，我今晚看一下，然后告诉您。"
+    }
+   }
+  },
+  {
+   "app": "ms",
+   "acc": 0,
+   "name": "João",
+   "place": "圣保罗",
+   "code": "PT",
+   "ln": "葡萄牙语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Oi! Vocês entregam no Brasil?",
+     "x": {
+      "d": "嗨！你们送货到巴西吗？",
+      "g": "你好！你们送货到巴西吗？",
+      "m": "嘿！你们送货到巴西吗？",
+      "c": "嗨！你们能送到巴西吗？",
+      "q": "你好！你们能发货到巴西吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "可以的，大概 10 到 15 天。",
+     "x": "Sim, leva aproximadamente 10 a 15 dias."
+    },
+    {
+     "k": "in",
+     "t": "E o imposto? Já está incluso no preço?",
+     "x": {
+      "d": "那税呢？已经包含在价格里了吗？",
+      "g": "税费呢？已经包含在价格里了吗？",
+      "m": "税费呢？已经包含在价格里了吗？",
+      "c": "那税呢？价格里已经包含了吗？",
+      "q": "税费呢？已经包含在价格里了吗？"
+     }
+    }
+   ],
+   "draft": {
+    "t": "价格已经包税了，收货时不用再付任何费用。",
+    "x": {
+     "d": "O preço já inclui os impostos, não precisa pagar mais nada na entrega.",
+     "g": "O preço já inclui os impostos, então você não precisará pagar nenhuma taxa extra ao receber o produto.",
+     "m": "O preço já inclui impostos, você não precisará pagar nenhuma taxa adicional ao receber a mercadoria.",
+     "c": "O preço já inclui os impostos, você não paga mais nada na entrega.",
+     "q": "O preço já inclui os impostos, então você não precisa pagar nenhuma taxa adicional ao receber a encomenda."
+    },
+    "b": {
+     "c": "价格已经包含税费，收货时您不用再付任何费用。",
+     "d": "价格已经包含税费了，收货时不需要再付任何费用。",
+     "g": "价格已包含税费，因此您收到商品时无需支付任何额外费用。",
+     "m": "价格已包含税费，您收货时无需再支付任何额外费用。",
+     "q": "价格已含税，因此您收货时无需支付任何额外费用。"
+    }
+   },
+   "reply": {
+    "t": "Aí sim! Vou querer três.",
+    "x": {
+     "d": "那就对了！我要三个。",
+     "g": "这就对了！我要三个。",
+     "m": "太好了！我要三个。",
+     "c": "这就对了！我要三个。",
+     "q": "太好了！我要三件。"
+    }
+   }
+  },
+  {
+   "app": "ig",
+   "acc": 0,
+   "name": "Sofia",
+   "place": "米兰",
+   "code": "IT",
+   "ln": "意大利语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Ciao! Adoro questa felpa, posso ordinarla per il mio negozio?",
+     "x": {
+      "d": "你好！我很喜欢这件卫衣，可以给我的店订购吗？",
+      "g": "你好！我很喜欢这件卫衣，可以订一些放在我的店里卖吗？",
+      "m": "你好！我喜欢这件卫衣，我可以为我的商店订购吗？",
+      "c": "你好！我超喜欢这款卫衣，可以给我的店订货吗？",
+      "q": "你好！我超喜欢这件连帽衫，可以为我的店铺下单吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "当然可以，请把需要的尺码发给我。",
+     "x": "Certo, mi mandi le taglie che le servono."
+    },
+    {
+     "k": "in",
+     "t": "Ordine felpe\nTaglia M, nero: 20 pezzi\nTaglia L, bianco: 15 pezzi",
+     "x": {
+      "d": "卫衣订单\nM码，黑色：20件\nL码，白色：15件",
+      "g": "卫衣订单\nM码，黑色：20件\nL码，白色：15件",
+      "m": "订购卫衣\nM码，黑色：20件\nL码，白色：15件",
+      "c": "卫衣订单\nM 码，黑色：20 件\nL 码，白色：15 件",
+      "q": "连帽衫订单  \nM码，黑色：20件  \nL码，白色：15件"
+     }
+    }
+   ],
+   "draft": {
+    "t": "收到，M 码黑色 20 件，L 码白色 15 件，明天就可以发货。",
+    "x": {
+     "d": "Ricevuto, 20 pezzi nero taglia M, 15 pezzi bianco taglia L, domani possiamo già spedire.",
+     "g": "Ricevuto: 20 pezzi neri taglia M e 15 pezzi bianchi taglia L. Possiamo spedire già domani.",
+     "m": "Ricevuto, 20 pezzi taglia M neri, 15 pezzi taglia L bianchi, spedizione possibile da domani.",
+     "c": "Ricevuto: 20 pezzi taglia M in nero e 15 pezzi taglia L in bianco. Possiamo spedire già domani.",
+     "q": "Ricevuto: 20 pezzi in nero taglia M e 15 pezzi in bianco taglia L; possiamo spedirli già domani."
+    },
+    "b": {
+     "c": "收到：M 码黑色 20 件，L 码白色 15 件。我们明天就可以发货。",
+     "d": "收到，黑色M码20件，白色L码15件，明天我们就可以发货。",
+     "g": "已收到：20件黑色M码和15件白色L码。我们最快明天就能发货。",
+     "m": "收到，20件M码黑色，15件L码白色，明天可以发货。",
+     "q": "已收到：黑色M码20件，白色L码15件；我们明天即可发货。"
+    }
+   },
+   "reply": {
+    "t": "Perfetto, grazie mille!",
+    "x": {
+     "d": "太好了，非常感谢！",
+     "g": "太好了，非常感谢！",
+     "m": "好的，非常感谢！",
+     "c": "太好了，非常感谢！",
+     "q": "完美，非常感谢！"
+    }
+   }
+  },
+  {
+   "app": "dc",
+   "acc": 0,
+   "name": "Leon",
+   "place": "柏林",
+   "code": "DE",
+   "ln": "德语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Hey, gibt es die schwarze Mütze auch mit Logo vorne?",
+     "x": {
+      "d": "嗨，黑色帽子前面带logo的也有吗？",
+      "g": "你好，黑色帽子也有前面带标志的吗？",
+      "m": "嘿，黑色的帽子前面有带logo的吗？",
+      "c": "嘿，那款黑色帽子有前面带标志的吗？",
+      "q": "你好，那款黑色帽子有前面带logo的吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "有的，前面和侧面都可以绣。",
+     "x": "Ja, eine Stickerei ist sowohl vorne als auch an der Seite möglich."
+    },
+    {
+     "k": "in",
+     "t": "Nice. Wir bräuchten 40 Stück für unser Team. Geht da was beim Preis?",
+     "x": {
+      "d": "好的。我们团队需要40个。价格上能优惠点吗？",
+      "g": "不错。我们团队需要40件，价格方面能优惠一些吗？",
+      "m": "好的。我们需要40件给我们的团队。价格方面有什么优惠吗？",
+      "c": "不错。我们团队需要 40 顶，价格能优惠点吗？",
+      "q": "不错！我们需要40件给我们的团队。价格方面能优惠吗？"
+     }
+    }
+   ],
+   "draft": {
+    "t": "40 顶给您打八折，绣标志免费。",
+    "x": {
+     "d": "Bei 40 Stück bekommen Sie 20 % Rabatt, das Logo wird kostenlos bestickt.",
+     "g": "Bei 40 Caps erhalten Sie 20 % Rabatt, und das Logo wird kostenlos gestickt.",
+     "m": "40 Stück für Sie mit 20% Rabatt, Stickerei des Logos kostenlos.",
+     "c": "Bei 40 Stück bekommt ihr 20 % Rabatt, und das Logo sticken wir kostenlos.",
+     "q": "40 Stück mit 20 % Rabatt – das Sticken des Logos ist kostenlos."
+    },
+    "b": {
+     "c": "40 顶给你们打八折，标志我们免费绣。",
+     "d": "40件可以打八折，logo免费刺绣。",
+     "g": "购买40顶帽子可享受20%的折扣，且免费刺绣商标。",
+     "m": "40件，给您打八折，免费绣Logo。",
+     "q": "40件，享8折优惠——免费绣制logo。"
+    }
+   },
+   "reply": {
+    "t": "Top, so machen wir das!",
+    "x": {
+     "d": "太好了，就这么办！",
+     "g": "太好了，那就这么办！",
+     "m": "好的，就这么办！",
+     "c": "太棒了，就这么定了！",
+     "q": "太棒了，我们就这么办！"
+    }
+   }
+  },
+  {
+   "app": "band",
+   "acc": 0,
+   "name": "지민",
+   "place": "首尔",
+   "code": "KO",
+   "ln": "韩语",
+   "items": [
+    {
+     "k": "in",
+     "t": "안녕하세요, 이 화장품 세트 아직 구매할 수 있나요?",
+     "x": {
+      "d": "你好，这套化妆品套装还能买吗？",
+      "g": "您好，这套化妆品还可以买吗？",
+      "m": "你好，这个化妆品套装还有吗？",
+      "c": "您好，这个化妆品套装还能买吗？",
+      "q": "您好，这款化妆品套装还能购买吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "可以的，现在还有活动价。",
+     "x": "네, 가능합니다. 지금도 행사 가격으로 판매 중이에요."
+    },
+    {
+     "k": "in",
+     "t": "피부가 예민한 편인데 괜찮을까요?",
+     "x": {
+      "d": "我的皮肤比较敏感，用这个可以吗？",
+      "g": "我的皮肤比较敏感，用这个没问题吗？",
+      "m": "我的皮肤比较敏感，用这个可以吗？",
+      "c": "我皮肤比较敏感，可以用吗？",
+      "q": "我的皮肤比较敏感，用这个产品可以吗？"
+     }
+    }
+   ],
+   "draft": {
+    "t": "建议先在手腕上试用一下，没问题再用到脸上。",
+    "x": {
+     "d": "손목에 먼저 테스트해 보시고, 문제없으면 얼굴에 사용해 보시는 걸 추천드려요.",
+     "g": "먼저 손목에 테스트해 보시고, 문제가 없으면 얼굴에 사용해 보시는 걸 권장합니다.",
+     "m": "손목에 먼저 사용해 보시고 괜찮으면 얼굴에 사용하세요.",
+     "c": "먼저 손목에 테스트해 보시고, 괜찮으면 얼굴에 사용하시는 걸 추천드려요.",
+     "q": "손목에 먼저 테스트해 보시고, 이상 없으면 얼굴에 사용하세요."
+    },
+    "b": {
+     "c": "建议您先在手腕上试一下，没问题再用到脸上。",
+     "d": "建议您先在手腕上测试一下，没问题的话再在脸上使用。",
+     "g": "建议先在手腕上测试一下，如果没有问题，再用于脸部。",
+     "m": "先在手腕上试用一下，如果没问题再用在脸上。",
+     "q": "请先在手腕上测试，如果没有异常，再用于脸部。"
+    }
+   },
+   "reply": {
+    "t": "친절한 답변 감사합니다. 두 세트 주문할게요!",
+    "x": {
+     "d": "感谢您的耐心回复。我订两套！",
+     "g": "感谢您热情的回复。我会订购两套！",
+     "m": "感谢您的友好回复。我将订购两套！",
+     "c": "谢谢您的耐心解答，我要订两套！",
+     "q": "感谢您的热心回复！我要订购两套！"
+    }
+   }
+  },
+  {
+   "app": "th",
+   "acc": 0,
+   "name": "ゆい",
+   "place": "大阪",
+   "code": "JA",
+   "ln": "日语",
+   "items": [
+    {
+     "k": "in",
+     "t": "はじめまして。投稿で見たマグカップ、日本にも発送できますか？",
+     "x": {
+      "d": "你好，初次见面。我在帖子里看到的马克杯，可以寄到日本吗？",
+      "g": "初次见面。帖子里看到的马克杯，可以寄到日本吗？",
+      "m": "你好。我在帖子里看到的马克杯，可以寄到日本吗？",
+      "c": "您好，初次联系。在帖子里看到的马克杯，可以寄到日本吗？",
+      "q": "初次见面。我在帖子中看到的马克杯，可以寄送到日本吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "可以的，大约一周送到。",
+     "x": "はい、だいたい1週間で届きます。"
+    },
+    {
+     "k": "in",
+     "t": "プレゼント用に包んでもらうことはできますか？",
+     "x": {
+      "d": "可以帮我包装成礼物吗？",
+      "g": "可以帮我包装成礼物吗？",
+      "m": "可以帮我包成礼物吗？",
+      "c": "可以包装成礼物吗？",
+      "q": "可以帮我把这件商品包装成礼物吗？"
+     }
+    }
+   ],
+   "draft": {
+    "t": "可以免费做礼品包装，还能附上一张手写卡片。",
+    "x": {
+     "d": "無料でギフトラッピングができ、手書きのカードも添えられます。",
+     "g": "無料でギフト包装ができ、手書きのメッセージカードもお付けできます。",
+     "m": "ギフト包装は無料で承ります。手書きのメッセージカードも添えられます。",
+     "c": "無料でギフト包装いたします。手書きのメッセージカードもお付けできます。",
+     "q": "ギフト包装は無料で承ります。また、手書きのメッセージカードも同封できます。"
+    },
+    "b": {
+     "c": "我们免费为您做礼品包装，还可以附上手写的留言卡片。",
+     "d": "可以免费提供礼品包装，还可以附上手写卡片。",
+     "g": "可以免费礼品包装，还可以附上手写留言卡。",
+     "m": "礼品包装免费。还可以附上手写祝福卡片。",
+     "q": "我们免费提供礼品包装服务，还可以附上手写的祝福卡片。"
+    }
+   },
+   "reply": {
+    "t": "嬉しいです！ぜひお願いします。",
+    "x": {
+     "d": "很高兴！那就拜托您了。",
+     "g": "我很开心！那就拜托您了。",
+     "m": "太好了！那就拜托您了。",
+     "c": "太开心了！那就拜托您了。",
+     "q": "很高兴！麻烦您了。"
+    }
+   }
+  },
+  {
+   "app": "tt",
+   "acc": 0,
+   "name": "Linh",
+   "place": "河内",
+   "code": "VI",
+   "ln": "越南语",
+   "items": [
+    {
+     "k": "in",
+     "t": "Shop ơi, mẫu trong video còn size S không ạ?",
+     "x": {
+      "d": "亲，视频里的这款还有S码吗？",
+      "g": "店家您好，视频里的款式还有S码吗？",
+      "m": "卖家，视频里的款式还有S码吗？",
+      "c": "老板，视频里那款还有 S 码吗？",
+      "q": "您好，视频里的这款还有S码吗？"
+     }
+    },
+    {
+     "k": "out",
+     "t": "有的，S 码还剩最后几件。",
+     "x": "Có nhé, size S chỉ còn vài chiếc cuối cùng."
+    },
+    {
+     "k": "in",
+     "t": "Em cao 1m58, nặng 48kg thì mặc size S vừa không ạ?",
+     "x": {
+      "d": "我身高1米58，体重48公斤，穿S码合适吗？",
+      "g": "我身高1米58，体重48公斤，穿S码合适吗？",
+      "m": "您好，我身高1米58，体重48公斤，穿S码会合适吗？",
+      "c": "我身高 158，体重 48 公斤，穿 S 码合适吗？",
+      "q": "我身高1.58米，体重48公斤，穿S码合适吗？"
+     }
+    },
+    {
+     "k": "photo",
+     "t": "Bảng size S\nCao: 155–160 cm\nNặng: 45–50 kg",
+     "x": {
+      "d": "S码尺码表\n身高：155–160 cm\n体重：45–50 kg",
+      "g": "S码尺码表\n身高：155–160 cm\n体重：45–50 kg",
+      "m": "S码尺码表\n身高：155–160 厘米\n体重：45–50 公斤",
+      "c": "S 码尺码表\n身高：155–160 厘米\n体重：45–50 公斤",
+      "q": "S码尺码表  \n身高：155–160厘米  \n体重：45–50千克"
+     }
+    }
+   ],
+   "draft": {
+    "t": "正合适，如果不合身，七天内可以换货。",
+    "x": {
+     "d": "Vừa đúng luôn, nếu không vừa thì trong vòng bảy ngày có thể đổi hàng.",
+     "g": "Vừa vặn lắm, nếu mặc không vừa thì có thể đổi hàng trong vòng bảy ngày.",
+     "m": "Vừa vặn, nếu không vừa bạn có thể đổi hàng trong vòng 7 ngày.",
+     "c": "Vừa đẹp luôn ạ! Nếu mặc không vừa, bạn có thể đổi hàng trong vòng 7 ngày nhé.",
+     "q": "Vừa vặn, nếu không vừa người thì có thể đổi hàng trong vòng 7 ngày."
+    },
+    "b": {
+     "c": "正合适！如果穿着不合身，您可以在 7 天内换货。",
+     "d": "刚刚好，如果不合适的话七天内可以换货。",
+     "g": "刚刚好，如果穿着不合身，可以在七天内换货。",
+     "m": "正好，如果不合适您可以在7天内换货。",
+     "q": "刚好，如果不合身，7天内可以换货。"
+    }
+   },
+   "reply": {
+    "t": "Dạ vậy chốt cho em một cái nha shop!",
+    "x": {
+     "d": "好的，那帮我定一个吧，老板！",
+     "g": "好的，那就给我定一个吧，店家！",
+     "m": "好的，那帮我确定一个吧！",
+     "c": "好的，那我要一件，老板！",
+     "q": "好的，那就给我留一个吧，老板！"
+    }
+   }
+  }
+ ],
+ "templates": [
+  {
+   "cat": "物流",
+   "title": "发货时间",
+   "t": "您好，付款后 24 小时内发货，发货后我会把物流单号发给您。",
+   "l": {
+    "RU": {
+     "x": {
+      "d": "Здравствуйте, отправка в течение 24 часов после оплаты, после отправки я пришлю вам номер отслеживания.",
+      "g": "Здравствуйте! Отправим заказ в течение 24 часов после оплаты. После отправки пришлю вам номер для отслеживания.",
+      "m": "Здравствуйте, отправлю товар в течение 24 часов после оплаты, после отправки вышлю вам номер для отслеживания.",
+      "q": "Здравствуйте! Товар отправим в течение 24 часов после оплаты, и я пришлю вам номер накладной.",
+      "c": "Здравствуйте! Отправляем в течение 24 часов после оплаты, а трек-номер я сразу вам пришлю."
+     },
+     "b": {
+      "d": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+      "g": "您好！付款后 24 小时内我们会发出订单。发货后我会把追踪号码发给您。",
+      "m": "您好，付款后24小时内发货，发货后会给您发送追踪号。",
+      "q": "您好！付款后24小时内发货，我会把运单号发给您。",
+      "c": "您好！付款后 24 小时内发货，物流单号我会马上发给您。"
+     }
+    },
+    "ES": {
+     "x": {
+      "d": "Hola, hacemos el envío dentro de las 24 horas posteriores al pago, y después de enviarlo le mando el número de seguimiento.",
+      "g": "Hola, enviaremos el pedido dentro de las 24 horas posteriores al pago. Una vez enviado, le compartiré el número de seguimiento.",
+      "m": "Hola, enviaré el pedido dentro de las 24 horas posteriores a la confirmación del pago y te enviaré el número de seguimiento una vez que se envíe.",
+      "q": "Hola, enviamos el pedido dentro de las 24 horas posteriores al pago y le enviaremos el número de seguimiento en cuanto lo hayamos enviado.",
+      "c": "¡Hola! Enviamos en las 24 horas siguientes al pago y después le paso el número de seguimiento."
+     },
+     "b": {
+      "d": "您好，我们在付款后24小时内发货，发货后会把物流单号发给您。",
+      "g": "您好，付款后24小时内我们会发出订单。发货后，我会把物流单号发给您。",
+      "m": "您好，我会在付款确认后的24小时内发货，发货后会给您发送追踪号码。",
+      "q": "您好，我们会在您付款后24小时内发出订单，并在发货后立即把物流单号发给您。",
+      "c": "您好！付款后 24 小时内发货，之后我把物流单号发给您。"
+     }
+    },
+    "AR": {
+     "x": {
+      "d": "مرحبًا، سيتم الشحن خلال 24 ساعة بعد الدفع، وبعد الشحن سأرسل لك رقم تتبع الشحنة.",
+      "g": "مرحبًا، سيتم شحن طلبك خلال 24 ساعة من الدفع، وسأرسل إليك رقم التتبع بعد الشحن.",
+      "m": "أهلاً بك، سيتم الشحن خلال 24 ساعة بعد الدفع، وسأرسل لك رقم تتبع الشحنة بعد الشحن.",
+      "q": "مرحبًا، سنُرسل الطلب خلال ٢٤ ساعة بعد الدفع، وبعد الإرسال سأرسل لك رقم تتبع الشحنة.",
+      "c": "مرحبًا، نشحن الطلب خلال 24 ساعة من الدفع، ثم أرسل لك رقم التتبع."
+     },
+     "b": {
+      "d": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+      "g": "您好，您的订单将在付款后24小时内发货，发货后我会把追踪号码发给您。",
+      "m": "您好，付款后24小时内发货，发货后会给您发送运单号。",
+      "q": "您好，我们将在您付款后24小时内发货，发货后我会把物流单号发给您。",
+      "c": "您好，付款后 24 小时内发货，然后我把物流单号发给您。"
+     }
+    },
+    "EN": {
+     "x": {
+      "d": "Hello, we ship within 24 hours after payment, and once it's shipped I'll send you the tracking number.",
+      "g": "Hello, your order will be shipped within 24 hours after payment. I’ll send you the tracking number once it’s shipped.",
+      "m": "Hello, I will ship within 24 hours after payment, and I will send you the logistics tracking number after shipment.",
+      "q": "Hello, we’ll ship your order within 24 hours after payment, and I’ll send you the tracking number once it’s shipped.",
+      "c": "Hi! We ship within 24 hours of payment, and I'll send you the tracking number once it's on its way."
+     },
+     "b": {
+      "d": "您好，付款后我们会在24小时内发货，发货后我会把物流单号发给您。",
+      "g": "您好，付款后24小时内会为您发货。发货后我会把物流单号发给您。",
+      "m": "您好，付款后24小时内发货，发货后会给您发送物流追踪号。",
+      "q": "您好，我们将在您付款后24小时内发货，发货后我会立即把物流单号发给您。",
+      "c": "您好！我们在付款后 24 小时内发货，寄出后我会把物流单号发给您。"
+     }
+    },
+    "TR": {
+     "x": {
+      "d": "Merhaba, ödemeden sonra 24 saat içinde kargoya verilir, kargoya verdikten sonra takip numarasını size göndereceğim.",
+      "g": "Merhaba, ödemenizden sonraki 24 saat içinde kargoya verilir. Kargoya verildikten sonra takip numarasını size göndereceğim.",
+      "m": "Merhaba, ödeme yaptıktan sonra 24 saat içinde kargoya verilir, kargoya verildikten sonra size takip numarasını göndereceğim.",
+      "q": "Merhaba, ödemeniz alındıktan sonra 24 saat içinde ürün gönderilecek ve kargo takip numarasını size göndereceğim.",
+      "c": "Merhaba, ödemeden sonra 24 saat içinde kargoya veriyoruz, ardından takip numarasını size gönderirim."
+     },
+     "b": {
+      "d": "您好，付款后24小时内发货，发货后我会把快递单号发给您。",
+      "g": "您好，付款后24小时内会发货。发货后我会把追踪号码发给您。",
+      "m": "您好，付款后24小时内发货，发货后会给您发送追踪号码。",
+      "q": "您好，您的付款收到后，我们将在24小时内发货，并把物流跟踪单号发给您。",
+      "c": "您好，付款后 24 小时内发货，随后我把物流单号发给您。"
+     }
+    },
+    "FR": {
+     "x": {
+      "d": "Bonjour, l'expédition se fait dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi dès l'expédition.",
+      "g": "Bonjour, votre commande sera expédiée dans les 24 heures suivant le paiement. Je vous communiquerai le numéro de suivi après l’expédition.",
+      "m": "Bonjour, j'expédie dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi après l'expédition.",
+      "q": "Bonjour, votre commande sera expédiée dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi dès l’expédition.",
+      "c": "Bonjour, nous expédions dans les 24 heures après le paiement, puis je vous envoie le numéro de suivi."
+     },
+     "b": {
+      "d": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+      "g": "您好，您的订单将在付款后24小时内发出。发货后我会把追踪号码发给您。",
+      "m": "您好，我会在付款后的 24 小时内发货，发货后会给您发送追踪号码。",
+      "q": "您好，您的订单将在付款后24小时内发货，发货后我会立即把物流单号发给您。",
+      "c": "您好，付款后 24 小时内发货，然后我把物流单号发给您。"
+     }
+    },
+    "PT": {
+     "x": {
+      "d": "Olá, o envio é feito em até 24 horas após o pagamento e, depois de enviar, mando o número de rastreio para você.",
+      "g": "Olá, enviaremos seu pedido em até 24 horas após o pagamento. Depois do envio, enviarei o código de rastreamento.",
+      "m": "Olá, enviaremos dentro de 24 horas após o pagamento, e enviarei o número de rastreamento para você após o envio.",
+      "q": "Olá! Enviamos o produto dentro de 24 horas após o pagamento e, assim que for enviado, enviarei a você o número de rastreamento.",
+      "c": "Olá! Enviamos em até 24 horas após o pagamento e depois te passo o código de rastreio."
+     },
+     "b": {
+      "d": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+      "g": "您好，我们会在您付款后24小时内发出订单。发货后，我会把物流单号发给您。",
+      "m": "您好，付款后24小时内发货，发货后会给您发送追踪号。",
+      "q": "您好！我们会在您付款后24小时内发货，发货后我会立即把物流单号发给您。",
+      "c": "您好！付款后 24 小时内发货，之后我把物流单号发给您。"
+     }
+    },
+    "IT": {
+     "x": {
+      "d": "Salve, spediamo entro 24 ore dal pagamento e, dopo la spedizione, le invierò il numero di tracking.",
+      "g": "Buongiorno, spediremo entro 24 ore dal pagamento. Dopo la spedizione, le invierò il numero di tracking.",
+      "m": "Ciao, spedirò entro 24 ore dal pagamento e ti invierò il numero di tracciamento della spedizione una volta spedita.",
+      "q": "Salve, spediamo entro 24 ore dal pagamento e le invierò il numero di tracking non appena la spedizione sarà effettuata.",
+      "c": "Ciao! Spediamo entro 24 ore dal pagamento, poi ti mando il numero di tracciamento."
+     },
+     "b": {
+      "d": "您好，我们会在付款后24小时内发货，发货后会把物流单号发给您。",
+      "g": "您好，付款后24小时内我们会发货。发货后，我会把物流单号发给您。",
+      "m": "您好，我会在付款后24小时内发货，发货后会给您发送物流追踪号。",
+      "q": "您好，我们将在您付款后24小时内发货，发货后我会立即把物流单号发给您。",
+      "c": "你好！付款后 24 小时内发货，之后我把物流单号发给你。"
+     }
+    },
+    "DE": {
+     "x": {
+      "d": "Hallo, die Ware wird innerhalb von 24 Stunden nach Zahlungseingang versendet. Sobald sie versendet ist, schicke ich Ihnen die Sendungsnummer.",
+      "g": "Guten Tag, wir versenden innerhalb von 24 Stunden nach Zahlungseingang. Sobald die Ware versandt wurde, schicke ich Ihnen die Sendungsnummer.",
+      "m": "Hallo, wir versenden innerhalb von 24 Stunden nach Zahlungseingang. Nach dem Versand sende ich Ihnen die Sendungsverfolgungsnummer.",
+      "q": "Hallo, wir versenden innerhalb von 24 Stunden nach Zahlungseingang und senden Ihnen dann die Sendungsnummer zu.",
+      "c": "Hallo! Wir versenden innerhalb von 24 Stunden nach Zahlungseingang, danach schicke ich dir die Sendungsnummer."
+     },
+     "b": {
+      "d": "您好，商品会在收到付款后24小时内发货。发货后我会把物流单号发给您。",
+      "g": "您好，我们会在收到款项后24小时内发货。商品发出后，我会把物流单号发给您。",
+      "m": "您好，我们会在收到付款后24小时内发货。发货后我会给您发送运单号。",
+      "q": "您好，我们将在收到您的付款后24小时内发货，并将快递单号发送给您。",
+      "c": "你好！收到付款后 24 小时内发货，之后我把物流单号发给你。"
+     }
+    },
+    "KO": {
+     "x": {
+      "d": "안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.",
+      "g": "안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.",
+      "m": "안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.",
+      "q": "안녕하세요, 결제 후 24시간 이내에 발송되며, 발송 후 택배 운송장 번호를 알려드릴게요.",
+      "c": "안녕하세요, 결제 후 24시간 이내에 발송되며, 발송되면 운송장 번호를 보내드릴게요."
+     },
+     "b": {
+      "d": "您好，付款后24小时内发货，发货后会把运单号发给您。",
+      "g": "您好，付款后24小时内为您发货，发货后会把运单号发给您。",
+      "m": "您好，我们会在付款后24小时内发货，发货后会给您发送运单号。",
+      "q": "您好，付款后24小时内发货，发货后会告知您快递单号。",
+      "c": "您好，付款后 24 小时内发货，发货后我会把运单号发给您。"
+     }
+    },
+    "JA": {
+     "x": {
+      "d": "こんにちは。お支払い後24時間以内に発送いたします。発送後、追跡番号をお送りします。",
+      "g": "こんにちは。お支払い確認後24時間以内に発送し、発送後に追跡番号をお送りします。",
+      "m": "こんにちは。お支払い後24時間以内に発送いたします。発送後、追跡番号をお送りします。",
+      "q": "こんにちは。お支払い確認後24時間以内に発送いたします。発送後、追跡番号をお知らせします。",
+      "c": "こんにちは。お支払い後24時間以内に発送し、発送後に追跡番号をお送りします。"
+     },
+     "b": {
+      "d": "您好。付款后24小时内发货。发货后会给您发送追踪单号。",
+      "g": "您好。确认收到付款后，我们会在24小时内发货，并在发货后将追踪号码发送给您。",
+      "m": "您好。付款后24小时内发货。发货后，我会给您发送追踪号码。",
+      "q": "您好，确认付款后24小时内发货。发货后，我们会告知您物流追踪单号。",
+      "c": "您好。付款后 24 小时内发货，发货后把追踪号码发给您。"
+     }
+    },
+    "VI": {
+     "x": {
+      "d": "Xin chào, chúng tôi sẽ gửi hàng trong vòng 24 giờ sau khi thanh toán, sau khi gửi hàng tôi sẽ gửi mã vận đơn cho bạn.",
+      "g": "Xin chào, hàng sẽ được gửi đi trong vòng 24 giờ sau khi thanh toán. Sau khi gửi hàng, tôi sẽ gửi mã vận đơn cho bạn.",
+      "m": "Chào bạn, chúng tôi sẽ gửi hàng trong vòng 24 giờ sau khi thanh toán, và tôi sẽ gửi số vận đơn cho bạn sau khi gửi hàng.",
+      "q": "Xin chào! Hàng sẽ được gửi đi trong vòng 24 giờ sau khi bạn thanh toán. Sau khi gửi hàng, tôi sẽ gửi mã vận đơn cho bạn.",
+      "c": "Chào bạn, bên mình gửi hàng trong vòng 24 giờ sau khi thanh toán, gửi xong mình sẽ nhắn mã vận đơn cho bạn."
+     },
+     "b": {
+      "d": "您好，我们会在付款后24小时内发货，发货后我会把运单号发给您。",
+      "g": "您好，付款后24小时内会发货。发货后，我会把运单号发给您。",
+      "m": "您好，付款后24小时内发货，发货后会给您发送运单号。",
+      "q": "您好！付款后24小时内发货。发货后，我会把物流单号发给您。",
+      "c": "您好，付款后 24 小时内发货，寄出后我把运单号发给您。"
+     }
+    }
+   }
+  },
+  {
+   "cat": "付款",
+   "title": "付款方式",
+   "t": "支持银行转账、PayPal 和 USDT，您方便用哪种？",
+   "l": {
+    "RU": {
+     "x": {
+      "d": "Мы принимаем банковский перевод, PayPal и USDT — какой способ вам удобнее?",
+      "g": "Мы принимаем банковские переводы, PayPal и USDT. Какой способ вам удобнее?",
+      "m": "Поддерживаем банковский перевод, PayPal и USDT, какой вам удобнее?",
+      "q": "Принимаем банковский перевод, PayPal и USDT. Какой способ оплаты вам удобнее?",
+      "c": "Принимаем банковский перевод, PayPal и USDT. Как вам удобнее?"
+     },
+     "b": {
+      "d": "我们接受银行转账、PayPal和USDT——您觉得哪种方式更方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。您觉得哪种方式更方便？",
+      "m": "我们支持银行转账、PayPal 和 USDT，您更方便哪种？",
+      "q": "我们接受银行转账、PayPal 和 USDT。您更倾向于哪种付款方式？",
+      "c": "我们支持银行转账、PayPal 和 USDT，您怎么付更方便？"
+     }
+    },
+    "ES": {
+     "x": {
+      "d": "Aceptamos transferencia bancaria, PayPal y USDT, ¿cuál le resulta más cómodo usar?",
+      "g": "Aceptamos transferencias bancarias, PayPal y USDT. ¿Cuál le viene mejor?",
+      "m": "Aceptamos transferencias bancarias, PayPal y USDT, ¿cuál le viene mejor?",
+      "q": "Aceptamos transferencias bancarias, PayPal y USDT. ¿Cuál le resulta más cómodo usar?",
+      "c": "Aceptamos transferencia bancaria, PayPal y USDT. ¿Cuál le viene mejor?"
+     },
+     "b": {
+      "d": "我们接受银行转账、PayPal和USDT，您用哪种更方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。您觉得哪种方式更方便？",
+      "m": "我们接受银行转账、PayPal 和 USDT，您更倾向于哪种？",
+      "q": "我们接受银行转账、PayPal 和 USDT。您使用哪种方式更方便？",
+      "c": "我们接受银行转账、PayPal 和 USDT，哪种对您更方便？"
+     }
+    },
+    "AR": {
+     "x": {
+      "d": "ندعم التحويل البنكي وPayPal وUSDT، أيّها يناسبك؟",
+      "g": "ندعم التحويل البنكي وPayPal وUSDT، أي طريقة تفضّل؟",
+      "m": "ندعم التحويلات البنكية و PayPal و USDT، أيها الأنسب لك؟",
+      "q": "نقبل التحويل البنكي وباي بال وUSDT، أي طريقة تفضلها؟",
+      "c": "نقبل التحويل البنكي وPayPal وUSDT، أيّها أنسب لك؟"
+     },
+     "b": {
+      "d": "我们支持银行转账、PayPal和USDT，哪种方便您？",
+      "g": "我们支持银行转账、PayPal 和 USDT，您更喜欢哪种方式？",
+      "m": "我们支持银行转账、PayPal 和 USDT，您更倾向于哪种？",
+      "q": "我们接受银行转账、PayPal 和 USDT，您喜欢哪种方式？",
+      "c": "我们接受银行转账、PayPal 和 USDT，哪种最适合您？"
+     }
+    },
+    "EN": {
+     "x": {
+      "d": "We support bank transfer, PayPal, and USDT. Which one works best for you?",
+      "g": "We accept bank transfers, PayPal, and USDT. Which option is most convenient for you?",
+      "m": "We support bank transfer, PayPal, and USDT. Which one is convenient for you?",
+      "q": "We accept bank transfers, PayPal, and USDT—which is most convenient for you?",
+      "c": "We accept bank transfer, PayPal and USDT. Which works best for you?"
+     },
+     "b": {
+      "d": "我们支持银行转账、PayPal 和 USDT。您用哪种最方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。您觉得哪种方式最方便？",
+      "m": "我们支持银行转账、PayPal 和 USDT。您方便哪种？",
+      "q": "我们接受银行转账、PayPal 和 USDT，您觉得哪种方式最方便？",
+      "c": "我们接受银行转账、PayPal 和 USDT，哪种对您最方便？"
+     }
+    },
+    "TR": {
+     "x": {
+      "d": "Banka havalesi, PayPal ve USDT destekliyoruz, hangisi sizin için uygun?",
+      "g": "Banka havalesi, PayPal ve USDT kabul ediyoruz. Hangisini kullanmanız sizin için uygun?",
+      "m": "Banka havalesi, PayPal ve USDT ile ödeme yapabilirsiniz, hangisi sizin için uygun?",
+      "q": "Banka havalesi, PayPal ve USDT destekleniyor. Hangisini kullanmak istersiniz?",
+      "c": "Banka havalesi, PayPal ve USDT kabul ediyoruz. Hangisi sizin için daha uygun?"
+     },
+     "b": {
+      "d": "我们支持银行转账、PayPal和USDT，哪种方式您比较方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。您用哪种方式比较方便？",
+      "m": "您可以通过银行转账、PayPal 和 USDT 付款，您觉得哪种方式方便？",
+      "q": "支持银行转账、PayPal 和 USDT。您想使用哪一种？",
+      "c": "我们接受银行转账、PayPal 和 USDT，哪种对您更合适？"
+     }
+    },
+    "FR": {
+     "x": {
+      "d": "Nous acceptons les virements bancaires, PayPal et USDT, lequel vous arrange le plus ?",
+      "g": "Nous acceptons les virements bancaires, PayPal et USDT. Quel moyen vous conviendrait le mieux ?",
+      "m": "Nous acceptons les virements bancaires, PayPal et USDT. Lequel vous convient le mieux ?",
+      "q": "Nous acceptons les virements bancaires, PayPal et USDT. Quelle méthode vous convient le mieux ?",
+      "c": "Nous acceptons le virement bancaire, PayPal et l'USDT. Qu'est-ce qui vous arrange le mieux ?"
+     },
+     "b": {
+      "d": "我们接受银行转账、PayPal和USDT，您觉得哪种最方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。您觉得哪种付款方式最方便？",
+      "m": "我们接受银行转账、PayPal 和 USDT。您更喜欢哪种？",
+      "q": "我们接受银行转账、PayPal 和 USDT。您希望使用哪种付款方式？",
+      "c": "我们接受银行转账、PayPal 和 USDT，哪种对您最方便？"
+     }
+    },
+    "PT": {
+     "x": {
+      "d": "Aceitamos transferência bancária, PayPal e USDT. Qual é mais conveniente para você?",
+      "g": "Aceitamos transferência bancária, PayPal e USDT. Qual opção é mais conveniente para você?",
+      "m": "Aceitamos transferência bancária, PayPal e USDT, qual você prefere?",
+      "q": "Aceitamos transferência bancária, PayPal e USDT. Qual desses métodos é mais conveniente para você?",
+      "c": "Aceitamos transferência bancária, PayPal e USDT. Qual fica melhor para você?"
+     },
+     "b": {
+      "d": "我们接受银行转账、PayPal 和 USDT。哪种对您更方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。哪种方式对您来说更方便？",
+      "m": "我们接受银行转账、PayPal 和 USDT，您偏好哪种？",
+      "q": "我们接受银行转账、PayPal 和 USDT。您使用哪种方式更方便？",
+      "c": "我们接受银行转账、PayPal 和 USDT，哪种对您更方便？"
+     }
+    },
+    "IT": {
+     "x": {
+      "d": "Supportiamo bonifico bancario, PayPal e USDT, quale le è più comodo usare?",
+      "g": "Accettiamo bonifici bancari, PayPal e USDT. Quale metodo preferisce?",
+      "m": "Supportiamo bonifici bancari, PayPal e USDT, quale preferisci?",
+      "q": "Accettiamo bonifici bancari, PayPal e USDT: quale preferisce usare?",
+      "c": "Accettiamo bonifico, PayPal e USDT. Quale preferisci?"
+     },
+     "b": {
+      "d": "我们支持银行转账、PayPal和USDT，您用哪个更方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。您更喜欢哪种付款方式？",
+      "m": "我们支持银行转账、PayPal 和 USDT，您偏好哪种？",
+      "q": "我们接受银行转账、PayPal 和 USDT：您更愿意使用哪一种？",
+      "c": "我们接受银行转账、PayPal 和 USDT，你想用哪种？"
+     }
+    },
+    "DE": {
+     "x": {
+      "d": "Wir akzeptieren Banküberweisung, PayPal und USDT – was davon passt Ihnen am besten?",
+      "g": "Wir akzeptieren Banküberweisung, PayPal und USDT. Welche Zahlungsmethode ist für Sie am praktischsten?",
+      "m": "Wir unterstützen Banküberweisung, PayPal und USDT. Welche Methode ist für Sie am bequemsten?",
+      "q": "Wir akzeptieren Banküberweisung, PayPal und USDT – welche Zahlungsmethode passt Ihnen am besten?",
+      "c": "Wir akzeptieren Überweisung, PayPal und USDT. Was passt dir am besten?"
+     },
+     "b": {
+      "d": "我们接受银行转账、PayPal和USDT——您觉得哪种最方便？",
+      "g": "我们接受银行转账、PayPal 和 USDT。请问您觉得哪种付款方式最方便？",
+      "m": "我们支持银行转账、PayPal 和 USDT。哪种方式对您来说最方便？",
+      "q": "我们接受银行转账、PayPal 和 USDT 付款——您最希望使用哪种付款方式？",
+      "c": "我们接受银行转账、PayPal 和 USDT，哪种最适合你？"
+     }
+    },
+    "KO": {
+     "x": {
+      "d": "은행 송금, PayPal, USDT 모두 지원됩니다. 어떤 방법이 편하실까요?",
+      "g": "은행 송금, PayPal, USDT를 지원합니다. 어떤 방법이 편하신가요?",
+      "m": "은행 송금, PayPal, USDT 지원하는데 어떤 걸로 하시겠어요?",
+      "q": "은행 이체, PayPal, USDT 중 편하신 결제 수단은 어떤 거세요?",
+      "c": "계좌이체, PayPal, USDT 모두 가능합니다. 어떤 방법이 편하세요?"
+     },
+     "b": {
+      "d": "银行转账、PayPal、USDT 都支持。您觉得哪种方式方便呢？",
+      "g": "支持银行转账、PayPal 和 USDT。您觉得哪种方式方便？",
+      "m": "我们支持银行转账、PayPal、USDT，您想用哪种？",
+      "q": "您方便使用哪种付款方式？银行转账、PayPal 还是 USDT？",
+      "c": "银行转账、PayPal、USDT 都可以，您用哪种方便？"
+     }
+    },
+    "JA": {
+     "x": {
+      "d": "銀行振込、PayPal、USDTに対応しておりますが、どの方法がご都合よろしいですか？",
+      "g": "銀行振込、PayPal、USDTに対応しています。どのお支払い方法がよろしいでしょうか？",
+      "m": "銀行振込、PayPal、USDTに対応しておりますが、どちらをご利用になりますか？",
+      "q": "銀行振込、PayPal、USDTに対応しています。ご都合のよい支払い方法はどちらですか？",
+      "c": "銀行振込、PayPal、USDTに対応しています。どちらがご都合よろしいですか？"
+     },
+     "b": {
+      "d": "我们支持银行转账、PayPal和USDT，请问您方便用哪种方式？",
+      "g": "我们支持银行转账、PayPal 和 USDT。请问您想用哪种付款方式？",
+      "m": "我们接受银行转账、PayPal 和 USDT，您想使用哪种方式？",
+      "q": "支持银行转账、PayPal 和 USDT 付款。请问您希望使用哪种付款方式？",
+      "c": "支持银行转账、PayPal 和 USDT，您用哪种方便？"
+     }
+    },
+    "VI": {
+     "x": {
+      "d": "Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn thấy dùng cách nào tiện hơn?",
+      "g": "Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT. Quý khách tiện thanh toán bằng hình thức nào?",
+      "m": "Hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn tiện dùng phương thức nào?",
+      "q": "Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn muốn dùng phương thức nào cho tiện?",
+      "c": "Bên mình nhận chuyển khoản ngân hàng, PayPal và USDT. Bạn tiện dùng cách nào ạ?"
+     },
+     "b": {
+      "d": "我们支持银行转账、PayPal和USDT，您觉得哪种方式更方便？",
+      "g": "我们支持银行转账、PayPal 和 USDT。请问您方便用哪种方式付款？",
+      "m": "支持银行转账、PayPal 和 USDT，您方便使用哪种方式？",
+      "q": "我们支持银行转账、PayPal 和 USDT，您想用哪种方式更方便？",
+      "c": "我们接受银行转账、PayPal 和 USDT，您方便用哪种？"
+     }
+    }
+   }
+  },
+  {
+   "cat": "售后",
+   "title": "换货保障",
+   "t": "收到货后 7 天内有任何问题，我们免费换货。",
+   "l": {
+    "RU": {
+     "x": {
+      "d": "Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы бесплатно заменим его.",
+      "g": "Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы бесплатно заменим его.",
+      "m": "Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы заменим его бесплатно.",
+      "q": "Если у вас возникнут какие-либо проблемы в течение 7 дней после получения товара, мы бесплатно заменим его.",
+      "c": "Если в течение 7 дней после получения возникнут любые проблемы, обменяем товар бесплатно."
+     },
+     "b": {
+      "d": "如果收到商品后7天内出现任何问题，我们会免费为您更换。",
+      "g": "如果您在收到商品后的7天内遇到任何问题，我们将免费为您更换。",
+      "m": "如果收货后7天内出现任何问题，我们将免费为您更换。",
+      "q": "如果您在收货后7天内遇到任何问题，我们将免费为您更换商品。",
+      "c": "收到货后 7 天内如有任何问题，我们免费换货。"
+     }
+    },
+    "ES": {
+     "x": {
+      "d": "Si tiene algún problema dentro de los 7 días posteriores a la recepción del pedido, se lo cambiamos gratis.",
+      "g": "Si surge algún problema dentro de los 7 días posteriores a recibir el producto, se lo cambiamos gratis.",
+      "m": "Si hay algún problema dentro de los 7 días posteriores a la recepción de la mercancía, la reemplazaremos de forma gratuita.",
+      "q": "Si tienes algún problema con el producto, te lo cambiamos gratis dentro de los 7 días siguientes a la recepción.",
+      "c": "Si hay cualquier problema en los 7 días después de recibirlo, se lo cambiamos gratis."
+     },
+     "b": {
+      "d": "如果收到订单后7天内出现任何问题，我们免费给您换。",
+      "g": "如果收到商品后7天内出现任何问题，我们会免费为您更换。",
+      "m": "如果收货后7天内有任何问题，我们将免费为您更换。",
+      "q": "如果商品有问题，您在收货后7天内可免费更换。",
+      "c": "收到货后 7 天内有任何问题，我们免费给您换货。"
+     }
+    },
+    "AR": {
+     "x": {
+      "d": "إذا واجهت أي مشكلة خلال 7 أيام من استلام الطلب، نستبدله لك مجانًا.",
+      "g": "إذا واجهت أي مشكلة خلال 7 أيام من استلام المنتج، فسنستبدله لك مجانًا.",
+      "m": "إذا كان هناك أي مشكلة في غضون 7 أيام بعد استلام البضاعة، سنقوم بالتبديل مجانًا.",
+      "q": "إذا واجهتك أي مشكلة خلال ٧ أيام من استلامك البضاعة، فسنقوم باستبدالها لك مجانًا.",
+      "c": "إذا ظهرت أي مشكلة خلال 7 أيام من الاستلام، نستبدل المنتج مجانًا."
+     },
+     "b": {
+      "d": "如果您在收到订单后的7天内遇到任何问题，我们免费为您更换。",
+      "g": "如果您在收到商品后的7天内遇到任何问题，我们将为您免费更换。",
+      "m": "如果收货后7天内有任何问题，我们将免费更换。",
+      "q": "如果您在收货后7天内遇到任何问题，我们将免费为您更换。",
+      "c": "收货后 7 天内出现任何问题，我们免费更换产品。"
+     }
+    },
+    "EN": {
+     "x": {
+      "d": "If you have any problems within 7 days of receiving the item, we'll exchange it for free.",
+      "g": "If there are any issues within 7 days of receiving the item, we’ll replace it for free.",
+      "m": "If there are any issues within 7 days of receiving the goods, we will exchange them for free.",
+      "q": "We’ll replace your item for free within 7 days of receiving it, if there’s any issue.",
+      "c": "If there's any problem within 7 days of delivery, we'll exchange it for free."
+     },
+     "b": {
+      "d": "收到商品后7天内如有任何问题，我们免费为您更换。",
+      "g": "收到商品后7天内如有任何问题，我们将免费为您更换。",
+      "m": "收货7天内有任何问题，免费为您更换。",
+      "q": "如商品存在问题，我们将在您收到货后7天内免费为您更换。",
+      "c": "收货后 7 天内有任何问题，我们免费换货。"
+     }
+    },
+    "TR": {
+     "x": {
+      "d": "Ürünü teslim aldıktan sonra 7 gün içinde herhangi bir sorun olursa ücretsiz değişim yapıyoruz.",
+      "g": "Ürünü teslim aldıktan sonraki 7 gün içinde herhangi bir sorun yaşarsanız ücretsiz olarak yenisiyle değiştiririz.",
+      "m": "Ürün elinize ulaştıktan sonra 7 gün içinde herhangi bir sorun olursa, ücretsiz değişim yapıyoruz.",
+      "q": "Malı aldıktan sonra 7 gün içinde herhangi bir sorun yaşarsanız, ücretsiz değişim yaparız.",
+      "c": "Ürünü aldıktan sonra 7 gün içinde bir sorun olursa ücretsiz değiştiriyoruz."
+     },
+     "b": {
+      "d": "收到商品后7天内如有任何问题，我们免费更换。",
+      "g": "如果您在收到商品后的7天内遇到任何问题，我们会免费为您更换一个新的。",
+      "m": "如果您在收到货后的7天内遇到任何问题，我们将为您免费更换。",
+      "q": "收到货物后7天内，如遇任何问题，我们免费为您更换。",
+      "c": "收到货后 7 天内如果有问题，我们免费换货。"
+     }
+    },
+    "FR": {
+     "x": {
+      "d": "Si vous rencontrez le moindre problème dans les 7 jours suivant la réception de votre commande, nous procédons à un échange gratuit.",
+      "g": "Si vous rencontrez le moindre problème dans les 7 jours suivant la réception de votre commande, nous vous remplacerons l’article gratuitement.",
+      "m": "Si vous avez des problèmes dans les 7 jours suivant la réception de la marchandise, nous vous la remplacerons gratuitement.",
+      "q": "Si vous avez le moindre problème dans les 7 jours suivant la réception de votre colis, nous procédons à un échange gratuit.",
+      "c": "Au moindre problème dans les 7 jours après la réception, nous échangeons l'article gratuitement."
+     },
+     "b": {
+      "d": "如果您在收到订单后的7天内遇到任何问题，我们都会免费为您更换。",
+      "g": "如果您在收到订单后的7天内遇到任何问题，我们将免费为您更换商品。",
+      "m": "收货7日内如有问题，免费为您更换。",
+      "q": "如果您在收到包裹后的7天内遇到任何问题，我们将为您免费更换。",
+      "c": "收货后 7 天内有任何问题，我们免费换货。"
+     }
+    },
+    "PT": {
+     "x": {
+      "d": "Se tiver algum problema nos 7 dias após receber o produto, fazemos a troca gratuitamente.",
+      "g": "Se houver algum problema dentro de 7 dias após o recebimento do produto, faremos a troca gratuitamente.",
+      "m": "Se houver algum problema em até 7 dias após o recebimento da mercadoria, nós a trocaremos gratuitamente.",
+      "q": "Se houver algum problema com a mercadoria, trocamos gratuitamente dentro de 7 dias após o recebimento.",
+      "c": "Se tiver qualquer problema em até 7 dias após receber, trocamos de graça."
+     },
+     "b": {
+      "d": "收到商品后7天内如有任何问题，我们免费为您更换。",
+      "g": "如果收到商品后 7 天内出现任何问题，我们将免费为您更换。",
+      "m": "收货后7天内如有任何问题，我们将免费为您更换。",
+      "q": "如果商品有问题，您可在收货后7天内免费更换。",
+      "c": "收到货后 7 天内有任何问题，我们免费换货。"
+     }
+    },
+    "IT": {
+     "x": {
+      "d": "Se hai qualsiasi problema entro 7 giorni dalla ricezione della merce, effettuiamo la sostituzione gratuitamente.",
+      "g": "In caso di problemi entro 7 giorni dalla ricezione della merce, la sostituiamo gratuitamente.",
+      "m": "Se ci sono problemi entro 7 giorni dalla ricezione della merce, la sostituiremo gratuitamente.",
+      "q": "Se hai qualsiasi problema entro 7 giorni dal ricevimento della merce, ti cambiamo l’articolo gratuitamente.",
+      "c": "Per qualsiasi problema entro 7 giorni dalla consegna, il cambio è gratuito."
+     },
+     "b": {
+      "d": "如果您在收到货物后7天内遇到任何问题，我们免费为您更换。",
+      "g": "如果收到货后7天内出现问题，我们将免费为您更换。",
+      "m": "如果收货后7天内有任何问题，我们将免费为您更换。",
+      "q": "收货后7天内如遇任何问题，我们免费为您更换商品。",
+      "c": "收货后 7 天内有任何问题，免费换货。"
+     }
+    },
+    "DE": {
+     "x": {
+      "d": "Wenn Sie innerhalb von 7 Tagen nach Erhalt der Ware irgendein Problem haben, tauschen wir sie kostenlos um.",
+      "g": "Wenn es innerhalb von 7 Tagen nach Erhalt der Ware Probleme gibt, tauschen wir sie kostenlos um.",
+      "m": "Wenn Sie innerhalb von 7 Tagen nach Erhalt der Ware Probleme haben, tauschen wir sie kostenlos um.",
+      "q": "Falls innerhalb von 7 Tagen nach Erhalt der Ware Probleme auftreten, tauschen wir die Artikel kostenlos aus.",
+      "c": "Falls innerhalb von 7 Tagen nach Erhalt etwas nicht stimmt, tauschen wir kostenlos um."
+     },
+     "b": {
+      "d": "如果您在收到商品后7天内遇到任何问题，我们都会免费为您更换。",
+      "g": "如果您在收到商品后的7天内遇到问题，我们将为您免费更换。",
+      "m": "如果您在收货后7天内遇到问题，我们将免费为您更换。",
+      "q": "如收货后7天内出现任何问题，我们将免费为您更换商品。",
+      "c": "收到货后 7 天内如有问题，我们免费换货。"
+     }
+    },
+    "KO": {
+     "x": {
+      "d": "상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다.",
+      "g": "상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다.",
+      "m": "상품 수령 후 7일 이내에 문제가 발생하면 무료로 교환해 드립니다.",
+      "q": "상품 수령 후 7일 이내에 문제가 생기면 무료로 교환해 드립니다.",
+      "c": "상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다."
+     },
+     "b": {
+      "d": "收到商品后7天内如有问题，我们免费为您更换。",
+      "g": "收到商品后7天内如有问题，我们将为您免费更换。",
+      "m": "如果您在收到商品后7天内遇到任何问题，我们将为您免费更换。",
+      "q": "收到商品后7天内如出现问题，我们免费为您更换。",
+      "c": "收到商品后 7 天内有问题，我们免费换货。"
+     }
+    },
+    "JA": {
+     "x": {
+      "d": "商品到着後7日以内に何か問題があれば、無料で交換いたします。",
+      "g": "商品到着後7日以内に何か問題がございましたら、無料で交換いたします。",
+      "m": "商品到着後7日以内に問題があった場合、無料で交換いたします。",
+      "q": "商品到着後7日以内に問題が生じた場合、無償で交換いたします。",
+      "c": "商品到着後7日以内に何か問題があれば、無料で交換いたします。"
+     },
+     "b": {
+      "d": "商品到货后7天内如有任何问题，我们将免费为您更换。",
+      "g": "商品到货后7天内如有任何问题，我们将为您免费更换。",
+      "m": "商品到达后7日内有问题，免费为您更换。",
+      "q": "商品到货后7天内如出现问题，我们将免费为您更换。",
+      "c": "收到商品后 7 天内如有任何问题，我们免费换货。"
+     }
+    },
+    "VI": {
+     "x": {
+      "d": "Nếu có bất kỳ vấn đề gì trong vòng 7 ngày sau khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí cho bạn.",
+      "g": "Nếu có vấn đề gì trong vòng 7 ngày kể từ khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí cho bạn.",
+      "m": "Nếu có bất kỳ vấn đề gì trong vòng 7 ngày sau khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí.",
+      "q": "Nếu có bất kỳ vấn đề nào trong vòng 7 ngày kể từ khi bạn nhận hàng, chúng tôi sẽ đổi hàng miễn phí.",
+      "c": "Trong vòng 7 ngày sau khi nhận hàng, nếu có vấn đề gì bên mình đổi hàng miễn phí."
+     },
+     "b": {
+      "d": "收到货后7天内如有任何问题，我们免费为您换货。",
+      "g": "如果您在收到商品后的7天内遇到任何问题，我们将为您免费换货。",
+      "m": "收货后7天内如有任何问题，我们将免费为您更换。",
+      "q": "如果您在收货后7天内遇到任何问题，我们将免费为您换货。",
+      "c": "收到货后 7 天内有任何问题，我们免费换货。"
+     }
+    }
+   }
+  }
+ ],
+ "cache": {
+  "deepseek|Chinese|Здравствуйте! Эти кроссовки ещё есть в наличии?": "您好！这款运动鞋还有货吗？",
+  "gpt|Chinese|Здравствуйте! Эти кроссовки ещё есть в наличии?": "您好！这双运动鞋还有货吗？",
+  "gemini|Chinese|Здравствуйте! Эти кроссовки ещё есть в наличии?": "您好！这款运动鞋还有货吗？",
+  "qwen|Chinese|Здравствуйте! Эти кроссовки ещё есть в наличии?": "您好！这双运动鞋还有货吗？",
+  "gpt|Russian|您好，有货的，黑色和白色都有。": "Здравствуйте, товар есть в наличии, есть и чёрный, и белый.",
+  "deepseek|Chinese|А сколько будет стоить 200 пар с доставкой до Москвы?": "200双送到莫斯科一共多少钱？",
+  "gpt|Chinese|А сколько будет стоить 200 пар с доставкой до Москвы?": "200双送到莫斯科的话，总共多少钱？",
+  "gemini|Chinese|А сколько будет стоить 200 пар с доставкой до Москвы?": "200双送到莫斯科要多少钱？",
+  "qwen|Chinese|А сколько будет стоить 200 пар с доставкой до Москвы?": "200双运到莫斯科要多少钱？",
+  "deepseek|Chinese|Отлично, цена подходит! Присылайте счёт.": "太好了，价格合适！请发账单过来。",
+  "gpt|Chinese|Отлично, цена подходит! Присылайте счёт.": "太好了，价格合适！请把账单发给我。",
+  "gemini|Chinese|Отлично, цена подходит! Присылайте счёт.": "好的，价格合适！请发账单。",
+  "qwen|Chinese|Отлично, цена подходит! Присылайте счёт.": "太好了，价格合适！请发一下账单。",
+  "deepseek|Russian|200 双给您每双 12 美元，包邮到莫斯科，今天付款明天就发货。": "200 пар по $12 за пару, с бесплатной доставкой в Москву. Оплатите сегодня — отправим завтра.",
+  "gpt|Russian|200 双给您每双 12 美元，包邮到莫斯科，今天付款明天就发货。": "200 пар по 12 долларов за пару, доставка до Москвы бесплатная. Если оплатите сегодня, отправим завтра.",
+  "gemini|Russian|200 双给您每双 12 美元，包邮到莫斯科，今天付款明天就发货。": "200 пар по 12 долларов за пару, с бесплатной доставкой в Москву, оплата сегодня — отправка завтра.",
+  "qwen|Russian|200 双给您每双 12 美元，包邮到莫斯科，今天付款明天就发货。": "200 пар по 12 долларов за пару, доставка в Москву бесплатная. Оплатите сегодня — завтра отправим.",
+  "deepseek|Chinese|Hola, ya recibí la muestra y la calidad está muy buena.": "你好，样品我已经收到了，质量非常好。",
+  "gpt|Chinese|Hola, ya recibí la muestra y la calidad está muy buena.": "你好，我已经收到样品了，质量很好。",
+  "gemini|Chinese|Hola, ya recibí la muestra y la calidad está muy buena.": "你好，我收到了样品，质量非常好。",
+  "qwen|Chinese|Hola, ya recibí la muestra y la calidad está muy buena.": "你好，样品已收到，质量非常好。",
+  "gpt|Spanish|太好了！您打算什么时候下单？": "¡Genial! ¿Cuándo tiene pensado hacer el pedido?",
+  "deepseek|Chinese|Quiero pedir quinientas unidades, pero necesito que lleguen antes del quince de marzo.": "我想订五百件，但需要它们在三月十五号之前到货。",
+  "gpt|Chinese|Quiero pedir quinientas unidades, pero necesito que lleguen antes del quince de marzo.": "我想订购500件，但需要在3月15日之前送到。",
+  "gemini|Chinese|Quiero pedir quinientas unidades, pero necesito que lleguen antes del quince de marzo.": "我想订五百件，但需要它们在三月十五号前送到。",
+  "qwen|Chinese|Quiero pedir quinientas unidades, pero necesito que lleguen antes del quince de marzo.": "我想订购500件，但我需要它们在3月15日之前送达。",
+  "deepseek|Chinese|¡Perfecto! Mándame el contrato y hago el depósito hoy mismo.": "太好了！把合同发给我，我今天就付定金。",
+  "gpt|Chinese|¡Perfecto! Mándame el contrato y hago el depósito hoy mismo.": "太好了！把合同发给我，我今天就付定金。",
+  "gemini|Chinese|¡Perfecto! Mándame el contrato y hago el depósito hoy mismo.": "好的！请把合同发给我，我今天就付定金。",
+  "qwen|Chinese|¡Perfecto! Mándame el contrato y hago el depósito hoy mismo.": "太好了！请把合同发给我，我今天就支付定金。",
+  "deepseek|Spanish|没问题，这周就安排生产，3 月 10 日左右能到。": "Sin problema, esta semana lo programamos para producción y llegaría alrededor del 10 de marzo.",
+  "gpt|Spanish|没问题，这周就安排生产，3 月 10 日左右能到。": "No hay problema, programaremos la producción esta semana y debería llegar alrededor del 10 de marzo.",
+  "gemini|Spanish|没问题，这周就安排生产，3 月 10 日左右能到。": "No hay problema, programaremos la producción esta semana y llegará alrededor del 10 de marzo.",
+  "qwen|Spanish|没问题，这周就安排生产，3 月 10 日左右能到。": "No hay problema, organizamos la producción esta semana y llegará alrededor del 10 de marzo.",
+  "deepseek|Chinese|السلام عليكم، هل يمكن طباعة شعارنا على العبوة؟": "您好，可以把我们的标志印在包装上吗？",
+  "gpt|Chinese|السلام عليكم، هل يمكن طباعة شعارنا على العبوة؟": "您好，可以在包装上印上我们的标志吗？",
+  "gemini|Chinese|السلام عليكم، هل يمكن طباعة شعارنا على العبوة؟": "您好，我们可以在包装上印制我们的标志吗？",
+  "qwen|Chinese|السلام عليكم، هل يمكن طباعة شعارنا على العبوة؟": "您好，请问可以在包装上印我们公司的logo吗？",
+  "gpt|Arabic|可以的，300 件起订。": "نعم، يمكن ذلك، والحد الأدنى للطلب 300 قطعة.",
+  "deepseek|Chinese|تفاصيل الطلب\nعلب صغيرة: 300\nعلب كبيرة: 200": "订单详情\n小盒：300\n大盒：200",
+  "gpt|Chinese|تفاصيل الطلب\nعلب صغيرة: 300\nعلب كبيرة: 200": "订单详情\n小盒：300\n大盒：200",
+  "gemini|Chinese|تفاصيل الطلب\nعلب صغيرة: 300\nعلب كبيرة: 200": "订单详情\n小盒子：300\n大盒子：200",
+  "qwen|Chinese|تفاصيل الطلب\nعلب صغيرة: 300\nعلب كبيرة: 200": "订单详情  \n小盒：300个  \n大盒：200个",
+  "deepseek|Chinese|ممتاز، شكرًا لك!": "太好了，谢谢你！",
+  "gpt|Chinese|ممتاز، شكرًا لك!": "太好了，谢谢你！",
+  "gemini|Chinese|ممتاز، شكرًا لك!": "太棒了，谢谢你！",
+  "qwen|Chinese|ممتاز، شكرًا لك!": "太棒了，谢谢！",
+  "deepseek|Arabic|收到，小盒 300 个，大盒 200 个。两天内给您看设计图。": "تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سنعرض عليكم التصميم خلال يومين.",
+  "gpt|Arabic|收到，小盒 300 个，大盒 200 个。两天内给您看设计图。": "تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سأعرض عليكم التصميم خلال يومين.",
+  "gemini|Arabic|收到，小盒 300 个，大盒 200 个。两天内给您看设计图。": "تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سأرسل لك التصميم خلال يومين.",
+  "qwen|Arabic|收到，小盒 300 个，大盒 200 个。两天内给您看设计图。": "تم الاستلام. ٣٠٠ علبة صغيرة و٢٠٠ علبة كبيرة. سنُرسل لك تصميم العلب خلال يومين.",
+  "deepseek|Chinese|Hi! I ordered a dress last week but it still hasn't shipped. What's going on?": "你好！我上周订了一条裙子，但到现在还没发货。怎么回事？",
+  "gpt|Chinese|Hi! I ordered a dress last week but it still hasn't shipped. What's going on?": "你好！我上周订了一条裙子，但到现在还没发货。怎么回事？",
+  "gemini|Chinese|Hi! I ordered a dress last week but it still hasn't shipped. What's going on?": "您好！我上周订购了一条连衣裙，但它还没有发货。是怎么回事？",
+  "qwen|Chinese|Hi! I ordered a dress last week but it still hasn't shipped. What's going on?": "你好！我上周订了一条裙子，但到现在还没发货。请问是怎么回事？",
+  "gpt|English|您好，我马上帮您查一下。": "Hello, I’ll check that for you right away.",
+  "deepseek|Chinese|Order No. 1042\nBlue dress, size M\nPaid: December 20": "订单号 1042\n蓝色连衣裙，M码\n付款时间：12月20日",
+  "gpt|Chinese|Order No. 1042\nBlue dress, size M\nPaid: December 20": "订单号：1042\n蓝色连衣裙，M码\n付款日期：12月20日",
+  "gemini|Chinese|Order No. 1042\nBlue dress, size M\nPaid: December 20": "订单号 1042\n蓝色连衣裙，M码\n付款日期：12月20日",
+  "qwen|Chinese|Order No. 1042\nBlue dress, size M\nPaid: December 20": "订单号：1042  \n蓝色连衣裙，M码  \n付款日期：12月20日",
+  "deepseek|Chinese|Thanks. I need it for a wedding on Saturday, so I'm getting a bit nervous.": "谢谢。我周六婚礼要用，所以有点紧张。",
+  "gpt|Chinese|Thanks. I need it for a wedding on Saturday, so I'm getting a bit nervous.": "谢谢。我周六要参加婚礼，需要用到它，所以有点紧张。",
+  "gemini|Chinese|Thanks. I need it for a wedding on Saturday, so I'm getting a bit nervous.": "谢谢。我周六要参加一个婚礼，所以有点紧张。",
+  "qwen|Chinese|Thanks. I need it for a wedding on Saturday, so I'm getting a bit nervous.": "谢谢！我周六有一场婚礼要用，所以有点紧张。",
+  "deepseek|Chinese|Oh wow, you're a lifesaver! Thank you so much!": "哇，你真是救星！太感谢你了！",
+  "gpt|Chinese|Oh wow, you're a lifesaver! Thank you so much!": "哇，您真是帮了我大忙！太感谢您了！",
+  "gemini|Chinese|Oh wow, you're a lifesaver! Thank you so much!": "哇，你真是救星！太感谢你了！",
+  "qwen|Chinese|Oh wow, you're a lifesaver! Thank you so much!": "哇哦，太感谢你了，你真是我的救星！",
+  "deepseek|English|亲，已经帮您改成加急快递了，周四就能到，运费我们来出。": "Hi, I've already changed it to express shipping for you, it'll arrive on Thursday, and we'll cover the shipping cost.",
+  "gpt|English|亲，已经帮您改成加急快递了，周四就能到，运费我们来出。": "Hi, we’ve upgraded your shipment to express delivery. It should arrive by Thursday, and we’ll cover the shipping cost.",
+  "gemini|English|亲，已经帮您改成加急快递了，周四就能到，运费我们来出。": "Hi, I've already changed it to express shipping for you. It will arrive on Thursday, and we'll cover the shipping fee.",
+  "qwen|English|亲，已经帮您改成加急快递了，周四就能到，运费我们来出。": "Hi, we’ve upgraded your order to express shipping—it’ll arrive on Thursday, and we’ll cover the shipping cost.",
+  "deepseek|Chinese|Merhaba, bu çantanın kahverengisi var mı?": "你好，这个包有棕色的吗？",
+  "gpt|Chinese|Merhaba, bu çantanın kahverengisi var mı?": "你好，请问这款包有棕色的吗？",
+  "gemini|Chinese|Merhaba, bu çantanın kahverengisi var mı?": "你好，这个包有棕色的吗？",
+  "qwen|Chinese|Merhaba, bu çantanın kahverengisi var mı?": "你好，这款包有棕色的吗？",
+  "gpt|Turkish|有的，棕色今天刚到货。": "Evet, kahverengi bugün geldi.",
+  "deepseek|Chinese|Harika. İki tane alırsam indirim olur mu?": "太好了。如果我买两个的话能有折扣吗？",
+  "gpt|Chinese|Harika. İki tane alırsam indirim olur mu?": "太好了。如果我买两个，可以打折吗？",
+  "gemini|Chinese|Harika. İki tane alırsam indirim olur mu?": "太棒了。如果我买两个，会有折扣吗？",
+  "qwen|Chinese|Harika. İki tane alırsam indirim olur mu?": "太好了！如果我买两件，能打折吗？",
+  "deepseek|Chinese|Tamam, anlaştık! Adresimi yazıyorum.": "好的，说定了！我把地址写下来。",
+  "gpt|Chinese|Tamam, anlaştık! Adresimi yazıyorum.": "好的，成交！我把地址发给你。",
+  "gemini|Chinese|Tamam, anlaştık! Adresimi yazıyorum.": "好的，说定了！我写下我的地址。",
+  "qwen|Chinese|Tamam, anlaştık! Adresimi yazıyorum.": "好的，就这么说定了！我来写我的地址。",
+  "deepseek|Turkish|两个给您打九折，再送一个小钱包。": "İkisini size %10 indirimle veriyorum, bir de küçük bir cüzdan hediye ediyorum.",
+  "gpt|Turkish|两个给您打九折，再送一个小钱包。": "İki tanesini size %10 indirimli verelim, yanında da küçük bir cüzdan hediye edelim.",
+  "gemini|Turkish|两个给您打九折，再送一个小钱包。": "İkisini size %10 indirimle veririm, bir de küçük bir cüzdan hediye ederim.",
+  "qwen|Turkish|两个给您打九折，再送一个小钱包。": "İkisini alırsanız %10 indirim uyguluyoruz ve küçük bir cüzdan da hediye ediyoruz.",
+  "deepseek|Chinese|Добрый день! Вы работаете с дропшиппингом?": "您好！你们做代发货吗？",
+  "gpt|Chinese|Добрый день! Вы работаете с дропшиппингом?": "您好！您做一件代发吗？",
+  "gemini|Chinese|Добрый день! Вы работаете с дропшиппингом?": "您好！你们做代发货吗？",
+  "qwen|Chinese|Добрый день! Вы работаете с дропшиппингом?": "您好！您做代发货业务吗？",
+  "gpt|Russian|支持的，一件也可以发。": "Да, можно отправить даже одну штуку.",
+  "deepseek|Chinese|Супер. А можно без вашего логотипа на посылке?": "太好了。包裹上可以不贴你们的logo吗？",
+  "gpt|Chinese|Супер. А можно без вашего логотипа на посылке?": "太好了。包裹上可以不印你们的标志吗？",
+  "gemini|Chinese|Супер. А можно без вашего логотипа на посылке?": "好的。可以麻烦在包裹上不要印你们的Logo吗？",
+  "qwen|Chinese|Супер. А можно без вашего логотипа на посылке?": "太棒了！请问包裹上可以不印你们的logo吗？",
+  "deepseek|Chinese|То что нужно. Давайте начнём с десяти заказов.": "正是我需要的。我们先从十个订单开始吧。",
+  "gpt|Chinese|То что нужно. Давайте начнём с десяти заказов.": "正合我意。我们先从10个订单开始吧。",
+  "gemini|Chinese|То что нужно. Давайте начнём с десяти заказов.": "正是我需要的。我们先从十个订单开始吧。",
+  "qwen|Chinese|То что нужно. Давайте начнём с десяти заказов.": "正是我需要的。我们先从10个订单开始吧。",
+  "deepseek|Russian|可以，我们用普通包装，不放广告，也不放价格单。": "Хорошо, мы используем обычную упаковку, без рекламы и без прайс-листа.",
+  "gpt|Russian|可以，我们用普通包装，不放广告，也不放价格单。": "Хорошо, используем обычную упаковку, без рекламы и без прайс-листа.",
+  "gemini|Russian|可以，我们用普通包装，不放广告，也不放价格单。": "Хорошо, мы используем обычную упаковку, без рекламы и без ценников.",
+  "qwen|Russian|可以，我们用普通包装，不放广告，也不放价格单。": "Да, мы используем обычную упаковку без рекламы и без ценника.",
+  "deepseek|Chinese|Bonjour, vous pouvez m'envoyer le catalogue de la nouvelle collection ?": "您好，可以给我发一下新系列的目录吗？",
+  "gpt|Chinese|Bonjour, vous pouvez m'envoyer le catalogue de la nouvelle collection ?": "您好，您可以把新系列的目录发给我吗？",
+  "gemini|Chinese|Bonjour, vous pouvez m'envoyer le catalogue de la nouvelle collection ?": "您好，可以发给我新系列的目录吗？",
+  "qwen|Chinese|Bonjour, vous pouvez m'envoyer le catalogue de la nouvelle collection ?": "您好，您能给我发送一下新款系列的目录吗？",
+  "gpt|French|您好，稍等，马上发给您。": "Bonjour, veuillez patienter un instant, je vous l’envoie tout de suite.",
+  "deepseek|Chinese|Merci ! On cherche surtout des sacs en cuir pour notre boutique.": "谢谢！我们主要在为我们的店找皮包。",
+  "gpt|Chinese|Merci ! On cherche surtout des sacs en cuir pour notre boutique.": "谢谢！我们主要在为店铺寻找皮包。",
+  "gemini|Chinese|Merci ! On cherche surtout des sacs en cuir pour notre boutique.": "谢谢！我们主要为我们的商店寻找皮包。",
+  "qwen|Chinese|Merci ! On cherche surtout des sacs en cuir pour notre boutique.": "谢谢！我们主要在为我们的店铺寻找皮革包。",
+  "deepseek|Chinese|Liste pour la boutique\n10 sacs noirs\n5 sacs marron": "店铺清单\n10个黑色包\n5个棕色包",
+  "gpt|Chinese|Liste pour la boutique\n10 sacs noirs\n5 sacs marron": "店铺清单\n10个黑色包\n5个棕色包",
+  "gemini|Chinese|Liste pour la boutique\n10 sacs noirs\n5 sacs marron": "商店清单\n10个黑色包\n5个棕色包",
+  "qwen|Chinese|Liste pour la boutique\n10 sacs noirs\n5 sacs marron": "店铺清单  \n10个黑色包  \n5个棕色包",
+  "deepseek|Chinese|Très bien, je regarde ça ce soir et je vous dis.": "好的，我今晚看一下，然后告诉您。",
+  "gpt|Chinese|Très bien, je regarde ça ce soir et je vous dis.": "好的，我今晚看看，然后告诉您。",
+  "gemini|Chinese|Très bien, je regarde ça ce soir et je vous dis.": "好的，我今晚看看然后回复您。",
+  "qwen|Chinese|Très bien, je regarde ça ce soir et je vous dis.": "好的，我今晚看一下，然后告诉您。",
+  "deepseek|French|真皮包有 30 多款，您先选几款，我给您寄样品。": "Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous envoie des échantillons.",
+  "gpt|French|真皮包有 30 多款，您先选几款，我给您寄样品。": "Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous enverrai des échantillons.",
+  "gemini|French|真皮包有 30 多款，您先选几款，我给您寄样品。": "Nous avons plus de 30 modèles de sacs en cuir véritable, choisissez-en quelques-uns d'abord et je vous enverrai des échantillons.",
+  "qwen|French|真皮包有 30 多款，您先选几款，我给您寄样品。": "Nous proposons plus de 30 modèles de sacs en cuir véritable. Veuillez d’abord en choisir quelques-uns, je vous enverrai des échantillons.",
+  "deepseek|Chinese|Oi! Vocês entregam no Brasil?": "嗨！你们送货到巴西吗？",
+  "gpt|Chinese|Oi! Vocês entregam no Brasil?": "你好！你们送货到巴西吗？",
+  "gemini|Chinese|Oi! Vocês entregam no Brasil?": "嘿！你们送货到巴西吗？",
+  "qwen|Chinese|Oi! Vocês entregam no Brasil?": "你好！你们能发货到巴西吗？",
+  "gpt|Portuguese|可以的，大概 10 到 15 天。": "Sim, leva aproximadamente 10 a 15 dias.",
+  "deepseek|Chinese|E o imposto? Já está incluso no preço?": "那税呢？已经包含在价格里了吗？",
+  "gpt|Chinese|E o imposto? Já está incluso no preço?": "税费呢？已经包含在价格里了吗？",
+  "gemini|Chinese|E o imposto? Já está incluso no preço?": "税费呢？已经包含在价格里了吗？",
+  "qwen|Chinese|E o imposto? Já está incluso no preço?": "税费呢？已经包含在价格里了吗？",
+  "deepseek|Chinese|Aí sim! Vou querer três.": "那就对了！我要三个。",
+  "gpt|Chinese|Aí sim! Vou querer três.": "这就对了！我要三个。",
+  "gemini|Chinese|Aí sim! Vou querer três.": "太好了！我要三个。",
+  "qwen|Chinese|Aí sim! Vou querer três.": "太好了！我要三件。",
+  "deepseek|Portuguese|价格已经包税了，收货时不用再付任何费用。": "O preço já inclui os impostos, não precisa pagar mais nada na entrega.",
+  "gpt|Portuguese|价格已经包税了，收货时不用再付任何费用。": "O preço já inclui os impostos, então você não precisará pagar nenhuma taxa extra ao receber o produto.",
+  "gemini|Portuguese|价格已经包税了，收货时不用再付任何费用。": "O preço já inclui impostos, você não precisará pagar nenhuma taxa adicional ao receber a mercadoria.",
+  "qwen|Portuguese|价格已经包税了，收货时不用再付任何费用。": "O preço já inclui os impostos, então você não precisa pagar nenhuma taxa adicional ao receber a encomenda.",
+  "deepseek|Chinese|Ciao! Adoro questa felpa, posso ordinarla per il mio negozio?": "你好！我很喜欢这件卫衣，可以给我的店订购吗？",
+  "gpt|Chinese|Ciao! Adoro questa felpa, posso ordinarla per il mio negozio?": "你好！我很喜欢这件卫衣，可以订一些放在我的店里卖吗？",
+  "gemini|Chinese|Ciao! Adoro questa felpa, posso ordinarla per il mio negozio?": "你好！我喜欢这件卫衣，我可以为我的商店订购吗？",
+  "qwen|Chinese|Ciao! Adoro questa felpa, posso ordinarla per il mio negozio?": "你好！我超喜欢这件连帽衫，可以为我的店铺下单吗？",
+  "gpt|Italian|当然可以，请把需要的尺码发给我。": "Certo, mi mandi le taglie che le servono.",
+  "deepseek|Chinese|Ordine felpe\nTaglia M, nero: 20 pezzi\nTaglia L, bianco: 15 pezzi": "卫衣订单\nM码，黑色：20件\nL码，白色：15件",
+  "gpt|Chinese|Ordine felpe\nTaglia M, nero: 20 pezzi\nTaglia L, bianco: 15 pezzi": "卫衣订单\nM码，黑色：20件\nL码，白色：15件",
+  "gemini|Chinese|Ordine felpe\nTaglia M, nero: 20 pezzi\nTaglia L, bianco: 15 pezzi": "订购卫衣\nM码，黑色：20件\nL码，白色：15件",
+  "qwen|Chinese|Ordine felpe\nTaglia M, nero: 20 pezzi\nTaglia L, bianco: 15 pezzi": "连帽衫订单  \nM码，黑色：20件  \nL码，白色：15件",
+  "deepseek|Chinese|Perfetto, grazie mille!": "太好了，非常感谢！",
+  "gpt|Chinese|Perfetto, grazie mille!": "太好了，非常感谢！",
+  "gemini|Chinese|Perfetto, grazie mille!": "好的，非常感谢！",
+  "qwen|Chinese|Perfetto, grazie mille!": "完美，非常感谢！",
+  "deepseek|Italian|收到，M 码黑色 20 件，L 码白色 15 件，明天就可以发货。": "Ricevuto, 20 pezzi nero taglia M, 15 pezzi bianco taglia L, domani possiamo già spedire.",
+  "gpt|Italian|收到，M 码黑色 20 件，L 码白色 15 件，明天就可以发货。": "Ricevuto: 20 pezzi neri taglia M e 15 pezzi bianchi taglia L. Possiamo spedire già domani.",
+  "gemini|Italian|收到，M 码黑色 20 件，L 码白色 15 件，明天就可以发货。": "Ricevuto, 20 pezzi taglia M neri, 15 pezzi taglia L bianchi, spedizione possibile da domani.",
+  "qwen|Italian|收到，M 码黑色 20 件，L 码白色 15 件，明天就可以发货。": "Ricevuto: 20 pezzi in nero taglia M e 15 pezzi in bianco taglia L; possiamo spedirli già domani.",
+  "deepseek|Chinese|Hey, gibt es die schwarze Mütze auch mit Logo vorne?": "嗨，黑色帽子前面带logo的也有吗？",
+  "gpt|Chinese|Hey, gibt es die schwarze Mütze auch mit Logo vorne?": "你好，黑色帽子也有前面带标志的吗？",
+  "gemini|Chinese|Hey, gibt es die schwarze Mütze auch mit Logo vorne?": "嘿，黑色的帽子前面有带logo的吗？",
+  "qwen|Chinese|Hey, gibt es die schwarze Mütze auch mit Logo vorne?": "你好，那款黑色帽子有前面带logo的吗？",
+  "gpt|German|有的，前面和侧面都可以绣。": "Ja, eine Stickerei ist sowohl vorne als auch an der Seite möglich.",
+  "deepseek|Chinese|Nice. Wir bräuchten 40 Stück für unser Team. Geht da was beim Preis?": "好的。我们团队需要40个。价格上能优惠点吗？",
+  "gpt|Chinese|Nice. Wir bräuchten 40 Stück für unser Team. Geht da was beim Preis?": "不错。我们团队需要40件，价格方面能优惠一些吗？",
+  "gemini|Chinese|Nice. Wir bräuchten 40 Stück für unser Team. Geht da was beim Preis?": "好的。我们需要40件给我们的团队。价格方面有什么优惠吗？",
+  "qwen|Chinese|Nice. Wir bräuchten 40 Stück für unser Team. Geht da was beim Preis?": "不错！我们需要40件给我们的团队。价格方面能优惠吗？",
+  "deepseek|Chinese|Top, so machen wir das!": "太好了，就这么办！",
+  "gpt|Chinese|Top, so machen wir das!": "太好了，那就这么办！",
+  "gemini|Chinese|Top, so machen wir das!": "好的，就这么办！",
+  "qwen|Chinese|Top, so machen wir das!": "太棒了，我们就这么办！",
+  "deepseek|German|40 顶给您打八折，绣标志免费。": "Bei 40 Stück bekommen Sie 20 % Rabatt, das Logo wird kostenlos bestickt.",
+  "gpt|German|40 顶给您打八折，绣标志免费。": "Bei 40 Caps erhalten Sie 20 % Rabatt, und das Logo wird kostenlos gestickt.",
+  "gemini|German|40 顶给您打八折，绣标志免费。": "40 Stück für Sie mit 20% Rabatt, Stickerei des Logos kostenlos.",
+  "qwen|German|40 顶给您打八折，绣标志免费。": "40 Stück mit 20 % Rabatt – das Sticken des Logos ist kostenlos.",
+  "deepseek|Chinese|안녕하세요, 이 화장품 세트 아직 구매할 수 있나요?": "你好，这套化妆品套装还能买吗？",
+  "gpt|Chinese|안녕하세요, 이 화장품 세트 아직 구매할 수 있나요?": "您好，这套化妆品还可以买吗？",
+  "gemini|Chinese|안녕하세요, 이 화장품 세트 아직 구매할 수 있나요?": "你好，这个化妆品套装还有吗？",
+  "qwen|Chinese|안녕하세요, 이 화장품 세트 아직 구매할 수 있나요?": "您好，这款化妆品套装还能购买吗？",
+  "gpt|Korean|可以的，现在还有活动价。": "네, 가능합니다. 지금도 행사 가격으로 판매 중이에요.",
+  "deepseek|Chinese|피부가 예민한 편인데 괜찮을까요?": "我的皮肤比较敏感，用这个可以吗？",
+  "gpt|Chinese|피부가 예민한 편인데 괜찮을까요?": "我的皮肤比较敏感，用这个没问题吗？",
+  "gemini|Chinese|피부가 예민한 편인데 괜찮을까요?": "我的皮肤比较敏感，用这个可以吗？",
+  "qwen|Chinese|피부가 예민한 편인데 괜찮을까요?": "我的皮肤比较敏感，用这个产品可以吗？",
+  "deepseek|Chinese|친절한 답변 감사합니다. 두 세트 주문할게요!": "感谢您的耐心回复。我订两套！",
+  "gpt|Chinese|친절한 답변 감사합니다. 두 세트 주문할게요!": "感谢您热情的回复。我会订购两套！",
+  "gemini|Chinese|친절한 답변 감사합니다. 두 세트 주문할게요!": "感谢您的友好回复。我将订购两套！",
+  "qwen|Chinese|친절한 답변 감사합니다. 두 세트 주문할게요!": "感谢您的热心回复！我要订购两套！",
+  "deepseek|Korean|建议先在手腕上试用一下，没问题再用到脸上。": "손목에 먼저 테스트해 보시고, 문제없으면 얼굴에 사용해 보시는 걸 추천드려요.",
+  "gpt|Korean|建议先在手腕上试用一下，没问题再用到脸上。": "먼저 손목에 테스트해 보시고, 문제가 없으면 얼굴에 사용해 보시는 걸 권장합니다.",
+  "gemini|Korean|建议先在手腕上试用一下，没问题再用到脸上。": "손목에 먼저 사용해 보시고 괜찮으면 얼굴에 사용하세요.",
+  "qwen|Korean|建议先在手腕上试用一下，没问题再用到脸上。": "손목에 먼저 테스트해 보시고, 이상 없으면 얼굴에 사용하세요.",
+  "deepseek|Chinese|はじめまして。投稿で見たマグカップ、日本にも発送できますか？": "你好，初次见面。我在帖子里看到的马克杯，可以寄到日本吗？",
+  "gpt|Chinese|はじめまして。投稿で見たマグカップ、日本にも発送できますか？": "初次见面。帖子里看到的马克杯，可以寄到日本吗？",
+  "gemini|Chinese|はじめまして。投稿で見たマグカップ、日本にも発送できますか？": "你好。我在帖子里看到的马克杯，可以寄到日本吗？",
+  "qwen|Chinese|はじめまして。投稿で見たマグカップ、日本にも発送できますか？": "初次见面。我在帖子中看到的马克杯，可以寄送到日本吗？",
+  "gpt|Japanese|可以的，大约一周送到。": "はい、だいたい1週間で届きます。",
+  "deepseek|Chinese|プレゼント用に包んでもらうことはできますか？": "可以帮我包装成礼物吗？",
+  "gpt|Chinese|プレゼント用に包んでもらうことはできますか？": "可以帮我包装成礼物吗？",
+  "gemini|Chinese|プレゼント用に包んでもらうことはできますか？": "可以帮我包成礼物吗？",
+  "qwen|Chinese|プレゼント用に包んでもらうことはできますか？": "可以帮我把这件商品包装成礼物吗？",
+  "deepseek|Chinese|嬉しいです！ぜひお願いします。": "很高兴！那就拜托您了。",
+  "gpt|Chinese|嬉しいです！ぜひお願いします。": "我很开心！那就拜托您了。",
+  "gemini|Chinese|嬉しいです！ぜひお願いします。": "太好了！那就拜托您了。",
+  "qwen|Chinese|嬉しいです！ぜひお願いします。": "很高兴！麻烦您了。",
+  "deepseek|Japanese|可以免费做礼品包装，还能附上一张手写卡片。": "無料でギフトラッピングができ、手書きのカードも添えられます。",
+  "gpt|Japanese|可以免费做礼品包装，还能附上一张手写卡片。": "無料でギフト包装ができ、手書きのメッセージカードもお付けできます。",
+  "gemini|Japanese|可以免费做礼品包装，还能附上一张手写卡片。": "ギフト包装は無料で承ります。手書きのメッセージカードも添えられます。",
+  "qwen|Japanese|可以免费做礼品包装，还能附上一张手写卡片。": "ギフト包装は無料で承ります。また、手書きのメッセージカードも同封できます。",
+  "deepseek|Chinese|Shop ơi, mẫu trong video còn size S không ạ?": "亲，视频里的这款还有S码吗？",
+  "gpt|Chinese|Shop ơi, mẫu trong video còn size S không ạ?": "店家您好，视频里的款式还有S码吗？",
+  "gemini|Chinese|Shop ơi, mẫu trong video còn size S không ạ?": "卖家，视频里的款式还有S码吗？",
+  "qwen|Chinese|Shop ơi, mẫu trong video còn size S không ạ?": "您好，视频里的这款还有S码吗？",
+  "gpt|Vietnamese|有的，S 码还剩最后几件。": "Có nhé, size S chỉ còn vài chiếc cuối cùng.",
+  "deepseek|Chinese|Em cao 1m58, nặng 48kg thì mặc size S vừa không ạ?": "我身高1米58，体重48公斤，穿S码合适吗？",
+  "gpt|Chinese|Em cao 1m58, nặng 48kg thì mặc size S vừa không ạ?": "我身高1米58，体重48公斤，穿S码合适吗？",
+  "gemini|Chinese|Em cao 1m58, nặng 48kg thì mặc size S vừa không ạ?": "您好，我身高1米58，体重48公斤，穿S码会合适吗？",
+  "qwen|Chinese|Em cao 1m58, nặng 48kg thì mặc size S vừa không ạ?": "我身高1.58米，体重48公斤，穿S码合适吗？",
+  "deepseek|Chinese|Bảng size S\nCao: 155–160 cm\nNặng: 45–50 kg": "S码尺码表\n身高：155–160 cm\n体重：45–50 kg",
+  "gpt|Chinese|Bảng size S\nCao: 155–160 cm\nNặng: 45–50 kg": "S码尺码表\n身高：155–160 cm\n体重：45–50 kg",
+  "gemini|Chinese|Bảng size S\nCao: 155–160 cm\nNặng: 45–50 kg": "S码尺码表\n身高：155–160 厘米\n体重：45–50 公斤",
+  "qwen|Chinese|Bảng size S\nCao: 155–160 cm\nNặng: 45–50 kg": "S码尺码表  \n身高：155–160厘米  \n体重：45–50千克",
+  "deepseek|Chinese|Dạ vậy chốt cho em một cái nha shop!": "好的，那帮我定一个吧，老板！",
+  "gpt|Chinese|Dạ vậy chốt cho em một cái nha shop!": "好的，那就给我定一个吧，店家！",
+  "gemini|Chinese|Dạ vậy chốt cho em một cái nha shop!": "好的，那帮我确定一个吧！",
+  "qwen|Chinese|Dạ vậy chốt cho em một cái nha shop!": "好的，那就给我留一个吧，老板！",
+  "deepseek|Vietnamese|正合适，如果不合身，七天内可以换货。": "Vừa đúng luôn, nếu không vừa thì trong vòng bảy ngày có thể đổi hàng.",
+  "gpt|Vietnamese|正合适，如果不合身，七天内可以换货。": "Vừa vặn lắm, nếu mặc không vừa thì có thể đổi hàng trong vòng bảy ngày.",
+  "gemini|Vietnamese|正合适，如果不合身，七天内可以换货。": "Vừa vặn, nếu không vừa bạn có thể đổi hàng trong vòng 7 ngày.",
+  "qwen|Vietnamese|正合适，如果不合身，七天内可以换货。": "Vừa vặn, nếu không vừa người thì có thể đổi hàng trong vòng 7 ngày.",
+  "deepseek|Russian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Здравствуйте, отправка в течение 24 часов после оплаты, после отправки я пришлю вам номер отслеживания.",
+  "gpt|Russian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Здравствуйте! Отправим заказ в течение 24 часов после оплаты. После отправки пришлю вам номер для отслеживания.",
+  "gemini|Russian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Здравствуйте, отправлю товар в течение 24 часов после оплаты, после отправки вышлю вам номер для отслеживания.",
+  "qwen|Russian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Здравствуйте! Товар отправим в течение 24 часов после оплаты, и я пришлю вам номер накладной.",
+  "deepseek|Spanish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hola, hacemos el envío dentro de las 24 horas posteriores al pago, y después de enviarlo le mando el número de seguimiento.",
+  "gpt|Spanish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hola, enviaremos el pedido dentro de las 24 horas posteriores al pago. Una vez enviado, le compartiré el número de seguimiento.",
+  "gemini|Spanish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hola, enviaré el pedido dentro de las 24 horas posteriores a la confirmación del pago y te enviaré el número de seguimiento una vez que se envíe.",
+  "qwen|Spanish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hola, enviamos el pedido dentro de las 24 horas posteriores al pago y le enviaremos el número de seguimiento en cuanto lo hayamos enviado.",
+  "deepseek|Arabic|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "مرحبًا، سيتم الشحن خلال 24 ساعة بعد الدفع، وبعد الشحن سأرسل لك رقم تتبع الشحنة.",
+  "gpt|Arabic|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "مرحبًا، سيتم شحن طلبك خلال 24 ساعة من الدفع، وسأرسل إليك رقم التتبع بعد الشحن.",
+  "gemini|Arabic|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "أهلاً بك، سيتم الشحن خلال 24 ساعة بعد الدفع، وسأرسل لك رقم تتبع الشحنة بعد الشحن.",
+  "qwen|Arabic|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "مرحبًا، سنُرسل الطلب خلال ٢٤ ساعة بعد الدفع، وبعد الإرسال سأرسل لك رقم تتبع الشحنة.",
+  "deepseek|English|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hello, we ship within 24 hours after payment, and once it's shipped I'll send you the tracking number.",
+  "gpt|English|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hello, your order will be shipped within 24 hours after payment. I’ll send you the tracking number once it’s shipped.",
+  "gemini|English|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hello, I will ship within 24 hours after payment, and I will send you the logistics tracking number after shipment.",
+  "qwen|English|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hello, we’ll ship your order within 24 hours after payment, and I’ll send you the tracking number once it’s shipped.",
+  "deepseek|Turkish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Merhaba, ödemeden sonra 24 saat içinde kargoya verilir, kargoya verdikten sonra takip numarasını size göndereceğim.",
+  "gpt|Turkish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Merhaba, ödemenizden sonraki 24 saat içinde kargoya verilir. Kargoya verildikten sonra takip numarasını size göndereceğim.",
+  "gemini|Turkish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Merhaba, ödeme yaptıktan sonra 24 saat içinde kargoya verilir, kargoya verildikten sonra size takip numarasını göndereceğim.",
+  "qwen|Turkish|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Merhaba, ödemeniz alındıktan sonra 24 saat içinde ürün gönderilecek ve kargo takip numarasını size göndereceğim.",
+  "deepseek|French|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Bonjour, l'expédition se fait dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi dès l'expédition.",
+  "gpt|French|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Bonjour, votre commande sera expédiée dans les 24 heures suivant le paiement. Je vous communiquerai le numéro de suivi après l’expédition.",
+  "gemini|French|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Bonjour, j'expédie dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi après l'expédition.",
+  "qwen|French|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Bonjour, votre commande sera expédiée dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi dès l’expédition.",
+  "deepseek|Portuguese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Olá, o envio é feito em até 24 horas após o pagamento e, depois de enviar, mando o número de rastreio para você.",
+  "gpt|Portuguese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Olá, enviaremos seu pedido em até 24 horas após o pagamento. Depois do envio, enviarei o código de rastreamento.",
+  "gemini|Portuguese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Olá, enviaremos dentro de 24 horas após o pagamento, e enviarei o número de rastreamento para você após o envio.",
+  "qwen|Portuguese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Olá! Enviamos o produto dentro de 24 horas após o pagamento e, assim que for enviado, enviarei a você o número de rastreamento.",
+  "deepseek|Italian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Salve, spediamo entro 24 ore dal pagamento e, dopo la spedizione, le invierò il numero di tracking.",
+  "gpt|Italian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Buongiorno, spediremo entro 24 ore dal pagamento. Dopo la spedizione, le invierò il numero di tracking.",
+  "gemini|Italian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Ciao, spedirò entro 24 ore dal pagamento e ti invierò il numero di tracciamento della spedizione una volta spedita.",
+  "qwen|Italian|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Salve, spediamo entro 24 ore dal pagamento e le invierò il numero di tracking non appena la spedizione sarà effettuata.",
+  "deepseek|German|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hallo, die Ware wird innerhalb von 24 Stunden nach Zahlungseingang versendet. Sobald sie versendet ist, schicke ich Ihnen die Sendungsnummer.",
+  "gpt|German|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Guten Tag, wir versenden innerhalb von 24 Stunden nach Zahlungseingang. Sobald die Ware versandt wurde, schicke ich Ihnen die Sendungsnummer.",
+  "gemini|German|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hallo, wir versenden innerhalb von 24 Stunden nach Zahlungseingang. Nach dem Versand sende ich Ihnen die Sendungsverfolgungsnummer.",
+  "qwen|German|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Hallo, wir versenden innerhalb von 24 Stunden nach Zahlungseingang und senden Ihnen dann die Sendungsnummer zu.",
+  "deepseek|Korean|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.",
+  "gpt|Korean|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.",
+  "gemini|Korean|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.",
+  "qwen|Korean|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "안녕하세요, 결제 후 24시간 이내에 발송되며, 발송 후 택배 운송장 번호를 알려드릴게요.",
+  "deepseek|Japanese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "こんにちは。お支払い後24時間以内に発送いたします。発送後、追跡番号をお送りします。",
+  "gpt|Japanese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "こんにちは。お支払い確認後24時間以内に発送し、発送後に追跡番号をお送りします。",
+  "gemini|Japanese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "こんにちは。お支払い後24時間以内に発送いたします。発送後、追跡番号をお送りします。",
+  "qwen|Japanese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "こんにちは。お支払い確認後24時間以内に発送いたします。発送後、追跡番号をお知らせします。",
+  "deepseek|Vietnamese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Xin chào, chúng tôi sẽ gửi hàng trong vòng 24 giờ sau khi thanh toán, sau khi gửi hàng tôi sẽ gửi mã vận đơn cho bạn.",
+  "gpt|Vietnamese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Xin chào, hàng sẽ được gửi đi trong vòng 24 giờ sau khi thanh toán. Sau khi gửi hàng, tôi sẽ gửi mã vận đơn cho bạn.",
+  "gemini|Vietnamese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Chào bạn, chúng tôi sẽ gửi hàng trong vòng 24 giờ sau khi thanh toán, và tôi sẽ gửi số vận đơn cho bạn sau khi gửi hàng.",
+  "qwen|Vietnamese|您好，付款后 24 小时内发货，发货后我会把物流单号发给您。": "Xin chào! Hàng sẽ được gửi đi trong vòng 24 giờ sau khi bạn thanh toán. Sau khi gửi hàng, tôi sẽ gửi mã vận đơn cho bạn.",
+  "deepseek|Russian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Мы принимаем банковский перевод, PayPal и USDT — какой способ вам удобнее?",
+  "gpt|Russian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Мы принимаем банковские переводы, PayPal и USDT. Какой способ вам удобнее?",
+  "gemini|Russian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Поддерживаем банковский перевод, PayPal и USDT, какой вам удобнее?",
+  "qwen|Russian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Принимаем банковский перевод, PayPal и USDT. Какой способ оплаты вам удобнее?",
+  "deepseek|Spanish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceptamos transferencia bancaria, PayPal y USDT, ¿cuál le resulta más cómodo usar?",
+  "gpt|Spanish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceptamos transferencias bancarias, PayPal y USDT. ¿Cuál le viene mejor?",
+  "gemini|Spanish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceptamos transferencias bancarias, PayPal y USDT, ¿cuál le viene mejor?",
+  "qwen|Spanish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceptamos transferencias bancarias, PayPal y USDT. ¿Cuál le resulta más cómodo usar?",
+  "deepseek|Arabic|支持银行转账、PayPal 和 USDT，您方便用哪种？": "ندعم التحويل البنكي وPayPal وUSDT، أيّها يناسبك؟",
+  "gpt|Arabic|支持银行转账、PayPal 和 USDT，您方便用哪种？": "ندعم التحويل البنكي وPayPal وUSDT، أي طريقة تفضّل؟",
+  "gemini|Arabic|支持银行转账、PayPal 和 USDT，您方便用哪种？": "ندعم التحويلات البنكية و PayPal و USDT، أيها الأنسب لك؟",
+  "qwen|Arabic|支持银行转账、PayPal 和 USDT，您方便用哪种？": "نقبل التحويل البنكي وباي بال وUSDT، أي طريقة تفضلها؟",
+  "deepseek|English|支持银行转账、PayPal 和 USDT，您方便用哪种？": "We support bank transfer, PayPal, and USDT. Which one works best for you?",
+  "gpt|English|支持银行转账、PayPal 和 USDT，您方便用哪种？": "We accept bank transfers, PayPal, and USDT. Which option is most convenient for you?",
+  "gemini|English|支持银行转账、PayPal 和 USDT，您方便用哪种？": "We support bank transfer, PayPal, and USDT. Which one is convenient for you?",
+  "qwen|English|支持银行转账、PayPal 和 USDT，您方便用哪种？": "We accept bank transfers, PayPal, and USDT—which is most convenient for you?",
+  "deepseek|Turkish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Banka havalesi, PayPal ve USDT destekliyoruz, hangisi sizin için uygun?",
+  "gpt|Turkish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Banka havalesi, PayPal ve USDT kabul ediyoruz. Hangisini kullanmanız sizin için uygun?",
+  "gemini|Turkish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Banka havalesi, PayPal ve USDT ile ödeme yapabilirsiniz, hangisi sizin için uygun?",
+  "qwen|Turkish|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Banka havalesi, PayPal ve USDT destekleniyor. Hangisini kullanmak istersiniz?",
+  "deepseek|French|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Nous acceptons les virements bancaires, PayPal et USDT, lequel vous arrange le plus ?",
+  "gpt|French|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Nous acceptons les virements bancaires, PayPal et USDT. Quel moyen vous conviendrait le mieux ?",
+  "gemini|French|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Nous acceptons les virements bancaires, PayPal et USDT. Lequel vous convient le mieux ?",
+  "qwen|French|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Nous acceptons les virements bancaires, PayPal et USDT. Quelle méthode vous convient le mieux ?",
+  "deepseek|Portuguese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceitamos transferência bancária, PayPal e USDT. Qual é mais conveniente para você?",
+  "gpt|Portuguese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceitamos transferência bancária, PayPal e USDT. Qual opção é mais conveniente para você?",
+  "gemini|Portuguese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceitamos transferência bancária, PayPal e USDT, qual você prefere?",
+  "qwen|Portuguese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Aceitamos transferência bancária, PayPal e USDT. Qual desses métodos é mais conveniente para você?",
+  "deepseek|Italian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Supportiamo bonifico bancario, PayPal e USDT, quale le è più comodo usare?",
+  "gpt|Italian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Accettiamo bonifici bancari, PayPal e USDT. Quale metodo preferisce?",
+  "gemini|Italian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Supportiamo bonifici bancari, PayPal e USDT, quale preferisci?",
+  "qwen|Italian|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Accettiamo bonifici bancari, PayPal e USDT: quale preferisce usare?",
+  "deepseek|German|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Wir akzeptieren Banküberweisung, PayPal und USDT – was davon passt Ihnen am besten?",
+  "gpt|German|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Wir akzeptieren Banküberweisung, PayPal und USDT. Welche Zahlungsmethode ist für Sie am praktischsten?",
+  "gemini|German|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Wir unterstützen Banküberweisung, PayPal und USDT. Welche Methode ist für Sie am bequemsten?",
+  "qwen|German|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Wir akzeptieren Banküberweisung, PayPal und USDT – welche Zahlungsmethode passt Ihnen am besten?",
+  "deepseek|Korean|支持银行转账、PayPal 和 USDT，您方便用哪种？": "은행 송금, PayPal, USDT 모두 지원됩니다. 어떤 방법이 편하실까요?",
+  "gpt|Korean|支持银行转账、PayPal 和 USDT，您方便用哪种？": "은행 송금, PayPal, USDT를 지원합니다. 어떤 방법이 편하신가요?",
+  "gemini|Korean|支持银行转账、PayPal 和 USDT，您方便用哪种？": "은행 송금, PayPal, USDT 지원하는데 어떤 걸로 하시겠어요?",
+  "qwen|Korean|支持银行转账、PayPal 和 USDT，您方便用哪种？": "은행 이체, PayPal, USDT 중 편하신 결제 수단은 어떤 거세요?",
+  "deepseek|Japanese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "銀行振込、PayPal、USDTに対応しておりますが、どの方法がご都合よろしいですか？",
+  "gpt|Japanese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "銀行振込、PayPal、USDTに対応しています。どのお支払い方法がよろしいでしょうか？",
+  "gemini|Japanese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "銀行振込、PayPal、USDTに対応しておりますが、どちらをご利用になりますか？",
+  "qwen|Japanese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "銀行振込、PayPal、USDTに対応しています。ご都合のよい支払い方法はどちらですか？",
+  "deepseek|Vietnamese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn thấy dùng cách nào tiện hơn?",
+  "gpt|Vietnamese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT. Quý khách tiện thanh toán bằng hình thức nào?",
+  "gemini|Vietnamese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn tiện dùng phương thức nào?",
+  "qwen|Vietnamese|支持银行转账、PayPal 和 USDT，您方便用哪种？": "Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn muốn dùng phương thức nào cho tiện?",
+  "deepseek|Russian|收到货后 7 天内有任何问题，我们免费换货。": "Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы бесплатно заменим его.",
+  "gpt|Russian|收到货后 7 天内有任何问题，我们免费换货。": "Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы бесплатно заменим его.",
+  "gemini|Russian|收到货后 7 天内有任何问题，我们免费换货。": "Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы заменим его бесплатно.",
+  "qwen|Russian|收到货后 7 天内有任何问题，我们免费换货。": "Если у вас возникнут какие-либо проблемы в течение 7 дней после получения товара, мы бесплатно заменим его.",
+  "deepseek|Spanish|收到货后 7 天内有任何问题，我们免费换货。": "Si tiene algún problema dentro de los 7 días posteriores a la recepción del pedido, se lo cambiamos gratis.",
+  "gpt|Spanish|收到货后 7 天内有任何问题，我们免费换货。": "Si surge algún problema dentro de los 7 días posteriores a recibir el producto, se lo cambiamos gratis.",
+  "gemini|Spanish|收到货后 7 天内有任何问题，我们免费换货。": "Si hay algún problema dentro de los 7 días posteriores a la recepción de la mercancía, la reemplazaremos de forma gratuita.",
+  "qwen|Spanish|收到货后 7 天内有任何问题，我们免费换货。": "Si tienes algún problema con el producto, te lo cambiamos gratis dentro de los 7 días siguientes a la recepción.",
+  "deepseek|Arabic|收到货后 7 天内有任何问题，我们免费换货。": "إذا واجهت أي مشكلة خلال 7 أيام من استلام الطلب، نستبدله لك مجانًا.",
+  "gpt|Arabic|收到货后 7 天内有任何问题，我们免费换货。": "إذا واجهت أي مشكلة خلال 7 أيام من استلام المنتج، فسنستبدله لك مجانًا.",
+  "gemini|Arabic|收到货后 7 天内有任何问题，我们免费换货。": "إذا كان هناك أي مشكلة في غضون 7 أيام بعد استلام البضاعة، سنقوم بالتبديل مجانًا.",
+  "qwen|Arabic|收到货后 7 天内有任何问题，我们免费换货。": "إذا واجهتك أي مشكلة خلال ٧ أيام من استلامك البضاعة، فسنقوم باستبدالها لك مجانًا.",
+  "deepseek|English|收到货后 7 天内有任何问题，我们免费换货。": "If you have any problems within 7 days of receiving the item, we'll exchange it for free.",
+  "gpt|English|收到货后 7 天内有任何问题，我们免费换货。": "If there are any issues within 7 days of receiving the item, we’ll replace it for free.",
+  "gemini|English|收到货后 7 天内有任何问题，我们免费换货。": "If there are any issues within 7 days of receiving the goods, we will exchange them for free.",
+  "qwen|English|收到货后 7 天内有任何问题，我们免费换货。": "We’ll replace your item for free within 7 days of receiving it, if there’s any issue.",
+  "deepseek|Turkish|收到货后 7 天内有任何问题，我们免费换货。": "Ürünü teslim aldıktan sonra 7 gün içinde herhangi bir sorun olursa ücretsiz değişim yapıyoruz.",
+  "gpt|Turkish|收到货后 7 天内有任何问题，我们免费换货。": "Ürünü teslim aldıktan sonraki 7 gün içinde herhangi bir sorun yaşarsanız ücretsiz olarak yenisiyle değiştiririz.",
+  "gemini|Turkish|收到货后 7 天内有任何问题，我们免费换货。": "Ürün elinize ulaştıktan sonra 7 gün içinde herhangi bir sorun olursa, ücretsiz değişim yapıyoruz.",
+  "qwen|Turkish|收到货后 7 天内有任何问题，我们免费换货。": "Malı aldıktan sonra 7 gün içinde herhangi bir sorun yaşarsanız, ücretsiz değişim yaparız.",
+  "deepseek|French|收到货后 7 天内有任何问题，我们免费换货。": "Si vous rencontrez le moindre problème dans les 7 jours suivant la réception de votre commande, nous procédons à un échange gratuit.",
+  "gpt|French|收到货后 7 天内有任何问题，我们免费换货。": "Si vous rencontrez le moindre problème dans les 7 jours suivant la réception de votre commande, nous vous remplacerons l’article gratuitement.",
+  "gemini|French|收到货后 7 天内有任何问题，我们免费换货。": "Si vous avez des problèmes dans les 7 jours suivant la réception de la marchandise, nous vous la remplacerons gratuitement.",
+  "qwen|French|收到货后 7 天内有任何问题，我们免费换货。": "Si vous avez le moindre problème dans les 7 jours suivant la réception de votre colis, nous procédons à un échange gratuit.",
+  "deepseek|Portuguese|收到货后 7 天内有任何问题，我们免费换货。": "Se tiver algum problema nos 7 dias após receber o produto, fazemos a troca gratuitamente.",
+  "gpt|Portuguese|收到货后 7 天内有任何问题，我们免费换货。": "Se houver algum problema dentro de 7 dias após o recebimento do produto, faremos a troca gratuitamente.",
+  "gemini|Portuguese|收到货后 7 天内有任何问题，我们免费换货。": "Se houver algum problema em até 7 dias após o recebimento da mercadoria, nós a trocaremos gratuitamente.",
+  "qwen|Portuguese|收到货后 7 天内有任何问题，我们免费换货。": "Se houver algum problema com a mercadoria, trocamos gratuitamente dentro de 7 dias após o recebimento.",
+  "deepseek|Italian|收到货后 7 天内有任何问题，我们免费换货。": "Se hai qualsiasi problema entro 7 giorni dalla ricezione della merce, effettuiamo la sostituzione gratuitamente.",
+  "gpt|Italian|收到货后 7 天内有任何问题，我们免费换货。": "In caso di problemi entro 7 giorni dalla ricezione della merce, la sostituiamo gratuitamente.",
+  "gemini|Italian|收到货后 7 天内有任何问题，我们免费换货。": "Se ci sono problemi entro 7 giorni dalla ricezione della merce, la sostituiremo gratuitamente.",
+  "qwen|Italian|收到货后 7 天内有任何问题，我们免费换货。": "Se hai qualsiasi problema entro 7 giorni dal ricevimento della merce, ti cambiamo l’articolo gratuitamente.",
+  "deepseek|German|收到货后 7 天内有任何问题，我们免费换货。": "Wenn Sie innerhalb von 7 Tagen nach Erhalt der Ware irgendein Problem haben, tauschen wir sie kostenlos um.",
+  "gpt|German|收到货后 7 天内有任何问题，我们免费换货。": "Wenn es innerhalb von 7 Tagen nach Erhalt der Ware Probleme gibt, tauschen wir sie kostenlos um.",
+  "gemini|German|收到货后 7 天内有任何问题，我们免费换货。": "Wenn Sie innerhalb von 7 Tagen nach Erhalt der Ware Probleme haben, tauschen wir sie kostenlos um.",
+  "qwen|German|收到货后 7 天内有任何问题，我们免费换货。": "Falls innerhalb von 7 Tagen nach Erhalt der Ware Probleme auftreten, tauschen wir die Artikel kostenlos aus.",
+  "deepseek|Korean|收到货后 7 天内有任何问题，我们免费换货。": "상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다.",
+  "gpt|Korean|收到货后 7 天内有任何问题，我们免费换货。": "상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다.",
+  "gemini|Korean|收到货后 7 天内有任何问题，我们免费换货。": "상품 수령 후 7일 이내에 문제가 발생하면 무료로 교환해 드립니다.",
+  "qwen|Korean|收到货后 7 天内有任何问题，我们免费换货。": "상품 수령 후 7일 이내에 문제가 생기면 무료로 교환해 드립니다.",
+  "deepseek|Japanese|收到货后 7 天内有任何问题，我们免费换货。": "商品到着後7日以内に何か問題があれば、無料で交換いたします。",
+  "gpt|Japanese|收到货后 7 天内有任何问题，我们免费换货。": "商品到着後7日以内に何か問題がございましたら、無料で交換いたします。",
+  "gemini|Japanese|收到货后 7 天内有任何问题，我们免费换货。": "商品到着後7日以内に問題があった場合、無料で交換いたします。",
+  "qwen|Japanese|收到货后 7 天内有任何问题，我们免费换货。": "商品到着後7日以内に問題が生じた場合、無償で交換いたします。",
+  "deepseek|Vietnamese|收到货后 7 天内有任何问题，我们免费换货。": "Nếu có bất kỳ vấn đề gì trong vòng 7 ngày sau khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí cho bạn.",
+  "gpt|Vietnamese|收到货后 7 天内有任何问题，我们免费换货。": "Nếu có vấn đề gì trong vòng 7 ngày kể từ khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí cho bạn.",
+  "gemini|Vietnamese|收到货后 7 天内有任何问题，我们免费换货。": "Nếu có bất kỳ vấn đề gì trong vòng 7 ngày sau khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí.",
+  "qwen|Vietnamese|收到货后 7 天内有任何问题，我们免费换货。": "Nếu có bất kỳ vấn đề nào trong vòng 7 ngày kể từ khi bạn nhận hàng, chúng tôi sẽ đổi hàng miễn phí.",
+  "deepseek|Chinese|200 пар по $12 за пару, с бесплатной доставкой в Москву. Оплатите сегодня — отправим завтра.": "200双，每双$12，免费送货到莫斯科。今天付款，我们明天就发货。",
+  "gpt|Chinese|200 пар по 12 долларов за пару, доставка до Москвы бесплатная. Если оплатите сегодня, отправим завтра.": "200双，每双12美元，送到莫斯科免运费。如果您今天付款，我们明天发货。",
+  "gemini|Chinese|200 пар по 12 долларов за пару, с бесплатной доставкой в Москву, оплата сегодня — отправка завтра.": "200双，每双12美元，包邮送到莫斯科，今天付款明天发货。",
+  "qwen|Chinese|200 пар по 12 долларов за пару, доставка в Москву бесплатная. Оплатите сегодня — завтра отправим.": "200双，每双12美元，免费送货至莫斯科。今天付款，明天发货。",
+  "deepseek|Chinese|Sin problema, esta semana lo programamos para producción y llegaría alrededor del 10 de marzo.": "没问题，这周我们安排生产，大概3月10号左右到。",
+  "gpt|Chinese|No hay problema, programaremos la producción esta semana y debería llegar alrededor del 10 de marzo.": "没问题，我们会在本周安排生产，预计3月10日左右到货。",
+  "gemini|Chinese|No hay problema, programaremos la producción esta semana y llegará alrededor del 10 de marzo.": "没问题，我们这周安排生产，大概3月10号能到。",
+  "qwen|Chinese|No hay problema, organizamos la producción esta semana y llegará alrededor del 10 de marzo.": "没问题，我们这周安排生产，大约3月10日到达。",
+  "gpt|Chinese|تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سأعرض عليكم التصميم خلال يومين.": "已收到，300个小盒子和200个大盒子。我会在两天内给您看设计稿。",
+  "qwen|Chinese|تم الاستلام. ٣٠٠ علبة صغيرة و٢٠٠ علبة كبيرة. سنُرسل لك تصميم العلب خلال يومين.": "已收到。300个小盒子和200个大盒子。我们将在两天内把盒子的设计图发给你。",
+  "deepseek|Chinese|Hi, I've already changed it to express shipping for you, it'll arrive on Thursday, and we'll cover the shipping cost.": "您好，我已经帮您改成加急快递了，周四到，运费我们来承担。",
+  "gpt|Chinese|Hi, we’ve upgraded your shipment to express delivery. It should arrive by Thursday, and we’ll cover the shipping cost.": "您好，我们已将您的包裹升级为加急快递。预计周四前送达，运费由我们承担。",
+  "gemini|Chinese|Hi, I've already changed it to express shipping for you. It will arrive on Thursday, and we'll cover the shipping fee.": "您好，我已经帮您改成加急快递了，周四能到，运费我们承担。",
+  "qwen|Chinese|Hi, we’ve upgraded your order to express shipping—it’ll arrive on Thursday, and we’ll cover the shipping cost.": "您好，我们已将您的订单升级为加急快递，预计周四送达，运费由我们承担。",
+  "deepseek|Chinese|İkisini size %10 indirimle veriyorum, bir de küçük bir cüzdan hediye ediyorum.": "两个都给您打九折，再送您一个小钱包。",
+  "gpt|Chinese|İki tanesini size %10 indirimli verelim, yanında da küçük bir cüzdan hediye edelim.": "这两件给您打九折，再额外赠送一个小钱包。",
+  "gemini|Chinese|İkisini size %10 indirimle veririm, bir de küçük bir cüzdan hediye ederim.": "两件我给您打九折，再送您一个小钱包。",
+  "qwen|Chinese|İkisini alırsanız %10 indirim uyguluyoruz ve küçük bir cüzdan da hediye ediyoruz.": "如果您同时购买这两件商品，我们为您提供10%的折扣，并额外赠送一个小钱包。",
+  "deepseek|Chinese|Хорошо, мы используем обычную упаковку, без рекламы и без прайс-листа.": "好的，我们用普通包装，不放广告，也不放价格表。",
+  "gpt|Chinese|Хорошо, используем обычную упаковку, без рекламы и без прайс-листа.": "好的，我们使用普通包装，不放广告和价目表。",
+  "gemini|Chinese|Хорошо, мы используем обычную упаковку, без рекламы и без ценников.": "好的，我们用普通包装，没有广告，也没有价签。",
+  "qwen|Chinese|Да, мы используем обычную упаковку без рекламы и без ценника.": "是的，我们使用普通包装，不带广告和价格标签。",
+  "deepseek|Chinese|Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous envoie des échantillons.": "我们有30多款真皮包。您选几款，我给您寄样品。",
+  "gpt|Chinese|Nous avons plus de 30 modèles de sacs en cuir véritable. Choisissez-en quelques-uns et je vous enverrai des échantillons.": "我们有30多款真皮包。您挑几款，我给您寄些样品。",
+  "qwen|Chinese|Nous proposons plus de 30 modèles de sacs en cuir véritable. Veuillez d’abord en choisir quelques-uns, je vous enverrai des échantillons.": "我们提供30多种真皮包款式。请您先挑选几款，我将为您寄送样品。",
+  "deepseek|Chinese|O preço já inclui os impostos, não precisa pagar mais nada na entrega.": "价格已经包含税费了，收货时不需要再付任何费用。",
+  "gpt|Chinese|O preço já inclui os impostos, então você não precisará pagar nenhuma taxa extra ao receber o produto.": "价格已包含税费，因此您收到商品时无需支付任何额外费用。",
+  "gemini|Chinese|O preço já inclui impostos, você não precisará pagar nenhuma taxa adicional ao receber a mercadoria.": "价格已包含税费，您收货时无需再支付任何额外费用。",
+  "qwen|Chinese|O preço já inclui os impostos, então você não precisa pagar nenhuma taxa adicional ao receber a encomenda.": "价格已含税，因此您收货时无需支付任何额外费用。",
+  "deepseek|Chinese|Ricevuto, 20 pezzi nero taglia M, 15 pezzi bianco taglia L, domani possiamo già spedire.": "收到，黑色M码20件，白色L码15件，明天我们就可以发货。",
+  "gpt|Chinese|Ricevuto: 20 pezzi neri taglia M e 15 pezzi bianchi taglia L. Possiamo spedire già domani.": "已收到：20件黑色M码和15件白色L码。我们最快明天就能发货。",
+  "gemini|Chinese|Ricevuto, 20 pezzi taglia M neri, 15 pezzi taglia L bianchi, spedizione possibile da domani.": "收到，20件M码黑色，15件L码白色，明天可以发货。",
+  "qwen|Chinese|Ricevuto: 20 pezzi in nero taglia M e 15 pezzi in bianco taglia L; possiamo spedirli già domani.": "已收到：黑色M码20件，白色L码15件；我们明天即可发货。",
+  "deepseek|Chinese|Bei 40 Stück bekommen Sie 20 % Rabatt, das Logo wird kostenlos bestickt.": "40件可以打八折，logo免费刺绣。",
+  "gpt|Chinese|Bei 40 Caps erhalten Sie 20 % Rabatt, und das Logo wird kostenlos gestickt.": "购买40顶帽子可享受20%的折扣，且免费刺绣商标。",
+  "gemini|Chinese|40 Stück für Sie mit 20% Rabatt, Stickerei des Logos kostenlos.": "40件，给您打八折，免费绣Logo。",
+  "deepseek|Chinese|손목에 먼저 테스트해 보시고, 문제없으면 얼굴에 사용해 보시는 걸 추천드려요.": "建议您先在手腕上测试一下，没问题的话再在脸上使用。",
+  "gpt|Chinese|먼저 손목에 테스트해 보시고, 문제가 없으면 얼굴에 사용해 보시는 걸 권장합니다.": "建议先在手腕上测试一下，如果没有问题，再用于脸部。",
+  "gemini|Chinese|손목에 먼저 사용해 보시고 괜찮으면 얼굴에 사용하세요.": "先在手腕上试用一下，如果没问题再用在脸上。",
+  "qwen|Chinese|손목에 먼저 테스트해 보시고, 이상 없으면 얼굴에 사용하세요.": "请先在手腕上测试，如果没有异常，再用于脸部。",
+  "deepseek|Chinese|無料でギフトラッピングができ、手書きのカードも添えられます。": "可以免费提供礼品包装，还可以附上手写卡片。",
+  "gpt|Chinese|無料でギフト包装ができ、手書きのメッセージカードもお付けできます。": "可以免费礼品包装，还可以附上手写留言卡。",
+  "gemini|Chinese|ギフト包装は無料で承ります。手書きのメッセージカードも添えられます。": "礼品包装免费。还可以附上手写祝福卡片。",
+  "qwen|Chinese|ギフト包装は無料で承ります。また、手書きのメッセージカードも同封できます。": "我们免费提供礼品包装服务，还可以附上手写的祝福卡片。",
+  "deepseek|Chinese|Vừa đúng luôn, nếu không vừa thì trong vòng bảy ngày có thể đổi hàng.": "刚刚好，如果不合适的话七天内可以换货。",
+  "gpt|Chinese|Vừa vặn lắm, nếu mặc không vừa thì có thể đổi hàng trong vòng bảy ngày.": "刚刚好，如果穿着不合身，可以在七天内换货。",
+  "gemini|Chinese|Vừa vặn, nếu không vừa bạn có thể đổi hàng trong vòng 7 ngày.": "正好，如果不合适您可以在7天内换货。",
+  "qwen|Chinese|Vừa vặn, nếu không vừa người thì có thể đổi hàng trong vòng 7 ngày.": "刚好，如果不合身，7天内可以换货。",
+  "deepseek|Chinese|Здравствуйте, отправка в течение 24 часов после оплаты, после отправки я пришлю вам номер отслеживания.": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+  "gpt|Chinese|Здравствуйте! Отправим заказ в течение 24 часов после оплаты. После отправки пришлю вам номер для отслеживания.": "您好！付款后 24 小时内我们会发出订单。发货后我会把追踪号码发给您。",
+  "gemini|Chinese|Здравствуйте, отправлю товар в течение 24 часов после оплаты, после отправки вышлю вам номер для отслеживания.": "您好，付款后24小时内发货，发货后会给您发送追踪号。",
+  "qwen|Chinese|Здравствуйте! Товар отправим в течение 24 часов после оплаты, и я пришлю вам номер накладной.": "您好！付款后24小时内发货，我会把运单号发给您。",
+  "deepseek|Chinese|Hola, hacemos el envío dentro de las 24 horas posteriores al pago, y después de enviarlo le mando el número de seguimiento.": "您好，我们在付款后24小时内发货，发货后会把物流单号发给您。",
+  "gpt|Chinese|Hola, enviaremos el pedido dentro de las 24 horas posteriores al pago. Una vez enviado, le compartiré el número de seguimiento.": "您好，付款后24小时内我们会发出订单。发货后，我会把物流单号发给您。",
+  "gemini|Chinese|Hola, enviaré el pedido dentro de las 24 horas posteriores a la confirmación del pago y te enviaré el número de seguimiento una vez que se envíe.": "您好，我会在付款确认后的24小时内发货，发货后会给您发送追踪号码。",
+  "qwen|Chinese|Hola, enviamos el pedido dentro de las 24 horas posteriores al pago y le enviaremos el número de seguimiento en cuanto lo hayamos enviado.": "您好，我们会在您付款后24小时内发出订单，并在发货后立即把物流单号发给您。",
+  "deepseek|Chinese|مرحبًا، سيتم الشحن خلال 24 ساعة بعد الدفع، وبعد الشحن سأرسل لك رقم تتبع الشحنة.": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+  "gpt|Chinese|مرحبًا، سيتم شحن طلبك خلال 24 ساعة من الدفع، وسأرسل إليك رقم التتبع بعد الشحن.": "您好，您的订单将在付款后24小时内发货，发货后我会把追踪号码发给您。",
+  "gemini|Chinese|أهلاً بك، سيتم الشحن خلال 24 ساعة بعد الدفع، وسأرسل لك رقم تتبع الشحنة بعد الشحن.": "您好，付款后24小时内发货，发货后会给您发送运单号。",
+  "qwen|Chinese|مرحبًا، سنُرسل الطلب خلال ٢٤ ساعة بعد الدفع، وبعد الإرسال سأرسل لك رقم تتبع الشحنة.": "您好，我们将在您付款后24小时内发货，发货后我会把物流单号发给您。",
+  "deepseek|Chinese|Hello, we ship within 24 hours after payment, and once it's shipped I'll send you the tracking number.": "您好，付款后我们会在24小时内发货，发货后我会把物流单号发给您。",
+  "gpt|Chinese|Hello, your order will be shipped within 24 hours after payment. I’ll send you the tracking number once it’s shipped.": "您好，付款后24小时内会为您发货。发货后我会把物流单号发给您。",
+  "gemini|Chinese|Hello, I will ship within 24 hours after payment, and I will send you the logistics tracking number after shipment.": "您好，付款后24小时内发货，发货后会给您发送物流追踪号。",
+  "qwen|Chinese|Hello, we’ll ship your order within 24 hours after payment, and I’ll send you the tracking number once it’s shipped.": "您好，我们将在您付款后24小时内发货，发货后我会立即把物流单号发给您。",
+  "deepseek|Chinese|Merhaba, ödemeden sonra 24 saat içinde kargoya verilir, kargoya verdikten sonra takip numarasını size göndereceğim.": "您好，付款后24小时内发货，发货后我会把快递单号发给您。",
+  "gpt|Chinese|Merhaba, ödemenizden sonraki 24 saat içinde kargoya verilir. Kargoya verildikten sonra takip numarasını size göndereceğim.": "您好，付款后24小时内会发货。发货后我会把追踪号码发给您。",
+  "gemini|Chinese|Merhaba, ödeme yaptıktan sonra 24 saat içinde kargoya verilir, kargoya verildikten sonra size takip numarasını göndereceğim.": "您好，付款后24小时内发货，发货后会给您发送追踪号码。",
+  "qwen|Chinese|Merhaba, ödemeniz alındıktan sonra 24 saat içinde ürün gönderilecek ve kargo takip numarasını size göndereceğim.": "您好，您的付款收到后，我们将在24小时内发货，并把物流跟踪单号发给您。",
+  "deepseek|Chinese|Bonjour, l'expédition se fait dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi dès l'expédition.": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+  "gpt|Chinese|Bonjour, votre commande sera expédiée dans les 24 heures suivant le paiement. Je vous communiquerai le numéro de suivi après l’expédition.": "您好，您的订单将在付款后24小时内发出。发货后我会把追踪号码发给您。",
+  "gemini|Chinese|Bonjour, j'expédie dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi après l'expédition.": "您好，我会在付款后的 24 小时内发货，发货后会给您发送追踪号码。",
+  "qwen|Chinese|Bonjour, votre commande sera expédiée dans les 24 heures suivant le paiement, et je vous enverrai le numéro de suivi dès l’expédition.": "您好，您的订单将在付款后24小时内发货，发货后我会立即把物流单号发给您。",
+  "deepseek|Chinese|Olá, o envio é feito em até 24 horas após o pagamento e, depois de enviar, mando o número de rastreio para você.": "您好，付款后24小时内发货，发货后我会把物流单号发给您。",
+  "gpt|Chinese|Olá, enviaremos seu pedido em até 24 horas após o pagamento. Depois do envio, enviarei o código de rastreamento.": "您好，我们会在您付款后24小时内发出订单。发货后，我会把物流单号发给您。",
+  "gemini|Chinese|Olá, enviaremos dentro de 24 horas após o pagamento, e enviarei o número de rastreamento para você após o envio.": "您好，付款后24小时内发货，发货后会给您发送追踪号。",
+  "qwen|Chinese|Olá! Enviamos o produto dentro de 24 horas após o pagamento e, assim que for enviado, enviarei a você o número de rastreamento.": "您好！我们会在您付款后24小时内发货，发货后我会立即把物流单号发给您。",
+  "deepseek|Chinese|Salve, spediamo entro 24 ore dal pagamento e, dopo la spedizione, le invierò il numero di tracking.": "您好，我们会在付款后24小时内发货，发货后会把物流单号发给您。",
+  "gpt|Chinese|Buongiorno, spediremo entro 24 ore dal pagamento. Dopo la spedizione, le invierò il numero di tracking.": "您好，付款后24小时内我们会发货。发货后，我会把物流单号发给您。",
+  "gemini|Chinese|Ciao, spedirò entro 24 ore dal pagamento e ti invierò il numero di tracciamento della spedizione una volta spedita.": "您好，我会在付款后24小时内发货，发货后会给您发送物流追踪号。",
+  "qwen|Chinese|Salve, spediamo entro 24 ore dal pagamento e le invierò il numero di tracking non appena la spedizione sarà effettuata.": "您好，我们将在您付款后24小时内发货，发货后我会立即把物流单号发给您。",
+  "deepseek|Chinese|Hallo, die Ware wird innerhalb von 24 Stunden nach Zahlungseingang versendet. Sobald sie versendet ist, schicke ich Ihnen die Sendungsnummer.": "您好，商品会在收到付款后24小时内发货。发货后我会把物流单号发给您。",
+  "gpt|Chinese|Guten Tag, wir versenden innerhalb von 24 Stunden nach Zahlungseingang. Sobald die Ware versandt wurde, schicke ich Ihnen die Sendungsnummer.": "您好，我们会在收到款项后24小时内发货。商品发出后，我会把物流单号发给您。",
+  "gemini|Chinese|Hallo, wir versenden innerhalb von 24 Stunden nach Zahlungseingang. Nach dem Versand sende ich Ihnen die Sendungsverfolgungsnummer.": "您好，我们会在收到付款后24小时内发货。发货后我会给您发送运单号。",
+  "qwen|Chinese|Hallo, wir versenden innerhalb von 24 Stunden nach Zahlungseingang und senden Ihnen dann die Sendungsnummer zu.": "您好，我们将在收到您的付款后24小时内发货，并将快递单号发送给您。",
+  "deepseek|Chinese|안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.": "您好，付款后24小时内发货，发货后会把运单号发给您。",
+  "gpt|Chinese|안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.": "您好，付款后24小时内为您发货，发货后会把运单号发给您。",
+  "gemini|Chinese|안녕하세요, 결제 후 24시간 이내에 발송해 드리며, 발송 후 운송장 번호를 보내드리겠습니다.": "您好，我们会在付款后24小时内发货，发货后会给您发送运单号。",
+  "qwen|Chinese|안녕하세요, 결제 후 24시간 이내에 발송되며, 발송 후 택배 운송장 번호를 알려드릴게요.": "您好，付款后24小时内发货，发货后会告知您快递单号。",
+  "deepseek|Chinese|こんにちは。お支払い後24時間以内に発送いたします。発送後、追跡番号をお送りします。": "您好。付款后24小时内发货。发货后会给您发送追踪单号。",
+  "gpt|Chinese|こんにちは。お支払い確認後24時間以内に発送し、発送後に追跡番号をお送りします。": "您好。确认收到付款后，我们会在24小时内发货，并在发货后将追踪号码发送给您。",
+  "gemini|Chinese|こんにちは。お支払い後24時間以内に発送いたします。発送後、追跡番号をお送りします。": "您好。付款后24小时内发货。发货后，我会给您发送追踪号码。",
+  "qwen|Chinese|こんにちは。お支払い確認後24時間以内に発送いたします。発送後、追跡番号をお知らせします。": "您好，确认付款后24小时内发货。发货后，我们会告知您物流追踪单号。",
+  "gpt|Chinese|Xin chào, hàng sẽ được gửi đi trong vòng 24 giờ sau khi thanh toán. Sau khi gửi hàng, tôi sẽ gửi mã vận đơn cho bạn.": "您好，付款后24小时内会发货。发货后，我会把运单号发给您。",
+  "qwen|Chinese|Xin chào! Hàng sẽ được gửi đi trong vòng 24 giờ sau khi bạn thanh toán. Sau khi gửi hàng, tôi sẽ gửi mã vận đơn cho bạn.": "您好！付款后24小时内发货。发货后，我会把物流单号发给您。",
+  "deepseek|Chinese|Мы принимаем банковский перевод, PayPal и USDT — какой способ вам удобнее?": "我们接受银行转账、PayPal和USDT——您觉得哪种方式更方便？",
+  "gpt|Chinese|Мы принимаем банковские переводы, PayPal и USDT. Какой способ вам удобнее?": "我们接受银行转账、PayPal 和 USDT。您觉得哪种方式更方便？",
+  "gemini|Chinese|Поддерживаем банковский перевод, PayPal и USDT, какой вам удобнее?": "我们支持银行转账、PayPal 和 USDT，您更方便哪种？",
+  "qwen|Chinese|Принимаем банковский перевод, PayPal и USDT. Какой способ оплаты вам удобнее?": "我们接受银行转账、PayPal 和 USDT。您更倾向于哪种付款方式？",
+  "deepseek|Chinese|Aceptamos transferencia bancaria, PayPal y USDT, ¿cuál le resulta más cómodo usar?": "我们接受银行转账、PayPal和USDT，您用哪种更方便？",
+  "gpt|Chinese|Aceptamos transferencias bancarias, PayPal y USDT. ¿Cuál le viene mejor?": "我们接受银行转账、PayPal 和 USDT。您觉得哪种方式更方便？",
+  "gemini|Chinese|Aceptamos transferencias bancarias, PayPal y USDT, ¿cuál le viene mejor?": "我们接受银行转账、PayPal 和 USDT，您更倾向于哪种？",
+  "qwen|Chinese|Aceptamos transferencias bancarias, PayPal y USDT. ¿Cuál le resulta más cómodo usar?": "我们接受银行转账、PayPal 和 USDT。您使用哪种方式更方便？",
+  "deepseek|Chinese|ندعم التحويل البنكي وPayPal وUSDT، أيّها يناسبك؟": "我们支持银行转账、PayPal和USDT，哪种方便您？",
+  "gpt|Chinese|ندعم التحويل البنكي وPayPal وUSDT، أي طريقة تفضّل؟": "我们支持银行转账、PayPal 和 USDT，您更喜欢哪种方式？",
+  "gemini|Chinese|ندعم التحويلات البنكية و PayPal و USDT، أيها الأنسب لك؟": "我们支持银行转账、PayPal 和 USDT，您更倾向于哪种？",
+  "qwen|Chinese|نقبل التحويل البنكي وباي بال وUSDT، أي طريقة تفضلها؟": "我们接受银行转账、PayPal 和 USDT，您喜欢哪种方式？",
+  "deepseek|Chinese|We support bank transfer, PayPal, and USDT. Which one works best for you?": "我们支持银行转账、PayPal 和 USDT。您用哪种最方便？",
+  "gpt|Chinese|We accept bank transfers, PayPal, and USDT. Which option is most convenient for you?": "我们接受银行转账、PayPal 和 USDT。您觉得哪种方式最方便？",
+  "gemini|Chinese|We support bank transfer, PayPal, and USDT. Which one is convenient for you?": "我们支持银行转账、PayPal 和 USDT。您方便哪种？",
+  "deepseek|Chinese|Banka havalesi, PayPal ve USDT destekliyoruz, hangisi sizin için uygun?": "我们支持银行转账、PayPal和USDT，哪种方式您比较方便？",
+  "gpt|Chinese|Banka havalesi, PayPal ve USDT kabul ediyoruz. Hangisini kullanmanız sizin için uygun?": "我们接受银行转账、PayPal 和 USDT。您用哪种方式比较方便？",
+  "gemini|Chinese|Banka havalesi, PayPal ve USDT ile ödeme yapabilirsiniz, hangisi sizin için uygun?": "您可以通过银行转账、PayPal 和 USDT 付款，您觉得哪种方式方便？",
+  "qwen|Chinese|Banka havalesi, PayPal ve USDT destekleniyor. Hangisini kullanmak istersiniz?": "支持银行转账、PayPal 和 USDT。您想使用哪一种？",
+  "deepseek|Chinese|Nous acceptons les virements bancaires, PayPal et USDT, lequel vous arrange le plus ?": "我们接受银行转账、PayPal和USDT，您觉得哪种最方便？",
+  "gpt|Chinese|Nous acceptons les virements bancaires, PayPal et USDT. Quel moyen vous conviendrait le mieux ?": "我们接受银行转账、PayPal 和 USDT。您觉得哪种付款方式最方便？",
+  "gemini|Chinese|Nous acceptons les virements bancaires, PayPal et USDT. Lequel vous convient le mieux ?": "我们接受银行转账、PayPal 和 USDT。您更喜欢哪种？",
+  "qwen|Chinese|Nous acceptons les virements bancaires, PayPal et USDT. Quelle méthode vous convient le mieux ?": "我们接受银行转账、PayPal 和 USDT。您希望使用哪种付款方式？",
+  "deepseek|Chinese|Aceitamos transferência bancária, PayPal e USDT. Qual é mais conveniente para você?": "我们接受银行转账、PayPal 和 USDT。哪种对您更方便？",
+  "gpt|Chinese|Aceitamos transferência bancária, PayPal e USDT. Qual opção é mais conveniente para você?": "我们接受银行转账、PayPal 和 USDT。哪种方式对您来说更方便？",
+  "gemini|Chinese|Aceitamos transferência bancária, PayPal e USDT, qual você prefere?": "我们接受银行转账、PayPal 和 USDT，您偏好哪种？",
+  "qwen|Chinese|Aceitamos transferência bancária, PayPal e USDT. Qual desses métodos é mais conveniente para você?": "我们接受银行转账、PayPal 和 USDT。您使用哪种方式更方便？",
+  "deepseek|Chinese|Supportiamo bonifico bancario, PayPal e USDT, quale le è più comodo usare?": "我们支持银行转账、PayPal和USDT，您用哪个更方便？",
+  "gpt|Chinese|Accettiamo bonifici bancari, PayPal e USDT. Quale metodo preferisce?": "我们接受银行转账、PayPal 和 USDT。您更喜欢哪种付款方式？",
+  "gemini|Chinese|Supportiamo bonifici bancari, PayPal e USDT, quale preferisci?": "我们支持银行转账、PayPal 和 USDT，您偏好哪种？",
+  "qwen|Chinese|Accettiamo bonifici bancari, PayPal e USDT: quale preferisce usare?": "我们接受银行转账、PayPal 和 USDT：您更愿意使用哪一种？",
+  "deepseek|Chinese|Wir akzeptieren Banküberweisung, PayPal und USDT – was davon passt Ihnen am besten?": "我们接受银行转账、PayPal和USDT——您觉得哪种最方便？",
+  "gpt|Chinese|Wir akzeptieren Banküberweisung, PayPal und USDT. Welche Zahlungsmethode ist für Sie am praktischsten?": "我们接受银行转账、PayPal 和 USDT。请问您觉得哪种付款方式最方便？",
+  "qwen|Chinese|Wir akzeptieren Banküberweisung, PayPal und USDT – welche Zahlungsmethode passt Ihnen am besten?": "我们接受银行转账、PayPal 和 USDT 付款——您最希望使用哪种付款方式？",
+  "deepseek|Chinese|은행 송금, PayPal, USDT 모두 지원됩니다. 어떤 방법이 편하실까요?": "银行转账、PayPal、USDT 都支持。您觉得哪种方式方便呢？",
+  "gpt|Chinese|은행 송금, PayPal, USDT를 지원합니다. 어떤 방법이 편하신가요?": "支持银行转账、PayPal 和 USDT。您觉得哪种方式方便？",
+  "gemini|Chinese|은행 송금, PayPal, USDT 지원하는데 어떤 걸로 하시겠어요?": "我们支持银行转账、PayPal、USDT，您想用哪种？",
+  "qwen|Chinese|은행 이체, PayPal, USDT 중 편하신 결제 수단은 어떤 거세요?": "您方便使用哪种付款方式？银行转账、PayPal 还是 USDT？",
+  "deepseek|Chinese|銀行振込、PayPal、USDTに対応しておりますが、どの方法がご都合よろしいですか？": "我们支持银行转账、PayPal和USDT，请问您方便用哪种方式？",
+  "gpt|Chinese|銀行振込、PayPal、USDTに対応しています。どのお支払い方法がよろしいでしょうか？": "我们支持银行转账、PayPal 和 USDT。请问您想用哪种付款方式？",
+  "gemini|Chinese|銀行振込、PayPal、USDTに対応しておりますが、どちらをご利用になりますか？": "我们接受银行转账、PayPal 和 USDT，您想使用哪种方式？",
+  "qwen|Chinese|銀行振込、PayPal、USDTに対応しています。ご都合のよい支払い方法はどちらですか？": "支持银行转账、PayPal 和 USDT 付款。请问您希望使用哪种付款方式？",
+  "deepseek|Chinese|Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn thấy dùng cách nào tiện hơn?": "我们支持银行转账、PayPal和USDT，您觉得哪种方式更方便？",
+  "gpt|Chinese|Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT. Quý khách tiện thanh toán bằng hình thức nào?": "我们支持银行转账、PayPal 和 USDT。请问您方便用哪种方式付款？",
+  "gemini|Chinese|Hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn tiện dùng phương thức nào?": "支持银行转账、PayPal 和 USDT，您方便使用哪种方式？",
+  "qwen|Chinese|Chúng tôi hỗ trợ chuyển khoản ngân hàng, PayPal và USDT, bạn muốn dùng phương thức nào cho tiện?": "我们支持银行转账、PayPal 和 USDT，您想用哪种方式更方便？",
+  "deepseek|Chinese|Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы бесплатно заменим его.": "如果收到商品后7天内出现任何问题，我们会免费为您更换。",
+  "gpt|Chinese|Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы бесплатно заменим его.": "如果您在收到商品后的7天内遇到任何问题，我们将免费为您更换。",
+  "gemini|Chinese|Если в течение 7 дней после получения товара возникнут какие-либо проблемы, мы заменим его бесплатно.": "如果收货后7天内出现任何问题，我们将免费为您更换。",
+  "qwen|Chinese|Если у вас возникнут какие-либо проблемы в течение 7 дней после получения товара, мы бесплатно заменим его.": "如果您在收货后7天内遇到任何问题，我们将免费为您更换商品。",
+  "deepseek|Chinese|Si tiene algún problema dentro de los 7 días posteriores a la recepción del pedido, se lo cambiamos gratis.": "如果收到订单后7天内出现任何问题，我们免费给您换。",
+  "gpt|Chinese|Si surge algún problema dentro de los 7 días posteriores a recibir el producto, se lo cambiamos gratis.": "如果收到商品后7天内出现任何问题，我们会免费为您更换。",
+  "gemini|Chinese|Si hay algún problema dentro de los 7 días posteriores a la recepción de la mercancía, la reemplazaremos de forma gratuita.": "如果收货后7天内有任何问题，我们将免费为您更换。",
+  "qwen|Chinese|Si tienes algún problema con el producto, te lo cambiamos gratis dentro de los 7 días siguientes a la recepción.": "如果商品有问题，您在收货后7天内可免费更换。",
+  "deepseek|Chinese|إذا واجهت أي مشكلة خلال 7 أيام من استلام الطلب، نستبدله لك مجانًا.": "如果您在收到订单后的7天内遇到任何问题，我们免费为您更换。",
+  "gpt|Chinese|إذا واجهت أي مشكلة خلال 7 أيام من استلام المنتج، فسنستبدله لك مجانًا.": "如果您在收到商品后的7天内遇到任何问题，我们将为您免费更换。",
+  "gemini|Chinese|إذا كان هناك أي مشكلة في غضون 7 أيام بعد استلام البضاعة، سنقوم بالتبديل مجانًا.": "如果收货后7天内有任何问题，我们将免费更换。",
+  "qwen|Chinese|إذا واجهتك أي مشكلة خلال ٧ أيام من استلامك البضاعة، فسنقوم باستبدالها لك مجانًا.": "如果您在收货后7天内遇到任何问题，我们将免费为您更换。",
+  "deepseek|Chinese|If you have any problems within 7 days of receiving the item, we'll exchange it for free.": "收到商品后7天内如有任何问题，我们免费为您更换。",
+  "gpt|Chinese|If there are any issues within 7 days of receiving the item, we’ll replace it for free.": "收到商品后7天内如有任何问题，我们将免费为您更换。",
+  "gemini|Chinese|If there are any issues within 7 days of receiving the goods, we will exchange them for free.": "收货7天内有任何问题，免费为您更换。",
+  "qwen|Chinese|We’ll replace your item for free within 7 days of receiving it, if there’s any issue.": "如商品存在问题，我们将在您收到货后7天内免费为您更换。",
+  "deepseek|Chinese|Ürünü teslim aldıktan sonra 7 gün içinde herhangi bir sorun olursa ücretsiz değişim yapıyoruz.": "收到商品后7天内如有任何问题，我们免费更换。",
+  "gpt|Chinese|Ürünü teslim aldıktan sonraki 7 gün içinde herhangi bir sorun yaşarsanız ücretsiz olarak yenisiyle değiştiririz.": "如果您在收到商品后的7天内遇到任何问题，我们会免费为您更换一个新的。",
+  "gemini|Chinese|Ürün elinize ulaştıktan sonra 7 gün içinde herhangi bir sorun olursa, ücretsiz değişim yapıyoruz.": "如果您在收到货后的7天内遇到任何问题，我们将为您免费更换。",
+  "deepseek|Chinese|Si vous rencontrez le moindre problème dans les 7 jours suivant la réception de votre commande, nous procédons à un échange gratuit.": "如果您在收到订单后的7天内遇到任何问题，我们都会免费为您更换。",
+  "gpt|Chinese|Si vous rencontrez le moindre problème dans les 7 jours suivant la réception de votre commande, nous vous remplacerons l’article gratuitement.": "如果您在收到订单后的7天内遇到任何问题，我们将免费为您更换商品。",
+  "gemini|Chinese|Si vous avez des problèmes dans les 7 jours suivant la réception de la marchandise, nous vous la remplacerons gratuitement.": "收货7日内如有问题，免费为您更换。",
+  "qwen|Chinese|Si vous avez le moindre problème dans les 7 jours suivant la réception de votre colis, nous procédons à un échange gratuit.": "如果您在收到包裹后的7天内遇到任何问题，我们将为您免费更换。",
+  "deepseek|Chinese|Se tiver algum problema nos 7 dias após receber o produto, fazemos a troca gratuitamente.": "收到商品后7天内如有任何问题，我们免费为您更换。",
+  "gpt|Chinese|Se houver algum problema dentro de 7 dias após o recebimento do produto, faremos a troca gratuitamente.": "如果收到商品后 7 天内出现任何问题，我们将免费为您更换。",
+  "gemini|Chinese|Se houver algum problema em até 7 dias após o recebimento da mercadoria, nós a trocaremos gratuitamente.": "收货后7天内如有任何问题，我们将免费为您更换。",
+  "qwen|Chinese|Se houver algum problema com a mercadoria, trocamos gratuitamente dentro de 7 dias após o recebimento.": "如果商品有问题，您可在收货后7天内免费更换。",
+  "deepseek|Chinese|Se hai qualsiasi problema entro 7 giorni dalla ricezione della merce, effettuiamo la sostituzione gratuitamente.": "如果您在收到货物后7天内遇到任何问题，我们免费为您更换。",
+  "gpt|Chinese|In caso di problemi entro 7 giorni dalla ricezione della merce, la sostituiamo gratuitamente.": "如果收到货后7天内出现问题，我们将免费为您更换。",
+  "gemini|Chinese|Se ci sono problemi entro 7 giorni dalla ricezione della merce, la sostituiremo gratuitamente.": "如果收货后7天内有任何问题，我们将免费为您更换。",
+  "qwen|Chinese|Se hai qualsiasi problema entro 7 giorni dal ricevimento della merce, ti cambiamo l’articolo gratuitamente.": "收货后7天内如遇任何问题，我们免费为您更换商品。",
+  "deepseek|Chinese|Wenn Sie innerhalb von 7 Tagen nach Erhalt der Ware irgendein Problem haben, tauschen wir sie kostenlos um.": "如果您在收到商品后7天内遇到任何问题，我们都会免费为您更换。",
+  "gpt|Chinese|Wenn es innerhalb von 7 Tagen nach Erhalt der Ware Probleme gibt, tauschen wir sie kostenlos um.": "如果您在收到商品后的7天内遇到问题，我们将为您免费更换。",
+  "gemini|Chinese|Wenn Sie innerhalb von 7 Tagen nach Erhalt der Ware Probleme haben, tauschen wir sie kostenlos um.": "如果您在收货后7天内遇到问题，我们将免费为您更换。",
+  "qwen|Chinese|Falls innerhalb von 7 Tagen nach Erhalt der Ware Probleme auftreten, tauschen wir die Artikel kostenlos aus.": "如收货后7天内出现任何问题，我们将免费为您更换商品。",
+  "deepseek|Chinese|상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다.": "收到商品后7天内如有问题，我们免费为您更换。",
+  "gpt|Chinese|상품을 받으신 후 7일 이내에 문제가 있으면 무료로 교환해 드립니다.": "收到商品后7天内如有问题，我们将为您免费更换。",
+  "gemini|Chinese|상품 수령 후 7일 이내에 문제가 발생하면 무료로 교환해 드립니다.": "如果您在收到商品后7天内遇到任何问题，我们将为您免费更换。",
+  "qwen|Chinese|상품 수령 후 7일 이내에 문제가 생기면 무료로 교환해 드립니다.": "收到商品后7天内如出现问题，我们免费为您更换。",
+  "deepseek|Chinese|商品到着後7日以内に何か問題があれば、無料で交換いたします。": "商品到货后7天内如有任何问题，我们将免费为您更换。",
+  "gpt|Chinese|商品到着後7日以内に何か問題がございましたら、無料で交換いたします。": "商品到货后7天内如有任何问题，我们将为您免费更换。",
+  "gemini|Chinese|商品到着後7日以内に問題があった場合、無料で交換いたします。": "商品到达后7日内有问题，免费为您更换。",
+  "qwen|Chinese|商品到着後7日以内に問題が生じた場合、無償で交換いたします。": "商品到货后7天内如出现问题，我们将免费为您更换。",
+  "deepseek|Chinese|Nếu có bất kỳ vấn đề gì trong vòng 7 ngày sau khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí cho bạn.": "收到货后7天内如有任何问题，我们免费为您换货。",
+  "gpt|Chinese|Nếu có vấn đề gì trong vòng 7 ngày kể từ khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí cho bạn.": "如果您在收到商品后的7天内遇到任何问题，我们将为您免费换货。",
+  "gemini|Chinese|Nếu có bất kỳ vấn đề gì trong vòng 7 ngày sau khi nhận hàng, chúng tôi sẽ đổi hàng miễn phí.": "收货后7天内如有任何问题，我们将免费为您更换。",
+  "qwen|Chinese|Nếu có bất kỳ vấn đề nào trong vòng 7 ngày kể từ khi bạn nhận hàng, chúng tôi sẽ đổi hàng miễn phí.": "如果您在收货后7天内遇到任何问题，我们将免费为您换货。",
+  "qwen|Chinese|40 Stück mit 20 % Rabatt – das Sticken des Logos ist kostenlos.": "40件，享8折优惠——免费绣制logo。",
+  "deepseek|Chinese|Xin chào, chúng tôi sẽ gửi hàng trong vòng 24 giờ sau khi thanh toán, sau khi gửi hàng tôi sẽ gửi mã vận đơn cho bạn.": "您好，我们会在付款后24小时内发货，发货后我会把运单号发给您。",
+  "gemini|Chinese|Nous avons plus de 30 modèles de sacs en cuir véritable, choisissez-en quelques-uns d'abord et je vous enverrai des échantillons.": "我们有30多款真皮包包，您先挑几款，我给您寄样品。",
+  "gemini|Chinese|Chào bạn, chúng tôi sẽ gửi hàng trong vòng 24 giờ sau khi thanh toán, và tôi sẽ gửi số vận đơn cho bạn sau khi gửi hàng.": "您好，付款后24小时内发货，发货后会给您发送运单号。",
+  "gemini|Chinese|تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سأرسل لك التصميم خلال يومين.": "已收到，小盒300个，大盒200个。我会在两天内发设计图给你。",
+  "qwen|Chinese|We accept bank transfers, PayPal, and USDT—which is most convenient for you?": "我们接受银行转账、PayPal 和 USDT，您觉得哪种方式最方便？",
+  "qwen|Chinese|Malı aldıktan sonra 7 gün içinde herhangi bir sorun yaşarsanız, ücretsiz değişim yaparız.": "收到货物后7天内，如遇任何问题，我们免费为您更换。",
+  "deepseek|Chinese|تم الاستلام، 300 علبة صغيرة و200 علبة كبيرة. سنعرض عليكم التصميم خلال يومين.": "已收到，300个小盒和200个大盒。我们会在两天内给您看设计。",
+  "gemini|Chinese|Wir unterstützen Banküberweisung, PayPal und USDT. Welche Methode ist für Sie am bequemsten?": "我们支持银行转账、PayPal 和 USDT。哪种方式对您来说最方便？"
+ }
+}
