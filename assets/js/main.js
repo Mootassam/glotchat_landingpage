@@ -372,6 +372,34 @@
     });
   });
 
+  /* -------- comparison pages: how many accounts -> what you save -------- */
+  $$('[data-duel]').forEach(function (box) {
+    var q = function (k) { return box.querySelector('[' + k + ']'); }, raf = 0;
+    var plans = JSON.parse(box.dataset.plans), nums = $$('.duel-seg button', box), tabs = $$('.duel-tabs button', box);
+    function on(list) { return list.findIndex(function (b) { return b.getAttribute('aria-pressed') === 'true'; }); }
+    function press(list, b) { list.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); }
+    function put(them, us) {
+      q('data-them-v').textContent = them; q('data-us-v').textContent = us;
+      q('data-save').textContent = them - us; if (q('data-year')) q('data-year').textContent = ((them - us) * 12).toLocaleString('en-US');
+    }
+    var sec = box.closest('.duel'), hn = sec.querySelector('[data-h-n]'), hs = sec.querySelector('[data-h-save]');
+    function show() {
+      var p = plans[Math.max(0, on(tabs))], d = p.tiers[Math.max(0, on(nums))], from = +q('data-them-v').textContent, t0 = 0;
+      q('data-them-p').textContent = p.them_plan; q('data-us-p').textContent = p.us_plan;
+      if (hn) hn.textContent = d[0];
+      if (hs) hs.textContent = d[1] - d[2];
+      cancelAnimationFrame(raf);
+      if (reduce) put(d[1], d[2]);
+      else raf = requestAnimationFrame(function step(t) {
+        t0 = t0 || t; var k = Math.min(1, (t - t0) / 450);
+        put(Math.round(from + (d[1] - from) * k), d[2]);
+        if (k < 1) raf = requestAnimationFrame(step);
+      });
+      track('duel', { accounts: d[0], plan: on(tabs) });
+    }
+    [nums, tabs].forEach(function (list) { list.forEach(function (b) { b.addEventListener('click', function () { press(list, b); show(); }); }); });
+  });
+
   /* -------- reveal on scroll -------- */
   if ('IntersectionObserver' in window && !reduce) {
     var ro = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); ro.unobserve(en.target); } }); }, { threshold: 0.1 });

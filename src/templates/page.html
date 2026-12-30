@@ -252,6 +252,34 @@
   </div>
 </section>
 
+{%- elif t == 'duel' %}{# comparison pages: price first, "how many accounts?" -> what you save #}
+{%- set pl = b.plans[b.plan] %}{% set d = pl.tiers[b.start] %}
+<section class="phero duel">
+  <div class="mesh" aria-hidden="true"></div>
+  <div class="wrap phero-in">
+    <div class="phero-copy">
+      <nav class="crumbs" aria-label="{{ ui.breadcrumb }}"><ol>{% for c in crumbs %}<li>{% if not loop.last %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span aria-current="page">{{ c.name }}</span>{% endif %}</li>{% endfor %}</ol></nav>
+      <h1>{{ b.h1|safe }}</h1>
+      <p class="lead">{{ b.lead|safe }}</p>
+      <div class="hero-cta">
+        {{ tgbtn('trial', 'duel-' ~ page_id, b.cta or ui.cta_trial, 'btn dl lg') }}
+        <a class="btn ghost lg" href="{{ b.cta2[0] }}">{{ b.cta2[1] }}</a>
+      </div>
+      <ul class="micro">{% for m in ui.trustline or ui.micro %}<li>{{ m }}</li>{% endfor %}</ul>
+    </div>
+    <div class="duel-box" data-duel data-plans='{{ b.plans|tojson }}'>
+      {% if b.plans|length > 1 %}<div class="duel-tabs" role="group" aria-label="{{ b.plan_q }}">{% for x in b.plans %}<button type="button" data-p="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.index0 == b.plan else 'false' }}">{{ x.tab }}</button>{% endfor %}</div>{% endif %}
+      {% if pl.tiers|length > 1 %}<h2 class="duel-q">{{ b.q }}</h2>
+      <div class="duel-seg" role="group" aria-label="{{ b.q }}">{% for x in pl.tiers %}<button type="button" data-n="{{ x[0] }}" aria-pressed="{{ 'true' if loop.index0 == b.start else 'false' }}">{{ x[0] }}</button>{% endfor %}</div>{% endif %}
+      <div class="duel-row"><div class="duel-l"><b>{{ b.them }}</b><small data-them-p>{{ pl.them_plan }}</small></div><strong>$<span data-them-v>{{ d[1] }}</span></strong></div>
+      <div class="duel-row us"><div class="duel-l"><b>GlotChat <em>{{ b.badge }}</em></b><small data-us-p>{{ pl.us_plan }}</small></div><strong>$<span data-us-v>{{ d[2] }}</span></strong></div>
+      <div class="duel-save" aria-live="polite"><span>{{ b.save }}</span><b>$<span data-save>{{ d[1] - d[2] }}</span></b>{% if b.year %}<small>{{ b.year }} $<span data-year>{{ '{:,}'.format((d[1] - d[2]) * 12) }}</span></small>{% endif %}</div>
+      <p class="duel-note">{{ b.note }}</p>
+    </div>
+  </div>
+  <div class="wrap duel-ai"><b>{{ b.ais_h }}</b><ul>{% for x in b.ais %}<li>{{ brand[x[0]]|safe }}{{ x[1] }}</li>{% endfor %}</ul></div>
+</section>
+
 {%- elif t == 'price_punch' %}
 <section class="punch"{% if b.id %} id="{{ b.id }}"{% endif %}>
   <div class="pz-bg" aria-hidden="true"><i></i><i></i></div>
@@ -399,7 +427,7 @@
   <div class="wrap">
     {{ head(b) }}
     <div class="tbl-wrap" tabindex="0" role="region" aria-label="{{ b.h|striptags }}">
-      <table class="tbl">
+      <table class="tbl{% if b.cols|length <= 3 or b.compact %} c3{% endif %}">
         <thead><tr>{% for c in b.cols %}<th scope="col"{% if loop.index0 == b.hl %} class="hl"{% endif %}>{{ c|safe }}</th>{% endfor %}</tr></thead>
         <tbody>
         {%- for r in b.rows %}

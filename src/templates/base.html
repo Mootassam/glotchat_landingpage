@@ -206,7 +206,8 @@
       <a href="{{ link('is-it-safe') }}">{{ ui.nav.safe }}</a>
       <a href="{{ link('download') }}">{{ ui.dl.nav_long }}</a>
       <a href="{{ link('compare') }}">{{ ui.nav.compare }}</a>
-      <a href="{{ link('rambox-alternative') }}">{{ ui.nav.alt }}</a>
+      <a href="{{ link('rambox-alternative') }}">{{ ui.nav.alt }}</a>{% if lang in ('zh', 'zh-hant') %}
+      <a href="{{ link('chatknow-alternative') }}">{{ 'ChatKnow 替代软件' if lang == 'zh' else 'ChatKnow 替代軟體' }}</a>{% endif %}
     </div>
     <div>
       <h3>{{ ui.nav.usecases }}</h3>

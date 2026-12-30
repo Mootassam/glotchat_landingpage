@@ -946,7 +946,7 @@ pages:
         - ~ 每個一個視窗
         - ✕
         - ✓
-        - ✓ 商業版不限
+        - ✓ 所有套餐不限
       - - WhatsApp 和 Telegram 在一起
         - ✕
         - '~'
@@ -1095,6 +1095,1503 @@ pages:
         h: "繼續看看"
         items: ["guides/best-all-in-one-messenger-apps", "all-in-one-messenger", "pricing"]
 
+  chatknow-alternative:
+    single: true
+    title: "ChatKnow 替代軟體對比：10 個帳號 $179 還是 $29？| GlotChat"
+    description: "ChatKnow 多少錢？標準版有沒有 ChatGPT 翻譯？有哪些替代軟體？根據官網公開價格，對比 ChatKnow 與 GlotChat 的費用、AI 翻譯、語音圖片、群發和平台，一頁看懂該選哪個。"
+    keywords: "ChatKnow替代, ChatKnow替代軟體, ChatKnow價格, ChatKnow多少錢, ChatKnow怎麼樣, ChatKnow好用嗎, ChatKnow翻譯, CK翻譯, ChatKnow免費版, WhatsApp翻譯軟體"
+    short: "ChatKnow 替代軟體"
+    icon: "⚖️"
+    og_heading: "ChatKnow 替代軟體：10 個帳號，$179 還是 $29？"
+    blocks:
+      - type: duel
+        h1: "ChatKnow 替代軟體：<br><span class=\"grad\"><span data-h-n>10</span> 個帳號，<br>每月省 $<span data-h-save>150</span></span>"
+        lead: "同樣是多帳號聊天加 AI 翻譯，ChatKnow 專業版按帳號數量收費，GlotChat 帳號不限，加號不加錢。"
+        cta2: ["#compare", "看完整對比"]
+        q: "你有幾個聊天帳號？"
+        plan_q: "選擇套餐"
+        start: 1
+        plan: 1
+        badge: "帳號不限"
+        ais: [["openai", "GPT-6 Luna"], ["claude", "Claude Haiku 5.5"], ["deepseek", "DeepSeek V4.1"], ["gemini", "Gemini 2.5"], ["qwen", "Qwen Plus"]]
+        them: "ChatKnow"
+        save: "每月為你省下"
+        year: "一年省下"
+        note: "兩家每月翻譯量不同，詳見下方對比。價格核對於 2026 年 12 月 30 日。"
+        ais_h: "5 個 AI，每個套餐都能用"
+        plans:
+          - tab: "入門套餐"
+            them_plan: "標準版 · 30 天 · 僅列谷歌翻譯"
+            us_plan: "Starter · 每月"
+            tiers: [[5, 48, 15], [10, 90, 15], [20, 180, 15], [50, 400, 15]]
+          - tab: "專業套餐"
+            them_plan: "專業版 · 30 天"
+            us_plan: "Pro · 每月"
+            tiers: [[5, 90, 29], [10, 179, 29], [20, 300, 29], [50, 750, 29]]
+      - type: table
+        id: compare
+        k: "功能對比"
+        h: "ChatKnow 和 GlotChat 有什麼不同？"
+        hl: 2
+        cols: ["", "ChatKnow", "GlotChat"]
+        rows:
+          - ["最低月費", "$48 / 30 天（標準版，5 個端口）", "$15 / 月，帳號不限"]
+          - ["GPT、Claude、Gemini 翻譯", "~ 字元版和專業版", "✓ 所有套餐"]
+          - ["AI 模型版本", "GPT-5、Claude 4、Gemini 2.5（官網所列）", "GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus"]
+          - ["DeepSeek 和 Qwen 翻譯", "✕ 官網翻譯線路未列出", "✓ 所有套餐"]
+          - ["每月翻譯量", "✓ 標準版和專業版不限字元", "200 萬、500 萬或 1200 萬字元"]
+          - ["語音和圖片翻譯", "✓ 付費版", "✓ 所有套餐"]
+          - ["免費試用", "5 個端口，每天 200 次會話翻譯", "5 萬字元，帳號不限，不限時間"]
+          - ["每個帳號單獨代理", "✓", "✓"]
+          - ["支援的平台", "✓ 18+ 平台，包括 LINE", "8 個聊天應用，不支援 LINE"]
+          - ["群發、粉絲計數、員工監控", "✓ 部分功能需專業版", "✕"]
+          - ["電腦系統", "✓ Windows 和 Mac", "僅 Windows 10 和 11"]
+        note: "ChatKnow 一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。ChatKnow 是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。"
+      - type: split
+        soft: true
+        k: "翻譯效果"
+        h: "客戶寫他的語言，你只看中文"
+        p: "譯文直接顯示在原文下方。你用中文回覆，客戶收到他的語言。"
+        ticks:
+          - "GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1 等 5 個 AI，每個套餐都能用"
+          - "傳送前先看譯文，價格和數字會自動檢查"
+          - "語音訊息和圖片裡的文字也能翻譯"
+        link: ["whatsapp-translator", "看看 WhatsApp 翻譯怎麼用"]
+        media: "video:chat"
+        alt: "GlotChat 在 WhatsApp 聊天裡把客戶訊息翻譯成中文"
+      - type: table
+        id: price
+        k: "價格明細"
+        h: "ChatKnow 多少錢？和 GlotChat 差多少？"
+        hl: 3
+        compact: true
+        cols: ["帳號", "ChatKnow 標準版", "ChatKnow 專業版", "GlotChat Starter / Pro"]
+        rows:
+          - ["5 個", "$48", "$90", "$15 / $29"]
+          - ["10 個", "$90", "$179", "$15 / $29"]
+          - ["20 個", "$180", "$300", "$15 / $29"]
+          - ["50 個", "$400", "$750", "$15 / $29"]
+          - ["AI 翻譯線路", "✕ 官網功能表只列谷歌", "✓", "✓"]
+        note: "ChatKnow 按 30 天計費，不限字元。GlotChat 按月計費，Starter 含 200 萬字元，Pro 含 500 萬字元，用完可以加購。ChatKnow 另有字元版：$30 買 150 萬字元，不限使用時長，端口不限，也含 AI 翻譯。同時開啟很多帳號時，兩款軟體都需要足夠的電腦記憶體。"
+      - type: cards
+        soft: true
+        k: "實話實說"
+        h: "你該選哪個？"
+        cols: 2
+        items:
+          - {icon: "🌍", h: "每天和海外客戶一對一聊天：選 GlotChat", p: "每個套餐都有頂級 AI 翻譯，回覆發出前先看譯文。"}
+          - {icon: "🗂", h: "帳號越來越多：選 GlotChat", p: "增加帳號不加錢，只看每月的翻譯量。"}
+          - {icon: "📣", h: "要群發、計數和分流：選 ChatKnow", p: "它有群發訊息、粉絲計數和分流連結，GlotChat 沒有。"}
+          - {icon: "💻", h: "用 Mac，或主要用 LINE：選 ChatKnow", p: "GlotChat 目前只支援 Windows，也不支援 LINE。"}
+      - type: steps
+        soft: false
+        k: "怎麼換"
+        h: "不用馬上停掉 ChatKnow，先比一比"
+        items:
+          - ["安裝 GlotChat", "下載 Windows 版，在軟體裡開始免費試用，送 5 萬字元。"]
+          - ["登入一個帳號", "點選「新增帳號」，選擇應用，掃碼或登入。"]
+          - ["比較同一段對話", "用真實客戶的訊息比較譯文、速度和費用，再決定留下哪一個。"]
+        cta: "免費下載，自己比一比"
+      - type: faq
+        k: "常見問題"
+        h: "關於 ChatKnow，大家常問的問題"
+        items:
+          - ["ChatKnow 多少錢？", "2026 年 12 月 30 日官網價格：字元版 $30（150 萬字元，不限使用時長）；標準版 5 個端口 $48、10 個端口 $90；專業版 5 個端口 $90、10 個端口 $179，都按 30 天計算。"]
+          - ["ChatKnow 標準版有 ChatGPT 翻譯嗎？", "根據 ChatKnow 官網的功能對比表，標準版的專業翻譯線路只列了谷歌；GPT、Claude、Gemini 和 DeepL 列在字元版和專業版裡。GlotChat 的每個套餐都含 ChatGPT、DeepSeek、Gemini、Claude 和 Qwen。"]
+          - ["ChatKnow 有免費版嗎？", "有。官網寫的是 5 個端口，每天免費 200 次會話翻譯。GlotChat 是一次送 5 萬字元 AI 翻譯，帳號不限，不限時間。"]
+          - ["ChatKnow 的替代軟體有哪些？", "看你的需求。主要做聊天翻譯和多帳號，可以看 GlotChat 或拓譯 Tranlico；需要群發、計數和客戶管理，可以看獨角獸 SCRM 或 SKYSCRM；需要線上客服系統，可以看 SaleSmartly。建議先試用，再決定。"]
+          - ["GlotChat 一定比 ChatKnow 便宜嗎？", "不一定。帳號多、又需要 AI 翻譯時，GlotChat 便宜很多。如果你每月只翻譯很少的內容，ChatKnow 的字元包不限使用時長，可能更划算；如果每月遠超 500 萬字元，要把加購字元的費用也算進去。"]
+          - ["500 萬字元夠用嗎？", "按每條訊息約 100 個字元計算，大約是 5 萬條訊息。用完後可以加購字元，或等下個月 1 號自動恢復。"]
+          - ["ChatKnow 的聊天記錄能匯入 GlotChat 嗎？", "不能直接匯入。登入後能看到哪些歷史訊息，由 WhatsApp、Telegram 等平台的同步決定。建議先保留 ChatKnow，確認需要的記錄都在，再決定是否停用。"]
+      - type: related
+        k: "繼續瞭解"
+        h: "相關頁面"
+        items: ["guides/whatsapp-translation-software-buying-guide", "dujiaoshou-scrm-alternative", "nexscrm-alternative"]
+
+  # >>> comparison pages
+  dujiaoshou-scrm-alternative:
+    single: true
+    title: 獨角獸 SCRM 替代軟體：價格、AI 翻譯逐項對比 | GlotChat
+    description: 獨角獸 SCRM 多少錢？專業版有沒有 AI 翻譯？字元版和旗艦版差在哪？根據官網公開價格，對比獨角獸 SCRM 與 GlotChat 的費用、AI 翻譯、群發和平台，看清楚再選。
+    keywords: 獨角獸SCRM, 獨角獸SCRM替代, 獨角獸翻譯器, 獨角獸SCRM價格, 獨角獸SCRM多少錢, 獨角獸SCRM怎麼樣, 獨角獸計數器, WhatsApp翻譯軟體
+    short: 獨角獸 SCRM 替代軟體
+    icon: ⚖️
+    og_heading: 獨角獸 SCRM 替代軟體：價格、AI 翻譯逐項對比
+    blocks:
+    - type: duel
+      h1: 獨角獸 SCRM 替代軟體：<br><span class="grad"><span data-h-n>10</span> 個帳號，<br>每月省 $<span data-h-save>51</span></span>
+      lead: 獨角獸按端口收費，帳號越多越貴，AI 翻譯要選旗艦版。GlotChat 帳號不限，最低的套餐就有 AI 翻譯。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個聊天帳號？
+      plan_q: 選擇套餐
+      start: 1
+      plan: 1
+      badge: 帳號不限
+      them: 獨角獸 SCRM
+      save: 每月為你省下
+      note: 兩家每月翻譯量不同，詳見下方對比。價格核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 入門套餐
+        them_plan: 專業版 · 月付 · 不含 AI 翻譯
+        us_plan: Starter · 每月 · 含 AI 翻譯
+        tiers:
+        - - 5
+          - 30
+          - 15
+        - - 10
+          - 60
+          - 15
+        - - 20
+          - 116
+          - 15
+        - - 50
+          - 290
+          - 15
+      - tab: AI 套餐
+        them_plan: 旗艦版 · 月付 · 含 AI 翻譯
+        us_plan: Pro · 每月 · 含 AI 翻譯
+        tiers:
+        - - 5
+          - 40
+          - 29
+        - - 10
+          - 80
+          - 29
+        - - 20
+          - 152
+          - 29
+        - - 50
+          - 380
+          - 29
+      year: 一年省下
+    - type: table
+      id: compare
+      k: 功能對比
+      h: 獨角獸 SCRM 和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - 獨角獸 SCRM
+      - GlotChat
+      rows:
+      - - 最低月費
+        - $30 / 月（專業版，5 個端口）
+        - $15 / 月，帳號不限
+      - - AI 翻譯
+        - ~ 字元 Pro 版和旗艦版
+        - ✓ 所有套餐
+      - - AI 模型
+        - 套餐頁未寫明型號
+        - GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus
+      - - 每月翻譯量
+        - ✓ 專業版寫明字元無限使用
+        - 200 萬、500 萬或 1200 萬字元
+      - - 語音翻譯
+        - ~ 字元 Pro 版和旗艦版
+        - ✓ 所有套餐
+      - - 免費試用
+        - 24 小時，3 個端口
+        - 5 萬字元，帳號不限，不限時間
+      - - 支援的平台
+        - ✓ 13+ 平台，包括 LINE 和 Zalo
+        - 8 個聊天應用，不支援 LINE 和 Zalo
+      - - 群發、計數、去重
+        - ✓ 專業版和旗艦版
+        - ✕
+      - - AI 自動接待客戶
+        - ✓ 字元 Pro 版和旗艦版
+        - ✕
+      - - 電腦系統
+        - ✓ Windows 和 Mac
+        - 僅 Windows 10 和 11
+      note: 獨角獸 SCRM 一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。獨角獸 SCRM 是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 帳號管理
+      h: 所有帳號，一個視窗
+      p: WhatsApp、Telegram、Messenger 等帳號排在左邊，點一下就切換。
+      ticks:
+      - 帳號不限，增加帳號不加錢
+      - 每個帳號單獨登入，可以單獨設定代理
+      - 新訊息來自哪個帳號，一眼看到
+      link:
+      - multiple-whatsapp-accounts
+      - 看看 WhatsApp 怎麼多開
+      media: video:accounts
+      alt: GlotChat 在一個視窗裡切換多個 WhatsApp 帳號
+    - type: table
+      id: price
+      k: 價格明細
+      h: 獨角獸 SCRM 多少錢？
+      hl: 3
+      compact: true
+      cols:
+      - 帳號
+      - 專業版（無 AI 翻譯）
+      - 旗艦版（含 AI 翻譯）
+      - GlotChat Starter / Pro
+      rows:
+      - - 5 個
+        - $30
+        - $40
+        - $15 / $29
+      - - 10 個
+        - $60
+        - $80
+        - $15 / $29
+      - - 20 個
+        - $116
+        - $152
+        - $15 / $29
+      - - 50 個
+        - $290
+        - $380
+        - $15 / $29
+      note: 獨角獸為月付價格，20 個和 50 個端口已按官網顯示的折後價計算；季付、半年付和年付另有折扣，節日活動會贈送時長。它的字元版 150 萬字元 $19.90（無 AI 翻譯），字元 Pro 版 $39.90（含 AI 翻譯），都不限使用時長、端口不限。GlotChat Starter 每月含 200 萬字元，Pro 含 500 萬字元。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: 💬
+        h: 主要是聊天和翻譯：選 GlotChat
+        p: 最低 $15 就有 5 個 AI，不用為了 AI 翻譯升級套餐。
+      - icon: 🗂
+        h: 帳號多、預算有限：選 GlotChat
+        p: 20 個帳號，獨角獸旗艦版每月 $152，GlotChat Pro $29。
+      - icon: 📣
+        h: 要廣告工單、計數和去重：選獨角獸
+        p: 這些是它的強項，GlotChat 沒有。
+      - icon: ⚡
+        h: 想讓機器人自動接待客戶：選獨角獸
+        p: 它的旗艦版有 AI 機器人和關鍵詞自動回覆，GlotChat 由你自己回覆。
+    - type: faq
+      k: 常見問題
+      h: 關於獨角獸 SCRM，大家常問的問題
+      items:
+      - - 獨角獸 SCRM 多少錢一個月？
+        - 2026 年 12 月 30 日官網月付價格：專業版 5 個端口 $30、10 個端口 $60；旗艦版 5 個端口 $40、10 個端口 $80。端口越多單價越低，付款週期越長折扣越大。
+      - - 獨角獸專業版有 AI 翻譯嗎？
+        - 根據官網的套餐對比表，專業版沒有 AI 翻譯和語音翻譯，字元 Pro 版和旗艦版才有。GlotChat 的每個套餐都有。
+      - - 獨角獸字元版和字元 Pro 版有什麼區別？
+        - 字元版 $19.90 起，只有文字翻譯和快捷回覆；字元 Pro 版 $39.90 起，多了 AI 翻譯、語音翻譯、AI 回覆和獨立指紋。兩者都是 150 萬字元起，不限使用時長。
+      - - 獨角獸可以免費試用嗎？
+        - 可以。官網寫的是免費試用 24 小時，可用旗艦版 3 個端口。GlotChat 送 5 萬字元，不限時間，可以慢慢試。
+      - - 什麼情況下獨角獸更划算？
+        - 如果你需要群發、工單計數、客戶去重和 AI 自動接待，獨角獸把這些放在一個套餐裡，更合適。如果只是和客戶聊天、需要翻譯，GlotChat 更便宜。
+      - - 從獨角獸換到 GlotChat 麻煩嗎？
+        - 不麻煩。在 GlotChat 裡重新掃碼或登入帳號就可以。標籤、話術和客戶資料不能直接匯入，建議兩個軟體先同時用幾天。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - chatknow-alternative
+      - ceo-scrm-alternative
+  ceo-scrm-alternative:
+    single: true
+    title: CEO SCRM 替代軟體：20 個帳號 $114 還是 $15？| GlotChat
+    description: CEO SCRM 端口版和字元版多少錢？和 GlotChat 比哪個划算？根據官網公開價格，對比費用、GPT 和 DeepSeek 翻譯、群發、計數和電腦系統，幫你選對。
+    keywords: CEO SCRM, CEO SCRM替代, CEO SCRM價格, CEO SCRM多少錢, CEO翻譯軟體, CEO計數器, scrmceo, 出海SCRM, WhatsApp翻譯軟體
+    short: CEO SCRM 替代軟體
+    icon: ⚖️
+    og_heading: CEO SCRM 替代軟體：20 個帳號 $114 還是 $15？| GlotChat
+    blocks:
+    - type: duel
+      h1: CEO SCRM 替代軟體：<br><span class="grad"><span data-h-n>20</span> 個帳號，<br>每月省 $<span data-h-save>99</span></span>
+      lead: CEO SCRM 端口版功能很全，按端口收費。如果你只需要多帳號聊天和 AI 翻譯，GlotChat 一個價格，帳號不限。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個聊天帳號？
+      plan_q: 選擇套餐
+      start: 1
+      plan: 0
+      badge: 帳號不限
+      them: CEO SCRM
+      save: 每月為你省下
+      note: 兩家每月翻譯量不同，詳見下方對比。價格核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 入門套餐
+        them_plan: 端口版 · 每月 · 不限翻譯
+        us_plan: Starter · 每月 · 200 萬字元
+        tiers:
+        - - 5
+          - 30
+          - 15
+        - - 20
+          - 114
+          - 15
+        - - 50
+          - 270
+          - 15
+        - - 100
+          - 510
+          - 15
+      year: 一年省下
+    - type: table
+      id: compare
+      k: 功能對比
+      h: CEO SCRM 和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - CEO SCRM
+      - GlotChat
+      rows:
+      - - 最低月費
+        - $30 / 月（端口版，5 個端口）
+        - $15 / 月，帳號不限
+      - - AI 翻譯
+        - ✓ 付費版有 GPT、Gemini、DeepSeek
+        - ✓ 所有套餐，另有 Claude 和 Qwen
+      - - AI 模型版本
+        - 價格頁未寫明
+        - GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus
+      - - 每月翻譯量
+        - ✓ 端口版不限
+        - 200 萬、500 萬或 1200 萬字元
+      - - 圖片翻譯
+        - ✓ 付費版
+        - ✓ 所有套餐
+      - - 支援的平台
+        - ✓ 18+ 平台，包括 LINE 和 Zalo
+        - 8 個聊天應用，不支援 LINE 和 Zalo
+      - - 群發和計數
+        - ✓ 端口版
+        - ✕
+      - - 客戶標籤和跟進記錄
+        - ✓ 付費版
+        - ✕
+      - - 電腦系統
+        - ✓ Windows 和 Mac
+        - 僅 Windows 10 和 11
+      note: CEO SCRM 一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。CEO SCRM 是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 圖片翻譯
+      h: 客戶發來圖片，也能看懂
+      p: 報價單、標籤、截圖裡的外文，點一下就變成中文。
+      ticks:
+      - WhatsApp、Telegram 和 TikTok 裡都能用
+      - 語音訊息也能轉成文字再翻譯
+      - 每個套餐都包含，不用升級
+      link:
+      - whatsapp-translator
+      - 看看 WhatsApp 翻譯怎麼用
+      media: video:photo
+      alt: GlotChat 把客戶圖片裡的外文翻譯成中文
+    - type: table
+      id: price
+      k: 價格明細
+      h: CEO SCRM 多少錢？
+      hl: 2
+      cols:
+      - 帳號
+      - CEO SCRM 端口版
+      - GlotChat Starter / Pro
+      rows:
+      - - 5 個
+        - $30 / 月
+        - $15 / $29
+      - - 20 個
+        - $114 / 月
+        - $15 / $29
+      - - 50 個
+        - $270 / 月
+        - $15 / $29
+      - - 100 個
+        - $510 / 月
+        - $15 / $29
+      note: CEO SCRM 端口版不限翻譯量。它的字元版不按月收費：150 萬字元 $19、500 萬字元 $59、1000 萬字元 $105，用完為止。GlotChat Starter 每月含 200 萬字元，Pro 含 500 萬字元。同時開啟幾十個帳號需要足夠的電腦記憶體，也可以分到幾台電腦。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: 🗂
+        h: 帳號多，只要聊天和翻譯：選 GlotChat
+        p: 帳號從 5 個加到 50 個，套餐價格一樣。
+      - icon: ✨
+        h: 想自己挑 AI：選 GlotChat
+        p: 5 個 AI 隨時切換，哪個翻得順就用哪個。
+      - icon: ♾️
+        h: 每月翻譯量特別大：選 CEO SCRM
+        p: 端口版不限翻譯量，GlotChat 按每月字元計算。
+      - icon: 🔢
+        h: 要做引流和粉絲去重：選 CEO SCRM
+        p: 它有分流連結、線索分析和工單去重，GlotChat 沒有。
+    - type: faq
+      k: 常見問題
+      h: 關於 CEO SCRM，大家常問的問題
+      items:
+      - - CEO SCRM 端口版多少錢？
+        - 2026 年 12 月 30 日官網價格：5 個端口每月 $30 起，20 個端口 $114，50 個端口 $270，100 個端口 $510，不限翻譯量。
+      - - CEO SCRM 字元版和端口版怎麼選？
+        - 翻譯不多、帳號很多，選字元版：150 萬字元 $19，用完為止，不限時間。每天大量聊天，選端口版。群發、粉絲去重和敏感行為監控只在端口版。
+      - - CEO SCRM 支援 DeepSeek 翻譯嗎？
+        - 官網功能表寫明付費版支援 GPT、Gemini 和 DeepSeek 翻譯，但沒有寫具體版本。GlotChat 用的是 DeepSeek V4.1，所有套餐都包含。
+      - - GlotChat 比 CEO SCRM 便宜多少？
+        - 20 個帳號時，CEO SCRM 端口版每月 $114，GlotChat Starter $15，相差 $99。只有 5 個帳號、又要大量翻譯時差距很小：$30 對比 GlotChat Pro 的 $29。
+      - - GlotChat 能代替 CEO SCRM 的全部功能嗎？
+        - 不能。GlotChat 專注聊天和翻譯，沒有群發、分流連結、粉絲去重和員工監控。需要這些功能，請繼續用 CEO SCRM。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - dujiaoshou-scrm-alternative
+      - skyscrm-alternative
+  laiwang-scrm-alternative:
+    single: true
+    title: 來旺 SCRM 替代軟體：每天每號 1 元，貴不貴？| GlotChat
+    description: 來旺出海 SCRM 怎麼收費？每個帳號每天 1 元，10 個帳號一個月多少錢？根據官網公開價格，對比來旺與 GlotChat 的費用、AI 翻譯、手機 App 和平台，算清楚再選。
+    keywords: 來旺SCRM, 來旺出海SCRM, 來旺SCRM替代, 來旺SCRM價格, 來旺翻譯, 來旺SCRM怎麼收費, laiwangscrm, WhatsApp多開翻譯
+    short: 來旺 SCRM 替代軟體
+    icon: ⚖️
+    og_heading: 來旺 SCRM 替代軟體：每天每號 1 元，貴不貴？| GlotChat
+    blocks:
+    - type: duel
+      h1: 來旺 SCRM 替代軟體：<br><span class="grad"><span data-h-n>10</span> 個帳號，<br>每月省 $<span data-h-save>30</span></span>
+      lead: 來旺按天收費，每個帳號每天 1 元，帳號越多，每天扣得越多。GlotChat 每月一個價格，帳號不限。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個聊天帳號？
+      plan_q: 選擇套餐
+      start: 1
+      plan: 0
+      badge: 帳號不限
+      them: 來旺 SCRM
+      save: 每月為你省下
+      note: 按每天上線計算，1 美元約 6.68 元。來旺翻譯不限字數。核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 入門套餐
+        them_plan: 每個帳號 1 元/天 · 按 30 天
+        us_plan: Starter · 每月 · 200 萬字元
+        tiers:
+        - - 5
+          - 22
+          - 15
+        - - 10
+          - 45
+          - 15
+        - - 20
+          - 90
+          - 15
+        - - 50
+          - 224
+          - 15
+      year: 一年省下
+    - type: table
+      id: compare
+      k: 功能對比
+      h: 來旺 SCRM 和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - 來旺 SCRM
+      - GlotChat
+      rows:
+      - - 收費方式
+        - 每個帳號每天 1 元，當天上線才扣
+        - 每月 $15 起，帳號不限
+      - - 翻譯費用
+        - ✓ 翻譯免費，字數不額外收費
+        - 每月 200 萬、500 萬或 1200 萬字元
+      - - AI 模型
+        - 官網未寫明型號
+        - GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus
+      - - 語音和圖片翻譯
+        - ✓ 語音：WhatsApp；圖片：WhatsApp、Telegram、LINE
+        - ✓ 語音：WhatsApp、Telegram；圖片：另加 TikTok
+      - - 語音視訊通話翻譯
+        - ✓
+        - ✕
+      - - 免費試用
+        - 註冊送 100 點（100 個帳號天）
+        - 5 萬字元，帳號不限，不限時間
+      - - 支援的平台
+        - ✓ 10 個，包括 LINE、Zalo 和 X
+        - 8 個，包括 Discord、BAND 和 Threads
+      - - 群發、自動回覆、老闆後台
+        - ✓
+        - ✕
+      - - 聊天記錄
+        - 雲端存檔，老闆可檢視
+        - 只儲存在你自己的電腦上
+      - - 裝置
+        - ✓ Windows、Mac、iOS、Android
+        - 僅 Windows 10 和 11
+      note: 來旺 SCRM 一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。來旺 SCRM 是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 隱私
+      h: 聊天記錄只在你的電腦上
+      p: GlotChat 不把聊天記錄存到雲端，客戶資料由你自己保管。
+      ticks:
+      - 翻譯時只傳送需要翻譯的文字，訊息內容不儲存
+      - 每個帳號單獨登入，互不影響
+      - 可以給每個帳號單獨設定代理
+      link:
+      - is-it-safe
+      - 看看 GlotChat 怎麼保護聊天
+      media: video:apps
+      alt: GlotChat 在一個視窗裡開啟多個聊天應用
+    - type: table
+      id: price
+      k: 價格明細
+      h: 來旺 SCRM 一個月多少錢？
+      hl: 2
+      cols:
+      - 帳號
+      - 來旺（每天都上線，30 天）
+      - GlotChat Starter / Pro
+      rows:
+      - - 3 個
+        - 90 元，約 $13
+        - $15 / $29
+      - - 5 個
+        - 150 元，約 $22
+        - $15 / $29
+      - - 10 個
+        - 300 元，約 $45
+        - $15 / $29
+      - - 20 個
+        - 600 元，約 $90
+        - $15 / $29
+      - - 50 個
+        - 1500 元，約 $224
+        - $15 / $29
+      note: 按 2026 年 12 月 30 日匯率 1 美元約 6.68 元換算。來旺只在帳號當天上線時扣點，不是每天都用，費用會更低。GlotChat Starter 每月含 200 萬字元，Pro 含 500 萬字元。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: 🗂
+        h: 帳號每天都線上：選 GlotChat
+        p: 10 個帳號每天上線，來旺約 $45 一個月，GlotChat Starter $15。
+      - icon: 🔒
+        h: 不想把聊天記錄放到雲端：選 GlotChat
+        p: 聊天記錄只在你自己的電腦上。
+      - icon: 👥
+        h: 只有 1 到 3 個帳號：選來旺更便宜
+        p: 3 個帳號一個月約 90 元，而且翻譯字數不額外收費。
+      - icon: 📱
+        h: 要用手機回覆，或要看員工記錄：選來旺
+        p: 它有手機 App 和老闆後台，GlotChat 沒有。
+    - type: faq
+      k: 常見問題
+      h: 關於來旺 SCRM，大家常問的問題
+      items:
+      - - 來旺 SCRM 怎麼收費？
+        - 官網寫明：每個帳號每天 1 點，1 點等於 1 元，當天在軟體裡上線過才扣。翻譯和客服席位不額外收費，註冊送 100 點。
+      - - 來旺 10 個帳號一個月多少錢？
+        - 如果 10 個帳號每天都上線，30 天是 300 元，按現在的匯率約 $45。GlotChat Starter 每月 $15，帳號不限，含 200 萬字元。
+      - - 來旺和 GlotChat 哪個便宜？
+        - 看帳號數量。每天上線 3 個以內，來旺更便宜；5 個以上，GlotChat Starter 更便宜。翻譯量特別大時，也要考慮來旺不限制字數。
+      - - 來旺的翻譯用的是什麼 AI？
+        - 我們在 2026 年 12 月 30 日檢視官網時，沒有看到具體的 AI 型號。GlotChat 寫明瞭 5 個 AI，你可以自己切換：GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus。
+      - - GlotChat 有手機 App 嗎？
+        - 沒有，GlotChat 只有 Windows 版。你的手機仍然可以正常使用 WhatsApp、Telegram 等官方 App。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - chatknow-alternative
+      - tranlico-alternative
+  haibao-translate-alternative:
+    single: true
+    title: 海豹翻譯替代軟體：AI 型號和價格對比 | GlotChat
+    description: 海豹翻譯多少錢？用的是哪個版本的 GPT 和 Claude？根據官網公開資訊，對比海豹翻譯與 GlotChat 的 AI 模型、價格、圖片語音翻譯和群發，幫你選更合適的聊天翻譯軟體。
+    keywords: 海豹翻譯, 海豹翻譯替代, 海豹翻譯價格, 海豹翻譯多少錢, 海豹翻譯器, 海豹翻譯怎麼樣, 海豹翻譯軟體, 聊天翻譯軟體
+    short: 海豹翻譯替代軟體
+    icon: ⚖️
+    og_heading: 海豹翻譯替代軟體：AI 型號和價格對比
+    blocks:
+    - type: duel
+      h1: 海豹翻譯替代軟體：<br><span class="grad"><span data-h-n>5</span> 個帳號，<br>每月省 $<span data-h-save>25</span></span>
+      lead: 海豹翻譯官網列出的是 GPT-4o mini 和 Claude 3 Haiku。GlotChat 用的是 GPT-6 Luna 和 Claude Haiku 5.5，帳號不限。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個聊天帳號？
+      plan_q: 選擇套餐
+      start: 0
+      plan: 0
+      badge: 帳號不限
+      them: 海豹翻譯
+      save: 每月為你省下
+      note: 兩家每月翻譯量不同，詳見下方對比。價格核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 入門套餐
+        them_plan: 標準版 · 5 個端口 · 不限翻譯
+        us_plan: Starter · 每月 · 200 萬字元
+        tiers:
+        - - 5
+          - 40
+          - 15
+      year: 一年省下
+    - type: table
+      id: compare
+      k: 功能對比
+      h: 海豹翻譯和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - 海豹翻譯
+      - GlotChat
+      rows:
+      - - 最低月費
+        - $40 / 月（標準版，5 個端口）
+        - $15 / 月，帳號不限
+      - - GPT 版本
+        - GPT-4o mini
+        - GPT-6 Luna
+      - - Claude 版本
+        - Claude 3 Haiku
+        - Claude Haiku 5.5
+      - - Gemini 版本
+        - Gemini 1.5 Flash
+        - Gemini 2.5 Flash-Lite
+      - - DeepSeek 和 Qwen
+        - ✕ 官網翻譯線路未列出
+        - ✓ 所有套餐
+      - - Grok 和 DeepL
+        - ✓ 付費版
+        - ~ 可填入自己的 DeepL 金鑰，沒有 Grok
+      - - 每月翻譯量
+        - ✓ 標準版不限
+        - 200 萬、500 萬或 1200 萬字元
+      - - 免費使用
+        - 每天 5000 字元
+        - 一次送 5 萬字元，不限時間
+      - - 群發、計數、分流
+        - ✓ 付費版
+        - ✕
+      - - 電腦系統
+        - ✓ Windows 和 Mac
+        - 僅 Windows 10 和 11
+      note: 海豹翻譯一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。海豹翻譯是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 翻譯效果
+      h: 用新一代 AI，和客戶自然聊天
+      p: 譯文顯示在原文下方。你寫中文，客戶收到他的語言。
+      ticks:
+      - GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1 等 5 個 AI
+      - 傳送前先看譯文，價格和數字會自動檢查
+      - 不滿意就換一個 AI 再試
+      link:
+      - ai-chat-translator
+      - 看看 AI 聊天翻譯
+      media: video:telegram
+      alt: GlotChat 在 Telegram 聊天裡翻譯客戶訊息
+    - type: table
+      id: price
+      k: 價格明細
+      h: 海豹翻譯多少錢？
+      hl: 2
+      cols:
+      - ''
+      - 海豹翻譯
+      - GlotChat
+      rows:
+      - - 按月
+        - $40（5 個端口）
+        - $15 起，帳號不限
+      - - 90 天
+        - $100（5 個端口）
+        - $45（Starter，按月付 3 次）
+      - - 一年
+        - $275（5 個端口）
+        - $150（Starter 年付）
+      - - 字元包
+        - $25，官網套餐卡未寫明字元數
+        - Starter 每月含 200 萬字元
+      note: 海豹翻譯標準版不限翻譯量，官網寫明可以疊加購買，買得多有折扣，但沒有列出更多端口的價格。GlotChat Starter 每月含 200 萬字元，Pro 每月 $29，含 500 萬字元。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: ✨
+        h: 想用更新的 AI：選 GlotChat
+        p: 兩家都寫明瞭型號，你可以在上面的表格裡直接比較。
+      - icon: 🗂
+        h: 帳號超過 5 個：選 GlotChat
+        p: 帳號不限，不用疊加購買端口。
+      - icon: ♾️
+        h: 每月翻譯量特別大：選海豹翻譯
+        p: 標準版不限翻譯量，GlotChat 按每月字元計算。
+      - icon: 📣
+        h: 要群發、計數和分流：選海豹翻譯
+        p: 付費版都有，GlotChat 沒有。
+    - type: faq
+      k: 常見問題
+      h: 關於海豹翻譯，大家常問的問題
+      items:
+      - - 海豹翻譯多少錢？
+        - 2026 年 12 月 30 日官網價格：標準版 5 個端口每月 $40，90 天 $100，180 天 $150，365 天 $275；字元版 $25；免費版每天 5000 字元。
+      - - 海豹翻譯用的是哪個 GPT？
+        - 官網的功能表寫的是 GPT-4o mini、Claude 3 Haiku、Gemini 1.5 Flash 和 Grok，另有谷歌和 DeepL。GlotChat 用的是 GPT-6 Luna 和 Claude Haiku 5.5。
+      - - 新的 AI 翻譯一定更好嗎？
+        - 不一定每句話都更好，但新模型一般更會處理口語、縮寫和上下文。最好的辦法是用你自己的客戶訊息，兩邊各試一次。
+      - - 哪個是海豹翻譯的官網？
+        - 網上有幾個名字相近的網站，我們不能替你確認。本頁的資訊來自 haibaofy.com。付款前請向賣家核對網址。
+      - - 海豹翻譯有免費版嗎？
+        - 有，每天 5000 字元，只有谷歌線路，沒有圖片、語音和 AI 翻譯。GlotChat 的 5 萬字元試用包含全部 5 個 AI。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - chatknow-alternative
+      - nexscrm-alternative
+  skyscrm-alternative:
+    single: true
+    title: SKYSCRM 替代軟體：端口版 $30，還有更便宜的嗎？| GlotChat
+    description: SKYSCRM 端口版、字元版多少錢？支援哪些翻譯線路？根據官網公開資訊，對比 SKYSCRM 與 GlotChat 的價格、AI 翻譯、客戶管理和平台，看看哪個更適合你。
+    keywords: SKYSCRM, SKY SCRM, SKYSCRM替代, SKYSCRM價格, SKYSCRM多少錢, SKY翻譯軟體, SKY計數器, 出海SCRM, 聊天翻譯軟體
+    short: SKYSCRM 替代軟體
+    icon: ⚖️
+    og_heading: SKYSCRM 替代軟體：端口版 $30，還有更便宜的嗎？| GlotChat
+    blocks:
+    - type: duel
+      h1: SKYSCRM 替代軟體：<br><span class="grad"><span data-h-n>5</span> 個帳號，<br>每月省 $<span data-h-save>15</span></span>
+      lead: SKYSCRM 是帶計數和客戶管理的 SCRM。如果你只想和海外客戶聊天、翻譯，GlotChat 更簡單，也更便宜。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個聊天帳號？
+      plan_q: 選擇套餐
+      start: 0
+      plan: 0
+      badge: 帳號不限
+      them: SKYSCRM
+      save: 每月為你省下
+      note: 兩家每月翻譯量不同，詳見下方對比。價格核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 入門套餐
+        them_plan: 端口版 · 5 個端口 · 不限翻譯
+        us_plan: Starter · 每月 · 200 萬字元
+        tiers:
+        - - 5
+          - 30
+          - 15
+      year: 一年省下
+    - type: table
+      id: compare
+      k: 功能對比
+      h: SKYSCRM 和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - SKYSCRM
+      - GlotChat
+      rows:
+      - - 最低月費
+        - $30 / 月起（端口版，5 個端口）
+        - $15 / 月，帳號不限
+      - - 翻譯線路
+        - ✓ 12 條，包括谷歌、DeepL、GPT-5、Gemini、DeepSeek
+        - 5 個 AI，可另填 DeepL 金鑰
+      - - GPT 版本
+        - GPT-5
+        - GPT-6 Luna
+      - - Claude 和 Qwen
+        - ✕ 官網線路未列出
+        - ✓ 所有套餐
+      - - 每月翻譯量
+        - ✓ 端口版不限
+        - 200 萬、500 萬或 1200 萬字元
+      - - 免費試用
+        - 3 天，3 萬字元，5 個端口
+        - 5 萬字元，帳號不限，不限時間
+      - - 支援的平台
+        - ✓ 18+ 平台，包括 LINE 和 Zalo
+        - 8 個聊天應用，不支援 LINE 和 Zalo
+      - - 線索計數、客戶管理、員工監控
+        - ✓ 付費版
+        - ✕
+      - - 電腦系統
+        - ✓ Windows 和 Mac
+        - 僅 Windows 10 和 11
+      note: SKYSCRM 一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。SKYSCRM 是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 語音翻譯
+      h: 客戶發語音，你直接看中文
+      p: 不用戴耳機，也不用猜。點一下，語音變成文字和譯文。
+      ticks:
+      - WhatsApp 和 Telegram 的語音都能用
+      - 可以識別約 100 種口語
+      - 語音轉文字在你的電腦上完成
+      link:
+      - whatsapp-translator
+      - 看看 WhatsApp 翻譯怎麼用
+      media: video:voice
+      alt: GlotChat 把 WhatsApp 語音訊息轉成文字並翻譯成中文
+    - type: table
+      id: price
+      k: 價格明細
+      h: SKYSCRM 多少錢？
+      hl: 2
+      cols:
+      - ''
+      - SKYSCRM
+      - GlotChat
+      rows:
+      - - 最低月付套餐
+        - $30 起，5 個端口
+        - $15，帳號不限
+      - - 更大的套餐
+        - 更多端口的價格未在價格頁列出
+        - Pro $29，Business $59
+      - - 按字元購買
+        - $19 / 150 萬字元，不限時間
+        - Starter $15 / 月，含 200 萬字元
+      - - 企業定製
+        - $999 / 月起
+        - Business $59 / 月，1200 萬字元
+      note: SKYSCRM 端口版不限翻譯量，官網還寫有新使用者和轉入優惠，實際價格請以官網為準。企業定製包含無限帳號和更多服務，與 GlotChat Business 不是同類套餐，僅供參考。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: 💬
+        h: 想要簡單，開啟就能聊：選 GlotChat
+        p: 沒有複雜的後台，新增帳號後直接翻譯。
+      - icon: 🗂
+        h: 帳號會越來越多：選 GlotChat
+        p: 不用計算端口，帳號不限。
+      - icon: 🔢
+        h: 要統計粉絲和線索：選 SKYSCRM
+        p: 它有線索分析、工單報表和重粉標記，GlotChat 沒有。
+      - icon: 👥
+        h: 要管理一個客服團隊：選 SKYSCRM
+        p: 它有敏感詞監控和會話統計，GlotChat 沒有員工監控。
+    - type: faq
+      k: 常見問題
+      h: 關於 SKYSCRM，大家常問的問題
+      items:
+      - - SKYSCRM 多少錢一個月？
+        - 2026 年 12 月 30 日官網價格：端口版 5 個端口每月 $30 起，不限翻譯；字元版 150 萬字元 $19，不限時間；企業定製 $999 起。
+      - - SKYSCRM 支援哪些翻譯線路？
+        - 官網列出谷歌、DeepL、微軟、必應、騰訊、百度、有道、火山、Yandex、GPT-5、Gemini 和 DeepSeek。線路比 GlotChat 多，但沒有列出 Claude 和 Qwen。
+      - - SKYSCRM 可以免費用多久？
+        - 官網寫的是免費 3 天測試，3 萬個翻譯字元，5 個端口。GlotChat 送 5 萬字元，不限時間。
+      - - SKYSCRM 和 GlotChat 最大的區別是什麼？
+        - SKYSCRM 是客戶管理系統，重點是引流、計數和團隊管理。GlotChat 是聊天翻譯軟體，重點是多帳號聊天和 AI 翻譯。
+      - - SKYSCRM 字元版和 GlotChat Starter 哪個划算？
+        - SKYSCRM 字元版 $19 買 150 萬字元，一直可用；GlotChat Starter $15 每月 200 萬字元，每月重新計算。用量小選前者，每個月都要聊選後者。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - ceo-scrm-alternative
+      - dujiaoshou-scrm-alternative
+  tranlico-alternative:
+    single: true
+    title: 拓譯 Tranlico 替代軟體：包月和字元價格對比 | GlotChat
+    description: 拓譯多少錢？字元套餐和包月套餐怎麼選？哪個套餐有 ChatGPT 翻譯？根據官網公開價格，對比拓譯 Tranlico 與 GlotChat 的費用、AI 翻譯和功能，算清楚再買。
+    keywords: 拓譯, 拓譯Tranlico, 拓譯替代, 拓譯價格, 拓譯多少錢, 拓譯翻譯軟體, 拓譯怎麼樣, WhatsApp自動翻譯, 聊天翻譯軟體
+    short: 拓譯 Tranlico 替代軟體
+    icon: ⚖️
+    og_heading: 拓譯 Tranlico 替代軟體：包月和字元價格對比
+    blocks:
+    - type: duel
+      h1: 拓譯替代軟體：<br><span class="grad">包月套餐，<br>每月省 $<span data-h-save>98</span></span>
+      lead: 拓譯的包月套餐從 550 元起，含 ChatGPT 的智慧套餐是 850 元。GlotChat 每月 $15 起，每個套餐都有 5 個 AI。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個聊天帳號？
+      plan_q: 選擇套餐
+      start: 0
+      plan: 1
+      badge: 帳號不限
+      them: 拓譯
+      save: 每月為你省下
+      note: 按 1 美元約 6.68 元換算。拓譯價格頁沒有寫明包月字元上限。核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 入門套餐
+        them_plan: 基礎包月 · 550 元 / 30 天
+        us_plan: Starter · 每月 · 200 萬字元
+        tiers:
+        - - 1
+          - 82
+          - 15
+      - tab: AI 套餐
+        them_plan: 智慧包月 · 850 元 / 30 天
+        us_plan: Pro · 每月 · 500 萬字元
+        tiers:
+        - - 1
+          - 127
+          - 29
+      year: 一年省下
+    - type: table
+      id: compare
+      k: 功能對比
+      h: 拓譯和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - 拓譯
+      - GlotChat
+      rows:
+      - - 最低包月價格
+        - 550 元 / 30 天，約 $82
+        - $15 / 月
+      - - ChatGPT 和 DeepL 翻譯
+        - ~ 智慧 AI 字元套餐和智慧包月
+        - ✓ 所有套餐都有 ChatGPT，DeepL 需自己的金鑰
+      - - AI 模型
+        - 價格頁只寫 ChatGPT，未寫型號
+        - GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus
+      - - 國內翻譯線路
+        - ✓ 百度、有道、騰訊
+        - DeepSeek 和 Qwen
+      - - 多開帳號
+        - ✓ 端口免費，不限多開
+        - ✓ 帳號不限
+      - - 註冊贈送
+        - 3 萬字元
+        - 5 萬字元，不限時間
+      - - 支援的平台
+        - ✓ 18+ 平台，包括 LINE 和 Zalo
+        - 8 個聊天應用，不支援 LINE 和 Zalo
+      - - 群發和工單計數
+        - ✓
+        - ✕
+      - - 文字轉語音傳送
+        - ✓
+        - ✕
+      - - 電腦系統
+        - ✓ Windows 和 Mac
+        - 僅 Windows 10 和 11
+      note: 拓譯一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。拓譯是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 多個應用
+      h: 常用的聊天應用，放在一起
+      p: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，一個視窗就夠了。
+      ticks:
+      - 每個套餐都包含全部 8 個應用
+      - 每個帳號可以設定不同的語言
+      - 新訊息統一提醒
+      link:
+      - all-in-one-messenger
+      - 看看支援哪些聊天應用
+      media: video:instagram
+      alt: GlotChat 翻譯 Instagram 私信
+    - type: table
+      id: price
+      k: 價格明細
+      h: 拓譯多少錢？
+      hl: 2
+      cols:
+      - 套餐
+      - 拓譯
+      - GlotChat
+      rows:
+      - - 基礎包月（無 ChatGPT）
+        - 550 元，約 $82
+        - $15（含 ChatGPT）
+      - - 高階包月（谷歌、微軟）
+        - 650 元，約 $97
+        - $15（含 ChatGPT）
+      - - 智慧包月（含 ChatGPT）
+        - 850 元，約 $127
+        - $29，500 萬字元
+      - - 150 萬字元，含 ChatGPT
+        - 480 元，約 $72，12 個月有效
+        - $15 / 月，每月 200 萬字元
+      note: 按 2026 年 12 月 30 日匯率 1 美元約 6.68 元換算。拓譯價格頁的功能對比表中，只有智慧套餐勾選了「Deepl/ChatGPT」。拓譯的包月套餐按時長計費，價格頁沒有寫明字元上限。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: 💸
+        h: 每個月都要翻譯：選 GlotChat
+        p: 最低 $15 一個月，已經包含 ChatGPT、DeepSeek 和 Claude。
+      - icon: ✨
+        h: 想在幾個 AI 之間切換：選 GlotChat
+        p: 5 個 AI 都在同一個套餐裡。
+      - icon: ⏱
+        h: 一年只翻譯一點點：選拓譯字元套餐
+        p: 150 萬字元可以用 12 個月，不用每月付款。
+      - icon: 💳
+        h: 想用人民幣付款，或要百度、有道線路：選拓譯
+        p: GlotChat 用 USDT 付款，沒有這兩條線路。
+    - type: faq
+      k: 常見問題
+      h: 關於拓譯，大家常問的問題
+      items:
+      - - 拓譯多少錢？
+        - 2026 年 12 月 30 日官網價格：150 萬字元套餐 180 元、320 元和 480 元，有效期 12 個月；包月套餐 550 元、650 元和 850 元，每月 30 天。
+      - - 拓譯哪個套餐有 ChatGPT 翻譯？
+        - 根據官網的功能對比表，字元智慧 AI 套餐（480 元）和智慧套餐包月（850 元）勾選了 Deepl/ChatGPT。GlotChat 的每個套餐都有 ChatGPT。
+      - - 拓譯的字元套餐划算嗎？
+        - 如果 150 萬字元能用滿一年，平均每月只要 40 元，比 GlotChat 便宜。如果一兩個月就用完，GlotChat Starter 更划算：$15 每月 200 萬字元。
+      - - 拓譯能多開多少個帳號？
+        - 官網寫的是端口永久免費、應用無限多開。這一點和 GlotChat 一樣，兩家都不按帳號數量收費。
+      - - 拓譯包月套餐支援子帳號嗎？
+        - 官網對比表寫明包月套餐不支援子帳號，字元套餐支援。GlotChat Business 可以在 3 台電腦上使用。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - laiwang-scrm-alternative
+      - chatknow-alternative
+  nexscrm-alternative:
+    single: true
+    title: NexScrm 替代軟體：標準版和專業版值不值？| GlotChat
+    description: NexScrm 標準版 $48、專業版 $90，差在哪裡？標準版有 AI 翻譯嗎？根據官網公開價格，對比 NexScrm 與 GlotChat 的費用、GPT 和 Claude 翻譯、群發與平台。
+    keywords: NexScrm, NexScrm替代, NexScrm價格, NexScrm多少錢, NexScrm怎麼樣, Nex翻譯軟體, 打粉計數器, 聊天翻譯軟體
+    short: NexScrm 替代軟體
+    icon: ⚖️
+    og_heading: NexScrm 替代軟體：標準版和專業版值不值？| GlotChat
+    blocks:
+    - type: duel
+      h1: NexScrm 替代軟體：<br><span class="grad"><span data-h-n>10</span> 個帳號，<br>每月省 $<span data-h-save>150</span></span>
+      lead: NexScrm 的 AI 翻譯在字元充值和專業版裡，專業版 5 個端口就要 $90。GlotChat 每個套餐都有 AI，帳號不限。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個聊天帳號？
+      plan_q: 選擇套餐
+      start: 1
+      plan: 1
+      badge: 帳號不限
+      them: NexScrm
+      save: 每月為你省下
+      note: 兩家每月翻譯量不同，詳見下方對比。價格核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 入門套餐
+        them_plan: 標準版 · 每月 · 不含 AI 翻譯
+        us_plan: Starter · 每月 · 含 AI 翻譯
+        tiers:
+        - - 5
+          - 48
+          - 15
+        - - 10
+          - 90
+          - 15
+        - - 20
+          - 180
+          - 15
+        - - 50
+          - 400
+          - 15
+      - tab: 專業套餐
+        them_plan: 專業版 · 每月 · 含 AI 翻譯
+        us_plan: Pro · 每月 · 含 AI 翻譯
+        tiers:
+        - - 5
+          - 90
+          - 29
+        - - 10
+          - 179
+          - 29
+        - - 20
+          - 300
+          - 29
+        - - 50
+          - 750
+          - 29
+      year: 一年省下
+    - type: table
+      id: compare
+      k: 功能對比
+      h: NexScrm 和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - NexScrm
+      - GlotChat
+      rows:
+      - - 最低月費
+        - $48 / 月（標準版，5 個端口）
+        - $15 / 月，帳號不限
+      - - AI 翻譯
+        - ~ 字元充值和專業版
+        - ✓ 所有套餐
+      - - AI 模型版本
+        - GPT-5.4、Claude 4.6、DeepSeek V3.2
+        - GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus
+      - - 每月翻譯量
+        - ✓ 標準版和專業版不限
+        - 200 萬、500 萬或 1200 萬字元
+      - - 語音和圖片翻譯
+        - ✓ 付費版
+        - ✓ 所有套餐
+      - - 免費試用
+        - 3 天，5000 字元，5 個端口
+        - 5 萬字元，帳號不限，不限時間
+      - - 支援的平台
+        - ✓ 20+ 平台，包括 LINE 和 Zalo
+        - 8 個聊天應用，不支援 LINE 和 Zalo
+      - - 群發、打粉計數、員工內控
+        - ✓ 部分功能需專業版
+        - ✕
+      - - 電腦系統
+        - Windows，Mac 版準備中
+        - 僅 Windows 10 和 11
+      note: NexScrm 一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。NexScrm 是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 新訊息提醒
+      h: 哪個客戶在等你，一眼就知道
+      p: 帳號再多，也不用一個一個點開看。
+      ticks:
+      - 每個帳號顯示未讀數量
+      - Windows 桌面提醒
+      - 不常用的帳號可以休眠，省記憶體
+      link:
+      - multiple-whatsapp-accounts
+      - 看看多帳號怎麼管理
+      media: video:notify
+      alt: GlotChat 顯示多個帳號的新訊息提醒
+    - type: table
+      id: price
+      k: 價格明細
+      h: NexScrm 多少錢？
+      hl: 3
+      compact: true
+      cols:
+      - 帳號
+      - 標準版（無 AI 翻譯）
+      - 專業版（含 AI 翻譯）
+      - GlotChat Starter / Pro
+      rows:
+      - - 5 個
+        - $48
+        - $90
+        - $15 / $29
+      - - 10 個
+        - $90
+        - $179
+        - $15 / $29
+      - - 20 個
+        - $180
+        - $300
+        - $15 / $29
+      - - 50 個
+        - $400
+        - $750
+        - $15 / $29
+      note: NexScrm 標準版和專業版不限翻譯量。它的字元充值是 $30 / 150 萬字元，無時間限制，也含 AI 翻譯。GlotChat Starter 每月含 200 萬字元，Pro 含 500 萬字元。同時開啟很多帳號時，需要足夠的電腦記憶體。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: 💬
+        h: 每天和客戶一對一聊：選 GlotChat
+        p: 不用買專業版，$15 就能用 AI 翻譯。
+      - icon: 🎁
+        h: 想慢慢試用：選 GlotChat
+        p: 5 萬字元不限時間，NexScrm 試用是 3 天、5000 字元。
+      - icon: 📣
+        h: 要自動打招呼和批次觸達：選 NexScrm
+        p: 這是它的重點功能，GlotChat 不做群發。
+      - icon: 🌏
+        h: 客戶主要在 LINE 或 Zalo：選 NexScrm
+        p: GlotChat 目前不支援這兩個應用。
+    - type: faq
+      k: 常見問題
+      h: 關於 NexScrm，大家常問的問題
+      items:
+      - - NexScrm 多少錢一個月？
+        - 2026 年 12 月 30 日官網價格：標準版 5 個端口 $48、10 個端口 $90；專業版 5 個端口 $90、10 個端口 $179；字元充值 $30 買 150 萬字元。
+      - - NexScrm 標準版有 GPT 翻譯嗎？
+        - 根據官網的版本對比表，標準版沒有勾選 DeepL、GPT-5.4、Claude 4.6 和 DeepSeek V3.2，這些線路在字元充值和專業版裡。
+      - - NexScrm 標準版和專業版差在哪裡？
+        - 專業版多了 AI 翻譯線路、高階資料分析、AI 話術和自動化，5 個端口貴 $42。如果你升級只是為了 AI 翻譯，可以先試試 GlotChat。
+      - - NexScrm 有 Mac 版嗎？
+        - 2026 年 12 月 30 日官網寫的是 Mac 版正在準備中，需要聯絡客服。GlotChat 目前也只有 Windows 版。
+      - - GlotChat 有打粉計數器嗎？
+        - 沒有。GlotChat 只做多帳號聊天和翻譯。需要計數、去重和分流連結，NexScrm 更合適。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - chatknow-alternative
+      - haibao-translate-alternative
+  wadesk-alternative:
+    single: true
+    title: WADesk 替代軟體：10 個 WhatsApp 帳號一年多少錢？| GlotChat
+    description: WADesk 個人版 $299 一年只含 2 個 WhatsApp 帳號，加號怎麼算？根據官網公開價格，對比 WADesk 與 GlotChat 的年費、AI 翻譯、支援的應用和團隊功能。
+    keywords: WADesk, WADesk替代, WADesk價格, WADesk多少錢, WADesk怎麼樣, WhatsApp多開, WhatsApp CRM, WhatsApp翻譯軟體
+    short: WADesk 替代軟體
+    icon: ⚖️
+    og_heading: WADesk 替代軟體：10 個 WhatsApp 帳號一年多少錢？| GlotChat
+    blocks:
+    - type: duel
+      h1: WADesk 替代軟體：<br><span class="grad"><span data-h-n>10</span> 個帳號，<br>每年省 $<span data-h-save>325</span></span>
+      lead: WADesk 專做 WhatsApp，個人版含 2 個帳號，加號另外付費。GlotChat 帳號不限，還能用 Telegram、Instagram 等 8 個應用。
+      cta2:
+      - '#compare'
+      - 看完整對比
+      q: 你有幾個 WhatsApp 帳號？
+      plan_q: 選擇套餐
+      start: 2
+      plan: 0
+      badge: 帳號不限
+      them: WADesk
+      save: 每年為你省下
+      note: 都是年付價格。兩家套餐內容不同，詳見下方對比。核對於 2026 年 12 月 30 日。
+      ais_h: 5 個 AI，每個套餐都能用
+      ais:
+      - - openai
+        - GPT-6 Luna
+      - - claude
+        - Claude Haiku 5.5
+      - - deepseek
+        - DeepSeek V4.1
+      - - gemini
+        - Gemini 2.5
+      - - qwen
+        - Qwen Plus
+      plans:
+      - tab: 年付
+        them_plan: 個人版 · 年付 · 含加購帳號
+        us_plan: Starter · 年付 · 每月 200 萬字元
+        tiers:
+        - - 2
+          - 299
+          - 150
+        - - 5
+          - 365
+          - 150
+        - - 10
+          - 475
+          - 150
+        - - 20
+          - 695
+          - 150
+    - type: table
+      id: compare
+      k: 功能對比
+      h: WADesk 和 GlotChat 有什麼不同？
+      hl: 2
+      cols:
+      - ''
+      - WADesk
+      - GlotChat
+      rows:
+      - - 最低年費
+        - $299（個人版，2 個 WhatsApp 帳號）
+        - $150（Starter，帳號不限）
+      - - 增加帳號
+        - 個人版每個 $22 / 年
+        - ✓ 不加錢
+      - - 支援的應用
+        - 以 WhatsApp 為主
+        - ✓ 8 個：WhatsApp、Telegram、Messenger、Instagram 等
+      - - 自動翻譯
+        - ✓ 所有版本
+        - ✓ 所有套餐，5 個 AI 可選
+      - - AI 模型
+        - 價格頁未寫明型號
+        - GPT-6 Luna、Claude Haiku 5.5、DeepSeek V4.1、Gemini 2.5、Qwen Plus
+      - - 群發和定時動態
+        - ✓
+        - ✕
+      - - AI 聊天機器人
+        - ✓ 團隊版
+        - ✕
+      - - 團隊收件箱、客戶分配
+        - ✓ 團隊版，成員不限
+        - ✕
+      - - 裝置
+        - ✓ Windows、Mac 和 Android
+        - 僅 Windows 10 和 11
+      note: WADesk 一欄來自其官網的公開頁面，我們沒有逐項實測。功能和價格可能變化，購買前請以官網為準。WADesk 是其所有者的商標，GlotChat 與它沒有連結。內容有誤？請在 Telegram 告訴我們，我們會更正。
+    - type: split
+      soft: true
+      k: 不只是 WhatsApp
+      h: 客戶在哪裡，就在哪裡聊
+      p: 有的客戶用 WhatsApp，有的用 Telegram 或 Instagram，不用再換軟體。
+      ticks:
+      - 8 個聊天應用，一個視窗
+      - 每個應用都能翻譯聊天
+      - 帳號不限，增加帳號不加錢
+      link:
+      - telegram-translator
+      - 看看 Telegram 翻譯
+      media: video:messenger
+      alt: GlotChat 翻譯 Messenger 聊天
+    - type: table
+      id: price
+      k: 價格明細
+      h: WADesk 一年多少錢？
+      hl: 3
+      compact: true
+      cols:
+      - WhatsApp 帳號
+      - WADesk 個人版
+      - WADesk 團隊 Pro
+      - GlotChat Starter / Pro
+      rows:
+      - - 2 個
+        - $299
+        - $749
+        - $150 / $290
+      - - 5 個
+        - $365
+        - $749
+        - $150 / $290
+      - - 10 個
+        - $475
+        - $749
+        - $150 / $290
+      - - 20 個
+        - $695
+        - 超過 10 個另外計費
+        - $150 / $290
+      note: 以上都是年付價格。WADesk 個人版 $299 含 2 個帳號，之後每個 $22；團隊 Pro 含 10 個帳號，成員不限。GlotChat Starter 每月含 200 萬字元，Pro 含 500 萬字元，用完可以加購；也可以按月付，$15 起。
+    - type: cards
+      soft: true
+      k: 實話實說
+      h: 你該選哪個？
+      cols: 2
+      items:
+      - icon: 🌍
+        h: 客戶用不同的聊天應用：選 GlotChat
+        p: WhatsApp、Telegram、Instagram、TikTok 都在一起。
+      - icon: 💳
+        h: 不想一次付一年：選 GlotChat
+        p: 可以按月付，$15 起，隨時停。
+      - icon: 👥
+        h: 幾個同事一起回覆客戶：選 WADesk
+        p: 團隊版有共享收件箱和客戶分配，GlotChat 沒有。
+      - icon: 📣
+        h: 要在 WhatsApp 群發：選 WADesk
+        p: 它有群發、定時動態和號碼檢測，GlotChat 沒有。
+    - type: faq
+      k: 常見問題
+      h: 關於 WADesk，大家常問的問題
+      items:
+      - - WADesk 多少錢一年？
+        - 2026 年 12 月 30 日官網年付價格：個人版 $299，含 2 個 WhatsApp 帳號；團隊 Pro $749、團隊 Max $1,349，都含 10 個帳號，成員不限。
+      - - WADesk 加一個帳號多少錢？
+        - 個人版每個帳號每年 $22。團隊版超過 10 個帳號後按階梯計費，具體要看官網。GlotChat 增加帳號不加錢。
+      - - WADesk 能翻譯 Telegram 嗎？
+        - WADesk 的價格頁寫明 1 個端口等於 1 個 WhatsApp 帳號，產品以 WhatsApp 為主。如果客戶也用 Telegram，建議先向它的客服確認，或直接用 GlotChat。
+      - - GlotChat 適合團隊嗎？
+        - 適合小團隊。Business 套餐可以在 3 台電腦上使用，每月 1200 萬字元。如果需要共享收件箱和客戶分配，WADesk 更合適。
+      - - GlotChat 是 WhatsApp CRM 嗎？
+        - 不是。GlotChat 是多帳號聊天和翻譯軟體，沒有客戶管理、群發和銷售流程。
+    - type: related
+      k: 繼續瞭解
+      h: 相關頁面
+      items:
+      - guides/whatsapp-translation-software-buying-guide
+      - chatknow-alternative
+      - multiple-whatsapp-accounts
+  # <<< comparison pages
   for/marketing:
     title: GlotChat 營銷與代理團隊版 – 所有客戶聊天一個視窗
     description: 在一個視窗管理你運營的每個品牌的 Instagram、Messenger、WhatsApp 和 Telegram 聊天，用對方的語言回覆來自任何國家的潛在客戶。
@@ -3667,24 +5164,43 @@ pages:
       - whatsapp-translator
   guides/whatsapp-translation-software-buying-guide:
     single: true
-    title: "WhatsApp 翻譯軟體哪個好？2026 選購指南（8 個問題問清楚）"
-    description: "ChatKnow、翻譯星、拓譯、CC翻譯、WADesk、GlotChat……WhatsApp 翻譯軟體怎麼選？字元價格、翻譯引擎、隱私、多開數量、語音圖片、隱私和試用，8 個問題幫你選對。"
-    keywords: WhatsApp翻譯軟體哪個好,WhatsApp翻譯軟體推薦,外貿翻譯軟體,聊天翻譯軟體,ChatKnow替代,翻譯星替代,WhatsApp雙向翻譯軟體
+    title: "WhatsApp 翻譯軟體哪個好？10 款價格對比（2026 年 12 月）"
+    description: "ChatKnow、獨角獸、CEO SCRM、來旺、海豹翻譯、拓譯、WADesk、GlotChat 等 10 款 WhatsApp 翻譯軟體價格對比：5 個帳號多少錢、有沒有 AI 翻譯、支援哪些平台，再用 8 個問題幫你選對。"
+    keywords: WhatsApp翻譯軟體哪個好,WhatsApp翻譯軟體推薦,外貿翻譯軟體,聊天翻譯軟體,聊天翻譯軟體對比,ChatKnow替代,獨角獸SCRM替代,WhatsApp雙向翻譯軟體
     short: WhatsApp 翻譯軟體怎麼選
     icon: 🧭
     article: true
     published: '2026-12-04'
-    updated: '2026-12-04'
+    updated: '2026-12-30'
     og_heading: WhatsApp 翻譯軟體哪個好？8 個問題問清楚
     blocks:
     - type: hero
       k: 選購指南
       h1: WhatsApp 翻譯軟體哪個好？選購前問清楚這 8 個問題
       lead: 外貿翻譯軟體越來越多，功能看起來都差不多，真正的區別在收費方式、翻譯在哪裡進行、能開多少號。下面這份清單幫你比較任何一款軟體。
+    - type: table
+      id: prices
+      k: 價格一覽
+      h: 10 款聊天翻譯軟體，5 個帳號一個月多少錢？
+      compact: true
+      hl: 1
+      cols: ['軟體', '5 個帳號的最低月費', 'AI 翻譯', '特點']
+      rows:
+      - ['GlotChat', '$15', '✓ 所有套餐', '8 個聊天應用，帳號不限；沒有 LINE 和群發']
+      - ['<a href="/zh-hant/chatknow-alternative/">ChatKnow</a>', '$48', '~ 字元版和專業版', '18+ 平台，群發、計數、員工監控']
+      - ['<a href="/zh-hant/dujiaoshou-scrm-alternative/">獨角獸 SCRM</a>', '$30', '~ 字元 Pro 版和旗艦版', '13+ 平台，AI 機器人、工單計數']
+      - ['<a href="/zh-hant/ceo-scrm-alternative/">CEO SCRM</a>', '$30', '✓ 付費版', '18+ 平台，不限翻譯量、群發、計數']
+      - ['<a href="/zh-hant/laiwang-scrm-alternative/">來旺 SCRM</a>', '約 $22', '✓ 不額外收費', '10 個平台，手機 App、老闆後台']
+      - ['<a href="/zh-hant/haibao-translate-alternative/">海豹翻譯</a>', '$40', '✓ 付費版', '不限翻譯量、群發、計數']
+      - ['<a href="/zh-hant/skyscrm-alternative/">SKYSCRM</a>', '$30', '✓ 有 GPT-5 等線路', '18+ 平台，客戶管理、線索計數']
+      - ['<a href="/zh-hant/tranlico-alternative/">拓譯</a>', '約 $82（包月）', '~ 智慧套餐', '18+ 平台，端口免費，也可按字元購買']
+      - ['<a href="/zh-hant/nexscrm-alternative/">NexScrm</a>', '$48', '~ 字元充值和專業版', '20+ 平台，批次觸達、打粉計數']
+      - ['<a href="/zh-hant/wadesk-alternative/">WADesk</a>', '約 $30（年付 $365）', '✓ 所有版本', '專做 WhatsApp，團隊收件箱、群發']
+      note: '價格於 2026 年 12 月 30 日根據各家官網核對，不含字元包和活動優惠。GlotChat Starter 每月含 200 萬字元，部分軟體不限翻譯量。來旺按每個帳號每天 1 元、30 天計算；人民幣按 1 美元約 6.68 元換算；WADesk 為年付價格除以 12。各家套餐內容不同，請點進去看詳細對比。本頁由 GlotChat 製作。'
     - type: prose
       toc: true
       md: |
-        在知乎、百度上搜尋「WhatsApp 翻譯軟體」，你會看到 ChatKnow、翻譯星（Transtar）、拓譯、CC翻譯、WADesk 等很多選擇。各家的功能和價格經常調整，**請以各自官網為準**。與其比較廣告，不如用下面 8 個問題逐一問清楚——包括問我們。
+        除了上面這些，你還會看到翻譯星（Transtar）、CC翻譯等很多選擇。各家的功能和價格經常調整，**請以各自官網為準**。與其比較廣告，不如用下面 8 個問題逐一問清楚——包括問我們。
 
         > **簡短回答：**先確認三件事：**是否按字元或條數額外收費**、**用什麼翻譯引擎、是否儲存聊天內容**、**一個套餐能開多少個號碼和哪些應用**。這三點決定了長期成本和客戶資料的安全。
 
@@ -3744,7 +5260,7 @@ pages:
         | 翻譯引擎和隱私 | 用什麼引擎、是否儲存聊天 | 頂級 AI，訊息不儲存 |
         | 雙向翻譯 | 回覆是否自動翻譯、能否預覽 | 是，傳送前可核對 |
         | 語音和圖片 | 是否支援 | 是 |
-        | 多開數量 | 每個套餐幾個號 | 10 / 30 / 不限 |
+        | 多開數量 | 每個套餐幾個號 | 所有套餐不限 |
         | 應用 | 只支援 WhatsApp 嗎 | 8 個聊天應用 |
         | 價格 | 月付/年付 | $15/月 或 $150/年 起 |
         | 試用 | 是否免費試用 | 免費 5 萬字元，14 天退款保證 |
@@ -3768,6 +5284,7 @@ pages:
       k: 繼續閱讀
       h: 相關
       items:
+      - chatknow-alternative
       - guides/whatsapp-translation-plugin-vs-app
       - guides/best-whatsapp-multi-account-software
       - pricing

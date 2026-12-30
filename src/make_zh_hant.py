@@ -47,6 +47,7 @@ def convert(text: str) -> str:
     out = re.sub(r"(?<!簡體)(?<!/ )中文介面", "簡體中文介面", out)
     out = re.sub(r"(?<=[一-鿿])(QR Code|Android|Enter)", r" \1", out)
     out = re.sub(r"(QR Code|Android|Enter)(?=[一-鿿])", r"\1 ", out)
+    out = re.sub("(?<!連接)埠", "端口", out)   # "端口" (account slots of other products) is not a network port
     out = out.replace("](/zh/", "](/zh-hant/").replace('"/zh/', '"/zh-hant/')
     # the setup guide names the app's buttons: they are in 简体 in the app itself
     out = out.replace("## 第 1 步：", "> GlotChat 的介面目前是簡體中文、英文和俄文，下文的按鈕名稱以繁體字顯示。\n\n          ## 第 1 步：", 1)

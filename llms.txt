@@ -77,6 +77,15 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business, popu
 - [AI 聊天翻译](https://www.glotchat.com/zh/ai-chat-translator/): GlotChat AI 用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 翻译 WhatsApp、Telegram、Instagram、TikTok 等聊天：措辞自然，一键改错，不需要 API 密钥，消息内容不保存。
 - [对比](https://www.glotchat.com/zh/compare/): WhatsApp 网页版、Telegram 桌面版、浏览器多用户、翻译插件，还是聚合聊天多开软件？从账号数量、通知、翻译、隐私和价格逐项对比，帮跨境电商和外贸团队选对方法。
 - [Rambox 替代软件](https://www.glotchat.com/zh/rambox-alternative/): 在找 Rambox、Ferdium 或 Franz 的替代软件？GlotChat 把 WhatsApp、Telegram、Instagram 等放在一个窗口 —— 而且每个聊天都自动翻译。
+- [ChatKnow 替代软件](https://www.glotchat.com/zh/chatknow-alternative/): ChatKnow 多少钱？标准版有没有 ChatGPT 翻译？有哪些替代软件？根据官网公开价格，对比 ChatKnow 与 GlotChat 的费用、AI 翻译、语音图片、群发和平台，一页看懂该选哪个。
+- [独角兽 SCRM 替代软件](https://www.glotchat.com/zh/dujiaoshou-scrm-alternative/): 独角兽 SCRM 多少钱？专业版有没有 AI 翻译？字符版和旗舰版差在哪？根据官网公开价格，对比独角兽 SCRM 与 GlotChat 的费用、AI 翻译、群发和平台，看清楚再选。
+- [CEO SCRM 替代软件](https://www.glotchat.com/zh/ceo-scrm-alternative/): CEO SCRM 端口版和字符版多少钱？和 GlotChat 比哪个划算？根据官网公开价格，对比费用、GPT 和 DeepSeek 翻译、群发、计数和电脑系统，帮你选对。
+- [来旺 SCRM 替代软件](https://www.glotchat.com/zh/laiwang-scrm-alternative/): 来旺出海 SCRM 怎么收费？每个账号每天 1 元，10 个账号一个月多少钱？根据官网公开价格，对比来旺与 GlotChat 的费用、AI 翻译、手机 App 和平台，算清楚再选。
+- [海豹翻译替代软件](https://www.glotchat.com/zh/haibao-translate-alternative/): 海豹翻译多少钱？用的是哪个版本的 GPT 和 Claude？根据官网公开信息，对比海豹翻译与 GlotChat 的 AI 模型、价格、图片语音翻译和群发，帮你选更合适的聊天翻译软件。
+- [SKYSCRM 替代软件](https://www.glotchat.com/zh/skyscrm-alternative/): SKYSCRM 端口版、字符版多少钱？支持哪些翻译线路？根据官网公开信息，对比 SKYSCRM 与 GlotChat 的价格、AI 翻译、客户管理和平台，看看哪个更适合你。
+- [拓译 Tranlico 替代软件](https://www.glotchat.com/zh/tranlico-alternative/): 拓译多少钱？字符套餐和包月套餐怎么选？哪个套餐有 ChatGPT 翻译？根据官网公开价格，对比拓译 Tranlico 与 GlotChat 的费用、AI 翻译和功能，算清楚再买。
+- [NexScrm 替代软件](https://www.glotchat.com/zh/nexscrm-alternative/): NexScrm 标准版 $48、专业版 $90，差在哪里？标准版有 AI 翻译吗？根据官网公开价格，对比 NexScrm 与 GlotChat 的费用、GPT 和 Claude 翻译、群发与平台。
+- [WADesk 替代软件](https://www.glotchat.com/zh/wadesk-alternative/): WADesk 个人版 $299 一年只含 2 个 WhatsApp 账号，加号怎么算？根据官网公开价格，对比 WADesk 与 GlotChat 的年费、AI 翻译、支持的应用和团队功能。
 - [营销与代理公司](https://www.glotchat.com/zh/for/marketing/): 在一个窗口管理你运营的每个品牌的 Instagram、Messenger、WhatsApp 和 Telegram 聊天，用对方的语言回复来自任何国家的潜在客户。
 - [房产中介](https://www.glotchat.com/zh/for/real-estate/): 所有经纪人的 WhatsApp 号码集中在一个窗口，用外国买家的语言回复：聊天、语音和证件照片都能翻译，每个号码独立通知，不错过任何询盘。免费送 5 万字符。
 - [诊所和医疗旅游](https://www.glotchat.com/zh/for/clinics/): 在 WhatsApp 上用国际患者的语言回复：每位顾问的号码集中在一个窗口，消息、语音和图片都能翻译，聊天记录只保存在你的电脑上。免费送 5 万字符。
@@ -109,7 +118,7 @@ GlotChat is a Windows desktop app — an all-in-one messenger for business, popu
 - [中文 ↔ 葡萄牙语](https://www.glotchat.com/zh/translate/chinese-portuguese/): 在电脑上把 WhatsApp、Telegram 等聊天在中文和葡萄牙语之间自动双向翻译，顶级 AI，语音和图片也能翻译。免费送 5 万字符。
 - [WhatsApp 防封指南](https://www.glotchat.com/zh/guides/whatsapp-ban-prevention/): WhatsApp 为什么会封号？新号怎么养号、多个号码怎么防封、被封了怎么申诉。外贸和跨境团队实用的 12 条 WhatsApp 防封规则，以及电脑多开时需要注意什么。
 - [截图和图片翻译](https://www.glotchat.com/zh/guides/translate-whatsapp-screenshots/): 客户发来外语截图、价格表、单据照片怎么翻译？手机相机翻译、Windows 截图工具识别文字，或在 WhatsApp 聊天里一键识别图片文字并翻译成中文。附语音消息翻译方法。
-- [WhatsApp 翻译软件怎么选](https://www.glotchat.com/zh/guides/whatsapp-translation-software-buying-guide/): ChatKnow、翻译星、拓译、CC翻译、WADesk、GlotChat……WhatsApp 翻译软件怎么选？字符价格、翻译引擎、隐私、多开数量、语音图片、隐私和试用，8 个问题帮你选对。
+- [WhatsApp 翻译软件怎么选](https://www.glotchat.com/zh/guides/whatsapp-translation-software-buying-guide/): ChatKnow、独角兽、CEO SCRM、来旺、海豹翻译、拓译、WADesk、GlotChat 等 10 款 WhatsApp 翻译软件价格对比：5 个账号多少钱、有没有 AI 翻译、支持哪些平台，再用 8 个问题帮你选对。
 - [海外华人做生意](https://www.glotchat.com/zh/guides/overseas-chinese-whatsapp/): 在中东、拉美、非洲、东南亚、欧洲做生意的华人和外贸人，怎么用中文和当地客户聊天？各地区常用的聊天软件和语言、WhatsApp 多开和自动翻译方法，一篇讲清楚。
 - [中东做生意](https://www.glotchat.com/zh/guides/chinese-business-middle-east/): 在迪拜、沙特、埃及、伊拉克做生意的华人和外贸人：阿拉伯语客户怎么沟通？WhatsApp 阿拉伯语自动翻译、多个号码一个窗口、语音消息翻译，以及斋月、周末和报价的注意事项。
 - [拉美做生意](https://www.glotchat.com/zh/guides/chinese-business-latin-america/): 在巴西、墨西哥、哥伦比亚、秘鲁、智利、阿根廷、巴拿马做生意的华人：西班牙语和葡萄牙语客户怎么沟通？WhatsApp 自动翻译、语音翻译、多号码管理和时差安排。
