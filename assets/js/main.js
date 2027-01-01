@@ -138,7 +138,8 @@
       var kind = a.getAttribute('data-tg');
       var text = GC.msg[kind] || GC.msg.general || '';
       var plan = a.getAttribute('data-plan'), price = a.getAttribute('data-price');
-      if (plan) text = text.replace('{plan}', GC.plans[plan] || plan).replace('{price}', price || '');
+      var pcs = a.getAttribute('data-pcs');            // Business for more computers: "Business (8 computers)"
+      if (plan) text = text.replace('{plan}', (GC.plans[plan] || plan) + (pcs ? ' (' + pcs + ')' : '')).replace('{price}', price || '');
       text = text.replace('{n}', a.getAttribute('data-n') || '');
       a.href = 'https://t.me/' + GC.tg + (text ? '?text=' + encodeURIComponent(text) : '');
     });
@@ -273,6 +274,31 @@
         });
         links();
         track('plan_period', { period: per });
+      });
+    });
+  });
+
+  /* -------- Business: how many computers -> what it costs (same numbers as in the app) -------- */
+  $$('[data-more]').forEach(function (card) {
+    var o = JSON.parse(card.getAttribute('data-more')), n = o.base, out = $('output', card), bs = $$('.pcs button', card);
+    var amt = $$('.price .amt', card), cny = $$('.price .cny', card), ch = $('.chars b', card), ch0 = ch.textContent, sent = 0;
+    function draw() {
+      var x = n - o.base, m = o.pm + x * o.am, y = o.py + x * o.ay;
+      out.textContent = n; bs[0].disabled = n <= o.base; bs[1].disabled = n >= o.max;
+      amt[0].textContent = m; amt[1].textContent = y;
+      [m, y].forEach(function (v, i) { if (cny[i]) cny[i].textContent = '≈ ¥' + Math.round(v * o.cny); });
+      $('.once.p-m', card).textContent = o.or.replace('{p}', y); $('.once.p-y', card).textContent = o.eq.replace('{p}', (y / 12).toFixed(2));
+      ch.textContent = ch0.replace(/\d+/, function (d) { return String(Math.round(d * (o.ch + x * o.ac) / o.ch)); });     // "12 million" / "1200 万"
+      card.setAttribute('data-pm', m); card.setAttribute('data-py', y);
+      var a = $('[data-tg="plan"], [data-tg="planMonth"]', card);
+      if (a) { a.setAttribute('data-price', a.getAttribute('data-tg') === 'plan' ? y : m); if (x) a.setAttribute('data-pcs', o.n.replace('{n}', n)); else a.removeAttribute('data-pcs'); }
+      links();
+    }
+    bs.forEach(function (b) {
+      b.addEventListener('click', function () {
+        n = Math.max(o.base, Math.min(o.max, n + Number(b.getAttribute('data-d')))); draw();
+        if (b.disabled) bs[b === bs[0] ? 1 : 0].focus();
+        clearTimeout(sent); sent = setTimeout(function () { track('plan_computers', { n: n }); }, 1500);
       });
     });
   });

@@ -33,7 +33,8 @@ PLANS = [
     # chars = AI translation (Claude, ChatGPT, Qwen) per month; extras = the AI on the customer's PC; 2026-12-08: new prices, unlimited accounts, DeepL = own key on every plan
     {"id": "Starter", "price": 150, "month": 15, "accounts": None, "pcs": 1, "chars": 2_000_000, "extras": False},
     {"id": "Pro", "price": 290, "month": 29, "accounts": None, "pcs": 1, "chars": 5_000_000, "extras": True, "popular": True},
-    {"id": "Business", "price": 590, "month": 59, "accounts": None, "pcs": 3, "chars": 12_000_000, "extras": True},   # None = unlimited
+    {"id": "Business", "price": 590, "month": 59, "accounts": None, "pcs": 3, "chars": 12_000_000, "extras": True,
+     "more": {"max": 50, "month": 15, "year": 150, "chars": 2_000_000}},   # None = unlimited
 ]
 CNY_RATE = 7.2                 # Chinese pages show "≈ ¥" under the USDT price (USDT is what is paid)
 TRIAL_CHARS = 50_000            # the free trial: these characters, unlimited accounts, no end date (GlotChat 1.7.0+)

@@ -103,6 +103,7 @@ ui:
   period_y: "Anual"
   save: "economize {n}%"
   or_year: "ou ${p} por ano — economize {n}%"
+  pcsbox: {label: "Computadores", less: "Menos computadores", more: "Mais computadores", n: "{n} computadores", prio: "Suporte prioritário"}
   eq_month: "≈ ${p} por mês, pago por ano"
   buy_app_p: "Pague dentro do GlotChat em cerca de um minuto. Prefere falar com uma pessoa? Peça pelo Telegram — respondemos em minutos."
   buy_app: [["Clique em “Comprar” no GlotChat", "Escolha seu plano, mensal ou anual. Os preços aparecem no app, com o plano que combina com suas contas."], ["Pague com USDT ou outra cripto", "Abre um pagamento cripto seguro: USDT na rede TRC20, BEP20 ou ERC20, ou mais de 300 moedas."], ["O GlotChat desbloqueia sozinho", "Cerca de um minuto depois do pagamento — sem copiar chave nenhuma. Contas, logins e configurações continuam como estão."]]
@@ -425,9 +426,9 @@ pages:
       rows:
       - ["Preço por mês", "$15", "$29", "$59"]
       - ["Preço por ano", "$150", "$290", "$590"]
-      - ["Tradução com IA (por mês)<br><small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small>", "2 milhões de caracteres", "5 milhões de caracteres", "12 milhões de caracteres"]
+      - ["Tradução com IA (por mês)<br><small>DeepSeek · ChatGPT-6 · Gemini · Claude · Qwen</small>", "2 milhões de caracteres", "5 milhões de caracteres", "12 milhões de caracteres"]
       - ["Contas por app", "Ilimitadas", "Ilimitadas", "Ilimitadas"]
-      - ["Computadores", "1", "1", "Até 3"]
+      - ["Computadores", "1", "1", "3+"]
     - type: faq
       k: Dúvidas de pagamento
       h: Pagar, renovar e fazer upgrade
@@ -435,7 +436,7 @@ pages:
         - ["Como funciona o teste grátis?", "Baixe e instale o GlotChat e clique em “Iniciar meu teste grátis” no app. Você recebe 50 mil caracteres de tradução com IA (cerca de 500 mensagens) e contas ilimitadas, sem limite de tempo. Não precisa de dados de pagamento, e há um teste grátis por computador."]
         - ["Como pago?", "Em USDT na rede TRC20, BEP20 ou ERC20, por mês ou por ano. Enviamos o endereço de pagamento pelo Telegram e sua chave assim que o pagamento chega."]
         - ["O que acontece quando meu mês ou ano termina?", "Você renova pelo mesmo preço — o tempo novo é somado ao seu plano, então você não perde nenhum dia. Suas contas, conversas e configurações ficam no seu PC o tempo todo."]
-        - ["Posso fazer upgrade ou adicionar computadores?", "Sim, quando quiser. Você paga só a diferença pelo restante do plano. Para mais computadores ou licença vitalícia, peça uma oferta personalizada."]
+        - ["Posso fazer upgrade ou adicionar computadores?", "Sim, quando quiser. Ao mudar para um plano maior, os dias restantes contam pelo valor deles. No Business você escolhe quantos computadores: 3 estão incluídos, e cada extra custa $15 por mês e soma 2 milhões de caracteres. Todos os computadores compartilham os caracteres. Para licença vitalícia, peça uma oferta personalizada."]
 
   whatsapp-translator:
     title: "Tradutor de WhatsApp para PC – Traduza para Português e Mais"

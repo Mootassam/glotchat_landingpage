@@ -90,6 +90,7 @@ ui:
   period_y: "Yearly"
   save: "save {n}%"
   or_year: "or ${p} a year — save {n}%"
+  pcsbox: {label: "Computers", less: "Fewer computers", more: "More computers", n: "{n} computers", prio: "Priority support"}
   eq_month: "≈ ${p} a month, paid yearly"
   buy_app_p: "Pay inside GlotChat in about a minute. Prefer a person? Order on Telegram — we reply within minutes."
   buy_app: [["Click “Buy” in GlotChat", "Choose your plan, monthly or yearly. Prices are shown in the app, with the plan that fits your accounts."], ["Pay with USDT or another coin", "A secure crypto checkout opens: USDT on TRC20, BEP20 or ERC20, or 300+ other coins."], ["GlotChat unlocks by itself", "About a minute after the payment — no key to copy. Your accounts, logins and settings stay as they are."]]
@@ -389,9 +390,9 @@ pages:
         rows:
           - ["Price per month", "$15", "$29", "$59"]
           - ["Price per year", "$150", "$290", "$590"]
-          - ["AI translation (per month)<br><small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small>", "2 million characters", "5 million characters", "12 million characters"]
+          - ["AI translation (per month)<br><small>DeepSeek · ChatGPT-6 · Gemini · Claude · Qwen</small>", "2 million characters", "5 million characters", "12 million characters"]
           - ["Accounts per app", "Unlimited", "Unlimited", "Unlimited"]
-          - ["Computers", "1", "1", "Up to 3"]
+          - ["Computers", "1", "1", "3+"]
       - type: faq
         k: "Billing questions"
         h: "Paying, renewing and upgrading"
@@ -399,7 +400,7 @@ pages:
           - ["How does the free trial work?", "Download and install GlotChat, then click “Start my free trial” in the app. You get 50,000 characters of AI translation (about 500 messages) and unlimited accounts, with no time limit. No payment details are needed, and there is one free trial per computer."]
           - ["How do I pay?", "In USDT on TRC20, BEP20 or ERC20, monthly or yearly. We send you the payment address on Telegram, and your key as soon as the payment arrives."]
           - ["What happens when my month or year ends?", "You renew at the same price — the new time is added to your plan, so you lose no days. Your accounts, chats and settings stay on your PC the whole time."]
-          - ["Can I upgrade or add computers?", "Yes, at any time. You only pay the difference for the rest of your plan. For more computers or a lifetime license, ask for a custom offer."]
+          - ["Can I upgrade or add computers?", "Yes, at any time. When you move to a bigger plan, your remaining days count toward it by their value. With Business you choose the number of computers: 3 are included, and each extra one costs $15 a month and adds 2 million characters. All computers share the characters. For a lifetime license, ask us for an offer."]
 
   whatsapp-translator:
     title: "WhatsApp Translator for PC – Chats, Voice & Photos, Top AI"

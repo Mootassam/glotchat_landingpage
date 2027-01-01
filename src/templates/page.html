@@ -498,7 +498,7 @@
         <div class="price"><span class="cur">$</span><b class="amt">0</b></div>
         <p class="once">{{ ui.free_plan.note }}</p>
         <ul class="ticks">
-          <li class="chars">{{ ui.free_plan.chars|safe }}<small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small></li>
+          <li class="chars">{{ ui.free_plan.chars|safe }}<small>DeepSeek · {% if b.top %}<span class="nb">ChatGPT-6</span>{% else %}ChatGPT{% endif %} · Gemini · Claude · Qwen</small></li>
           <li>{{ ui.free_plan.acc|safe }}</li>
         </ul>
         {{ dlbtn('planFree', 'btn dlo block', ui.free_plan.cta) }}
@@ -506,7 +506,7 @@
       {%- for p in cfg.PLANS %}
       {%- set pt = ui.plans[p.id] %}
       {%- set sv = ((1 - p.price / (p.month * 12)) * 100)|round|int %}
-      <article class="plan{% if p.popular %} pop{% endif %}" data-plan-card="{{ p.id }}" data-pm="{{ p.month }}" data-py="{{ p.price }}">
+      <article class="plan{% if p.popular %} pop{% endif %}" data-plan-card="{{ p.id }}" data-pm="{{ p.month }}" data-py="{{ p.price }}"{% if b.top and p.more %} data-more='{{ {"base": p.pcs, "max": p.more.max, "pm": p.month, "py": p.price, "am": p.more.month, "ay": p.more.year, "ch": p.chars, "ac": p.more.chars, "cny": cfg.CNY_RATE, "or": ui.or_year|replace("{n}", sv|string), "eq": ui.eq_month, "n": ui.pcsbox.n}|tojson }}'{% endif %}>
         {%- if p.popular %}<span class="ribbon">{{ ui.popular }}</span>{% endif %}
         <span class="ribbon pick-r">{{ ui.for_you }}</span>
         <h3>{{ pt.name }}</h3>
@@ -516,9 +516,12 @@
         <div class="price p-y"><span class="cur">$</span><b class="amt">{{ p.price }}</b><em>{{ ui.per_year }}</em>{% if lang in ('zh', 'zh-hant') %}<small class="cny">≈ ¥{{ (p.price * cfg.CNY_RATE)|round|int }}</small>{% endif %}</div>
         <p class="once p-y">{{ ui.eq_month|replace('{p}', '%.2f'|format(p.price / 12)) }}</p>
         <ul class="ticks">
-          <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>DeepSeek · ChatGPT · Gemini · Claude · Qwen</small></li>
+          <li class="chars">{{ ui.plan_chars|replace('{n}', fmt_chars(p.chars))|safe }}<small>DeepSeek · {% if b.top %}<span class="nb">ChatGPT-6</span>{% else %}ChatGPT{% endif %} · Gemini · Claude · Qwen</small></li>
           <li>{{ (ui.unlimited_accounts if p.accounts is none else ui.up_to_accounts|replace('{n}', p.accounts|string))|safe }}</li>
-          {%- if p.pcs > 1 %}<li>{{ pt.pcs }}</li>{% endif %}
+          {%- if b.top and p.more %}
+          <li class="pcs"><span>{{ ui.pcsbox.label }}</span><span class="pcs-s" role="group" aria-label="{{ ui.pcsbox.label }}"><button type="button" data-d="-1" aria-label="{{ ui.pcsbox.less }}" disabled>−</button><output aria-live="polite">{{ p.pcs }}</output><button type="button" data-d="1" aria-label="{{ ui.pcsbox.more }}">+</button></span></li>
+          <li>{{ ui.pcsbox.prio }}</li>
+          {%- elif p.pcs > 1 %}<li>{{ pt.pcs }}</li>{% endif %}
         </ul>
         {{ tgbtn('planMonth', 'buy-' ~ p.id|lower, ui.buy|replace('{plan}', pt.name), 'btn tg block' if p.popular else 'btn tgo block', p.id, p.month) }}
       </article>
