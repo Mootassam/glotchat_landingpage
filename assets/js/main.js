@@ -287,7 +287,7 @@
       out.textContent = n; bs[0].disabled = n <= o.base; bs[1].disabled = n >= o.max;
       amt[0].textContent = m; amt[1].textContent = y;
       [m, y].forEach(function (v, i) { if (cny[i]) cny[i].textContent = '≈ ¥' + Math.round(v * o.cny); });
-      $('.once.p-m', card).textContent = o.or.replace('{p}', y); $('.once.p-y', card).textContent = o.eq.replace('{p}', (y / 12).toFixed(2));
+      $('.once.p-y', card).textContent = o.eq.replace('{p}', (y / 12).toFixed(2));
       ch.textContent = ch0.replace(/\d+/, function (d) { return String(Math.round(d * (o.ch + x * o.ac) / o.ch)); });     // "12 million" / "1200 万"
       card.setAttribute('data-pm', m); card.setAttribute('data-py', y);
       var a = $('[data-tg="plan"], [data-tg="planMonth"]', card);

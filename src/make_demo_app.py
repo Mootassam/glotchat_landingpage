@@ -35,6 +35,8 @@ def main():
     shell = shell.replace("  more.hidden = false;\n  for (let i = kids.length - 1", "  more.hidden = false; more.querySelector('b').textContent = '+1';\n  for (let i = kids.length - 1")
     i18n, k = re.subn(r"  const RU = \{\n.*?\n  \};\n", "  const RU = {};\n", read(os.path.join(APP, "i18n.js")), count=1, flags=re.S)
     assert k == 1, "i18n.js changed: the Russian texts were not found"
+    # the website says Facebook (real logo), also while the app still says Messenger
+    shell = re.sub(r"messenger: \{ name: 'Messenger'.*?</svg>' \}", lambda m: """messenger:{name:"Facebook",color:"#1877f2",bg:"#1877f2",svg:'<svg viewBox="0 0 24 24"><path d="M16.671 15.543l.532-3.47h-3.328v-2.25c0-.949.465-1.874 1.956-1.874h1.513V4.996s-1.374-.235-2.686-.235c-2.741 0-4.533 1.662-4.533 4.669v2.642H7.078v3.47h3.047v8.385a12.09 12.09 0 0 0 3.75 0v-8.385z" fill="#fff"/></svg>'}""", shell, count=1, flags=re.S)
     out["shell.js"], out["i18n.js"] = small(shell, "js"), small(i18n, "js")
     for f in ("app.css", "shell.css"):
         out[f] = small(read(os.path.join(APP, f)), "css")

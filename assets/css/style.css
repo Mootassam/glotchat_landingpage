@@ -79,7 +79,7 @@ p { margin: 0; }
 .dd-m a small { display: block; color: var(--muted); font-weight: 500; font-size: 13px; margin-top: 1px; line-height: 1.4; }
 .mi { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--soft); font-size: 17px; }
 .mi.wa { background: #e7f9ef; color: #128c4a; } .mi.tgc { background: #e6f5fd; color: var(--tg-d); }
-.mi.ms { background: #e8f1ff; color: #0a6cf0; } .mi.ig { background: #fdeaf2; color: #d62976; } .mi.dc { background: #eceeff; color: #5865f2; } .mi.bd { background: #e6f9ee; } .mi.th { background: #f1f1f1; color: #000; }
+.mi.ms { background: #e8f1ff; color: #1877f2; --fbf: #fff; } .mi.ig { background: #fdeaf2; color: #d62976; } .mi.dc { background: #eceeff; color: #5865f2; } .mi.bd { background: #e6f9ee; } .mi.th { background: #f1f1f1; color: #000; }
 .mi .ai { width: 18px; height: 18px; }
 .mega { min-width: 860px; display: none; grid-template-columns: repeat(3, 1fr); gap: 4px 8px; }
 .dd.open .mega { display: grid; }
@@ -260,7 +260,7 @@ a.card.rel .more { margin-top: 14px; }
 .appcard.wa .appic { background: linear-gradient(160deg, #3ddc84, #1faa59); }
 .appcard.tgc .appic { background: linear-gradient(160deg, #3fbcf5, #1e8fd0); }
 .appcard.beta .appic { background: linear-gradient(160deg, #a78bfa, #6e56ff); }
-.appcard.ms .appic { background: linear-gradient(160deg, #36a3ff, #0a6cf0 55%, #7b4dff); }
+.appcard.ms .appic { background: #1877f2; }
 .appcard.ig .appic { background: linear-gradient(45deg, #f9a825, #e1306c 50%, #8a3ab9); }
 .appcard.dc .appic { background: linear-gradient(160deg, #7983f5, #5865f2); }
 .appcard.bd .appic { background: #e6f9ee; } .appcard.th .appic { background: #000; color: #fff; }
@@ -439,7 +439,7 @@ a.card.rel .more { margin-top: 14px; }
 .plans[data-period="month"] .p-y, .plans[data-period="year"] .p-m { display: none; }
 .once.p-m { color: var(--brand-d); font-weight: 650; }
 .buy-app { text-align: center; color: var(--text2); margin: -6px auto 18px; max-width: 640px; }
-.plan .ticks { margin: 22px 0 26px; flex: 1; }
+.plan .ticks { margin: 14px 0 26px; flex: 1; align-content: start; }
 .plan.pop { border: 2px solid transparent; background: linear-gradient(#fff, #fff) padding-box, var(--grad) border-box; box-shadow: 0 30px 70px -30px rgba(10, 132, 214, .45); }
 .ribbon { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--grad); color: #fff; font-size: 12.5px; font-weight: 800; padding: 5px 14px; border-radius: 99px; white-space: nowrap; }
 .ribbon.pick-r { display: none; background: var(--ink); }
@@ -529,7 +529,7 @@ details p { color: var(--text2); padding: 0 0 20px; }
 .foot-apps { display: flex; flex-wrap: wrap; gap: 6px; }
 .appchip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; border: 1px solid rgba(255, 255, 255, .12); color: #cbd5e1; font-size: 12.5px; font-weight: 600; }
 .appchip .ai { width: 14px; height: 14px; }
-.appchip.wa .ai { color: #4ade80; } .appchip.tgc .ai { color: #38bdf8; } .appchip.ms .ai { color: #60a5fa; } .appchip.ig .ai { color: #f472b6; } .appchip.dc .ai { color: #a5b4fc; }
+.appchip.wa .ai { color: #4ade80; } .appchip.tgc .ai { color: #38bdf8; } .appchip.ms .ai { color: #1877f2; --fbf: #fff; } .appchip.ig .ai { color: #f472b6; } .appchip.dc .ai { color: #a5b4fc; }
 .appchip em { background: rgba(167, 139, 250, .18); color: #c4b5fd; }
 .foot h3 { color: #fff; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 14px; }
 .foot-grid > div:not(.foot-brand) { display: grid; gap: 10px; align-content: start; }

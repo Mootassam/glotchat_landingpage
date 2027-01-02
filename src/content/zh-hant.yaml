@@ -97,8 +97,8 @@ ui:
     more_apps: 更多應用
     all_in_one: 聚合聊天軟體
     all_in_one_s: 8 個應用一個視窗，全部翻譯
-    ms: Messenger 翻譯器
-    ms_s: Facebook 聊天，任何語言
+    ms: Facebook 翻譯器
+    ms_s: Facebook 私信，任何語言
     ig: Instagram 私信翻譯
     ig_s: 每個 Instagram 帳號的私信都翻譯
     dc: Discord 翻譯器
@@ -246,7 +246,7 @@ ui:
     no_extras: "標準字元額度"
     templates: 快捷回覆 · 簡體中文、英文、俄文介面
     updates: 包含所有更新
-    apps: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads
+    apps: WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads
   buy: 在 Telegram 購買{plan}
   try: 或先免費送 5 萬字元
   start_free: "免費送 5 萬字元"
@@ -257,7 +257,7 @@ ui:
   guarantee: "14 天退款保證 —— 放心購買，無需任何理由。"
   final:
     h: 你的下一位海外客戶，正在輸入訊息。
-    p: 下載 GlotChat，開始免費試用，新增你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
+    p: 下載 GlotChat，開始免費試用，新增你的 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 帳號。想先聊聊？給我們發訊息 —— 可以線上演示，也可以解答任何問題。
     k: 免費送 5 萬字元
     tg: 在 Telegram 上聯絡我們
     points:
@@ -284,13 +284,13 @@ ui:
     'no': 不用了，謝謝
     tg: 或者問我們一個問題
   footer:
-    tagline: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 集中在一個視窗，每位客戶都用他的語言溝通。專為跨境生意打造。
+    tagline: WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 集中在一個視窗，每位客戶都用他的語言溝通。專為跨境生意打造。
     product: 產品
     resources: 資源
     privacy: 隱私政策（英文）
     terms: 使用條款（英文）
     refund: 退款政策
-    trademark: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 是其各自所有者的商標。GlotChat 是獨立產品，與上述公司沒有任何隸屬、認可或贊助關係。
+    trademark: WhatsApp、Telegram、Facebook、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 是其各自所有者的商標。GlotChat 是獨立產品，與上述公司沒有任何隸屬、認可或贊助關係。
   og_kicker: "多合一聚合聊天軟體 · 自動翻譯（電腦版）"
   og_sub: 文字、語音和圖片都能翻譯，頂級 AI，傳送前可核對。
   og_chips:
@@ -299,7 +299,7 @@ ui:
   - 免費送 5 萬字元
   app_description: "多合一聚合聊天軟體（Windows 桌面版）：在一個視窗中執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號（每個帳號獨立隔離，可單獨設定通知和代理），用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯聊天，支援全球主流語言（WhatsApp 和 Telegram 還可翻譯語音和圖片文字），傳送前可核對譯文。"
   feature_list:
-  - 一個視窗執行多個 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 帳號
+  - 一個視窗執行多個 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 帳號
   - 每個帳號獨立會話，可單獨設定代理
   - 按帳號顯示通知
   - 全球主流語言雙向聊天翻譯
@@ -312,9 +312,9 @@ ui:
   - DeepSeek、ChatGPT、Gemini、Claude、Qwen 頂級 AI 翻譯（訊息不儲存）
   - 簡體中文、英文和俄文介面
   msg:
-    general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 多開 + 翻譯），可以介紹一下嗎？
+    general: 你好！我想了解 GlotChat（WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 多開 + 翻譯），可以介紹一下嗎？
     demo: 你好！可以給我線上演示一下 GlotChat 嗎？
-    trial: 你好！我想試用 GlotChat，我大約有 __ 個帳號（WhatsApp / Telegram / Messenger / Instagram / Discord / BAND / Threads）。
+    trial: 你好！我想試用 GlotChat，我大約有 __ 個帳號（WhatsApp / Telegram / Facebook / Instagram / Discord / BAND / Threads）。
     usecase: 你好！我想試用 GlotChat。我的行業：__ · 客戶說的語言：__
     finder: 你好！我一個應用裡有 {n} 個帳號，GlotChat {plan} 適合我嗎？
     planTrial: 你好！我想先試用 GlotChat {plan} 套餐。
@@ -372,7 +372,7 @@ pages:
     - type: hero_home
       eyebrow: "8 款聊天應用 · DeepSeek、ChatGPT、Gemini 翻譯 · 全球主流語言"
       h1: "多合一聊天軟體，<span class=\"grad\">AI 自動翻譯</span>"
-      lead: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok —— 每個應用想開多少帳號都行 —— 全部在電腦上的一個視窗裡。客戶的訊息用中文閱讀，回覆用客戶的語言發出，傳送前就知道對方會讀到什麼。"
+      lead: "WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok —— 每個應用想開多少帳號都行 —— 全部在電腦上的一個視窗裡。客戶的訊息用中文閱讀，回覆用客戶的語言發出，傳送前就知道對方會讀到什麼。"
       points:
       - {v: "8 合 1", t: "聊天應用，一個視窗"}
       - {v: "AI", t: "自動翻譯每條訊息"}
@@ -382,12 +382,12 @@ pages:
       - 免費送 5 萬字元，無需付款
       - Telegram 真人客服回覆
       - "每月 $15 起"
-      media_alt: "GlotChat 聚合聊天軟體：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 帳號在一個視窗，聊天自動翻譯"
+      media_alt: "GlotChat 聚合聊天軟體：WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 帳號在一個視窗，聊天自動翻譯"
       chapters:
       - id: apps
         icon: 🧩
         label: 所有應用
-        cap: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 並排執行 —— 一鍵切換，每個聊天都翻譯。
+        cap: WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 並排執行 —— 一鍵切換，每個聊天都翻譯。
       - id: accounts
         icon: 👥
         label: 新增帳號
@@ -454,7 +454,7 @@ pages:
       - - 支援哪些應用？
         - WhatsApp 和 WhatsApp Business、Telegram、Facebook Messenger、Instagram 私信、Discord、BAND、Threads 和 TikTok —— 每個應用都可以新增多個帳號，全部在一個視窗裡。所有應用的聊天都雙向翻譯；語音和圖片翻譯在 WhatsApp 和 Telegram 中可用。
       - - 我的帳號安全嗎？
-        - GlotChat 為每個帳號開啟各應用的官方網頁版（WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads），各自執行在獨立的會話中 —— 和瀏覽器一樣，只是更有條理。它不會自動傳送任何訊息，所有訊息都由你傳送。和使用任何聊天軟體一樣，請不要群發騷擾訊息。
+        - GlotChat 為每個帳號開啟各應用的官方網頁版（WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads），各自執行在獨立的會話中 —— 和瀏覽器一樣，只是更有條理。它不會自動傳送任何訊息，所有訊息都由你傳送。和使用任何聊天軟體一樣，請不要群發騷擾訊息。
       - - 翻譯質量怎麼樣？
         - 日常商務溝通（價格、訂單、預約、問題）非常好用。而且你不用猜：傳送前 GlotChat 會顯示客戶將讀到的內容、檢查每個數字，還能換幾種說法。合同或醫療用語，請讓專業人士核對。
       - - 翻譯需要聯網嗎？
@@ -504,7 +504,6 @@ pages:
       - Business
       rows:
       - ["每月價格", "$15", "$29", "$59"]
-      - ["每年價格", "$150", "$290", "$590"]
       - ["AI 翻譯（每月）<br><small>DeepSeek · ChatGPT-6 · Gemini · Claude · Qwen</small>", "200 萬字元", "500 萬字元", "1200 萬字元"]
       - ["每個應用的帳號數量", "不限", "不限", "不限"]
       - ["電腦數量", "1", "1", "3+"]
@@ -787,7 +786,7 @@ pages:
           - {icon: "🗂", h: "多個 BAND 帳號", p: "每個帳號獨立，有自己的登入和通知 —— 數量按你的套餐。"}
           - {icon: "⚡", h: "快捷模板", p: "每天要寫的回覆儲存一次，一鍵插入。"}
           - {icon: "🖱", h: "帖子和評論也能翻譯", p: "在 BAND 上選中任意文字 —— 帖子、評論、公告 —— 一鍵翻譯。"}
-          - {icon: "💬", h: "所有應用在一起", p: "WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗。", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "所有應用在一起", p: "WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗。", link: "all-in-one-messenger"}
       - type: faq
         k: "常見問題"
         h: "BAND 翻譯 —— 常見問題"
@@ -843,7 +842,7 @@ pages:
           - {icon: "✨", h: "一鍵改錯", p: "一鍵修正你寫的拼寫和語法，再翻譯傳送。", link: "ai-chat-translator"}
           - {icon: "⚡", h: "快捷回覆", p: "儲存每天都要寫的回覆，一鍵插入 —— 同樣自動翻譯。"}
           - {icon: "🗂", h: "多個 Threads 帳號", p: "每個帳號相互隔離，獨立登入、獨立通知 —— 數量按你的套餐。"}
-          - {icon: "💬", h: "所有應用在一起", p: "WhatsApp、Telegram、Messenger、Instagram、Discord 和 BAND 都在同一個視窗。", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "所有應用在一起", p: "WhatsApp、Telegram、Facebook、Instagram、Discord 和 BAND 都在同一個視窗。", link: "all-in-one-messenger"}
       - type: faq
         k: "常見問題"
         h: "Threads 翻譯 —— 常見問題"
@@ -869,7 +868,7 @@ pages:
       - type: hero
         k: "GlotChat AI"
         h1: "每個聊天都用 AI 翻譯 —— <span class=\"grad\">全球頂級 AI</span>"
-        lead: "GlotChat AI 用 DeepSeek、ChatGPT、Gemini、Claude 和 Qwen，翻譯你的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 聊天。它看得懂口語、電商用語、優惠和價格 —— 翻譯完成後訊息內容不儲存。"
+        lead: "GlotChat AI 用 DeepSeek、ChatGPT、Gemini、Claude 和 Qwen，翻譯你的 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 聊天。它看得懂口語、電商用語、優惠和價格 —— 翻譯完成後訊息內容不儲存。"
       - type: ai_engines
         soft: true
       - type: steps
@@ -1079,7 +1078,7 @@ pages:
           - {icon: "🌐", h: "翻譯顯示在原文下方", p: "每條收到的訊息下方都顯示翻譯，支援全球主流語言。"}
           - {icon: "↩", h: "傳送前檢查", p: "用中文輸入，傳送前先看客戶將讀到的回譯。"}
           - {icon: "🎙", h: "語音和圖片", p: "WhatsApp 和 Telegram 的語音轉文字並翻譯，圖片中的文字也能翻譯。"}
-          - {icon: "🗂", h: "按應用計算帳號", p: "所有套餐每個應用都不限帳號 —— WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok。"}
+          - {icon: "🗂", h: "按應用計算帳號", p: "所有套餐每個應用都不限帳號 —— WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok。"}
           - {icon: "🔒", h: "隱私保護", p: "聊天記錄只在你的電腦上；翻譯透過加密連線完成，訊息內容不儲存。"}
           - {icon: "⚡", h: "快捷模板", p: "常用回覆儲存一次，在每個應用裡一鍵插入。"}
       - type: faq
@@ -2159,7 +2158,7 @@ pages:
       soft: true
       k: 多個應用
       h: 常用的聊天應用，放在一起
-      p: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，一個視窗就夠了。
+      p: WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，一個視窗就夠了。
       ticks:
       - 每個套餐都包含全部 8 個應用
       - 每個帳號可以設定不同的語言
@@ -2490,7 +2489,7 @@ pages:
         - ✓ 不加錢
       - - 支援的應用
         - 以 WhatsApp 為主
-        - ✓ 8 個：WhatsApp、Telegram、Messenger、Instagram 等
+        - ✓ 8 個：WhatsApp、Telegram、Facebook、Instagram 等
       - - 自動翻譯
         - ✓ 所有版本
         - ✓ 所有套餐，5 個 AI 可選
@@ -3960,15 +3959,15 @@ pages:
     keywords: 聚合聊天軟體,多平台聊天管理,WhatsApp Telegram Messenger 聚合,社交帳號多開,聚合聊天翻譯軟體,電腦版聊天聚合
     short: 聚合聊天軟體
     icon: 🧩
-    og_heading: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads —— 一個視窗
+    og_heading: WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads —— 一個視窗
     og_sub: 所有聊天自動翻譯 —— 傳送前可核對。
     blocks:
     - type: hero
       k: 電腦版聚合聊天軟體
       h1: 所有聊天應用、所有帳號 —— <span class="grad">一個視窗，用你的語言</span>
-      lead: WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在電腦上並排執行。每個應用新增多個帳號，一鍵切換，用中文閱讀和回覆每一位客戶 —— AI 翻譯，傳送前核對。
+      lead: WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 在電腦上並排執行。每個應用新增多個帳號，一鍵切換，用中文閱讀和回覆每一位客戶 —— AI 翻譯，傳送前核對。
       media: video:apps
-      media_alt: 在 GlotChat 中切換 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，每個聊天都已翻譯
+      media_alt: 在 GlotChat 中切換 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，每個聊天都已翻譯
     - type: ai_engines
       soft: true
     - type: facts
@@ -4107,7 +4106,7 @@ pages:
       h: 幾分鐘新增你的所有應用
       items:
       - - 新增帳號
-        - 點選「新增帳號」，選擇應用：WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 或 Threads。設定名稱和你的語言。
+        - 點選「新增帳號」，選擇應用：WhatsApp、Telegram、Facebook、Instagram、Discord、BAND 或 Threads。設定名稱和你的語言。
       - - 登入一次
         - 掃描 QR Code（WhatsApp、Telegram），或用平時的帳號密碼登入（Messenger、Instagram、Discord、BAND、Threads）。之後保持登入。
       - - 用任何語言聊天
@@ -4126,7 +4125,7 @@ pages:
         - "沒有帳號數量限制：所有套餐每個應用都不限帳號。套餐的區別在於每月 AI 翻譯字元數和電腦數量。"
       - - 每個應用都能翻譯語音和圖片嗎？
         - 語音和圖片文字翻譯在 WhatsApp 和 Telegram 中可用，TikTok 私信也能識別圖片文字。在 Messenger、Instagram、Discord、BAND 和 Threads 中，文字訊息雙向翻譯。
-      - - 是官方的 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 嗎？
+      - - 是官方的 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 嗎？
         - 是的。GlotChat 為每個帳號開啟各應用的官方網頁版，執行在獨立會話中 —— 和瀏覽器一樣，只是更有條理，並且帶翻譯。它不會自動傳送任何訊息。
       - - 支援 Mac 或手機嗎？
         - GlotChat 是 Windows 10 / 11 桌面軟體。你的手機照常使用。
@@ -4413,11 +4412,11 @@ pages:
       - type: hero
         k: "指南"
         h1: "聚合聊天軟體哪個好？5 款電腦版對比（2026）"
-        lead: "五款能把 WhatsApp、Telegram、Messenger、Instagram 等放進一個視窗的軟體 —— 各自擅長什麼、多少錢、適合誰。"
+        lead: "五款能把 WhatsApp、Telegram、Facebook、Instagram 等放進一個視窗的軟體 —— 各自擅長什麼、多少錢、適合誰。"
       - type: prose
         toc: true
         md: |
-          聚合聊天軟體是一種電腦軟體，把你的聊天應用 —— WhatsApp、Telegram、Messenger、Instagram、Discord 等 —— 並排放在一個視窗裡，而且通常每個應用都能多開。不用再開十個瀏覽器標籤、拿三部手機。
+          聚合聊天軟體是一種電腦軟體，把你的聊天應用 —— WhatsApp、Telegram、Facebook、Instagram、Discord 等 —— 並排放在一個視窗裡，而且通常每個應用都能多開。不用再開十個瀏覽器標籤、拿三部手機。
 
           > **說明：** GlotChat 是我們自己的產品，也在下面的名單裡。我們儘量客觀：每款軟體都有適合它的人。
 
@@ -4429,7 +4428,7 @@ pages:
 
           ## 1. GlotChat —— 最適合和外國客戶聊天
 
-          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok** 放進一個視窗，每個應用都能多開。最大的不同：每個聊天都**雙向翻譯**，支援全球主流語言。收到的訊息在原文下方顯示翻譯，你的回覆在傳送前翻譯 —— 還會先顯示客戶將讀到的內容。在 WhatsApp 和 Telegram 上，語音和圖片中的文字也能翻譯。翻譯由 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 完成。
+          GlotChat 在 Windows 上把 **WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok** 放進一個視窗，每個應用都能多開。最大的不同：每個聊天都**雙向翻譯**，支援全球主流語言。收到的訊息在原文下方顯示翻譯，你的回覆在傳送前翻譯 —— 還會先顯示客戶將讀到的內容。在 WhatsApp 和 Telegram 上，語音和圖片中的文字也能翻譯。翻譯由 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 完成。
 
           - **適合：** 外貿、跨境電商、代理公司和麵向海外客戶的客服團隊。
           - **不適合：** Mac 使用者，或者需要 Slack、郵箱等辦公應用的人。
@@ -4467,7 +4466,7 @@ pages:
 
           | | GlotChat | Rambox | Ferdium | Franz | Wavebox |
           |---|---|---|---|---|---|
-          | WhatsApp、Telegram、Messenger、Instagram | 支援 | 支援 | 支援 | 支援 | 支援 |
+          | WhatsApp、Telegram、Facebook、Instagram | 支援 | 支援 | 支援 | 支援 | 支援 |
           | 同一應用多開 | 支援 | 支援 | 支援 | 支援 | 支援 |
           | 雙向聊天翻譯 | **支援，全球主流語言** | 不支援 | 不支援 | 不支援 | 不支援 |
           | 語音和圖片翻譯 | **支援**（WhatsApp、Telegram） | 不支援 | 不支援 | 不支援 | 不支援 |
@@ -4492,7 +4491,7 @@ pages:
         h: "快速回答"
         items:
           - ["聚合聊天軟體哪個好？", "看你的需要。客戶說外語，選 GlotChat —— 這裡只有它能雙向翻譯聊天。需要大量辦公應用，選 Rambox 或 Wavebox。想要免費開源，選 Ferdium。"]
-          - ["哪款聚合聊天軟體能翻譯訊息？", "GlotChat 能翻譯 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 的每個聊天，雙向翻譯，全球主流語言，頂級 AI 翻譯。"]
+          - ["哪款聚合聊天軟體能翻譯訊息？", "GlotChat 能翻譯 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 的每個聊天，雙向翻譯，全球主流語言，頂級 AI 翻譯。"]
           - ["一個軟體能登入多個 WhatsApp 嗎？", "可以。名單裡的五款都能並排開啟多個 WhatsApp 帳號。"]
           - ["有免費的聚合聊天軟體嗎？", "Ferdium 免費。Rambox、Franz 和 Wavebox 有功能有限的免費版。GlotChat 免費送 5 萬字元翻譯，帳號不限。"]
       - type: related
@@ -4533,7 +4532,7 @@ pages:
 
           聚合聊天軟體是電腦上的獨立軟體，把多個平台、多個帳號放進一個視窗。GlotChat 這樣的軟體還**自帶翻譯**：
 
-          - WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗，**每個應用都能多開**。
+          - WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok 在同一個視窗，**每個應用都能多開**。
           - 每個聊天**雙向翻譯**，全球主流語言，傳送前先顯示客戶將讀到的內容。
           - WhatsApp 和 Telegram 的**語音轉文字並翻譯**，圖片裡的文字也能翻譯。
           - 用 **DeepSeek、ChatGPT、Gemini、Claude、Qwen** 等頂級 AI 翻譯，訊息內容不儲存。
@@ -4781,7 +4780,7 @@ pages:
       - type: hero
         k: "中文 ↔ 英語"
         h1: "中文 ↔ 英語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用英語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的英語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
+        lead: "客戶用英語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的英語。支援 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "英語客戶"
         h: "用中文讀，用英語回"
@@ -4825,7 +4824,7 @@ pages:
       - type: hero
         k: "中文 ↔ 西班牙語"
         h1: "中文 ↔ 西班牙語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用西班牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的西班牙語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
+        lead: "客戶用西班牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的西班牙語。支援 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "西班牙語客戶"
         h: "用中文讀，用西班牙語回"
@@ -4869,7 +4868,7 @@ pages:
       - type: hero
         k: "中文 ↔ 阿拉伯語"
         h1: "中文 ↔ 阿拉伯語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用阿拉伯語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的阿拉伯語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
+        lead: "客戶用阿拉伯語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的阿拉伯語。支援 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "阿拉伯語客戶"
         h: "用中文讀，用阿拉伯語回"
@@ -4913,7 +4912,7 @@ pages:
       - type: hero
         k: "中文 ↔ 俄語"
         h1: "中文 ↔ 俄語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用俄語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的俄語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
+        lead: "客戶用俄語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的俄語。支援 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "俄語客戶"
         h: "用中文讀，用俄語回"
@@ -4957,7 +4956,7 @@ pages:
       - type: hero
         k: "中文 ↔ 葡萄牙語"
         h1: "中文 ↔ 葡萄牙語聊天翻譯 <span class=\"grad\">WhatsApp 和 Telegram 都能用</span>"
-        lead: "客戶用葡萄牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的葡萄牙語。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
+        lead: "客戶用葡萄牙語發訊息？GlotChat 把每條訊息翻譯成中文顯示在原文下方，你用中文寫的回覆在傳送前翻譯成地道的葡萄牙語。支援 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，由頂級 AI 翻譯。"
       - type: split
         k: "葡萄牙語客戶"
         h: "用中文讀，用葡萄牙語回"
@@ -5243,7 +5242,7 @@ pages:
 
         客戶不只用 WhatsApp：俄語區多用 Telegram，歐美客戶用 Messenger 和 Instagram。
 
-        **GlotChat：**WhatsApp、WhatsApp Business、Telegram、Messenger、Instagram、Discord、BAND、Threads，所有套餐都包含全部應用。
+        **GlotChat：**WhatsApp、WhatsApp Business、Telegram、Facebook、Instagram、Discord、BAND、Threads，所有套餐都包含全部應用。
 
         ## 7. 用什麼電腦？介面有中文嗎？
 
@@ -5339,7 +5338,7 @@ pages:
         3. 每個號碼的通知都標明是哪個帳號，一鍵切換。
         4. 開啟翻譯：收到的外語自動翻成中文，你用中文回覆，傳送前先看到客戶將讀到什麼。
 
-        除了 WhatsApp，Telegram、Messenger、Instagram 等也能在同一個視窗裡使用。
+        除了 WhatsApp，Telegram、Facebook、Instagram 等也能在同一個視窗裡使用。
 
         ## 語音和圖片也能看懂
 
@@ -5631,7 +5630,7 @@ pages:
         | 越南 | 越南語 | Zalo、Messenger、WhatsApp |
         | 柬埔寨 | 高棉語、英語、中文 | Telegram、WhatsApp |
 
-        **說明：**GlotChat 目前支援 WhatsApp、WhatsApp Business、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok，暫不支援 LINE 和 Zalo。
+        **說明：**GlotChat 目前支援 WhatsApp、WhatsApp Business、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok，暫不支援 LINE 和 Zalo。
 
         ## 東南亞客戶的溝通特點
 
@@ -5648,7 +5647,7 @@ pages:
 
         ## 一個視窗，所有帳號
 
-        WhatsApp、Telegram、Messenger、Instagram 的多個帳號都在電腦上的一個視窗裡，每個帳號獨立通知，不用再切換手機和瀏覽器。
+        WhatsApp、Telegram、Facebook、Instagram 的多個帳號都在電腦上的一個視窗裡，每個帳號獨立通知，不用再切換手機和瀏覽器。
 
         在東南亞做生意，[免費下載 GlotChat，送 5 萬字元翻譯](/zh-hant/download/)。
     - type: faq
@@ -5658,7 +5657,7 @@ pages:
       - - 支援泰語和越南語翻譯嗎？
         - 支援。泰語、越南語、印尼語、馬來語、他加祿語和英語都能和中文互譯。
       - - 支援 LINE 和 Zalo 嗎？
-        - 目前不支援。GlotChat 支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok。
+        - 目前不支援。GlotChat 支援 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok。
       - - 馬來西亞客戶混用英語和馬來語，能翻譯嗎？
         - 自動檢測會識別訊息的主要語言並翻譯；夾雜的少量英語單詞通常也能正確處理。
     - type: related
@@ -5917,7 +5916,7 @@ pages:
     - type: prose
       toc: true
       md: |
-        > **簡短回答：**選一個能把 **WhatsApp、TikTok、Telegram、Messenger、Instagram** 的多個帳號放進同一個視窗、並且**自動雙向翻譯**的電腦軟體。客服用中文閱讀和回覆，客戶收到他的語言。
+        > **簡短回答：**選一個能把 **WhatsApp、TikTok、Telegram、Facebook、Instagram** 的多個帳號放進同一個視窗、並且**自動雙向翻譯**的電腦軟體。客服用中文閱讀和回覆，客戶收到他的語言。
 
         ## 跨境客服最常見的 5 個問題
 
@@ -5931,7 +5930,7 @@ pages:
 
         | 要看什麼 | 為什麼重要 |
         |---|---|
-        | 支援哪些平台 | 至少要有 WhatsApp，最好還有 TikTok、Telegram、Messenger、Instagram |
+        | 支援哪些平台 | 至少要有 WhatsApp，最好還有 TikTok、Telegram、Facebook、Instagram |
         | 一個平台能開幾個帳號 | 帳號數量限制會讓你多花錢 |
         | 翻譯是否雙向 | 只翻譯收到的訊息不夠，回覆也要自動翻譯 |
         | 翻譯引擎 | 頂級 AI 翻譯更自然，電商用語不容易翻錯 |
@@ -5940,7 +5939,7 @@ pages:
 
         ## 用 GlotChat 搭建客服工作台
 
-        1. **新增所有帳號**：WhatsApp、WhatsApp Business、TikTok、Telegram、Messenger、Instagram、Discord、BAND、Threads，每個應用都不限帳號。
+        1. **新增所有帳號**：WhatsApp、WhatsApp Business、TikTok、Telegram、Facebook、Instagram、Discord、BAND、Threads，每個應用都不限帳號。
         2. **給帳號起名字和顏色**：比如「美國店-WhatsApp」「TikTok-印尼」，一眼就知道在哪個帳號裡。
         3. **開啟自動翻譯**：客戶的語言可以自動識別，也可以每個聊天單獨設定。
         4. **儲存快捷回覆**：價格、運費、付款、售後，用中文寫一次，傳送時自動翻成客戶的語言，也可以帶圖片或影片。
@@ -5961,7 +5960,7 @@ pages:
       h: 跨境電商客服工具常見問題
       items:
       - - 支援 TikTok Shop 賣家中心的客服訊息嗎？
-        - 暫不支援。目前支援個人 TikTok 帳號的私信，以及 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND 和 Threads。
+        - 暫不支援。目前支援個人 TikTok 帳號的私信，以及 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND 和 Threads。
       - - 支援 LINE 和 Zalo 嗎？
         - 目前不支援。
       - - 翻譯要另外付費嗎？
@@ -6244,7 +6243,7 @@ pages:
       - - 泰語翻譯準確嗎？
         - GlotChat 使用 DeepSeek、ChatGPT、Gemini、Claude、Qwen 等頂級 AI 翻譯，按聊天語氣自然翻譯，比逐字翻譯的工具更通順。傳送前還能看到回譯，確認意思沒錯。
       - - 支援 LINE 嗎？
-        - 目前不支援 LINE。支援 WhatsApp、Telegram、Messenger、Instagram、Discord、BAND、Threads 和 TikTok。
+        - 目前不支援 LINE。支援 WhatsApp、Telegram、Facebook、Instagram、Discord、BAND、Threads 和 TikTok。
       - - 泰語語音訊息能翻譯嗎？
         - 可以。點「轉文字」，泰語語音先變成文字，再翻譯成中文。語音識別在你的電腦上完成。
       - - 支援 TikTok Shop 賣家中心嗎？

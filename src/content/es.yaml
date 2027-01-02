@@ -26,8 +26,8 @@ ui:
     more_apps: Más apps
     all_in_one: Mensajería todo en uno
     all_in_one_s: 8 apps en una ventana, todo traducido
-    ms: Traductor de Messenger
-    ms_s: Chats de Facebook en cualquier idioma
+    ms: Traductor de Facebook
+    ms_s: Chats de Messenger en cualquier idioma
     ig: Traductor de DM de Instagram
     ig_s: Los mensajes de cada cuenta, traducidos
     dc: Traductor de Discord
@@ -173,7 +173,7 @@ ui:
     no_extras: "Cantidad estándar de caracteres"
     templates: Respuestas rápidas · interfaz EN / 中文 / RU
     updates: Todas las actualizaciones incluidas
-    apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads, TikTok
+    apps: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads, TikTok
   buy: Comprar {plan} por Telegram
   try: o pruébalo gratis — 50.000 caracteres
   start_free: "Empieza gratis — 50.000 caracteres"
@@ -184,7 +184,7 @@ ui:
   guarantee: "Garantía de reembolso de 14 días: compra sin riesgo y sin preguntas."
   final:
     h: Tu próximo cliente extranjero ya está escribiendo.
-    p: Descarga GlotChat, empieza tu prueba gratis y añade tus cuentas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok. ¿Prefieres hablar antes? Escríbenos — te mostramos GlotChat en directo o resolvemos cualquier duda.
+    p: Descarga GlotChat, empieza tu prueba gratis y añade tus cuentas de WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok. ¿Prefieres hablar antes? Escríbenos — te mostramos GlotChat en directo o resolvemos cualquier duda.
     k: 50.000 caracteres gratis
     tg: Escríbenos por Telegram
     points:
@@ -206,13 +206,13 @@ ui:
     'no': No, gracias
     tg: O haznos una pregunta
   footer:
-    tagline: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok en una ventana, cada cliente en su idioma. Hecho para negocios que venden a otros países.
+    tagline: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok en una ventana, cada cliente en su idioma. Hecho para negocios que venden a otros países.
     product: Producto
     resources: Recursos
     privacy: Política de privacidad (en inglés)
     terms: Términos de uso (en inglés)
     refund: Política de reembolso
-    trademark: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok son marcas de sus respectivos propietarios. GlotChat es un producto independiente y no está afiliado, respaldado ni patrocinado por ninguno de ellos.
+    trademark: WhatsApp, Telegram, Facebook, Messenger, Instagram, Discord, BAND, Threads y TikTok son marcas de sus respectivos propietarios. GlotChat es un producto independiente y no está afiliado, respaldado ni patrocinado por ninguno de ellos.
   og_kicker: "Mensajería todo en uno con traducción para PC"
   og_sub: Texto, notas de voz y fotos traducidos con la mejor IA.
   og_chips:
@@ -221,7 +221,7 @@ ui:
   - 50.000 caracteres gratis
   app_description: "App de mensajería todo en uno para Windows que reúne muchas cuentas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok en una ventana — cada una aislada, con sus notificaciones y su proxy — y traduce los chats con la mejor IA en todos los idiomas principales (y en WhatsApp y Telegram también notas de voz y fotos), revisando cada traducción antes de enviarla."
   feature_list:
-  - Varias cuentas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok en una ventana
+  - Varias cuentas de WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok en una ventana
   - Sesión aislada y proxy opcional por cuenta
   - Notificaciones por cuenta
   - Traducción de chats en ambos sentidos en todos los idiomas principales
@@ -234,9 +234,9 @@ ui:
   - Traducción con la mejor IA (DeepSeek, ChatGPT, Gemini, Claude, Qwen)
   - Interfaz en inglés, chino y ruso
   msg:
-    general: ¡Hola! Me interesa GlotChat (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok + traducción). ¿Me cuentas más?
+    general: ¡Hola! Me interesa GlotChat (WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok + traducción). ¿Me cuentas más?
     demo: ¡Hola! ¿Me podéis enseñar GlotChat en una demo en directo?
-    trial: ¡Hola! Quiero probar GlotChat. Uso unas __ cuentas (WhatsApp / Telegram / Messenger / Instagram / Discord / BAND / Threads / TikTok).
+    trial: ¡Hola! Quiero probar GlotChat. Uso unas __ cuentas (WhatsApp / Telegram / Facebook / Instagram / Discord / BAND / Threads / TikTok).
     usecase: '¡Hola! Quiero probar GlotChat. Mi negocio: __ · Mis clientes hablan: __'
     finder: ¡Hola! Uso {n} cuentas en una app. ¿GlotChat {plan} es para mí?
     planTrial: ¡Hola! Quiero probar primero el plan {plan} de GlotChat.
@@ -294,7 +294,7 @@ pages:
     - type: hero_home
       eyebrow: "8 apps de chat · Traducción con DeepSeek, ChatGPT y Gemini · Todos los idiomas principales"
       h1: "La app de chat todo en uno <span class=\"grad\">con traducción por IA</span>"
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok — con todas las cuentas que necesites de cada una — en una sola ventana en tu PC. Lee a cada cliente en español y responde en su idioma sabiendo exactamente qué va a leer."
+      lead: "WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok — con todas las cuentas que necesites de cada una — en una sola ventana en tu PC. Lee a cada cliente en español y responde en su idioma sabiendo exactamente qué va a leer."
       points:
       - {v: "8 en 1", t: "apps de chat, una ventana"}
       - {v: "IA", t: "traduce cada mensaje"}
@@ -304,12 +304,12 @@ pages:
       - 50.000 caracteres gratis — sin tarjeta ni límite de tiempo
       - Responde una persona real en Telegram
       - "Desde $15 al mes"
-      media_alt: "GlotChat, mensajería todo en uno: cuentas de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en una ventana, chats traducidos"
+      media_alt: "GlotChat, mensajería todo en uno: cuentas de WhatsApp, Telegram, Facebook, Instagram, Discord, BAND y Threads en una ventana, chats traducidos"
       chapters:
       - id: apps
         icon: 🧩
         label: Todas las apps
-        cap: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads lado a lado — a un clic, cada chat traducido.
+        cap: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND y Threads lado a lado — a un clic, cada chat traducido.
       - id: accounts
         icon: 👥
         label: Añadir cuentas
@@ -425,7 +425,6 @@ pages:
       - Business
       rows:
       - ["Precio al mes", "$15", "$29", "$59"]
-      - ["Precio anual", "$150", "$290", "$590"]
       - ["Traducción con IA (al mes)<br><small>DeepSeek · ChatGPT-6 · Gemini · Claude · Qwen</small>", "2 millones de caracteres", "5 millones de caracteres", "12 millones de caracteres"]
       - ["Cuentas por app", "Ilimitadas", "Ilimitadas", "Ilimitadas"]
       - ["Ordenadores", "1", "1", "3+"]
@@ -707,7 +706,7 @@ pages:
           - {icon: "🗂", h: "Muchas cuentas de BAND", p: "Cada cuenta aislada, con su propio inicio de sesión y notificaciones — tantas como incluya tu plan."}
           - {icon: "⚡", h: "Plantillas", p: "Guarda las respuestas que escribes cada día e insértalas con un clic."}
           - {icon: "🖱", h: "También publicaciones y comentarios", p: "Selecciona cualquier texto en BAND — una publicación, un comentario, un aviso — y tradúcelo con un clic."}
-          - {icon: "💬", h: "Todas tus apps juntas", p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok en la misma ventana.", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "Todas tus apps juntas", p: "WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok en la misma ventana.", link: "all-in-one-messenger"}
       - type: faq
         k: "Preguntas"
         h: "Traductor de BAND — preguntas"
@@ -763,7 +762,7 @@ pages:
           - {icon: "✨", h: "Corregir errores", p: "Un clic corrige la ortografía y la gramática de lo que escribiste antes de traducirlo y enviarlo.", link: "ai-chat-translator"}
           - {icon: "⚡", h: "Plantillas", p: "Guarda las respuestas que escribes cada día e insértalas con un clic — traducidas como todo."}
           - {icon: "🗂", h: "Muchos perfiles de Threads", p: "Cada uno aislado, con su sesión y notificaciones — tantos como incluya tu plan."}
-          - {icon: "💬", h: "Todas tus apps juntas", p: "WhatsApp, Telegram, Messenger, Instagram, Discord y BAND en la misma ventana.", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "Todas tus apps juntas", p: "WhatsApp, Telegram, Facebook, Instagram, Discord y BAND en la misma ventana.", link: "all-in-one-messenger"}
       - type: faq
         k: "Preguntas"
         h: "Traductor de Threads — preguntas"
@@ -789,7 +788,7 @@ pages:
       - type: hero
         k: "GlotChat AI"
         h1: "Traducción con IA para cada chat — <span class=\"grad\">con la mejor IA del mundo</span>"
-        lead: "GlotChat AI traduce tus chats de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok con DeepSeek, ChatGPT, Gemini, Claude y Qwen. Entiende la jerga, el lenguaje de venta, los descuentos y los precios — y el texto de los mensajes no se guarda tras la traducción."
+        lead: "GlotChat AI traduce tus chats de WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok con DeepSeek, ChatGPT, Gemini, Claude y Qwen. Entiende la jerga, el lenguaje de venta, los descuentos y los precios — y el texto de los mensajes no se guarda tras la traducción."
       - type: ai_engines
         soft: true
       - type: steps
@@ -999,7 +998,7 @@ pages:
           - {icon: "🌐", h: "Traducido bajo el original", p: "Cada mensaje entrante muestra su traducción justo debajo, en todos los idiomas principales."}
           - {icon: "↩", h: "Revisado antes de enviar", p: "Escribe en tu idioma. Ve lo que leerá el cliente, traducido de vuelta, antes de enviar."}
           - {icon: "🎙", h: "Notas de voz y fotos", p: "Notas de voz pasadas a texto y texto en fotos traducido, en WhatsApp y Telegram."}
-          - {icon: "🗂", h: "Cuentas por app", p: "Cuentas ilimitadas de cada app en todos los planes: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok."}
+          - {icon: "🗂", h: "Cuentas por app", p: "Cuentas ilimitadas de cada app en todos los planes: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok."}
           - {icon: "🔒", h: "Traducción privada", p: "El texto de los mensajes no se guarda tras la traducción y tu historial de chats se queda en tu PC."}
           - {icon: "⚡", h: "Plantillas", p: "Tus respuestas de cada día guardadas una vez e insertadas con un clic, en todas las apps."}
       - type: faq
@@ -1602,7 +1601,7 @@ pages:
     - type: dl_hero
       k: Descarga gratis · Windows 10 y 11
       h1: Descarga GlotChat <span class="grad">para Windows</span>
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok en una ventana, cada mensaje traducido con la mejor IA. Se instala en un minuto y luego tienes 50.000 caracteres de traducción con IA gratis."
+      lead: "WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok en una ventana, cada mensaje traducido con la mejor IA. Se instala en un minuto y luego tienes 50.000 caracteres de traducción con IA gratis."
       card:
       - "8 apps de chat, muchas cuentas"
       - Traducción de texto, voz y fotos
@@ -1881,15 +1880,15 @@ pages:
     keywords: mensajería todo en uno, app de mensajería todo en uno para pc, todas las apps de chat en una, gestionar varias redes sociales, whatsapp telegram messenger en una ventana
     short: Mensajería todo en uno
     icon: 🧩
-    og_heading: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok — una ventana
+    og_heading: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok — una ventana
     og_sub: Cada chat traducido con la mejor IA — revisado antes de enviar.
     blocks:
     - type: hero
       k: Mensajería todo en uno para PC
       h1: Todas tus apps, todas tus cuentas — <span class="grad">una ventana, en tu idioma</span>
-      lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok lado a lado en tu PC. Añade varias cuentas de cada app, cambia con un clic y lee y responde a cada cliente en su idioma — traducido con la mejor IA, revisado antes de enviar.
+      lead: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok lado a lado en tu PC. Añade varias cuentas de cada app, cambia con un clic y lee y responde a cada cliente en su idioma — traducido con la mejor IA, revisado antes de enviar.
       media: video:apps
-      media_alt: Cambiando entre WhatsApp, Telegram, Messenger, Instagram, Discord, BAND y Threads en GlotChat, cada chat traducido
+      media_alt: Cambiando entre WhatsApp, Telegram, Facebook, Instagram, Discord, BAND y Threads en GlotChat, cada chat traducido
     - type: ai_engines
       soft: true
     - type: facts
@@ -2028,7 +2027,7 @@ pages:
       h: Añade tus apps en unos minutos
       items:
       - - Añade una cuenta
-        - 'Haz clic en Añadir cuenta y elige la app: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads o TikTok. Ponle un nombre y elige tu idioma.'
+        - 'Haz clic en Añadir cuenta y elige la app: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads o TikTok. Ponle un nombre y elige tu idioma.'
       - - Inicia sesión una vez
         - Escanea el código QR (WhatsApp, Telegram) o entra con tu usuario y contraseña de siempre (Messenger, Instagram, Discord, BAND, Threads, TikTok). La sesión se mantiene.
       - - Chatea en cualquier idioma
@@ -2047,7 +2046,7 @@ pages:
         - "No hay límite de cuentas: todos los planes incluyen cuentas ilimitadas de cada app. Los planes se diferencian en los caracteres de traducción con IA al mes, la IA en tu propio PC y el número de computadoras."
       - - ¿Se traducen las notas de voz y las fotos en todas las apps?
         - Las notas de voz y el texto de las fotos se traducen en WhatsApp y Telegram; el texto de las fotos, también en TikTok. En Messenger, Instagram, Discord, BAND, Threads y TikTok se traducen los mensajes de texto en los dos sentidos.
-      - - ¿Es el WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok oficial?
+      - - ¿Es el WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok oficial?
         - Sí. GlotChat abre la web oficial de cada app en su propia sesión aislada — como un navegador, pero ordenado y traducido. Nunca envía nada por sí solo.
       - - ¿Funciona en Mac o en el móvil?
         - GlotChat es una app de escritorio para Windows 10 / 11. Tus teléfonos siguen funcionando con normalidad.
@@ -2333,12 +2332,12 @@ pages:
       - type: hero
         k: "Guía"
         h1: "Las mejores apps de mensajería todo en uno para PC en 2026"
-        lead: "Cinco apps que reúnen WhatsApp, Telegram, Messenger, Instagram y más en una ventana: en qué destaca cada una, cuánto cuesta y cuál te conviene."
+        lead: "Cinco apps que reúnen WhatsApp, Telegram, Facebook, Instagram y más en una ventana: en qué destaca cada una, cuánto cuesta y cuál te conviene."
         no_cta: true
       - type: prose
         toc: true
         md: |
-          Una app de mensajería todo en uno es un programa de escritorio que abre tus apps de chat — WhatsApp, Telegram, Messenger, Instagram, Discord y otras — lado a lado en una ventana, a menudo con varias cuentas de cada una. Adiós a diez pestañas y tres teléfonos.
+          Una app de mensajería todo en uno es un programa de escritorio que abre tus apps de chat — WhatsApp, Telegram, Facebook, Instagram, Discord y otras — lado a lado en una ventana, a menudo con varias cuentas de cada una. Adiós a diez pestañas y tres teléfonos.
 
           > **Transparencia:** hacemos GlotChat, una de las apps de la lista. Hemos intentado ser justos: cada app es la mejor opción para alguien.
 
@@ -2350,7 +2349,7 @@ pages:
 
           ## 1. GlotChat — la mejor para clientes de otros idiomas
 
-          GlotChat reúne **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok** en una ventana en Windows, con varias cuentas de cada app. Lo que la hace distinta: cada chat se **traduce en ambos sentidos** en todos los idiomas principales. Los mensajes entrantes muestran la traducción bajo el original y tu respuesta se traduce antes de enviarla — mostrando primero lo que leerá el cliente. En WhatsApp y Telegram también se traducen las notas de voz y el texto de las fotos. La traducción la hace la mejor IA y el texto no se guarda.
+          GlotChat reúne **WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok** en una ventana en Windows, con varias cuentas de cada app. Lo que la hace distinta: cada chat se **traduce en ambos sentidos** en todos los idiomas principales. Los mensajes entrantes muestran la traducción bajo el original y tu respuesta se traduce antes de enviarla — mostrando primero lo que leerá el cliente. En WhatsApp y Telegram también se traducen las notas de voz y el texto de las fotos. La traducción la hace la mejor IA y el texto no se guarda.
 
           - **Ideal para:** vendedores, exportadores, agencias y equipos de soporte con clientes internacionales.
           - **No es para:** usuarios de Mac, ni quien necesita Slack, correo y otras apps de trabajo.
@@ -2388,7 +2387,7 @@ pages:
 
           | | GlotChat | Rambox | Ferdium | Franz | Wavebox |
           |---|---|---|---|---|---|
-          | WhatsApp, Telegram, Messenger, Instagram | Sí | Sí | Sí | Sí | Sí |
+          | WhatsApp, Telegram, Facebook, Instagram | Sí | Sí | Sí | Sí | Sí |
           | Varias cuentas de una app | Sí | Sí | Sí | Sí | Sí |
           | Traducción de chats en ambos sentidos | **Sí, todos los idiomas principales** | No | No | No | No |
           | Notas de voz y fotos traducidas | **Sí** (WhatsApp, Telegram) | No | No | No | No |
@@ -2413,7 +2412,7 @@ pages:
         h: "Respuestas rápidas"
         items:
           - ["¿Cuál es la mejor app de mensajería todo en uno?", "Depende de lo que necesites. Para clientes de otros idiomas, GlotChat: es la única de la lista que traduce los chats en ambos sentidos. Para muchas apps de trabajo, Rambox o Wavebox. Gratis y de código abierto, Ferdium."]
-          - ["¿Qué app de mensajería todo en uno traduce mensajes?", "GlotChat traduce cada chat de WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok, en ambos sentidos, en todos los idiomas principales, con la mejor IA."]
+          - ["¿Qué app de mensajería todo en uno traduce mensajes?", "GlotChat traduce cada chat de WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok, en ambos sentidos, en todos los idiomas principales, con la mejor IA."]
           - ["¿Puedo usar varias cuentas de WhatsApp en una sola app?", "Sí. Las cinco apps de esta lista pueden abrir varias cuentas de WhatsApp lado a lado."]
           - ["¿Hay una app de mensajería todo en uno gratis?", "Ferdium es gratis. Rambox, Franz y Wavebox tienen planes gratis limitados. GlotChat te da 50.000 caracteres gratis, con cuentas ilimitadas."]
       - type: related
@@ -2626,7 +2625,7 @@ pages:
       - type: hero
         k: "Español ↔ inglés"
         h1: "Traductor español ↔ inglés <span class=\"grad\">para WhatsApp y Telegram</span>"
-        lead: "¿Tus clientes escriben en inglés? GlotChat traduce cada mensaje al español bajo el original — y convierte tu respuesta en un inglés natural antes de enviarla. En WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads y TikTok, con la mejor IA."
+        lead: "¿Tus clientes escriben en inglés? GlotChat traduce cada mensaje al español bajo el original — y convierte tu respuesta en un inglés natural antes de enviarla. En WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads y TikTok, con la mejor IA."
       - type: split
         k: "Clientes en inglés"
         h: "Lee en español, responde en inglés"

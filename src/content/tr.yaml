@@ -26,8 +26,8 @@ ui:
     more_apps: Diğer uygulamalar
     all_in_one: Hepsi bir arada mesajlaşma
     all_in_one_s: 8 uygulama tek pencerede, hepsi çevrilmiş
-    ms: Messenger çevirmeni
-    ms_s: Facebook sohbetleri her dilde
+    ms: Facebook çevirmeni
+    ms_s: Messenger sohbetleri her dilde
     ig: Instagram DM çevirmeni
     ig_s: Her Instagram hesabının DM'leri çevrilir
     dc: Discord çevirmeni
@@ -173,7 +173,7 @@ ui:
     no_extras: "Standart karakter miktarı"
     templates: Hızlı yanıtlar · EN / 中文 / RU arayüz
     updates: Tüm güncellemeler dahil
-    apps: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads, TikTok
+    apps: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads, TikTok
   buy: '{plan} paketini Telegram''dan alın'
   try: veya ücretsiz deneyin — 50.000 karakter
   start_free: "Ücretsiz başla — 50.000 karakter"
@@ -184,7 +184,7 @@ ui:
   guarantee: "14 gün para iade garantisi — içiniz rahat alın, hiçbir soru sorulmaz."
   final:
     h: Bir sonraki yabancı müşteriniz şu an yazıyor.
-    p: GlotChat'i indirin, ücretsiz denemenizi başlatın ve WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok hesaplarınızı ekleyin. Önce konuşmak mı istersiniz? Bize yazın — GlotChat'i canlı gösterelim ya da sorularınızı yanıtlayalım.
+    p: GlotChat'i indirin, ücretsiz denemenizi başlatın ve WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok hesaplarınızı ekleyin. Önce konuşmak mı istersiniz? Bize yazın — GlotChat'i canlı gösterelim ya da sorularınızı yanıtlayalım.
     k: 50.000 karakter ücretsiz
     tg: Telegram'dan bize yazın
     points:
@@ -206,13 +206,13 @@ ui:
     'no': Hayır, teşekkürler
     tg: Ya da bize bir soru sorun
   footer:
-    tagline: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok tek pencerede, her müşteri kendi dilinde. Sınır ötesi satış yapan işletmeler için.
+    tagline: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok tek pencerede, her müşteri kendi dilinde. Sınır ötesi satış yapan işletmeler için.
     product: Ürün
     resources: Kaynaklar
     privacy: Gizlilik politikası (İngilizce)
     terms: Kullanım koşulları (İngilizce)
     refund: İade politikası
-    trademark: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok ilgili sahiplerinin ticari markalarıdır. GlotChat bağımsız bir üründür; hiçbiriyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir.
+    trademark: WhatsApp, Telegram, Facebook, Messenger, Instagram, Discord, BAND, Threads ve TikTok ilgili sahiplerinin ticari markalarıdır. GlotChat bağımsız bir üründür; hiçbiriyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir.
   og_kicker: "PC için çeviri özellikli hepsi bir arada mesajlaşma"
   og_sub: Metin, sesli notlar ve fotoğraflar en iyi yapay zekâyla çevrilir.
   og_chips:
@@ -221,7 +221,7 @@ ui:
   - 50.000 karakter ücretsiz
   app_description: "Birçok WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok hesabını tek pencerede çalıştıran hepsi bir arada Windows mesajlaşma uygulaması — her hesap yalıtılmış, kendi bildirimleri ve proxy'si ile — sohbetleri tüm yaygın dillerde en iyi yapay zekâyla çevirir (WhatsApp ve Telegram'da sesli mesajlar ve fotoğraflar da), her çeviriyi göndermeden önce kontrol eder."
   feature_list:
-  - Birden fazla WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok hesabı tek pencerede
+  - Birden fazla WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok hesabı tek pencerede
   - Hesap başına yalıtılmış oturum ve isteğe bağlı proxy
   - Hesap başına bildirimler
   - Tüm yaygın dillerde çift yönlü sohbet çevirisi
@@ -234,9 +234,9 @@ ui:
   - En iyi yapay zekâ çevirisi (DeepSeek, ChatGPT, Gemini, Claude, Qwen)
   - İngilizce, Çince ve Rusça arayüz
   msg:
-    general: Merhaba! GlotChat ile ilgileniyorum (WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads, TikTok + çeviri). Biraz bilgi verebilir misiniz?
+    general: Merhaba! GlotChat ile ilgileniyorum (WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads, TikTok + çeviri). Biraz bilgi verebilir misiniz?
     demo: Merhaba! GlotChat'i bana canlı gösterebilir misiniz?
-    trial: Merhaba! GlotChat'i denemek istiyorum. Yaklaşık __ hesabım var (WhatsApp / Telegram / Messenger / Instagram / Discord / BAND / Threads / TikTok).
+    trial: Merhaba! GlotChat'i denemek istiyorum. Yaklaşık __ hesabım var (WhatsApp / Telegram / Facebook / Instagram / Discord / BAND / Threads / TikTok).
     usecase: 'Merhaba! GlotChat''i denemek istiyorum. İşim: __ · Müşterilerimin dili: __'
     finder: Merhaba! Bir uygulamada {n} hesap kullanıyorum. GlotChat {plan} bana uygun mu?
     planTrial: Merhaba! Önce GlotChat {plan} paketini denemek istiyorum.
@@ -294,7 +294,7 @@ pages:
     - type: hero_home
       eyebrow: "8 sohbet uygulaması · DeepSeek, ChatGPT ve Gemini çevirisi · Tüm önemli diller"
       h1: "Hepsi bir arada sohbet uygulaması, <span class=\"grad\">yapay zekâ çevirili</span>"
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok — her birinden istediğiniz kadar hesap — bilgisayarınızda tek pencerede. Her müşteriyi Türkçe okuyun, onun dilinde yanıtlayın ve ne okuyacağını tam olarak bilin."
+      lead: "WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok — her birinden istediğiniz kadar hesap — bilgisayarınızda tek pencerede. Her müşteriyi Türkçe okuyun, onun dilinde yanıtlayın ve ne okuyacağını tam olarak bilin."
       points:
       - {v: "8'i 1 arada", t: "sohbet uygulaması, tek pencere"}
       - {v: "AI", t: "her mesajı çevirir"}
@@ -304,12 +304,12 @@ pages:
       - 50.000 karakter ücretsiz — kart yok, süre sınırı yok
       - Telegram'da gerçek kişi yanıtlar
       - "Ayda $15'dan başlayan fiyatlar"
-      media_alt: "GlotChat hepsi bir arada mesajlaşma: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads hesapları tek pencerede, sohbetler çevrilmiş"
+      media_alt: "GlotChat hepsi bir arada mesajlaşma: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND ve Threads hesapları tek pencerede, sohbetler çevrilmiş"
       chapters:
       - id: apps
         icon: 🧩
         label: Tüm uygulamalar
-        cap: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads yan yana — tek tıkla geçiş, her sohbet çevrilmiş.
+        cap: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND ve Threads yan yana — tek tıkla geçiş, her sohbet çevrilmiş.
       - id: accounts
         icon: 👥
         label: Hesap ekle
@@ -425,7 +425,6 @@ pages:
       - Business
       rows:
       - ["Aylık fiyat", "$15", "$29", "$59"]
-      - ["Yıllık fiyat", "$150", "$290", "$590"]
       - ["Yapay zekâ çevirisi (aylık)<br><small>DeepSeek · ChatGPT-6 · Gemini · Claude · Qwen</small>", "2 milyon karakter", "5 milyon karakter", "12 milyon karakter"]
       - ["Uygulama başına hesap", "Sınırsız", "Sınırsız", "Sınırsız"]
       - ["Bilgisayar", "1", "1", "3+"]
@@ -707,7 +706,7 @@ pages:
           - {icon: "🗂", h: "Çok sayıda BAND hesabı", p: "Her hesap yalıtılmış, kendi girişi ve bildirimleriyle — paketiniz kadar."}
           - {icon: "⚡", h: "Şablonlar", p: "Her gün yazdığınız yanıtları kaydedin, tek tıkla ekleyin."}
           - {icon: "🖱", h: "Gönderiler ve yorumlar da", p: "BAND'da herhangi bir metni — gönderi, yorum, duyuru — seçin ve tek tıkla çevirin."}
-          - {icon: "💬", h: "Tüm uygulamalarınız bir arada", p: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok aynı pencerede.", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "Tüm uygulamalarınız bir arada", p: "WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok aynı pencerede.", link: "all-in-one-messenger"}
       - type: faq
         k: "SSS"
         h: "BAND çevirmeni — sorular"
@@ -763,7 +762,7 @@ pages:
           - {icon: "✨", h: "Hataları düzelt", p: "Tek tık, yazdıklarınızın yazım ve dilbilgisini çevirip göndermeden önce düzeltir.", link: "ai-chat-translator"}
           - {icon: "⚡", h: "Şablonlar", p: "Her gün yazdığınız yanıtları kaydedin, tek tıkla ekleyin — onlar da çevrilir."}
           - {icon: "🗂", h: "Çok sayıda Threads profili", p: "Her biri ayrı; kendi girişi ve bildirimleriyle — planınızın izin verdiği kadar."}
-          - {icon: "💬", h: "Tüm uygulamalarınız bir arada", p: "WhatsApp, Telegram, Messenger, Instagram, Discord ve BAND aynı pencerede.", link: "all-in-one-messenger"}
+          - {icon: "💬", h: "Tüm uygulamalarınız bir arada", p: "WhatsApp, Telegram, Facebook, Instagram, Discord ve BAND aynı pencerede.", link: "all-in-one-messenger"}
       - type: faq
         k: "SSS"
         h: "Threads çevirmeni — sorular"
@@ -789,7 +788,7 @@ pages:
       - type: hero
         k: "GlotChat AI"
         h1: "Her sohbet için yapay zekâ çevirisi — <span class=\"grad\">dünyanın en iyi yapay zekâsıyla</span>"
-        lead: "GlotChat AI; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok sohbetlerinizi DeepSeek, ChatGPT, Gemini, Claude ve Qwen ile çevirir. Argoyu, alışveriş dilini, indirimleri ve fiyatları anlar — mesaj metni çeviriden sonra saklanmaz."
+        lead: "GlotChat AI; WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok sohbetlerinizi DeepSeek, ChatGPT, Gemini, Claude ve Qwen ile çevirir. Argoyu, alışveriş dilini, indirimleri ve fiyatları anlar — mesaj metni çeviriden sonra saklanmaz."
       - type: ai_engines
         soft: true
       - type: steps
@@ -999,7 +998,7 @@ pages:
           - {icon: "🌐", h: "Orijinalin altında çeviri", p: "Gelen her mesajın çevirisi hemen altında, tüm yaygın dillerde."}
           - {icon: "↩", h: "Göndermeden önce kontrol", p: "Kendi dilinizde yazın. Müşterinin ne okuyacağını geri çeviriyle göndermeden önce görün."}
           - {icon: "🎙", h: "Sesli mesajlar ve fotoğraflar", p: "WhatsApp ve Telegram'da sesli mesajlar metne dönüşür, fotoğraftaki metin çevrilir."}
-          - {icon: "🗂", h: "Uygulama başına hesap", p: "Her planda her uygulamadan sınırsız hesap — WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok."}
+          - {icon: "🗂", h: "Uygulama başına hesap", p: "Her planda her uygulamadan sınırsız hesap — WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok."}
           - {icon: "🔒", h: "Gizli çeviri", p: "Mesaj metni çeviriden sonra saklanmaz, sohbet geçmişiniz PC'nizde kalır."}
           - {icon: "⚡", h: "Şablonlar", p: "Günlük yanıtlarınız bir kez kaydedilir, her uygulamada tek tıkla eklenir."}
       - type: faq
@@ -1602,7 +1601,7 @@ pages:
     - type: dl_hero
       k: Ücretsiz indirme · Windows 10 ve 11
       h1: GlotChat'i <span class="grad">Windows için indirin</span>
-      lead: "WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok tek pencerede, her mesaj en iyi yapay zekâyla çevrilir. Yaklaşık bir dakikada kurulur — sonra 50.000 karakter yapay zekâ çevirisi ücretsiz sizin."
+      lead: "WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok tek pencerede, her mesaj en iyi yapay zekâyla çevrilir. Yaklaşık bir dakikada kurulur — sonra 50.000 karakter yapay zekâ çevirisi ücretsiz sizin."
       card:
       - "6 sohbet uygulaması, çok hesap"
       - Metin, ses ve fotoğraf çevirisi
@@ -1881,15 +1880,15 @@ pages:
     keywords: hepsi bir arada mesajlaşma uygulaması, tüm mesajlaşma uygulamaları tek yerde, çoklu mesajlaşma programı, sosyal medya hesaplarını tek yerden yönetme, whatsapp telegram messenger tek pencere
     short: Hepsi bir arada mesajlaşma
     icon: 🧩
-    og_heading: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok — tek pencere
+    og_heading: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok — tek pencere
     og_sub: Her sohbet en iyi yapay zekâyla çevrilir — göndermeden önce kontrol edilir.
     blocks:
     - type: hero
       k: PC için hepsi bir arada mesajlaşma
       h1: Her uygulama, her hesap — <span class="grad">tek pencerede, kendi dilinizde</span>
-      lead: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok bilgisayarınızda yan yana. Her uygulamadan birden fazla hesap ekleyin, tek tıkla geçin, her müşteriyi kendi dilinde okuyup yanıtlayın — en iyi yapay zekâ çevirisi, göndermeden önce kontrol.
+      lead: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok bilgisayarınızda yan yana. Her uygulamadan birden fazla hesap ekleyin, tek tıkla geçin, her müşteriyi kendi dilinde okuyup yanıtlayın — en iyi yapay zekâ çevirisi, göndermeden önce kontrol.
       media: video:apps
-      media_alt: GlotChat'te WhatsApp, Telegram, Messenger, Instagram, Discord, BAND ve Threads arasında geçiş, her sohbet çevrilmiş
+      media_alt: GlotChat'te WhatsApp, Telegram, Facebook, Instagram, Discord, BAND ve Threads arasında geçiş, her sohbet çevrilmiş
     - type: ai_engines
       soft: true
     - type: facts
@@ -2028,7 +2027,7 @@ pages:
       h: Uygulamalarınızı birkaç dakikada ekleyin
       items:
       - - Hesap ekleyin
-        - 'Hesap ekle''ye tıklayın ve uygulamayı seçin: WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads veya TikTok. Bir ad ve dilinizi verin.'
+        - 'Hesap ekle''ye tıklayın ve uygulamayı seçin: WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads veya TikTok. Bir ad ve dilinizi verin.'
       - - Bir kez giriş yapın
         - QR kodu okutun (WhatsApp, Telegram) ya da her zamanki kullanıcı adı ve şifrenizle girin (Messenger, Instagram, Discord, BAND, Threads, TikTok). Oturum açık kalır.
       - - Her dilde sohbet edin
@@ -2047,7 +2046,7 @@ pages:
         - "Hesap sınırı yok: her plan her uygulamada sınırsız hesap içerir. Planlar aylık yapay zekâ çeviri karakteri, kendi bilgisayarınızda yapay zekâ ve bilgisayar sayısıyla ayrılır."
       - - Sesli mesajlar ve fotoğraflar her uygulamada çevriliyor mu?
         - Sesli mesajlar ve fotoğraflardaki metin WhatsApp ve Telegram'da çevrilir; fotoğraftaki metin TikTok'ta da çevrilir. Messenger, Instagram, Discord, BAND, Threads ve TikTok'ta metin mesajları iki yönlü çevrilir.
-      - - Resmi WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok mu?
+      - - Resmi WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok mu?
         - Evet. GlotChat her uygulamanın resmi web sitesini kendi yalıtılmış oturumunda açar — bir tarayıcı gibi, sadece düzenli ve çevrilmiş. Kendi başına hiçbir şey göndermez.
       - - Mac'te veya telefonda çalışır mı?
         - GlotChat, Windows 10 / 11 için bir masaüstü uygulamasıdır. Telefonlarınız normal şekilde çalışmaya devam eder.
@@ -2333,12 +2332,12 @@ pages:
       - type: hero
         k: "Rehber"
         h1: "2026'da PC için en iyi hepsi bir arada mesajlaşma uygulamaları"
-        lead: "WhatsApp, Telegram, Messenger, Instagram ve daha fazlasını tek pencerede toplayan beş uygulama: her biri neyde iyi, ne kadar tutuyor ve hangisi size uygun."
+        lead: "WhatsApp, Telegram, Facebook, Instagram ve daha fazlasını tek pencerede toplayan beş uygulama: her biri neyde iyi, ne kadar tutuyor ve hangisi size uygun."
         no_cta: true
       - type: prose
         toc: true
         md: |
-          Hepsi bir arada mesajlaşma uygulaması, sohbet uygulamalarınızı — WhatsApp, Telegram, Messenger, Instagram, Discord ve diğerleri — tek pencerede yan yana açan bir masaüstü programıdır; çoğu zaman her birinden birden fazla hesapla. On sekme ve üç telefona gerek kalmaz.
+          Hepsi bir arada mesajlaşma uygulaması, sohbet uygulamalarınızı — WhatsApp, Telegram, Facebook, Instagram, Discord ve diğerleri — tek pencerede yan yana açan bir masaüstü programıdır; çoğu zaman her birinden birden fazla hesapla. On sekme ve üç telefona gerek kalmaz.
 
           > **Açıklama:** GlotChat'i biz yapıyoruz ve listede o da var. Adil olmaya çalıştık: her uygulama birileri için en iyi seçim.
 
@@ -2350,7 +2349,7 @@ pages:
 
           ## 1. GlotChat — başka dillerdeki müşteriler için en iyisi
 
-          GlotChat, Windows'ta **WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok**'u tek pencerede, her uygulamadan birden fazla hesapla çalıştırır. Farkı: her sohbet tüm yaygın dillerde **iki yönlü çevrilir**. Gelen mesajların çevirisi orijinalin altında görünür, yanıtınız göndermeden önce çevrilir — müşterinin ne okuyacağı önce gösterilir. WhatsApp ve Telegram'da sesli mesajlar ve fotoğraftaki metinler de çevrilir. Çeviriyi en iyi yapay zekâ yapar, metin saklanmaz.
+          GlotChat, Windows'ta **WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok**'u tek pencerede, her uygulamadan birden fazla hesapla çalıştırır. Farkı: her sohbet tüm yaygın dillerde **iki yönlü çevrilir**. Gelen mesajların çevirisi orijinalin altında görünür, yanıtınız göndermeden önce çevrilir — müşterinin ne okuyacağı önce gösterilir. WhatsApp ve Telegram'da sesli mesajlar ve fotoğraftaki metinler de çevrilir. Çeviriyi en iyi yapay zekâ yapar, metin saklanmaz.
 
           - **Kimler için:** yurt dışı müşterisi olan satıcılar, ihracatçılar, ajanslar ve destek ekipleri.
           - **Kimler için değil:** Mac kullanıcıları ve Slack, e-posta gibi iş uygulamalarına ihtiyaç duyanlar.
@@ -2388,7 +2387,7 @@ pages:
 
           | | GlotChat | Rambox | Ferdium | Franz | Wavebox |
           |---|---|---|---|---|---|
-          | WhatsApp, Telegram, Messenger, Instagram | Evet | Evet | Evet | Evet | Evet |
+          | WhatsApp, Telegram, Facebook, Instagram | Evet | Evet | Evet | Evet | Evet |
           | Bir uygulamadan birden fazla hesap | Evet | Evet | Evet | Evet | Evet |
           | İki yönlü sohbet çevirisi | **Evet, tüm yaygın diller** | Hayır | Hayır | Hayır | Hayır |
           | Sesli mesaj ve fotoğraf çevirisi | **Evet** (WhatsApp, Telegram) | Hayır | Hayır | Hayır | Hayır |
@@ -2413,7 +2412,7 @@ pages:
         h: "Kısa cevaplar"
         items:
           - ["En iyi hepsi bir arada mesajlaşma uygulaması hangisi?", "İhtiyacınıza bağlı. Başka dillerdeki müşteriler için GlotChat: listede sohbetleri iki yönlü çeviren tek uygulama. Çok sayıda iş uygulaması için Rambox veya Wavebox. Ücretsiz ve açık kaynak için Ferdium."]
-          - ["Hangi hepsi bir arada mesajlaşma uygulaması mesajları çeviriyor?", "GlotChat; WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok'taki her sohbeti iki yönlü, tüm yaygın dillerde, en iyi yapay zekâyla çevirir."]
+          - ["Hangi hepsi bir arada mesajlaşma uygulaması mesajları çeviriyor?", "GlotChat; WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok'taki her sohbeti iki yönlü, tüm yaygın dillerde, en iyi yapay zekâyla çevirir."]
           - ["Tek uygulamada birden fazla WhatsApp hesabı kullanabilir miyim?", "Evet. Bu listedeki beş uygulamanın hepsi birden fazla WhatsApp hesabını yan yana açabilir."]
           - ["Ücretsiz bir hepsi bir arada mesajlaşma uygulaması var mı?", "Ferdium ücretsiz. Rambox, Franz ve Wavebox'ın sınırlı ücretsiz paketleri var. GlotChat 50.000 karakteri ücretsiz veriyor, sınırsız hesapla."]
       - type: related
@@ -2626,7 +2625,7 @@ pages:
       - type: hero
         k: "Türkçe ↔ İngilizce"
         h1: "Türkçe ↔ İngilizce çevirmen <span class=\"grad\">WhatsApp ve Telegram için</span>"
-        lead: "Müşterileriniz İngilizce mi yazıyor? GlotChat her mesajı orijinalin altında Türkçeye çevirir — Türkçe yanıtınızı da göndermeden önce doğal bir İngilizceye dönüştürür. WhatsApp, Telegram, Messenger, Instagram, Discord, BAND, Threads ve TikTok'ta, en iyi yapay zekâyla."
+        lead: "Müşterileriniz İngilizce mi yazıyor? GlotChat her mesajı orijinalin altında Türkçeye çevirir — Türkçe yanıtınızı da göndermeden önce doğal bir İngilizceye dönüştürür. WhatsApp, Telegram, Facebook, Instagram, Discord, BAND, Threads ve TikTok'ta, en iyi yapay zekâyla."
       - type: split
         k: "İngilizce konuşan müşteriler"
         h: "Türkçe okuyun, İngilizce yanıtlayın"
